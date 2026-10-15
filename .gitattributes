@@ -1,3 +1,3 @@
-# Preserve captured multiline answer/evidence formatting in audit CSVs.
-/results/*.csv -whitespace
-/research/citation-gaps-*/*.csv -whitespace
+# Preserve captured answer/evidence bytes, including CSV record line endings.
+/results/*.csv -text -whitespace
+/research/citation-gaps-*/*.csv -text -whitespace

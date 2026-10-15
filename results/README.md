@@ -44,6 +44,6 @@ for the baseline's results, raw responses, review tables and implementation.
 `../scripts/CITATION-AUDIT.md` for credentials, recovery and metric definitions.
 No credentials or dotenv files belong in this directory.
 
-Captured multiline answer/evidence CSVs retain their original whitespace. Git's
-whitespace lint is disabled only for these data paths so formatting checks do not
-alter the saved responses or invalidate their hashes.
+Captured multiline answer/evidence CSVs retain their original whitespace and
+record line endings. Git's text normalization and whitespace lint are disabled
+only for these data paths so a fresh checkout preserves the recorded hashes.
