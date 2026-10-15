@@ -1,0 +1,219 @@
+{
+  "id": "gen-1791991183-YW6Jd9O0oEvo0usxBS4W",
+  "object": "chat.completion",
+  "created": 1791991183,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To reuse a **visual style** from one collection in the next, the practical approach is to turn that style into a **reusable style asset**—for example, a shared style library, design system, or style file—so the next collection can inherit or reference it instead of recreating it manually.[1][5][7]\n\nIn design tools, this usually means:\n\n- **Extract the style** into reusable properties such as colors, typography, strokes, effects, or other appearance settings.[1][2][5]\n- **Store it in a shared library or resource dictionary** so it can be applied across multiple files or collections.[1][4][7][8]\n- **Apply inheritance or “based on” relationships** if the new collection should keep the old style but add small variations.[2][5]\n- **Update the library once** and propagate changes to future collections, which helps maintain consistency.[1][7]\n\nIf you are working in a visual or image-generation workflow, the same idea applies in a different form: save the style as a **reference set** or **style ID** and reuse that identifier in the next generation instead of re-uploading the same references.[6] Some style libraries also recommend copying a structured **style JSON** and reusing it as a prompt template so the next collection keeps the same visual direction.[9][10][18]\n\nIf your goal is brand consistency, the most reliable workflow is:\n- define the style once,\n- keep it in a shared asset/library,\n- use that as the base for the next collection,\n- only override what needs to change.[1][5][16][19]\n\nIf you tell me what tool you mean—Figma, Adobe, an image model, or a web design system—I can give you the exact steps.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://help.figma.com/hc/en-us/articles/14548865734679-Lesson-3-Build-your-design-system",
+              "title": "Lesson 3: Build your design system – Figma Learn - Help Center",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://learn.microsoft.com/en-us/windows/apps/develop/platform/xaml/xaml-styles",
+              "title": "XAML styles - Windows apps",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/what-are-illustrator-styles-and-how-are-they-used-in-digital-art/",
+              "title": "Illustrator Styles and How They Are Used in Digital Art - Style3D Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.syncfusion.com/succinctly-free-ebooks/dotnet-maui-succinctly/resources-and-data-binding",
+              "title": "Resources and Data Binding | .NET MAUI Succinctly | Syncfusion®",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://learn.microsoft.com/hu-hu/dotnet/maui/user-interface/styles/xaml?view=net-maui-9.0",
+              "title": "Style apps using XAML - .NET MAUI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://runware.ai/docs/models/recraft-v4-styles/guides/prompting",
+              "title": "Prompting — Recraft V4 Styles API | Runware Docs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/controls/styles-templates-overview",
+              "title": "Styles and templates - WPF - Microsoft Learn",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://learn.microsoft.com/zh-cn/previous-versions/windows/apps/hh465381(v=win.10)",
+              "title": "Quickstart: Styling controls (XAML) (Windows)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://github.com/desou/PROMPT-IMAGENS",
+              "title": "GitHub - desou/PROMPT-IMAGENS: Curated collection of reusable ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook",
+              "title": "VigoZhao/AI-Visual-Prompt-Cookbook: 150+ plug-and-play ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://github.com/zyt-ngchwanlii/ai-visual-prompt-cookbook",
+              "title": "GitHub - zyt-ngchwanlii/ai-visual-prompt-cookbook: Curated...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://learn.microsoft.com/nl-nl/previous-versions/dotnet/netframework-4.0/ms745683(v=vs.100)",
+              "title": "Styling and Templating",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixelixe.com/blog/clip-art-scalable-design-asset-creative-automation/",
+              "title": "Clip Art Is Becoming a Scalable Design Asset Again",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://arxiv.org/html/1804.08704",
+              "title": "Discovering Style Trends through Deep Visually Aware Latent Item EmbeddingsThanks: ©2018 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://arxiv.org/pdf/2307.13567v1",
+              "title": "Mystique: Deconstructing SVG Charts for Layout Reuse",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wix.com/studio/blog/design-system-examples",
+              "title": "06. Atlassian Design System",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.telerik.com/products/winforms/documentation/tools/visual-style-builder/working-with-visual-style-builder/saving-and-loading-theme-files",
+              "title": "WinForms Visual Style Builder Working With Visual Style Builder Saving and Loading Theme Files - Telerik UI for WinForms",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://classic.yarnpkg.com/en/package/gpt-image-2-style-library",
+              "title": "gpt-image-2-style-library | Yarn",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-product-photo-tools",
+              "title": "6 best AI product photography tools for ecommerce in 2026 - Claid.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 387,
+    "total_tokens": 444,
+    "cost": 0.01198,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01198,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.011809
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

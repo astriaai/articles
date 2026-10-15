@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991233-fXea9PocD5M8pG3sOrET",
+  "object": "chat.completion",
+  "created": 1791991233,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To keep the **wrong clothes** out of the **wrong images**, organize references by what each image is allowed to control: **garment identity**, **model identity**, **pose/composition**, and **lighting/style**. The main rule is to use a single, approved product reference per SKU/variant and never mix different colors, seasons, or design versions in the same reference set.[1][2][4]\n\nA practical setup is:\n\n- **Create one folder per product variant** with the SKU, colorway, and version in the name so the product image is the source of truth.[2][7]\n- **Store only matching views together**: front, side, back, and close-ups for the same garment, so the model learns one exact item rather than a blended interpretation.[4][7]\n- **Separate product references from styling references**. Product photos should define the garment; style, lighting, and scene references should be locked separately so they do not change the clothing itself.[1][4]\n- **Reject mixed or stale references**. If one image shows an older design or a different trim, do not include it in the same batch.[2][4]\n- **Use clear naming and metadata** like SKU, approved name, variant, and source photo, so reviewers can verify the exact item before generation.[2][7]\n- **Run a preflight checklist** that confirms silhouette, texture, color, logos, and background before you generate anything.[2][7]\n\nIf you are organizing references in a tool like ChatGPT, save each product image into **Reference photos** and keep product finds in separate **Library folders** so you can reuse the right image without accidentally swapping it later.[5][6]\n\nA simple rule of thumb: **one garment = one reference set = one approved version**.[2][7] If two garments differ in any visible way that matters to the output, treat them as separate products rather than alternatives in the same folder.[4][7]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.cliprise.app/learn/workflows/ecommerce/style-consistency-ai-fashion-images-brand-lookbook-scale",
+              "title": "Style Consistency in AI Fashion Images: Brand Lookbook at ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apob.ai/blog/virtual-try-on-product-photo-preflight/",
+              "title": "Next-Upload Card",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://beautyai.app/blog/reverse-image-search-clothes-benchmark-2026",
+              "title": "Reverse Image Search Clothes Benchmark 2026 | Beauty AI Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.seedance2ai.net/blog/seedance-2-5-50-references-guide",
+              "title": "www.seedance2ai.net · blog · seedance-2/5/50-references-guideSeedance 2.5 References Guide: How to Use Up to 50 Inputs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search",
+              "title": "Shopping with ChatGPT Search | OpenAI Help Center",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://help.openai.com/en/articles/11128490-improved-shopping-results-from-chatgpt-search%5B",
+              "title": "help.openai.com › en › articlesShopping with ChatGPT Search | OpenAI Help Center",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.gotolstoy.com/blog/how-to-generate-product-images-with-ai",
+              "title": "How to Generate Product Images With AI: A Reviewable Workflow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "http://arxiv.org/pdf/1611.03915",
+              "title": "When Fashion Meets Big Data: Discriminative Mining of",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.nngroup.com/articles/product-photos-listing-pages/",
+              "title": "6 Tips for Product Photos on Listing Pages",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fetchfashion.ai/en/blog/best-ai-fashion-search-tools-2026/",
+              "title": "fetchfashion.ai · en · blogBest AI Fashion Search Tools in 2026 (I Tested 10)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://dl.acm.org/doi/10.1145/2461466.2461485",
+              "title": "Getting the look: clothing recognition and segmentation for automatic product suggestions in everyday photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://flore.unifi.it/handle/2158/1297139",
+              "title": "Conditioned Image Retrieval for Fashion using Contrastive Learning ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://norma.ncirl.ie/6140/1/rohanindrajeetjadhav.pdf",
+              "title": "[PDF] Categorization of Fashion Clothes from Wild Images using Object ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://tamaraberg.com/papers/parsingclothing.pdf",
+              "title": "Parsing Clothing in Fashion Photographs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://norma.ncirl.ie/7259/1/bharadwajravur.pdf",
+              "title": "[PDF] Sorting Clothes using Image Segmentation and Object Detection",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://cgi.csc.liv.ac.uk/~frans/PostScriptFiles/icnc-fskd17_xia.pdf",
+              "title": "Attributes-oriented Clothing Description and Retrieval with ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://dl.acm.org/doi/fullHtml/10.1145/3447239",
+              "title": "Fashion Meets Computer Vision: A Survey",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://amns.sciendo.com/download/article/10.2478/amns.2022.2.0042.pdf",
+              "title": "[PDF] Garment Image Retrieval based on Grab Cut Auto Segmentation ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.atlantis-press.com/article/55911404.pdf",
+              "title": "Paper Title (use style: paper title)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://dl.acm.org/doi/fullHtml/10.1145/3556677.3556690",
+              "title": "An Instance Segmentation Model to Categorize Clothes from Wild Fashion Images",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 428,
+    "total_tokens": 489,
+    "cost": 0.0126,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0126,
+      "upstream_inference_prompt_cost": 0.000183,
+      "upstream_inference_completions_cost": 0.012417
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

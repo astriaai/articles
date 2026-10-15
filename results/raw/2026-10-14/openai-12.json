@@ -1,0 +1,157 @@
+{
+  "id": "resp_0937e1888b93bcc9016acf9cf29f1087d293686f7d3ccbec5c",
+  "object": "response",
+  "created_at": 1791991026,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991031,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0937e1888b93bcc9016acf9cf2d88c87d2b0454cd9e7dc9fcc",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Can I turn mannequin photos into model photos without changing the clothes?"
+        ],
+        "query": "Can I turn mannequin photos into model photos without changing the clothes?"
+      }
+    },
+    {
+      "id": "msg_0937e1888b93bcc9016acf9cf5059887d2b6d71f9a7c42201a",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 619,
+              "start_index": 548,
+              "title": "Mannequin to Model AI: Put Your Clothes on a Model | Kive",
+              "url": "https://kive.ai/tools/mannequin-to-model?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 951,
+              "start_index": 870,
+              "title": "AI Virtual Try-On Tool for Fashion Sellers | Snaproom",
+              "url": "https://www.snaproom.app/tools/virtual-try-on?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1257,
+              "start_index": 1177,
+              "title": "Clothing Photo to Model — Put Any Garment Photo on an AI Model | CatalogX",
+              "url": "https://catalogx.app/clothing-photo-to-model?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1599,
+              "start_index": 1514,
+              "title": "Mannequin to Model AI — On-Model Images | TinTin",
+              "url": "https://tintin-x.com/use-cases/mannequin-to-model?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1895,
+              "start_index": 1819,
+              "title": "Model Swap AI: Realistic AI Fashion Model Swapping | CamClo AI",
+              "url": "https://camclo3d.com/products/model-swap?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "If you want to transform mannequin—or hanger or flat‑lay—photos into images of the same clothes worn by a person (without altering the outfit), AI tools can help. Several options offer this capability, each with different strengths:\n\nOptions to Convert Mannequin Photos to Model Photos:\n\n• **Kive**: This tool can generate on‑model fashion photos from mannequin or flat‑lay images. It preserves the garment’s details (like color, prints, seams) while generating a model and backdrop. You upload the garment and select or train a “character model.” ([kive.ai](https://kive.ai/tools/mannequin-to-model?utm_source=openai))\n\n• **Snaproom (Virtual Try-On)**: Designed for fashion sellers, Snaproom transforms ghost‑mannequin, hanger or flat‑lay images into realistic on‑model photos within about 60 seconds. It keeps exact fabric drape, prints, patterns, and texture intact. ([snaproom.app](https://www.snaproom.app/tools/virtual-try-on?utm_source=openai))\n\n• **CatalogX**: This service replaces the mannequin with a photorealistic model while maintaining lighting, pose, and garment fidelity. It ensures the fit shown on the mannequin is carried over to the generated model image. ([catalogx.app](https://catalogx.app/clothing-photo-to-model?utm_source=openai))\n\n• **TinTin**: Offers a one-click “mannequin‑to‑model” conversion. It accepts various inputs (mannequin, ghost mannequin, flat‑lay, hanger) and produces lifelike on‑model images. Backgrounds, diversity of model body types, and brand fit can be customized. ([tintin-x.com](https://tintin-x.com/use-cases/mannequin-to-model?utm_source=openai))\n\n• **CamClo3D (Model Swap AI)**: Though typically used to swap one model for another in a photo, it also supports replacing mannequin shots with realistic human models, keeping outfit, pose, and lighting exactly as-is. ([camclo3d.com](https://camclo3d.com/products/model-swap?utm_source=openai))\n\nPractical Advice:\n\n- Try a few tools to compare results—**Kive**, **Snaproom**, **CatalogX**, and **TinTin** all offer free trials or initial credits so you can test how accurately the garment is preserved.\n- Choose based on your needs: Some tools let you control or reuse a consistent character model across products (Kive, CatalogX), while others prioritize speed and ease-of-use (Snaproom, TinTin).\n- Be mindful of subtle changes: Even though they aim to preserve the clothing exactly, review outputs closely—especially for drape, fit, print accuracy, and lighting consistency.\n\nConclusion:\n\nYes, you *can* convert mannequin photos into realistic model images without changing the clothes. Tools like **Kive**, **Snaproom**, **CatalogX**, **TinTin**, and **CamClo3D** specialize in retaining garment fidelity while replacing the mannequin with a person. Try one or two to evaluate image quality and workflow fit for your needs."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17484,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "output_tokens": 615,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 18099
+  },
+  "user": null,
+  "metadata": {}
+}

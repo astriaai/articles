@@ -1,0 +1,178 @@
+{
+  "id": "resp_009cf703e42d267f016acf9e2a96d487d286bba6d3ad04cbf9",
+  "object": "response",
+  "created_at": 1791991338,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991344,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_009cf703e42d267f016acf9e2b614887d2a920b2b77ff6c1fc",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "What should I ask an AI creative production provider before trusting them with my brand's images?"
+        ],
+        "query": "What should I ask an AI creative production provider before trusting them with my brand's images?"
+      }
+    },
+    {
+      "id": "msg_009cf703e42d267f016acf9e2e693887d29487d25590f92cd7",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 476,
+              "start_index": 369,
+              "title": "How to Choose an AI Production Agency: 7 Questions to Ask · Pam AI",
+              "url": "https://pamaistudio.com/en/lab/how-to-choose-an-ai-production-agency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 754,
+              "start_index": 647,
+              "title": "How to Choose an AI Production Agency: 7 Questions to Ask · Pam AI",
+              "url": "https://pamaistudio.com/en/lab/how-to-choose-an-ai-production-agency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1089,
+              "start_index": 982,
+              "title": "How to Choose an AI Production Agency: 7 Questions to Ask · Pam AI",
+              "url": "https://pamaistudio.com/en/lab/how-to-choose-an-ai-production-agency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1377,
+              "start_index": 1273,
+              "title": "10 Questions to Ask a Branding Agency About AI",
+              "url": "https://lefthd.com/insights/questions-to-ask-branding-agency-about-ai/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1649,
+              "start_index": 1542,
+              "title": "How to Choose an AI Production Agency: 7 Questions to Ask · Pam AI",
+              "url": "https://pamaistudio.com/en/lab/how-to-choose-an-ai-production-agency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2037,
+              "start_index": 1819,
+              "title": "'The question is no longer how much AI can produce, but how much of that output is genuinely usable': How we use and pay for AI is undergoing a major shift",
+              "url": "https://www.techradar.com/pro/the-question-is-no-longer-how-much-ai-can-produce-but-how-much-of-that-output-is-genuinely-usable-how-we-use-and-pay-for-ai-is-undergoing-a-major-shift?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2357,
+              "start_index": 2232,
+              "title": "How to Evaluate an Enterprise AI Product Photography Tool | Photoroom",
+              "url": "https://www.photoroom.com/blog/how-to-evaluate-an-enterprise-ai-product-photography-tool?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2642,
+              "start_index": 2538,
+              "title": "10 Questions to Ask a Branding Agency About AI",
+              "url": "https://lefthd.com/insights/questions-to-ask-branding-agency-about-ai/?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s a practical and balanced set of questions—based on recent expert guidance—to ask before trusting an AI creative production provider with your brand’s images:\n\n1.  Do you fine‑tune models on my brand assets to ensure visual consistency?  \n    • Ask whether they use techniques like LoRA or Dreambooth, and how many and what kinds of reference images they require ([pamaistudio.com](https://pamaistudio.com/en/lab/how-to-choose-an-ai-production-agency?utm_source=openai)).\n\n2.  Can I see raw outputs, not just polished final images?  \n    • Viewing unretouched generation grids helps assess their true capabilities versus over‑edited samples ([pamaistudio.com](https://pamaistudio.com/en/lab/how-to-choose-an-ai-production-agency?utm_source=openai)).\n\n3.  What is your production workflow from brief to final delivery?  \n    • A strong provider should describe a structured workflow—involving human art direction, generation, selection, retouching—not just prompts and outputs ([pamaistudio.com](https://pamaistudio.com/en/lab/how-to-choose-an-ai-production-agency?utm_source=openai)).\n\n4.  Who ultimately makes creative decisions, and what review gates exist?  \n    • Effective workflows name roles, review stages, and accountability—not vague labels like “the team” ([lefthd.com](https://lefthd.com/insights/questions-to-ask-branding-agency-about-ai/?utm_source=openai)).\n\n5.  What rights and model ownership apply to the trained assets?  \n    • Clarify ownership of model weights, tools used, and the commercial licensing for outputs ([pamaistudio.com](https://pamaistudio.com/en/lab/how-to-choose-an-ai-production-agency?utm_source=openai)).\n\n6.  How do you ensure product fidelity and brand safety?  \n    • Ask for guarantees or comparisons showing accurate color, shape, labeling, and alignment with reality ([techradar.com](https://www.techradar.com/pro/the-question-is-no-longer-how-much-ai-can-produce-but-how-much-of-that-output-is-genuinely-usable-how-we-use-and-pay-for-ai-is-undergoing-a-major-shift?utm_source=openai)).\n\n7.  What security, compliance, and data‑use policies do you follow?  \n    • Confirm things like SOC2, GDPR, data retention and deletion, and whether your assets are used to train their models ([photoroom.com](https://www.photoroom.com/blog/how-to-evaluate-an-enterprise-ai-product-photography-tool?utm_source=openai)).\n\n8.  Can you walk me through a real project—inputs to handoff?  \n    • Request a sample workflow with role names, deliverables, formats, and approvals to verify operational rigor ([lefthd.com](https://lefthd.com/insights/questions-to-ask-branding-agency-about-ai/?utm_source=openai)).\n\nThese focused questions will help you evaluate whether a provider has a repeatable, accountable, and brand-safe process—rather than merely calling prompt engineering a “service.” Let me know if you'd like help crafting a checklist or briefing template."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17422,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 558,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17980
+  },
+  "user": null,
+  "metadata": {}
+}

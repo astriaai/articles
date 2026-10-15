@@ -1,0 +1,164 @@
+{
+  "id": "resp_00851a2c45d5c867016acf9d66612087d284e79be926a1fada",
+  "object": "response",
+  "created_at": 1791991142,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991146,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_00851a2c45d5c867016acf9d66dd3c87d288d3f7146ac5e8c3",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How do I avoid making clothes look like they fit better than they really do in generated images?"
+        ],
+        "query": "How do I avoid making clothes look like they fit better than they really do in generated images?"
+      }
+    },
+    {
+      "id": "msg_00851a2c45d5c867016acf9d681b2887d281d15423645af97f",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 558,
+              "start_index": 487,
+              "title": "Fit Accuracy in AI Try-On: Length, Drape & Proportions | GridShot",
+              "url": "https://grid-shot.com/fit-accuracy?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 806,
+              "start_index": 735,
+              "title": "Fit Accuracy in AI Try-On: Length, Drape & Proportions | GridShot",
+              "url": "https://grid-shot.com/fit-accuracy?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1143,
+              "start_index": 1053,
+              "title": "7 Common Virtual Try-On Problems (and What Actually Causes Them) | Corlen",
+              "url": "https://www.corlen.io/blog/common-virtual-try-on-problems?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1623,
+              "start_index": 1519,
+              "title": "AI Models vs Real Models for Clothing: Where AI Goes Wrong",
+              "url": "https://www.sellorastudios.com/guides/ai-models-vs-real-models?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2093,
+              "start_index": 1977,
+              "title": "How to Make AI Images Look Real | Cloudinary",
+              "url": "https://cloudinary.com/guides/image-generation/how-to-make-ai-images-look-real?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2581,
+              "start_index": 2465,
+              "title": "Virtual Try-On: What It Nails and Where It Lies | Versely",
+              "url": "https://www.versely.studio/blog/virtual-try-on-what-it-nails-and-where-it-lies?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here are effective strategies to avoid making clothes appear to fit better than they actually do in AI-generated images—especially important for realistic fashion visuals, virtual try-ons, or promotional use:\n\n1. Provide explicit fit and proportion references  \n   Use worn-on-body photos showing how the garment actually drapes—such as where the hem lands or how sleeves fall. These “worn” references anchor AI to realistic proportions and reduce drift toward average or idealized fits ([grid-shot.com](https://grid-shot.com/fit-accuracy?utm_source=openai)).  \n   Additionally, populate product metadata with accurate details—fit type (e.g. relaxed, tailored), garment length, and fit notes. These override assumptions AI might guess ([grid-shot.com](https://grid-shot.com/fit-accuracy?utm_source=openai)).\n\n2. Avoid over-perfect or averaged body modeling  \n   Many AI systems default to idealized, slim silhouettes—even when the garment should look roomy or structured. This happens because training data leans toward slim, well-fitted fashion images ([corlen.io](https://www.corlen.io/blog/common-virtual-try-on-problems?utm_source=openai)). To counter this, explicitly mention in the prompt or metadata that the garment should appear relaxed/oversized or structured as intended.\n\n3. Keep tight review process—check output carefully  \n   Always compare generated images against real product imagery, focusing on key fit indicators: waist ease, shoulder seam placement, overall silhouette, drape, and fabric behavior ([sellorastudios.com](https://www.sellorastudios.com/guides/ai-models-vs-real-models?utm_source=openai)). If fit drifts (e.g., a cropped cardigan looks long), re-prompt or refine references until accurate.\n\n4. Use prompt techniques that prioritize realism  \n   Frame prompts like a photography brief—mention natural lighting, authentic fabric texture, and realistic poses—which helps prevent the garment from looking unnaturally smooth or perfectly tailored ([cloudinary.com](https://cloudinary.com/guides/image-generation/how-to-make-ai-images-look-real?utm_source=openai)). Also, avoid prompts that overuse “ultra-detailed” or “masterpiece,” as these can produce over-polished, unrealistic fit visuals.\n\n5. Know the limitations of AI-generated “fit”  \n   Generative models are not physical simulators. Even if a garment looks well-fitted in an image, that doesn’t guarantee actual fit—especially if fabric stretch or body size isn't considered ([versely.studio](https://www.versely.studio/blog/virtual-try-on-what-it-nails-and-where-it-lies?utm_source=openai)). Always include disclaimers or size guidance where fit is critical.\n\nBy using accurate worn references, metadata, careful prompting, and rigorous quality checks, you significantly reduce the risk of clothes appearing to fit better (or differently) than they truly do."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17403,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 569,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17972
+  },
+  "user": null,
+  "metadata": {}
+}

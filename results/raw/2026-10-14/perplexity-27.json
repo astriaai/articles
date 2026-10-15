@@ -1,0 +1,210 @@
+{
+  "id": "gen-1791991125-DlB8GeJ7BIm9V1jBFRjY",
+  "object": "chat.completion",
+  "created": 1791991125,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To keep beauty product **label text readable**, the main fix is to control **glare and distortion**: use **soft, diffused light**, keep the label facing the camera squarely, and adjust the product angle rather than blasting it with direct light.[1][2][3]\n\nPractical setup:\n- **Diffuse the light** with a sheer curtain, tracing paper, fabric, or a light tent so the label isn’t hit by a harsh reflection.[1][3][5]\n- **Place the key light slightly above and to one side** instead of directly in front of the bottle; this reduces washout while keeping text legible.[2][5][12]\n- **Rotate the bottle a few degrees** until the highlight moves off the label and the printed area looks crisp.[2][3][5]\n- **Shoot straight-on at the product’s mid-height** for tall bottles to avoid label distortion; use a slight top-down angle only for jars and compacts.[1][10][13]\n- **Use a longer focal length / telephoto lens if possible** because it reduces edge distortion on round packaging.[4][17]\n- **Keep the product and camera stable** with a tripod, and use a mid-range aperture so the whole label stays in focus.[5][10][16]\n\nFor glossy, glass, or laminated labels, a **black flag** or darker object opposite the light can increase contrast and stop the label from looking faded.[2] If reflections are still a problem, polarizing filters can help reduce glare on glass surfaces.[6]\n\nBefore shooting, **wipe away fingerprints, dust, and residue** from the packaging, since those imperfections become very obvious on close-up label shots.[1][5][7]\n\nIf you want, I can give you a simple **window-light setup** or a **cheap two-light setup** specifically for skincare bottles.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.monoshoot.com/blog/how-to-photograph-skincare-products-at-home",
+              "title": "How to Photograph Skincare Products at Home (No Studio Needed)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.gdefoto.com/en/articles/how-to-photograph-cosmetics-perfume/",
+              "title": "How to Photograph Cosmetics and Perfume for Sale",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.gdefoto.com/en/articles/how-to-photograph-cosmetics",
+              "title": "How to Photograph Cosmetics: Glare, Texture, Background",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.usepixora.com/resource/beauty-product-photography-guide",
+              "title": "Beauty Product Photography for Cosmetics | Pixora",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://acquireconvert.com/ecommerce-photography/cosmetic-product-photography/",
+              "title": "acquireconvert.com › cosmetic-product-photographyCosmetic Product Photography (2026 Guide) - acquireconvert.com",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.courtneydailey.com/beauty-photographer/how-to-photograph-glass-and-liquid-cosmetic-packaging",
+              "title": "How to Photograph Glass & Liquid Cosmetics (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/beauty-product-photography",
+              "title": "Beauty product photography tips for clean e‑commerce ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://mpphoto.ru/blog-kak-snimat-kosmetiku",
+              "title": "Как фотографировать косметику: текстуры, свотчи ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://shotbg.com/resources/cosmetics-beauty-product-photography-guide",
+              "title": "Cosmetics & Beauty Product Photography: Complete Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.constantcontact.com/blog/cosmetic-photography/",
+              "title": "How to Take Product Photos of Cosmetics",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/how-to-make-photos-for-cosmetics-beauty-products",
+              "title": "How To Make Photos For Cosmetics & Beauty Products - Squareshot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.profoto.com/pt/en/studio-solutions/tips-tricks/how-to-photograph-beauty-product-sets",
+              "title": "How to photograph beauty product sets",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.brambleberry.com/help-and-advice/tips-for-bath-and-body-product-photos.html",
+              "title": "Tips for Bath and Body Product Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://store.bandccamera.com/blogs/how-to/beauty-product-photography",
+              "title": "Beauty Product Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://visualeducation.com/cosmetics-makeup-product-photography-tips/",
+              "title": "Tips for cosmetics and makeup photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/learn/product-photography-guide/",
+              "title": "A beginner's guide to product photography - Canva",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://zenfolio.com/product-photography/guide/",
+              "title": "Subjects Product...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://visualeducation.com/cosmetic-product-photography-ideas/",
+              "title": "6 Cosmetic Product Photography Ideas - Visual Education",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 409,
+    "total_tokens": 466,
+    "cost": 0.01231,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01231,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012139
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

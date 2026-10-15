@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991321-5D4JmV2S6pf4IuBi8uyN",
+  "object": "chat.completion",
+  "created": 1791991321,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Small agencies usually speed up fashion campaigns by combining **content creation**, **campaign management**, **approvals**, and **analytics** rather than relying on one “all-in-one” app.[1][10][12]\n\nThe most useful tool categories are:\n\n- **AI image/video creation**: tools like **Claid**, **Botika**, **FASHN AI**, **Style3D AI**, and **Vmake** help turn product shots or flats into campaign-ready visuals, lifestyle images, or ad variants faster than a full shoot.[11][13][16][20]\n- **Social scheduling and publishing**: **Buffer**, **Planoly**, and fashion-focused planners like **PostPlanify** help queue posts, coordinate launch sequences, and avoid manual posting across platforms.[1][3]\n- **Influencer management**: **Modash** and **REACH** centralize creator discovery, relationship management, performance tracking, and payment workflows, which is useful when campaigns rely on creator content.[5][8]\n- **Campaign planning and approvals**: **ClickUp** is useful for briefs, task templates, deadlines, asset tracking, and approvals in one workspace, especially for small teams juggling multiple clients.[12]\n- **Email and lifecycle marketing**: **Klaviyo** is highlighted as a popular automation tool for fashion ecommerce, while **Bloomreach** and **Emplifi** support cross-channel campaign execution.[4][14]\n- **Deliverability and QA**: if your agency sends a lot of promo email, tools like **Litmus**, **GlockApps**, and **Validity Everest** can catch rendering and inbox placement issues before launch.[2]\n- **Asset and workflow infrastructure**: **Contentful** and Style3D’s asset-delivery approach help teams reuse content across regions, channels, and devices without waiting on developers.[4][18]\n\nIf your agency wants the fastest practical stack, a good lean setup is:\n\n- **ClickUp** for briefs/tasks/approvals[12]\n- **Claid or Botika** for visual generation[16][20]\n- **Buffer or Planoly** for publishing[1]\n- **Modash** for influencer campaigns[5]\n- **Klaviyo** for email automation[4]\n\nThat combination covers most fashion campaign bottlenecks: asset creation, coordination, distribution, and measurement.[1][4][12]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://creatorflow.so/blog/fashion-creator-tool-stack-instagram/",
+              "title": "Fashion Creator Tool Stack: 15 Top Instagram Apps - CreatorFlow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://migma.ai/blog/email-deliverability-tools-fashion-ecommerce",
+              "title": "Top 6 Email Deliverability Tools for Fashion Ecommerce Store",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://postplanify.com/social-media-management-for-fashion-influencers",
+              "title": "Social Media Management for Fashion Influencers | PostPlanify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://stylitics.com/resources/blog/best-fashion-ecommerce-tools/",
+              "title": "9 Best Fashion Ecommerce Tools for 2025: Boost Sales & Engagement",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.modash.io/influencer-marketing-platform-fashion",
+              "title": "Influencer Marketing Platform for Fashion Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://magichour.ai/blog/ai-tools-for-fashion-and-beauty-content-creators",
+              "title": "Best AI tools for fashion and beauty content creators",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/blog/best-fashion-business-automation-tools",
+              "title": "4. Klaviyo, Best For Email...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://reach-influencers.com/influencer-software-for-fashion-brands/",
+              "title": "12 Best Influencer Software for Fashion Brands in 2024",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pipedrive.com/en/blog/fashion-crm",
+              "title": "5 fashion CRM tools to help you scale your small business",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.launchmetrics.com/resources/toolkits",
+              "title": "Toolkits Archives",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://vmake.ai/fashion-industry-solution",
+              "title": "Clothing Ads & Fashion Content Creation ｜ Vmake Labs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://clickup.com/p/small-business/how-to-promote-plus-size-clothing-brand",
+              "title": "How to Effectively Promote a Plus Size Clothing Brand",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.ai/blog/what-are-the-best-ai-tools-for-fashion-ads/",
+              "title": "Best AI Tools for Fashion Ads in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://emplifi.io/resources/social-media-strategy-for-fashion/",
+              "title": "Social Media Strategy for Fashion Brands: A Complete Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.sprinklr.com/blog/social-media-for-fashion/",
+              "title": "Social Media for Fashion: Trends & Examples",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-fashion-photography-tools",
+              "title": "7 best AI tools for fashion photography in 2026 - Claid.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/virtual-try-on-tools",
+              "title": "9 virtual try-on tools for fashion ecommerce in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/digital-asset-infrastructure-for-fashion-campaign-teams/",
+              "title": "Digital Asset Infrastructure for Fashion Campaign Teams - Style3D ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://leadsbridge.com/blog/fashion-advertising/",
+              "title": "Fashion advertising: strategies to promote your fashion brand",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/flatlay-to-model-ai-tools",
+              "title": "Flatlay-to-model AI: 9 best tools to put clothes on ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 514,
+    "total_tokens": 568,
+    "cost": 0.01387,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01387,
+      "upstream_inference_prompt_cost": 0.000162,
+      "upstream_inference_completions_cost": 0.013708
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

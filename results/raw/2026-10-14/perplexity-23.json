@@ -1,0 +1,183 @@
+{
+  "id": "gen-1791991098-uTJXEEP2M2O0JihLFwaC",
+  "object": "chat.completion",
+  "created": 1791991098,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To keep clothing colors **accurate** when you change the background or lighting, the key is to **control the light source** and **standardize your capture setup** rather than relying on post-editing alone. Light exposure can fade dyes over time, and both sunlight and artificial light can alter how textiles appear, so consistency matters most.[4][9][11]\n\n- **Use neutral lighting**: aim for the same color temperature and brightness each time, and avoid mixing daylight with room lights, which can shift color balance. Textile conservation guidance notes that artificial light and UV both contribute to fading, so lower intensity and fewer variables help preserve accurate color appearance.[4][9]\n- **Block UV and direct sun**: keep clothing out of direct sunlight, use shades/curtains, and if possible use UV-filtering window films or covers. Conservation sources recommend reducing natural light and limiting exposure time.[3][4][9]\n- **Use a neutral background**: a gray, white, or black background helps prevent reflected color from changing the garment’s appearance. This is a practical inference from the fact that surrounding light and surfaces affect perceived color; keeping the surroundings neutral reduces contamination from bounce light.[4][9]\n- **Keep the exposure consistent**: use the same camera settings, white balance, and distance for each shot. Since light intensity affects textile appearance, reducing changes in brightness helps keep colors comparable across backgrounds.[9]\n- **Avoid heat and over-drying if you mean clothing care, not photography**: washing in cold water, drying in shade, and avoiding overexposure to sun help prevent fading so the garment’s true color stays stable longer.[1][2][13]\n\nIf your goal is *photo accuracy*, the best workflow is a neutral light setup plus a gray card or color checker in each session so you can correct white balance consistently. If your goal is *preserving the garment itself*, shade, low light, and UV protection matter most.[3][4][9][11]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.5asec.fr/fr/comment-preserver-les-couleurs-du-linge/",
+              "title": "Préserver les Couleurs du Linge : 7 Astuces | Pressing 5àsec",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://acelaundry.com/blog/how-to-stop-colors-from-fading/",
+              "title": "How to Stop Colors from Fading - ACE Laundry",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://historicsites.nc.gov/resources/collections/artifact-care/caring-your-textiles",
+              "title": "Caring for Your Textiles | NC Historic Sites",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://museum.gwu.edu/caring-textiles",
+              "title": "Caring for Textiles - The George Washington University Museum ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.hidabroot.com/article/23723",
+              "title": "How to Keep Black Clothes From Fading: 13 Simple Laundry Tips",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://lidea.today/articles/003447",
+              "title": "服の色落ち・色あせ・色移りの原因とは？お洗濯のコツと洗剤 ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.asket.com/en-ww/garment-care/care-guides/preserving-color",
+              "title": "Preserving Colors | How to keep whites white",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.marthastewart.com/how-to-brighten-faded-clothes-12019283",
+              "title": "🔥 How to Make Faded Clothes Bright Again, According to Laundry Experts",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/textiles-environment.html",
+              "title": "Canadian Conservation Institute (CCI) Notes 13/1 - Canada.ca",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.goodhousekeeping.com/uk/house-and-home/household-advice/a672053/how-to-stop-your-colours-fading/",
+              "title": "How to stop your bright colours fading",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/textiles-costumes/basic-care-textiles.html",
+              "title": "Basic care – Textiles - Canada.ca",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.snuggle.com/laundry-tips/fabric-care-101/how-to-prevent-your-clothes-from-color-fading.html",
+              "title": "How to Keep Your Clothes from Color Fading | Snuggle®",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://speedqueen.com/scoop-blog/laundry-room/tips/the-secrets-to-stopping-colors-from-bleeding-and-fading/",
+              "title": "The Secrets to Stopping Colors from Bleeding and Fading",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://blogs.extension.iastate.edu/answerline/2019/04/29/color-transfer-bleeding-crocking/",
+              "title": "Preventing Color Transfer by Bleeding or Crocking • AnswerLine",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://tide.com/en-us/how-to-wash-clothes/washing-different-fabrics-and-colors",
+              "title": "How to Wash Different Fabrics & Colors - Tide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 426,
+    "total_tokens": 483,
+    "cost": 0.01256,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01256,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012389
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

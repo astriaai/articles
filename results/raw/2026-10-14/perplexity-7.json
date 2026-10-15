@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791990995-j1hPfC60vMB8askm90Ec",
+  "object": "chat.completion",
+  "created": 1791990995,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A good rule is: **use a real shoot when the photo must prove exactly what the customer gets**; use AI/CGI/virtual methods when the image is mainly about *presentation, context, or variation*. Real photography is the safer choice for products where texture, fit, reflections, or regulated details affect buying decisions.[3][4][6]\n\nHere’s a practical way to decide:\n\n- **Real shoot required** when the product is **reflective or hard to fake**: jewelry, glass, shiny metal, cosmetics with subtle finish, and anything where exact surface detail matters.[1][4][6]\n- **Real shoot required** for **apparel on models** when fit, drape, sizing cues, and movement are important.[1][7]\n- **Real shoot required** for **hero images, luxury brands, and regulated products** where trust and fidelity matter most.[1][6]\n- **Can be created another way** for **white-background packshots, simple catalog images, background swaps, seasonal scenes, and ad variations**.[1][2][9]\n- **Can be created another way** for **large SKU libraries** where speed, cost, and consistency matter more than bespoke art direction.[9][10][11]\n- **Can be created another way** for **concepts, mood boards, pre-launch visuals, and lifestyle scenes** that show context rather than exact product detail.[2][3][5]\n\nA simple decision test:\n\n- If the image would make a customer ask, “Is that the exact product I’ll receive?” → **real shoot**.[3][4]\n- If the image would make a customer ask, “How could this look in use?” → **AI/CGI/virtual workflow** is usually fine.[2][5][9]\n- If the product’s **material, scale, or fit** drives the purchase → **real shoot**.[4][6][7]\n\nThe most reliable workflow is often **hybrid**: capture a clean master packshot physically, then use AI or CGI to generate alternate backgrounds, lifestyle versions, and ad sizes.[2][9] That gives you one trustworthy source image and cheaper downstream variations.\n\nIf you want, I can turn this into a **yes/no checklist** you can use SKU by SKU.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixmax.ai/blog/ai-product-photography-guide.html",
+              "title": "AI Product Photography 2026: Generate Product Photos Without a ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wix.com/blog/ecommerce-photography",
+              "title": "The modern seller's guide to eCommerce photography - Wix.com",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixc.com/blog/using-ai-for-product-photos/",
+              "title": "Using AI for Product Photos: When It Helps (and Hurts) - Pixc",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://kive.ai/learn/best-ai-tools-for-product-photography",
+              "title": "Best AI Tools for Product Photography? 10 Compared in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/products/substance3d/discover/virtual-photography.html",
+              "title": "Virtual photography: A guide - Adobe Substance 3D",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.digitalapplied.com/blog/ai-product-photography-tools-ecommerce-2026-guide",
+              "title": "AI Product Photography Tools 2026: Best for eCommerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://itsmia.it/en/blog/ghost-mannequin-vs-model-vs-digital/",
+              "title": "Ghost Mannequin vs Model vs Digital Shooting Compared | MIA Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://sourceforge.net/software/product/Picjam/alternatives",
+              "title": "Best Picjam Alternatives & Competitors",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-product-photo-tools",
+              "title": "6 best AI product photography tools for ecommerce in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/product-photography-pricing-guide",
+              "title": "Product Photography Pricing 2026: Full Cost Guide by Type | Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/ecommerce-photos-without-photoshoot",
+              "title": "Create Ecommerce Product Photos Without a Photoshoot ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://digitalartthatrocks.com/blog/2025/1/27/product-photography-cgi-photography-or-both",
+              "title": "Product Photography - CGI, Digital Photography or Both?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/best-ai-product-photography-tools-for-ecommerce",
+              "title": "AI Product Photography: 7 Best Tools for Ecommerce in 2026 ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://starryai.com/en/blog/ai-product-photoshoots",
+              "title": "AI Product Photoshoots: Create Studio-Quality Images Without ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://business.adobe.com/blog/basics/guide-effective-product-photography",
+              "title": "Photo Editing For The Best...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/amazon-photoshoot-studio",
+              "title": "Amazon Photoshoot in 2026: Do You Still Need a Studio? - Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/ai-product-photography",
+              "title": "AI Product Photography to Boost Online Sales",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.ai/blog/what-is-an-ai-bag-photoshoot-and-how-does-it-work/",
+              "title": "AI Bag Photoshoot: How Virtual Product Photography Is ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.keyshot.com/blog/replace-physical-product-photo-shoots-in-manufacturing-settings/",
+              "title": "How to Replace Physical Product Photography Shoots in ... - KeyShot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rtings.com/camera/reviews/best/product",
+              "title": "The 6 Best Cameras For Product Photography of 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 498,
+    "total_tokens": 560,
+    "cost": 0.01366,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01366,
+      "upstream_inference_prompt_cost": 0.000186,
+      "upstream_inference_completions_cost": 0.013474
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

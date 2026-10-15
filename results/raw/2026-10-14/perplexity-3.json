@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791990968-JdsTTwZ3jNL5gt2D9476",
+  "object": "chat.completion",
+  "created": 1791990968,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A small fashion brand can make product photos look more professional by improving **lighting, consistency, and styling** before spending heavily on gear. The biggest gains usually come from using soft natural light or a simple studio setup, keeping the camera stable on a tripod, and editing images so color and background are uniform across the whole catalog.[2][3][17]\n\n- Use **soft, even lighting**: shoot near a window with diffused light, or use a basic three-point setup with key, fill, and backlight to reduce harsh shadows and show fabric texture clearly.[3][4][17]\n- Keep the camera **steady and sharp**: place the camera on a tripod, use manual focus when the product is still, and avoid motion blur.[1][4][6]\n- Prepare garments carefully: steam or iron clothing, remove lint and stains, and secure loose straps or labels before shooting.[3][7][13][17]\n- Use a **clean background**: plain white, black, or another uncluttered backdrop keeps attention on the product and makes images easier to batch edit.[1][13][17]\n- Show the item from **multiple angles**: include front, side, back, and close-up shots of stitching, texture, logos, and closures so customers can judge quality and fit.[2][3][7][13]\n- Maintain **consistent framing and style**: keep products centered, use similar camera height and crop, and batch edit images so whites, shadows, and color balance match across the store.[2][10][17]\n- Make colors accurate: set white balance properly and avoid over-editing so the product online matches the real item.[10][11][17]\n- Use models or mannequins when helpful: for apparel, these can show drape and fit better than flat-lay images alone.[2][13]\n\nIf budget is tight, prioritize this order: **light first, then styling, then consistency, then editing**. Even a smartphone can produce professional-looking fashion photos if the light is soft, the setup is controlled, and the images are edited consistently.[4][17]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/creativecloud/photography/type/product-photography.html",
+              "title": "What is product photography and how do you do it? - Adobe",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.joor.com/insights/product-photography-tips-for-every-fashion-category",
+              "title": "Essential Product Photography Tips for Every Fashion Category",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/clothing-photography",
+              "title": "www.shopify.com · blog · clothing-photographyClothing Photography: How To Photograph Clothes - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/clothing-photography",
+              "title": "www.photoroom.com › blog › clothing-photographyClothing Photography: How to Capture Apparel | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canon-europe.com/pro/stories/fashion-photography-technique-tips/",
+              "title": "Fashion photography techniques - Canon Europe",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://zenfolio.com/product-photography/guide/",
+              "title": "Subjects Product...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://centra.com/news/fashion-product-photography-for-ecommerce",
+              "title": "The ultimate guide to fashion photography for ecommerce - Centra",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/how-photograph-models-everything-you-need-know",
+              "title": "How to take good modeling photos: a complete guide - Orbitvu",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.whitewall.com/jp/magazine/inspiration/photography-for-advanced/types-of-photography/fashion-photography",
+              "title": "Fashion Photography: Tips from the Pros",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/professional-product-photography-standards",
+              "title": "How to Achieve Professional Product Photography Standards in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canon.com.au/get-inspired/product-photography-tips-and-tricks",
+              "title": "Transform Your Product Images: Professional Product Photography ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.sony.co.uk/alphauniverse/alpha-academy/articles/top-tips-fashion-photography",
+              "title": "Top Tips: Fashion Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://sell.amazon.in/seller-blog/tips-for-fashion-product-photography",
+              "title": "Tips for fashion product photography | Seller Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/learn/product-photography-guide/",
+              "title": "A beginner's guide to product photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canon-europe.com/pro/stories/fashion-photography-lighting-tips/",
+              "title": "Fashion photography lighting - Canon Europe",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.alanranger.com/blog-on-photography/product-photography-setup",
+              "title": "PRODUCT PHOTOGRAPHY Setup: A Simple Guide for ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.bigcommerce.com/blog/how-to-rock-product-photography-on-a-budget/",
+              "title": "Must-Follow Product Photography Tips (Tools + Your ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://visualeducation.com/5-professional-product-photography-tips/",
+              "title": "5 Professional Tips for Stunning Product Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.reddit.com/r/photography/comments/1dghfqq/how_do_photographers_get_such_perfect_product/",
+              "title": "How do photographers get such perfect product shots?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.reddit.com/r/EtsySellers/comments/12hr89z/tips_for_taking_professional_product_photos_for/",
+              "title": "Tips for taking professional product photos for an online store?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 464,
+    "total_tokens": 520,
+    "cost": 0.01313,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01313,
+      "upstream_inference_prompt_cost": 0.000168,
+      "upstream_inference_completions_cost": 0.012962
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

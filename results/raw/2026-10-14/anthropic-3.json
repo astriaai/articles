@@ -1,0 +1,368 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011Cg2MFgufGSgSpTXEZ4iFP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "server_tool_use",
+      "id": "srvtoolu_0163Y68m8XjGSMg9Y93dSR7B",
+      "name": "web_search",
+      "input": {
+        "query": "small fashion brand professional product photography tips 2024"
+      }
+    },
+    {
+      "type": "web_search_tool_result",
+      "tool_use_id": "srvtoolu_0163Y68m8XjGSMg9Y93dSR7B",
+      "content": [
+        {
+          "type": "web_search_result",
+          "title": "Product Photography for Small Businesses: 7 Tips to Get it Right",
+          "url": "https://www.plytix.com/blog/7-tips-to-help-small-businesses-get-product-photography-right",
+          "encrypted_content": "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",
+          "page_age": "674 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Essential Product Photography Tips for Every Fashion Category",
+          "url": "https://www.joor.com/insights/product-photography-tips-for-every-fashion-category",
+          "encrypted_content": "EsEOCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDHWG9iEzl6KP50XNARoMQU9RqmDc86Sp4Tj4IjArIGxlauN8TEEW9lE1IKj0uwaL4onbCfqeITmu/19mFpKPKC/hYhgP4cHPrvq1EEkqxA3o1GWMWN+MYJvPFCxqI9LumrHpIghV/Vlcjmu9wPsrbS3WstRuhAjeMgjGfDIy2T7+tZuFi1A2x0aKkw6eocFRR4HmRjlona7o+JRF015220xV2n4hrluaBFmQv1bKxczJQ2aTgJQQbzzyFyvDWtfN5QH2Qy90zz0/AP+r1X2bAg1JWzkMrvtFMqz9wq99SgV8Bz2kTT0+EzjpnAl6/y0yvvmeshxEXekppB45sWntPHnf25qZwfD2u5ed1BpXHdZYFajzJ/grNAFTzta7rQjOqLs17wN0+hMqWY0BPaCFC5SXBORrpcPaJBS9lqJ1c+wqszB4+wnLCUqN2l7tK6GZQRf9nMdGv0CkQcGER1ioSHFgZrZ+CcAck4mOAlqFiKMGw3dXwGB6iAZgPTETJxnF1LQNXc/iW3M2NQGP5zk6li6VkWDqoGLCGMP38m9Zv13/quuqMk82Z0bc/+Srw+uU/l7hrNunvQ08fBuEX2XxkgP2MqXLc9oHNb4IdvEj1jzO/FUO+0BRE0NFjK6KyPnds4Pns+eEGvWAx9/0y4+bW5QYkkfSmxjgqdIakHf17fHHgGJhvbGJxkWsZ9qUzWDIUlk9HBVeZeRX/NK+KRYAIK4GZlQn6VbGrmhf76CC//g6G0QjKRnc065rvhLU5aYR2lLdtwnoR5BuLIVpphQb4DryvvLV3belfAWCb0IEsM0zt7gQwAbjYShrkNySV/fxaTAG2q/YG2EnGm4KLoPGy3Mwd5vUxWkRy0bZ7oRrF4jbUex70ndZzHDqDgQvyv49VHPFsLlcSOzfGFXmHX6q6rTWLdWnRpJgHeiEf8NOco8ItL9MV23lZ4c8oBLvG5w0/gT9b+z/fuqPBpHWghEY5dA99wbJH+wKBIe0LydxqKSKm5F350hJEmJIF6Xq4ZDKxebD95uifHNVCDxcn72QUp1aN9Nkvft+JlpcSjsBPbapQsbjT0eAAdizf923gvDN4w5R6a5azAjsveMkhq64DhOp+1f2+uunCZt5PknnWtVngeQPqE2F7y9Zz7+Q1DTQkyIQkJ5FUVjw6iPZDcq70nCnuxkpE3ymw4BC23r5uCsIniznjDOC8c2rzjn9lwo5NSKngd4NSXpEXF096CvpFe8jSoeOrBkmD5KpH0B4E/yH9MVnfyMN8dlSL+xhWGhzarMEmcKF9B+tJcc77hz8z5O+n3IzaG/8UEDn+DPa2QaViGZ9Yyt3b8c7+yE2oc1HsUBEcj1gBasqgj9aCc/uvoP52dGwhsZQEYHAnwr3r4UFidpLuTEvwqtpUdu5ji/iP2q2b/tk0w6T5LyC0WFm+4E03DeBmPEMtxFRCN+EWOtdmCC/ZudEWLvlV9N/CAk4TBnYrFkO20Fxdc7904nM09OVqEhqrnJ4uxkHpKwyixShODM8duIrQ8tS/oDAtBgnf/AtGWwLkzhCye9aljDn2MVnSRMthXW7z9wD66C0d3S84ImjttuccoVwbW7R1Png+QbFPtp5mbB8x7aFft/hFf721JrN1swRnGl8d1H08Xl8a9IBizsO1ROI+gGWzT/hFBAbXsEyS5pRYwJfvReans3UyPzck88n008lNJzIKnCTCcuo4ucEC4uVTzLBGV3+TSHH/Uv2kcwZFD8p5QnbuYw/3Of9QAX0LMR0jGhrgEs0zhhu9f9O1auev0fW5Q+FJDtlFh3Iao2y0oBC65bGP4j9TwDrJQbW0ImVeu120tpAg4iPcruhcWViArwt6jkxOFA/+LAwULhNSGq+xwlTRpmfcBqXip0DvCnGJeJV0OaDyN9hswOOrlqbnAA53ZeEHzP4uOLjL38K9rAf1XvS463olABFY87BWYPQyrdrhD8ar/HNsyNwgJJ1HO6S3pyLjSz0VUvEf2PNSxFdVcOaPQ7UMv5wGK+m9hvkEMMDLcwCVO13bcdCXwFGz72XdlCfrZo8sQ8wHvyyzEdxtINeWFu4WUnfnqqSfkqrB+Nv/rX01yKG89vtUiVmNrKt9sy85XOxKB8UUsXtkTUMnscGWPm+rW0mfqTEX7jkmcu/H3qB60An0PRmt3+CxluoCsY0c6vVM7KUMPmACl/U9UDiOYi63zKvGzsltC8z09dIEWYeHHgFAL+W3KVQMNqhAtZI7JCeew2z0y8iMJfrgNs4kl9avKgWgPwvurRFs2hvjM553Mgv5GLx9MvAc3G+bT0LMPngW4r1SEWMK0C/i/SntBW8KhmI2EZlmQFXCkd+pEpoUK+rHf7XPH6TSrQTKpcReSaD0okA8TrbtsKVJujbMc2fcZ3lk2oiVCSuC/oGPBRHDVm4GAM=",
+          "page_age": "674 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Leverage Fashion Product Photography",
+          "url": "https://www.rhapsodymedia.com/insights/how-to-leverage-fashion-product-photography-techniques-to-elevate-your-fashion-photography-results",
+          "encrypted_content": "Ev4HCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDNNDJV9K14Db01ROWBoMzpJaTGyHSJsFDrkpIjAp5329AtqeRT3odAV5m79pGUWjd8C61++y9M5itzuedu8po+ifeT8M2wK6Hpg3jZ0qgQe1+LRcEOwo7WmCe5IxSgciSpZiie7Ys6EKcJP5JoP5UW09a06+SM9PRsgFIAeRnuVpfOYZJB+HWy3Up1HO4Udkhb6YNyvTsJR2A50tJwQr8CsS2Kjog0mAv1g1FnjuYSJuG3CjnBZBRQsnYt/mqbfJHHE6HxJ7amYs9gzlctkf6UaT75wJPXu2h5SCr6NHB6kaBjUI0HdXWHgMkDCbI5P6Im6x2EQxwVbuJPa7LkF9bAZKhxehLKPwpPew5O6ZYOo0NpEOJpDGWuV53RP42POAr+BhciSTFMc9NiskfwrBU1Jng8qCAeJcVheKIJhu85Hrhv87Y4qk9Y+mL6eQSpQqcTirIgX2qaXaKGG1rVqXImwaITEGViQFkOdvN0742Utq/hSev2q4dfyBtcu2r/aV6YikGJUQOguV20bSjy311Q3frtq63ZA4HkeedJX6lzqfhs19zP/4mNYRF5ks6lmAsIsEQkElv9l2Rrq0szH6A8RdZ1EOvwjTCHDZuyy0rP5/HKCMj6hmrRE1i2qGmrpJbki2bIGllIu3KNCd+L45JnA1lkamRAyF6KS4dEc5ymY1mlILhmmRVmBj+9gOMqsUspTgsAyJl9Ydzunqi1s7DtADu5gDIrF1GMalryqWW+D4416JHEaTpYLkfhEyYlbHFFMQnqzK7T0f8o2+nY5MiwcDOsORQctcfjPev1g3utKEn0gFQWnftXWQMDtHhiEtXOFOFur1dcgpeA05AsnHW86YqErKUUPH8sbeZPz61esCq5nOksYHGhu4LQsx+42vyWU4++hRNist4Q91OxpXmRzi/E4dZKBE40H1QRlQcZ4pkRQCZMsPciJnIknvHGgSJ5e+MBlWc+gnZf2tShaT2i2LcC8yhI6bNDUUUekPlMdfHZ60rDi3QCeMuDK/y2uTPKlDtOCiTliJrdzYaQLRmrXERTqragI89es5leMA7mNBJVTd3+SxQ4h/9jy33QZi4zb2EZlSsIQasSWAf51o2hNk7m36pxpyoBEda1Fax7Nf0EUrMpUg6stveqpJBP7kScWXMOLkhpzkJvsqe0YLQuS9G7oIG6DC7aaOpp5UyTyPqUOzE4kxI9G49Q9saXySqvUUFaFeh2iRMEHhOmQ1AsUqI/B5nHKwXUL2uWYF260QxxzzzcolahVa/fHGCBnazF131cPAXaGAexnrVHdR10cYAw==",
+          "page_age": "392 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Clothing Photography: How To Photograph Clothes (2025) - Shopify",
+          "url": "https://www.shopify.com/blog/clothing-photography",
+          "encrypted_content": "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",
+          "page_age": "518 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Shoot Clothes for Your Brand Like a Pro",
+          "url": "https://snappyfly.com/blog/how-to-shoot-clothes-for-your-brand-like-a-pro-expert-product-photography-tips",
+          "encrypted_content": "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",
+          "page_age": "757 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Clothing Photography Setup: How to Take Apparel Product Photos",
+          "url": "https://soona.co/blog/clothing-product-photography",
+          "encrypted_content": "Ep4HCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDNQFEocmr1HXniETvRoMoYP9SrY1ttkqx4HQIjDbJ3OCxdFVJQwdIl2fiLBcch5ruPiuHIz2NOkhhg1bjNj0/rmAkSEQmg0SqV5bqeYqoQZ+CT0ggSC4GHCb1w5g731MExH/xscfnoa47SRwI0Z4MNXcj8Y0vU8JN69bCve3iLfq26wMdVED0HbUMfRI+waLn/Fvn7UmCEKqHCwOUkiA6qNgxkjwZJavnlqHgrAkfyT0QMVA2mUv6lfk24WxAC3EvFa1oqorisHwChZNPP+yCnnTvW9/jeQ6v61f4J4hZreNQzc+XyOWcTU/MbP+g8qJBKuBGEKAaBAdq2g9K+uuiskz2+p9iKDNdOJbaHQa76bfSBkEDo4FybYxWl+ZsCXtQQKVqRQ0wbJNLjEWtBhxsPib22cka8I0Rmzg9586DVY6tx/8T2CTdOIv2QfmX1nyaAN2bNlBykGDJ46XHS8jSFIgm4TAW/pqzKcIcgcWp/ShF2QHYhZb0M14lF3OFiWWVWeUyetapwx5asR7RHC95+4DAr+MK7GQKx0PlW2Dfkg6979KseD78DV5Ggy9Y+z+ZfEjurmEmIi3g1CwLZNhXs8HiiDciZhZwR0ffwzC/FlC3U7uK4+prrm1ukDD6DRGfcSChSU09zsxaZwz6UlSKJOdnuuevPj9o08wufJvhEAaKISPr/7/3W8fc88TwmgQ+FEId4/CdIfaqZs5XqEYhtWtt2ZKv1tOLyeCECVSS0nVAGcrODUaV9n1rKblxRT5M0ytZ1mVYObkcJczwSyPHXlUBIat5YdhtCmT/OU6PX/2ggEmN4yKHvYSeR+hVXzck2C9L8j49txzCp+ZouwxP7d7DxZFCldDoAWXlZc2rSdWYUmz43zsgGhAxDsfarNqL+sjiUonbbBW2ahwDkKFxh21WEGkCohUlkuqM1T4xCuPYcjKGIKsc/s4VKP0FmLQ70xK4Z4nVBE7gDinPoQOPTaOeRN0OIhvIjeQ2bgExHXd5OErV2zQqiZ4Grx+UoOojeGEAT+NWBDVI47DlxiAbjyJg6OCEYxi7+S0OkRYvEk/BaUJHdA1ZQkFdMx66cSZkF8oYtd1rOc5eMvbN8qtwEi40IyTM9WEe+FnmsFNCpVizEXxMhRSEG7ibQ7wF4Aq6Nh3zbqrVIzCxnE/r7nD9xkYAw==",
+          "page_age": "483 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Make Your Clothing Product Photos Look Professional",
+          "url": "https://fashionisers.com/2026/08/18/selling-clothes-online-heres-how-to-make-your-product-photos-look-like-a-real-brand-shot-them/",
+          "encrypted_content": "EtwICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDPFOwlTat0tDgO9hXxoMl/0Or6sltTQZo77nIjDuZpMWwwg72x3f/bog3go9lc8WdPwSYtvPS+15ClnAKc/dChUdHIEGFcRwGQQW6xMq3wd6df8Gb3wOTX0CWAlTVEmKoRFxRy8Re8y1UDfnUP/mCTYYYylywvWWqmRKSlGXGD4xAoCbggKNGIx+Ukoyi9VY4OQJgaBJJIpDZHdap4qNL5MSmQHgIMuqjoLKZgdqps1+O5ivBWIpx0H1r7P5cmx1cX4cgFticMIkctVJwgvChnA2yylWyLlbUtf/+FE3LrhpRElEXUGh5TusWhT3571Le7kP9WJBGjjcj97D3wV+0OLTTACfOK6Gj5nK+Lkw4/X5qEp22OJKI18ytJvis65NTQk7Pra2iVJDCjsYuDqLqOSYyZp9nkHCxY0j5MmI+XHbgK3z3ZHFEyzlqpu9GRsHj9lcOSWtWOJglu5zqcmYn3qKG0UUHUL3RsLkGFh1BvYTz323k13toTt2yWiLBjWTG/VTm7fUJ+glWrRJSYfGQ6ZUzzO2y9Drd+KncahYyvmuYx7wqmEgsZvLOhVffMFYimKOZkSlhjbub1vwOxTqLefV8ssMj7VaI/02fpLg27ag1ASA12SPYyKvTS9D6n/znTKZojC8hfOI5ZIzXikNcHtET2ycwQq5G1idhDwmnvErhzDwtzym9ZraEF9A4a+1dMZZzSGYI9+IQdZ0SIYcDnBwNUZaGm0syO0URQo8TxXX1BbWBLiyDnNJDJJtA6SxvgGxg/ZAxoBC9UMhTmwP/bx6jWE8CVWJ8y2AiA/WPh0s/h903aOiX9H8jrXXvPMWzvMHcc4018aBqztER+OYKaewbBgQ3jrZ/Mk5SqI/iqYbPBgLWkXY4ZApQoq/Kk6uId+YilYQhUfxH2fRokX+TIXQRHVibMEoabSXr7Wta98yCPjXCu7WI2sKKQdMmUbvaY9f1EPtdaOYWpkH+W1lTL2OzUQklEVpbSPH1wZTAaO1KCXThyQsEQFIr5oVf2d7QpY1oqsmMB4M11uYVXtkEhIlZcsP4A/0xHO8nFvOgzfYupJZtJzouujsVyPsGwgWA+U7/UhVCIvZ4cKsib454YSNQbig0WLZphRPrP4uk2AFCO7kpxvSW+o958NTR2kgzB/zionJmJZkbe1pClzwYHMAshKEJIqOnlkd5S1Y1x3lS9nReOeXTO4itHhNI6h59M45DwPgLkJWL/If2Iq3KjS5lG2eIjdyK0V2XoaGH4rUwoZa/5djHabYtoMLyVY5bTFAQtIeLuIJ38SOi5HFL8HxGMmxrymelfXPM9a8YnHHksk5zZ7aYT9v9HjEMK+KcZo0SFwn/sf2lWC31Meo8MgeTE7Sr3Y47355FCIIKhJbed3NbgOTGcYhbq5LWwRKovXOQ33QgQbUfmNUmz9xGAM=",
+          "page_age": "56 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Trends in Product Photography - 2024",
+          "url": "https://tomcrowl.com/trends-product-photography/",
+          "encrypted_content": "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",
+          "page_age": "682 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Plan a Photo Shoot for Your Clothing Brand [2024 Guide]",
+          "url": "https://nwcustomapparel.net/plan-strategy-clothing-photography/",
+          "encrypted_content": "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",
+          "page_age": "120 days ago"
+        }
+      ],
+      "caller": {
+        "type": "direct"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Here's a practical, well-rounded guide to making your small fashion brand's product photos look more professional:\n\n---\n\n### 📸 1. Master Your Lighting\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Lighting is Everything\nThe way your clothes look in photos depends largely on lighting. Natural light can work wonders for soft fabrics, giving them a...",
+          "url": "https://snappyfly.com/blog/how-to-shoot-clothes-for-your-brand-like-a-pro-expert-product-photography-tips",
+          "title": "How to Shoot Clothes for Your Brand Like a Pro",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDNW5l+M0nQWiRy970xoM19gUsKgw0tiXs3byIjDYj4oYSVWyKFX8j5D2OmkKoQOSOAjlut4hd0ibQDMYUDWjJwlgxfbtNJ877A17uy8qFVRysu8FzMO7df1nsN2/Jrp9jSftZxgE"
+        }
+      ],
+      "type": "text",
+      "text": "Lighting is everything — the way your clothes look in photos depends largely on it. Natural light can work wonders for soft fabrics, giving them a natural, airy look, while studio lighting offers more control and precision."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "# Essential Product Photography Tips for Every Fashion Category\n## Brief Summary\n- **Lighting Matters:** Use soft, natural light or controlled studio ...",
+          "url": "https://www.joor.com/insights/product-photography-tips-for-every-fashion-category",
+          "title": "Essential Product Photography Tips for Every Fashion Category",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDED8zsVT7ma7BSw4ChoMIxrp+u4bC8dVlSsCIjDkHMB4SWSNur0yEHky1nHqJuYtznl2ztMd23plwxxN5Dy97g+FemF0/8fjRNtLzKgqEyKr4r29R4fMZ6HaVYZZezmuBO0YBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Use soft, natural light or controlled studio lighting (softboxes, ring lights) to highlight fabric texture and maintain true colors."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Fill Cards and Reflectors Product photographers meticulously use reflectors to eliminate unwanted shadows.",
+          "url": "https://www.rhapsodymedia.com/insights/how-to-leverage-fashion-product-photography-techniques-to-elevate-your-fashion-photography-results",
+          "title": "How to Leverage Fashion Product Photography",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDLrk12DyGIwSD8LLwRoMtLMWeKuLcsHmbBNtIjCIjXHQYoIuSjNhKRuDdYgKGa3YGSwrAsnMGNtLnxK8n14pKxPzIMQ4YH7dubyecaIqE86ii1tFYuxEY92HWUvP/aPaXmUYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Reflectors are also useful to eliminate unwanted shadows."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 📱 2. You Don't Need an Expensive Camera\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "IOS or Android smartphone, you can get the job done without emptying your pockets on a DSLR camera. So now that you know you don’t need to buy a profe...",
+          "url": "https://www.plytix.com/blog/7-tips-to-help-small-businesses-get-product-photography-right",
+          "title": "Product Photography for Small Businesses: 7 Tips to Get it Right",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDMQ07LC4dVNRwBCkjBoMevVS2POjUJoQL1xxIjC4vd659MB+0b45LBsmSeYBS9H5IsW/Wq/gDgnlsnUqv4h5zZ2tWwRHIto3vT+k6YoqFV0B70vtMQln6upDA2rWiwVCSRNVmBgE"
+        }
+      ],
+      "type": "text",
+      "text": "A modern iOS or Android smartphone can get the job done without emptying your pockets on a DSLR camera."
+    },
+    {
+      "type": "text",
+      "text": " What matters more is stability — "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Use a tripod\nWhether you’ve got a premium or a standard camera, balance will be the key determining factor in how the images turn out. Losing even a l...",
+          "url": "https://www.plytix.com/blog/7-tips-to-help-small-businesses-get-product-photography-right",
+          "title": "Product Photography for Small Businesses: 7 Tips to Get it Right",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDOIkhSXbHB6DS5zRGRoMJMjshLWZUEGNxaDCIjAeWKXQlz8NqPtoNdECli4OY1tKl3zZn/Iao/m0Eo/1C7k+K0d+WmCLQEIz6eXaOBQqF7SeRy6yiwMXAwj92GsExKBrhpC2/ib7GAQ="
+        }
+      ],
+      "type": "text",
+      "text": "balance is the key determining factor in how images turn out, and losing even a little can result in blurry photos with no clean, sharp look. Getting a tripod to keep the camera still will make all the difference."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 🖼️ 3. Choose the Right Background\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "White Backgrounds for E-Commerce\nFor e-commerce product pages, a white background is ideal. It keeps the focus on the product itself, without distract...",
+          "url": "https://snappyfly.com/blog/how-to-shoot-clothes-for-your-brand-like-a-pro-expert-product-photography-tips",
+          "title": "How to Shoot Clothes for Your Brand Like a Pro",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIT9gZbrXvQdm69yiBoMpUWTN8g8MSt0mP4pIjCusk4RVs3DF6TCT30o1zjGuLUDpp/6YpFOL72omiE0mLswDNXTk3zortQA9x/KSjQqFzSXnFbMVpZVaWUf1SoGLyc3pcGEXEK7GAQ="
+        }
+      ],
+      "type": "text",
+      "text": "For e-commerce product pages, a white background is ideal. It keeps the focus on the product itself without distractions and ensures that colors appear accurate. A clean white backdrop also gives your clothing brand a consistent, polished look across all platforms."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 📐 4. Shoot Multiple Angles\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "‍\n- **Show Multiple Angles:** Capture each product from front, side, back, close-up, and scale views to give buyers a full sense of design and fit. Ai...",
+          "url": "https://www.joor.com/insights/product-photography-tips-for-every-fashion-category",
+          "title": "Essential Product Photography Tips for Every Fashion Category",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDFgAeBVTTJb91/Kk5xoMR03krg7KSRicXapwIjC14+kjfId6ZFzRWjapGcmrla1pcOn8t2bC+MeILl8z24v/Dh+C25WTx3cOeJTV7HcqFXZ0BW02Uq+a4S2xoeeKdQU254HXuRgE"
+        }
+      ],
+      "type": "text",
+      "text": "Capture each product from front, side, back, close-up, and scale views to give buyers a full sense of design and fit. Aim for at least 5–7 shots per item."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "- **Include close-ups**: Customers care about details—pocket designs, fabric textures, stitching quality. Multiple close-ups highlight the unique feat...",
+          "url": "https://www.shopify.com/blog/clothing-photography",
+          "title": "Clothing Photography: How To Photograph Clothes (2025) - Shopify",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDGBxvb/0qzJiHdHcWhoMUQcPExaqkke9fwbXIjB2DhX+mzJPfEEH/u0e8VQvwtTzly91/rxQN3o2XG+VLXGfY2Pji/ZyJBEHibJnejAqF//HECzCz2KTYECxIbTgUMvfTqpokskCGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Include close-ups too — customers care about details like pocket designs, fabric textures, and stitching quality, and multiple close-ups highlight the unique features of your clothing."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 👗 5. Use Models or Mannequins\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Models and mannequins\nWhile measurement charts help, seeing how garments actually fit on a body makes all the difference.\n\nIf your budget allows for p...",
+          "url": "https://www.shopify.com/blog/clothing-photography",
+          "title": "Clothing Photography: How To Photograph Clothes (2025) - Shopify",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIeWbtNAcjiNJzAAvRoMqYO/LafUm8QU/n/LIjBjcAJG+VhAxvX6+Iy04BzAHXD04ljF7mQlpFNzbK+1DkFyxwxoD6Mbu+2ZCTZ0JWwqFc2VB1Obnabh2GuwIj/jJFOThqGMwBgE"
+        }
+      ],
+      "type": "text",
+      "text": "While measurement charts help, seeing how garments actually fit on a body makes all the difference. If your budget allows for professional models, show your clothing on various heights and body types to help customers visualize how items will fit them."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Make sure to also consider **ghost mannequin photography** or **flat lays** if you’re working with basics like t-shirts or casual wear.\n\n",
+          "url": "https://nwcustomapparel.net/plan-strategy-clothing-photography/",
+          "title": "How to Plan a Photo Shoot for Your Clothing Brand [2024 Guide]",
+          "encrypted_index": "EpABCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDNslBYR0XtLtcrnfHxoMx2GkVmfvh7gIC1GsIjBfh5RO8Ed1HK+DBnQeqOOY6/Q4Fd1/V/Abiaua6/rHnfW3un6shD0cOWPuwBcVcjMqFKEdHZ9zMf2sZVedATtB52d9W4w4GAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Also consider ghost mannequin photography or flat lays if you're working with basics like t-shirts or casual wear."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### ✏️ 6. Don't Skip Post-Production\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Post-Production is Key\nEditing plays a huge role in making your product shots look professional.",
+          "url": "https://snappyfly.com/blog/how-to-shoot-clothes-for-your-brand-like-a-pro-expert-product-photography-tips",
+          "title": "How to Shoot Clothes for Your Brand Like a Pro",
+          "encrypted_index": "EpABCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIVtk7+HzezMqf5UkBoMUzVpYNVNABY27fqLIjBJxe2gWzEe3n87GeKHxrYEN8tBCZwr1ZRiukh6ILoskFZqD33PO6ZySwTd/otX3v0qFDchUaYKqq8vHzryvXH69ZHrd6BdGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Editing plays a huge role in making your product shots look professional."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "- **Minimal Retouching:** Keep editing subtle. \n\nThe goal is to enhance, not alter, the product’s appearance.\n\n",
+          "url": "https://tomcrowl.com/trends-product-photography/",
+          "title": "Trends in Product Photography - 2024",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDCfbfzubDD4EbI827hoMO31JsCsMw/l/4SfnIjDFPLR7w8k4epTRXoLspzhwuIaL5kX4do9fWvR/pOY5fqEdpPxj/hEAvrWRQCQ18VwqFTETYp+gfPiTuDTjTzmic92AWvxwERgE"
+        }
+      ],
+      "type": "text",
+      "text": "Keep editing subtle — the goal is to enhance, not alter, the product's appearance."
+    },
+    {
+      "type": "text",
+      "text": " Tools like Adobe Lightroom or even free apps can help with color correction and exposure.\n\n---\n\n### 🎨 7. Stay Consistent with Your Brand\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "## Niche-Specific Trends\n### Brand Photography\n#### Trends and Tips:\n- **Consistent Branding:** Use a signature style, whether it’s through color, ton...",
+          "url": "https://tomcrowl.com/trends-product-photography/",
+          "title": "Trends in Product Photography - 2024",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDDV3AUrLx2eKqstkHBoMXE3f02U3vWle4tb7IjCu1Ex93M0pw/NUcHRP9PrpfzlrRsKP+vjh12KNey0y+R9tG8a6TyNrLidR/+O5VcUqF962KDRyhTEvJzNvYUmeNGK8whZxHPN8GAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Use a signature style — whether through color, tone, or composition — to create a unified look across all your images. This helps build brand recognition and trust."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "## Tips for a successful clothing photoshoot\n- **Tone and mood**: The tone and mood of the shoot should be consistent with the brand and clothing bein...",
+          "url": "https://soona.co/blog/clothing-product-photography",
+          "title": "Clothing Photography Setup: How to Take Apparel Product Photos",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDFt9sng+bgo6okQbtBoMWDGxdreV/Ipv5v55IjANEDDvcnnyp7NZByx9n3kPHmfx1TnG5iVulJ5WhW+X3nLHG5Fvvu0vzHw+izeE4McqFX5RXQcVMqju4u1GA7iKNP9+5wr+tRgE"
+        }
+      ],
+      "type": "text",
+      "text": "The tone and mood of the shoot should be consistent with your brand; a high-end luxury brand may want to convey sophistication, while a casual brand may want a laid-back, fun vibe."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 🤖 Bonus: AI-Generated Fashion Imagery\nFor brands on a tight budget, AI fashion photography tools are emerging as a viable option. "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Shoot your flat lays properly first. Everything downstream inherits the quality of that input—a wrinkled, badly lit garment photo produces a wrinkled,...",
+          "url": "https://fashionisers.com/2026/08/18/selling-clothes-online-heres-how-to-make-your-product-photos-look-like-a-real-brand-shot-them/",
+          "title": "How to Make Your Clothing Product Photos Look Professional",
+          "encrypted_index": "EpIBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDBcBU2veTHnIMlCM2BoMOfU+qT8fb0OAOLm0IjC4e6ypEjbgWoJySzvyy+LXiH1xKUjhxzuMSrNWTWPPFXI17c68Zuo4HM/omRvTGpcqFjQV9LZ7WT3v/D0r5nxwhBmEB1F1gRsYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Start by shooting your flat lays properly first — everything downstream inherits the quality of that input. A wrinkled, badly lit garment photo produces a wrinkled, badly lit generated image, so steam, light, and color-correct before you upload."
+    },
+    {
+      "type": "text",
+      "text": "\n\nBy combining good lighting, consistent styling, and careful editing, even a small brand can produce imagery that looks polished and trustworthy."
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 11149,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1120,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "server_tool_use": {
+      "web_search_requests": 1,
+      "web_fetch_requests": 0
+    }
+  },
+  "diagnostics": null
+}

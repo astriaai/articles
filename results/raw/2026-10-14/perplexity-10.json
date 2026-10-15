@@ -1,0 +1,219 @@
+{
+  "id": "gen-1791991012-Om9p8YRG4ERgVIbgFZRV",
+  "object": "chat.completion",
+  "created": 1791991012,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "If you’re comparing **DIY**, a **studio**, and **AI**, the right choice usually comes down to *budget, product complexity, and how much consistency you need*. DIY is cheapest if you have simple products and time to learn; a studio is best when image quality, speed, and consistency matter; AI is fastest for generating lifestyle-style variations, but it is less reliable for exact product accuracy and brand/legal control.[3][6][7][8]\n\nA practical way to choose:\n\n- **DIY**: Best for small catalogs, matte/simple products, and early testing. It can be inexpensive after your initial gear purchase, but your time becomes the main cost and the learning curve can be real.[2][3][10]\n- **Studio**: Best for complex, reflective, or high-value products, on-model shoots, and large catalogs where consistency matters. Studio pricing is commonly quoted per image or per hour, and results are more predictable because lighting, backdrop, and retouching are controlled.[2][6][16]\n- **AI**: Best for rapid concept images, lifestyle backgrounds, and testing creative directions. Tools like Photoroom note that some studio-style presentation can be standardized digitally, but AI is not a substitute when you need faithful depiction of the actual product details.[8][14][19]\n\nA useful rule of thumb from the sources: if you have **fewer than 50 SKUs** and mostly white-background shots, start with DIY; if you need **lifestyle, video, or complex products**, hire a pro; if your catalog is growing fast, consider a **hybrid** approach with core SKUs shot professionally and simpler or variant content handled in-house or with AI.[3][7][10]\n\nCost-wise, DIY setups are often described as roughly **$50–200** in starter gear, while professional shoots can range from **$25–150 per image** or **$175–500 per hour** depending on complexity.[2][5][12][16]\n\nIf you want, I can turn this into a simple **decision matrix** for your specific product type and catalog size.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/au/blog/12206313-the-ultimate-diy-guide-to-beautiful-product-photography",
+              "title": "Product Photography: A DIY Guide for Beginners (2026) - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://conversion.studio/blog/diy-product-photography",
+              "title": "DIY Product Photography Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://selltechnical.com/product-photography-diy-vs-studio/",
+              "title": "Product Photography 101: DIY Tips vs. Professional Studio Shoots",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.alanranger.com/blog-on-photography/diy-product-photography",
+              "title": "DIY Product Photography: Shoot Professional Images at ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://tryonsmart.com/ecommerce-product-photography/",
+              "title": "Ecommerce Product Photography Guide - Methods Compared ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/studio-quality-product-photos-tips-for-clean-professional-shots",
+              "title": "Studio-Quality Product Photos: Tips for Clean, Professional Shots",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://baumanphotographers.com/professional-vs-diy-product-photography/",
+              "title": "Professional vs DIY Product Photography: Which Is Better for Your ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-take-professional-product-photos-without-studio",
+              "title": "How to Take Professional Product Photos Without a Studio",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://cliptics.com/blog/how-to-create-professional-product-photos-without-photographer",
+              "title": "How to Create Professional Product Photos Without a Photographer",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://acquireconvert.com/catalog-photography/product-photography-studio/",
+              "title": "Product Photography Studio Guide for Ecommerce (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/studio-vs-ai-product-photography",
+              "title": "www.designkit.com · blog · studio-vs-ai-productStudio Product Photography vs AI Product Photography in 2026 ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ngini.com/en-us/shopify-product-photography",
+              "title": "Shopify Product Photography Cost 2026: Studio vs DIY vs AI ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://cliptics.com/blog/diy-product-photography-professional-results-without-studio/",
+              "title": "DIY Product Photography: Professional Results Without Studio",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/blog/diy-vs-ai-product-photography-cost-time",
+              "title": "DIY Product Photography vs AI Automation: Time and Cost ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/amazon-photoshoot-studio",
+              "title": "Amazon Photoshoot in 2026: Do You Still Need a Studio? - Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.bigcommerce.com/blog/how-to-rock-product-photography-on-a-budget/",
+              "title": "Must-Follow Product Photography Tips (Tools + Your Options)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/setting-house-product-photography-studio-what-you-need-know",
+              "title": "Product photography setup: setting up an in-house studio - Orbitvu",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/amazon-photography-service-vs-ai-generator",
+              "title": "Amazon Photography Service vs. AI Generator: Best Choice for Sales | Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/create-lifestyle-product-images",
+              "title": "How to Create Lifestyle Product Images Without a Studio",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 455,
+    "total_tokens": 513,
+    "cost": 0.013,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.013,
+      "upstream_inference_prompt_cost": 0.000174,
+      "upstream_inference_completions_cost": 0.012826
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

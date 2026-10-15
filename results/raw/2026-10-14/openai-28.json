@@ -1,0 +1,164 @@
+{
+  "id": "resp_0e46dd9444530df2016acf9d5648e487d2a1b7571eed81f34c",
+  "object": "response",
+  "created_at": 1791991126,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991131,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0e46dd9444530df2016acf9d56f96887d2848760f5d42ceed4",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Can I change the scene around a shoe without changing its shape or sole?"
+        ],
+        "query": "Can I change the scene around a shoe without changing its shape or sole?"
+      }
+    },
+    {
+      "id": "msg_0e46dd9444530df2016acf9d58f17887d2ba723679604ae477",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 540,
+              "start_index": 475,
+              "title": "SHIFT Chassis | Modular Performance Footwear",
+              "url": "https://shiftchassis.com/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 829,
+              "start_index": 731,
+              "title": "Joon | James Dyson Award",
+              "url": "https://www.jamesdysonaward.org/en-US/2026/project/joon?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1113,
+              "start_index": 994,
+              "title": "Modularis | James Dyson Award",
+              "url": "https://authoring.jamesdysonaward.org/en-US/2026/project/modularis?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1489,
+              "start_index": 1378,
+              "title": "Schault Log | Insights into Modularity & Sustainability | SCHAULT",
+              "url": "https://www.schault.com/blog/how-schaults-interlocking-sole-technology-works?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1727,
+              "start_index": 1660,
+              "title": "TESSCH - Modular Sneakers. Smarter by Design.",
+              "url": "https://www.tessch.in/how-it-works?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2130,
+              "start_index": 2042,
+              "title": "Sneaker Sole Swaps: Is This the DIY Trend of 2026 — WEAR2AM Blog | WEAR2AM",
+              "url": "https://wear2am.com/blog/sneaker-sole-swap-guide-2026?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "You absolutely *can* change the “scene”—meaning the upper or style of a shoe—without altering its shape or sole, but the success depends on the construction method and purpose. Here’s a balanced, practical overview:\n\n 1. **Modular Shoes Designed for Upper Swaps**  \n    - **SHIFT** offers a full structural chassis system: you can swap the upper layer while retaining the sole and footbed—ideal if your goal is aesthetic flexibility without affecting fit or sole performance ([shiftchassis.com](https://shiftchassis.com/?utm_source=openai)).  \n    - **Joon**, a concept shoe, uses a click-fit system that lets you instantly snap on a different upper to a fixed outsole—changing style while leaving the sole and structure untouched ([jamesdysonaward.org](https://www.jamesdysonaward.org/en-US/2026/project/joon?utm_source=openai)).  \n    - **Modularis** uses Velcro to hold a two-part upper, letting users modify the silhouette easily—though the sole still connects but isn't permanently bonded ([authoring.jamesdysonaward.org](https://authoring.jamesdysonaward.org/en-US/2026/project/modularis?utm_source=openai)).\n\n 2. **Sole-Upper Interchange Systems**  \n    - **Schault** provides a patented interlocking mechanism that allows the upper to separate from the sole completely, without any glue or tools—letting you customize or replace just the upper while preserving the sole ([schault.com](https://www.schault.com/blog/how-schaults-interlocking-sole-technology-works?utm_source=openai)).  \n    - **TESSCH** operates similarly, using a mechanical “Lego-like” connector so you can swap uppers over the same foundation sole—and all within seconds and no tools ([tessch.in](https://www.tessch.in/how-it-works?utm_source=openai)).\n\n 3. **Traditional Sole Swap Methods**  \n    - Sneaker enthusiasts sometimes perform DIY sole swaps—extracting a sole from one shoe and grafting it onto another upper. This can work, especially within the same model, but it's risky: if sneakers are glued, peeling and re-gluing often compromises integrity or fit ([wear2am.com](https://wear2am.com/blog/sneaker-sole-swap-guide-2026?utm_source=openai)).\n\n Bottom line:\n- For clean, reliable results: choose a **modular system built for upper replacement** (like SHIFT, Joon, Modularis, Schault, or TESSCH). These are engineered to keep shape, fit, and functionality intact.\n- For a DIY route: sole swaps are feasible with careful glue work on compatible models—but expect potential fit and durability issues.\n\nLet me know if you'd like help comparing specific models or brands based on your needs!"
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17520,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2432
+    },
+    "output_tokens": 541,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 18061
+  },
+  "user": null,
+  "metadata": {}
+}

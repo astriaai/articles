@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991030-wTvX1G6KVLwibI0kHMSb",
+  "object": "chat.completion",
+  "created": 1791991030,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes — you can turn **mannequin photos into model photos** while keeping the **same clothing** visible, and several AI tools are built specifically for that workflow.[1][2][5] These tools say they take a mannequin, ghost mannequin, hanger, or flat-lay garment image and generate an on-model result while preserving the garment’s shape, color, seams, and details.[1][2][12]\n\nWhat matters most is the **input photo quality**. Tools generally work best with a **sharp, evenly lit image** that shows the **full garment** clearly, because the AI uses that photo to keep the clothing consistent on the model.[1][9][11] If the garment is cropped, blurry, heavily shadowed, or partly hidden, the output is more likely to distort the clothing or change details.[9][11]\n\nA few practical points:\n- **Yes, the clothes can stay the same**: vendors explicitly say the AI keeps the garment and dresses it onto a model.[1][2][5]\n- **Expect small visual changes**: even if the clothing is preserved, lighting, folds, pose, and perspective may shift because the image is being regenerated onto a body.[2][10][18]\n- **Ghost mannequin shots often work best**: these images usually show the garment cleanly without a visible body, which gives the AI more to work with.[9][11][12]\n- **Some tools allow customization** of model appearance, pose, and background without changing the clothing design.[2][10][18]\n\nIf your goal is strict product fidelity for e-commerce, test a few tools and compare results side by side. The safest workflow is to start with a high-resolution mannequin image, generate one model image, and check that the neckline, sleeves, print, length, and closures still match the original photo.[1][9]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/tools/mannequin-to-model",
+              "title": "Mannequin to Model AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://huhu.ai/mannequin-to-model/",
+              "title": "Mannequin to Model AI | Turn Product Photos Into On- ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/fr/product-to-model",
+              "title": "Product to Model IA : Flat Lay au Mannequin en 15s",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fashn.ai/model-swap",
+              "title": "Model Swap | Replace Fashion Models with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://modelia.ai/api",
+              "title": "Modelia API — AI Fashion Image Generation for Developers",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://morphic.com/fr/resources/how-to/turn-photo-into-model-photoshoot",
+              "title": "Comment transformer votre photo en shooting photo de mannequin",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.insmind.com/image-tools/ai-model-generator",
+              "title": "AI Fashion Model Generator: Turn Mannequins into Real ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.fotor.com/fr/ai-image-generator/fashion-model/",
+              "title": "www.fotor.com · fr · ai-image-generatorGénérateur de mannequin IA gratuit en ligne - Fotor",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/blog/convert-ghost-mannequin-to-model-ai-guide",
+              "title": "Convert Ghost Mannequin to Model Photos with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://botika.com/products/mannequin-photography",
+              "title": "Ghost Mannequin Photography AI: Add an AI Model | Botika",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/ghost-mannequin",
+              "title": "AI Ghost Mannequin Generator for Product Photos - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://generaspace.ai/ghost-mannequin-to-model",
+              "title": "Ghost Mannequin to Model — AI On-Model Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.segmind.com/pixelflows/all/mannequin-to-model",
+              "title": "AI Mannequin to Model Workflows - Pixelflows - Segmind",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.piccopilot.com/tools/ai-model-swap",
+              "title": "AI Model Swap – Instant Fashion Model Swapping Tool",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/fr/api/claude",
+              "title": "Modifiez des images dans Claude avec Photoroom MCP",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/fr/api/edit-image",
+              "title": "API d'édition d'images | Catalogue, annonces et publicités ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/product-photography-generator/clothing",
+              "title": "AI Clothing Photography Generator: Turn Apparel into Sales ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-turn-flat-lay-photos-into-on-model-images",
+              "title": "How to turn flat lay photos into on-model images for e‑commerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.reddit.com/r/shopify/comments/1s3b5lg/best_ai_to_turn_mannequin_clothing_photos_into/",
+              "title": "Best AI to Turn Mannequin Clothing Photos into Real ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://thenewblack.ai/ai-design-features/ghost-mannequin-clothing-from-an-image-with-ai",
+              "title": "AI Ghost Mannequin Clothes from an Image",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 414,
+    "total_tokens": 471,
+    "cost": 0.01238,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01238,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012209
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

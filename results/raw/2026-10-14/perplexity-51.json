@@ -1,0 +1,444 @@
+{
+  "id": "gen-1791991279-JCobSclwQ7RmJE9awvQH",
+  "object": "chat.completion",
+  "created": 1791991279,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can turn one set of product photos into **many ad creatives** by using AI to generate new backgrounds, formats, and even short video assets from the same source image. Several ad tools explicitly support this workflow: upload a clean product photo, generate multiple scene variations, then export them as ad-ready creatives or convert them into ads.[2][3][4]\n\nA practical workflow is:\n\n- **Start with the best source image.** Use a high-quality, well-lit product photo; some tools recommend a clean, high-resolution image so the AI can preserve the product accurately.[2][20]\n- **Generate multiple background styles.** Tools like AdCreative.ai let you pick several AI background styles, regenerate them if needed, and even use a custom style or “style match” to stay on-brand.[2]\n- **Create product-in-scene variations.** Google Ads’ image generation lets you upload product images, add prompt details like subject, color, style, and background, then generate multiple versions you can place into ad groups.[3]\n- **Repurpose into different ad formats.** AdCreative.ai and similar tools can convert generated visuals into ad creatives, while Canva, Adobe Express, and Amazon Ads can help adapt assets into platform-specific ad layouts.[2][11][13][17]\n- **Make variations for testing.** AI ad tools are designed to rapidly generate multiple versions, which makes it easier to A/B test hooks, visuals, and offers across campaigns.[31]\n- **Turn photos into video.** If you want more volume, some tools can animate product photos into video ads or UGC-style clips by layering backgrounds, motion, and text.[5][12]\n\nTo get the most mileage from your existing photos, create a simple system:\n1. Make 1–3 “master” product photos.\n2. Generate 5–10 background/lifestyle variations.\n3. Resize each for Meta, TikTok, Google, and Amazon.\n4. Test different headlines and CTAs.\n5. Save winning combinations for future campaigns.[2][3][11]\n\nIf you want, I can also give you a **step-by-step workflow for Meta ads, Google Ads, or TikTok ads** using only the photos you already have.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.semrush.com/kb/1424-adcreative-ai",
+              "title": "What is AdCreative.ai and how does it work? - Semrush",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://help.adcreative.ai/en/articles/9760152-how-to-use-the-product-photo-ads",
+              "title": "How to use the product photo ads?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://support.google.com/google-ads/answer/14150986?hl=en",
+              "title": "About generated images in Google Ads",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adcreative.ai/academy/how-to-generate-product-photo-ads-with-ai",
+              "title": "How to Generate Product Photo Ads with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picsart.com/blog/how-to-make-ai-product-ad-videos/",
+              "title": "How to Make AI Video Ads From a Product Photo | Picsart Flow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adsmaker.ai/ai-ad-creator",
+              "title": "Free AI Ad Creator | Make Ads & Product Photos Online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adcreative.ai/generate-product-photoshoots",
+              "title": "Product Photoshoots",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://openai.com/business/plugins/higgsfield/",
+              "title": "openai.com › business › pluginsHiggsfield plugin for ChatGPT | OpenAI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adcreative.ai/",
+              "title": "AdCreative.ai: AI Ad Creative Generator for High-Converting Ads",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picsart.com/blog/create-a-full-marketing-campaign/",
+              "title": "Create a full marketing campaign from one product photo - Picsart",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://advertising.amazon.com/library/guides/how-to-use-ai-image-generators",
+              "title": "How to use AI to generate images in just a few clicks - Amazon Ads",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/video-ad-maker",
+              "title": "AI Video Ad Maker: Turn Product Images into Video Ads | Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/create/ads/",
+              "title": "Free Ad Maker for Social Media and Video Advertising - Canva",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://novabrand.ai/blog/how-to-create-product-photos-with-ai",
+              "title": "How to Create Product Photos With AI (Full 2026 Workflow)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/ai-ad-generator/",
+              "title": "Canva Grow, your new AI Ad Generator",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fotogenic.ai/ai-product-photos-for-ads/",
+              "title": "AI Product Photos for Ads | Fotogenic AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/express/create/advertisement",
+              "title": "www.adobe.com › express › createDesign Ads with the Free Advertisement Maker | Adobe Express",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/create/facebook-ads/",
+              "title": "Free Facebook Ad Maker - Online Ad Creator - Canvawww.canva.com › create › facebook-ads",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.typeface.ai/blog/6-ai-product-photography-ideas-for-captivating-ad-campaigns",
+              "title": "6 AI Product Photography Ideas for Ad Campaigns",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/in/products/firefly/discover/ai-product-photography.html",
+              "title": "Try Firefly to create AI product photography.",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mynewsgh.com/how-to-turn-one-good-photo-into-a-week-of-useful-content/",
+              "title": "How to turn one good photo into a week of useful content",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://timebusinessnews.com/ai-image-to-video-product-marketing/",
+              "title": "One Product Photo, Three Video Jobs: A Practical AI Workflow for Small Brands - TIME BUSINESS NEWS",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.aragon.ai/?via=uniteai",
+              "title": "The Leading AI Headshot Generator | Aragon.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.backstage.com/magazine/article/how-to-make-effective-ugc-ads-80669/",
+              "title": "How to Make Effective UGC Ads: A Guide for Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://openai.com/business/plugins/runway/",
+              "title": "Runway plugin for ChatGPT | OpenAI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.searchenginejournal.com/scale-ai-video-tiktok-leadzai-spa/591522/",
+              "title": "How To Scale AI Video Ads For Small Business Clients: One Storyline For TikTok, Reels & AI Search",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://openai.com/index/pollo-ai/",
+              "title": "Pollo AI turns creative ideas into campaigns with OpenAI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.marketing-interactive.com/meta-generative-ai-ad-tools",
+              "title": "Meta's new gen AI features aim to make ad creation so much easier",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.justdial.com/Shahapur/Advertising-Photographers/nct-10890669",
+              "title": "Top Professional Advertising Photographers in Shahapur, Shahapur - Best Professional Advertising Photographers - Justdial",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.justdial.com/Kuchaman/Advertising-Photographers/nct-10890669",
+              "title": "Top Professional Advertising Photographers in Kuchaman, Kuchaman - Best Professional Advertising Photographers - Justdial",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.thedailystar.net/tech-startup/news/trend-the-rise-the-phenomenon-ai-generated-advertisements-3570361?ref=theaimarketers.ai",
+              "title": "A trend on the rise: The phenomenon of AI-generated advertisements",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://openai.com/business/plugins/kling-ai/",
+              "title": "Kling AI plugin for ChatGPT - OpenAI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tomsguide.com/ai/ai-ads-have-a-new-problem-this-creative-content-expert-says-they-could-make-consumers-question-the-product-itself",
+              "title": "Why AI ads make consumers question product quality, according to an expert",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://doi-org.offsitelib.eva.mpg.de/10.1002/ajhb.23342",
+              "title": "eRessources",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.thecooldown.com/green-tech/chatgpt-image-generation-ads-openai-testing/",
+              "title": "ChatGPT image generation is getting ads, but OpenAI isn't saying where they'll be from",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://press.lib.uwo.ca/index.php/uwo/catalog/view/507/858/6378",
+              "title": "PDF view of the file 2018_Case_9.pdf",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.phonearena.com/news/archive/2014/1",
+              "title": "News Archive - January 2014",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.bbc.com/news/1/hi/technology/default.stm?page=16",
+              "title": "Technology | Latest News & Updates",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.techtarget.com/searchdatamanagement/definitions/Enterprise-data-architecture-best-practices",
+              "title": "null Definitions",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.comss.ru//screenshots/page.php?id=9136",
+              "title": "macOS Monterey",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.law360.com/patents/11044215",
+              "title": "U.S. Patent Number 11,044,215 : Articles :: Law360",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.techtarget.com/searchstorage/definitions/M",
+              "title": "Storage Definitions from TechTarget",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.phonearena.com/news/archive/2010/11",
+              "title": "News Archive - November 2010",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "http://justacarguy.blogspot.com/2026/10/brass-casting-in-grand-rapids.html",
+              "title": "brass casting... in Grand Rapids?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 478,
+    "total_tokens": 535,
+    "cost": 0.01334,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01334,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.013169
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

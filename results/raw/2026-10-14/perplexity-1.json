@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791990839-RNxSTXlLf8VmcFfDTDH7",
+  "object": "chat.completion",
+  "created": 1791990839,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes—if you can’t run a full photoshoot, you can still get **clean, usable clothing photos** by using a simple home setup, consistent angles, and natural light.[2][6][9]\n\n- **Pick one format and stick to it.** Flat lays, hanger shots, and simple mannequin shots are the most budget-friendly options because they don’t require a full crew or model.[2][18][20]\n- **Use window light first.** Shoot near a large window or outdoors in open shade for soft, even light; avoid harsh direct sun and direct flash.[6][9][17]\n- **Prepare every garment carefully.** Steam or iron first, remove tags and distractions, and make sure collars, buttons, seams, and loose threads are tidy.[1][6][8][20]\n- **Give the clothing shape.** Use a hanger, mannequin, or even small fillers like rolled towels/pins so garments don’t look limp or misshapen.[1][2][10][20]\n- **Keep the background simple.** A white wall, sheet, foam board, or taped paper sweep creates a clean look and keeps attention on the product.[2][10]\n- **Stabilize your camera.** A tripod helps a lot, especially if you’re using a phone in lower light or want consistent framing across all products.[4][6][20]\n- **Shoot repeatable angles.** Start with a straight-on hero shot, then capture a 45-degree view, side view, and close-up details like fabric texture, stitching, or labels.[10]\n- **Use the right settings if you have a camera.** For sharp product photos, sources recommend lower ISO and smaller apertures like \\(f/8\\) to \\(f/11\\) for flat lays or product shots.[5][8][10]\n\nIf you want the fastest low-budget setup, use this formula: **window + white background + hanger or flat lay + tripod + phone timer**.[2][6][9][20]\n\nIf you’d like, I can turn this into a **1-hour DIY shot list** for your exact clothing type—T-shirts, hoodies, dresses, or activewear.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://revellphotography.com/clothing-photography/",
+              "title": "revellphotography.com · clothing-photographyClothing Photography Ideas: Complete Guide for Stunning Shots",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://clippingmagic.com/resources/clothing-photography-tops-pants-and-the-like",
+              "title": "Clothing Photography: Tops, Pants, and the Like - Clipping Magic",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/how-to-plan-a-photo-shoot-for-your-clothing-brand",
+              "title": "www.squareshot.com › post › how-to-plan-a-photoHow to Plan a Photo Shoot for Your Clothing Brand - Squareshot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.printful.com/blog/clothing-photography",
+              "title": "Clothing photography: A complete guide to shooting apparel",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/blog/clothing-brand-photography",
+              "title": "A Creative Guide to Clothing Brand Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/clothing-photography",
+              "title": "www.photoroom.com › blog › clothing-photographyClothing Photography: How to Capture Apparel | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://photo.stackexchange.com/questions/60660/how-can-i-improve-my-clothing-photography-with-a-limited-budget",
+              "title": "How can I improve my clothing photography with a limited budget?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adorama.com/alc/clothing-photography/",
+              "title": "Clothing Photography: How to Take Pictures of Clothes",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/clothing-photography",
+              "title": "www.shopify.com · blog · clothing-photographyClothing Photography: How To Photograph Clothes - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.bigcommerce.com/blog/how-to-rock-product-photography-on-a-budget/",
+              "title": "Must-Follow Product Photography Tips (Tools + Your Options)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/creativecloud/photography/type/fashion-photography.html",
+              "title": "Fashion photography tips and ideas for beginners",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pennilessparenting.com/2025/10/how-to-save-money-on-fashion-photography.html",
+              "title": "How to Save Money on Fashion Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canon-europe.com/pro/stories/fashion-photography-technique-tips/",
+              "title": "Fashion photography techniques - Canon Europe",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://petapixel.com/2021/05/10/how-to-shoot-fashion-photos-with-minimal-gear/",
+              "title": "How to Shoot Fashion Photos With Minimal Budget and Gear",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/in/creativecloud/photography/discover/fashion-photography.html",
+              "title": "Fashion photography tips and ideas for beginners",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fstoppers.com/education/how-style-your-own-fashion-shoots-budget-203063",
+              "title": "How to Style Your Own Fashion Shoots on a Budget",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.reddit.com/r/photography/comments/4wjaqx/need_advice_for_doing_low_budget_outdoor_fashion/",
+              "title": "Need advice for doing low budget outdoor fashion shoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/how-photograph-clothes-starter-guide",
+              "title": "Best way to photograph clothing: a starter guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.reddit.com/r/Flipping/comments/1iry9ii/diy_tips_for_photographing_clothing/",
+              "title": "DIY tips for photographing clothing?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixc.com/blog/how-to-photograph-clothing-for-your-ecommerce-store/",
+              "title": "How to Photograph Clothing for Your Ecommerce Store - Pixc",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 493,
+    "total_tokens": 555,
+    "cost": 0.01358,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01358,
+      "upstream_inference_prompt_cost": 0.000186,
+      "upstream_inference_completions_cost": 0.013394
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

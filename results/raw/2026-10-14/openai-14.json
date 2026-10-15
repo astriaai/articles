@@ -1,0 +1,164 @@
+{
+  "id": "resp_0270cdfbc6bf31bb016acf9cfd0c7c87d2b7b29021370e105a",
+  "object": "response",
+  "created_at": 1791991037,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991044,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0270cdfbc6bf31bb016acf9cfd410487d2a8f4ec03e5edd9f3",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How do I get front and back model photos when all I have are pictures of the garment?"
+        ],
+        "query": "How do I get front and back model photos when all I have are pictures of the garment?"
+      }
+    },
+    {
+      "id": "msg_0270cdfbc6bf31bb016acf9cfeff5887d28a731e1acdc8fa86",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 493,
+              "start_index": 406,
+              "title": "Lookbook Creator – Front, back, side, and detail views | Adstronaut AI",
+              "url": "https://www.adstronaut.net/product-view-generator?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 752,
+              "start_index": 693,
+              "title": "AI Product Photo Angle Generator — Front, Side & Back Views",
+              "url": "https://skuangles.com/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1032,
+              "start_index": 954,
+              "title": "AI Multi-Angle Product Photography Tool | Snaproom",
+              "url": "https://www.snaproom.app/tools/multi-angle?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1268,
+              "start_index": 1185,
+              "title": "AI Fashion Photoshoot Tool for Clothing Brands | Snaproom",
+              "url": "https://www.snaproom.app/tools/ai-fashion-model?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1560,
+              "start_index": 1501,
+              "title": "Cloth3D — Accurate garment product images from multiple photos",
+              "url": "https://www.cloth3d.app/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1930,
+              "start_index": 1824,
+              "title": "pixelz\n\nWhen photographing tops, it’s important to",
+              "url": "https://www.pixelz.com/premium-guides/Workflow-Invisible-Mannequin-P.pdf?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "If you only have pictures of a garment (e.g., flat lay or front view) but need front-and-back model-style shots, AI-driven tools can help bridge the gap. Here's a practical guide:\n\n•  Use AI multi-angle generators  \n  Platforms like **Adstronaut Lookbook Creator** can turn a single garment photo into multiple on‑model or flat views—including front, back, side, detail—with consistent lighting and styling([adstronaut.net](https://www.adstronaut.net/product-view-generator?utm_source=openai)).  \n  Similarly, **SKU Angles** lets you upload one image and generate up to three new viewpoints, including back views—but remember, AI is inferring what's hidden, so verify details before publishing([skuangles.com](https://skuangles.com/?utm_source=openai)).\n\n•  Try AI fashion model mockups  \n  **Snaproom**’s Multi‑Angle Photography Tool creates a full set of garment shots—front, back, ¾, side, close-ups—from a single upload, all on the same virtual model([snaproom.app](https://www.snaproom.app/tools/multi-angle?utm_source=openai)). Their AI Fashion Photoshoot workflow lets you select poses (including back view) and generate high‑resolution, on‑model images—multiple poses in one go([snaproom.app](https://www.snaproom.app/tools/ai-fashion-model?utm_source=openai)).\n\n•  For consistency across views  \n  If you have multiple garment photos (front, angled, back), **Cloth3D** can synthesize a coherent set of views, improving accuracy for reconstructing details that might be hidden in a single shot([cloth3d.app](https://www.cloth3d.app/?utm_source=openai)).\n\n•  DIY manual approach  \n  You can photograph a garment yourself using a ghost mannequin or flat-lay on one side, then the same setup for the back. Composite the two to simulate front-and-back model visuals—this can offer more control if AI output isn’t perfect([pixelz.com](https://www.pixelz.com/premium-guides/Workflow-Invisible-Mannequin-P.pdf?utm_source=openai)).\n\nRecommendation: if you’re starting with only one or two images, test platforms like Snaproom or Adstronaut to generate on-model front and back visuals quickly. But always verify accuracy—fabric texture, seams, logos—to avoid misleading customers."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17485,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2304
+    },
+    "output_tokens": 465,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17950
+  },
+  "user": null,
+  "metadata": {}
+}

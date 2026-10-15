@@ -1,0 +1,300 @@
+{
+  "id": "gen-1791991086-v0uWY5jJtgcFEDjiLv8i",
+  "object": "chat.completion",
+  "created": 1791991086,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The most effective way is to **mask only the area you want edited** and explicitly tell the AI to **preserve buttons, prints, logos, stitching, and fabric texture**.[3][14] If the tool has a strength, creativity, or denoise setting, lower it so the model makes fewer changes outside the masked area.[8]\n\nUse prompts that emphasize what must stay fixed, not just what should change. For clothing photos, that means naming details like **button count**, **button spacing**, **print placement**, **logo spelling**, **seams**, **collars**, and **pockets**.[1][3][8] Several apparel-editing tools recommend placing the preservation instruction as a separate sentence at the end of the prompt, such as: “Preserve every detail of the original garment including stitching, buttons, and label placement.”[8]\n\nA practical workflow:\n- **Mask narrowly** around wrinkles, background, or the specific section you want changed; avoid seams, hems, buttons, and printed areas.[3][14]\n- **Use a straight-on source photo** when possible, because that makes logos, stripes, and pockets easier to keep in the right place.[1]\n- **Give exact garment instructions**: “keep the print exact,” “do not move buttons,” “preserve the placket alignment,” and “keep the fabric weave unchanged.”[1][3][6]\n- **Review and compare** the result against the original, especially for print alignment, small hardware, and text, because generative edits can still drift on fine details.[1][5][18]\n\nIf you’re using a dedicated clothing editor, choose one that explicitly says it preserves **prints, buttons, seams, and texture**—for example, tools like Photor AI, Banana Pro AI, and Fabricant-style fashion editors advertise this kind of detail preservation.[1][2][11] Even then, no generative tool guarantees perfect fidelity, so a final manual check is still necessary.[1][18]\n\nIf you want, I can also write you a **copy-paste prompt** for your exact editing app.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://bananaproai.app/ai-ghost-mannequin",
+              "title": "AI Ghost Mannequin | Banana Pro AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://photor.ai/",
+              "title": "photor.aiAI Image & Video Generator, Editor & Effects | Photor AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://kraflayer.com/blog/smooth-wrinkles-in-clothing-product-photos-with-ai",
+              "title": "Smooth Clothing Wrinkles in Product Photos With AI - KrafLayer",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://editthispic.com/edit/ai-clothing-photo-editor",
+              "title": "editthispic.com › edit › ai-clothing-photo-editorAI Clothing Photo Editor - Free AI Tool | EditThisPic",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://aipictureeditor.net/ghost-mannequin-generator",
+              "title": "AI Ghost Mannequin Generator for Clothing Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://aipictureeditor.net/remove-wrinkles-from-clothes-photo",
+              "title": "Remove Wrinkles from Clothes Photo with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://editthispic.com/edit/replace-clothing-from-photo",
+              "title": "Replace Clothing from Photo - Free AI Tool | EditThisPic '26",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/blog/best-ai-prompts-for-clothing-product-photos",
+              "title": "25 best AI prompts for clothing product photos in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://piceditor.ai/image/ai-clothes-wrinkle-remover/",
+              "title": "Free AI Clothes Wrinkle Remover Online | PicEditor AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pict.ai/virtual-try-on-ai-clothes",
+              "title": "Virtual Try on AI Clothes - Pict AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.thefabricant.com/edit-tool",
+              "title": "AI Fashion Photo Editor | Edit Garments & Details - The Fabricant",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fashiolabs.com/image-editing",
+              "title": "Free AI Clothes Colour Changer & Image Editor - Fashio AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://openart.ai/features/ai-clothes-remover/",
+              "title": "openart.ai › features › ai-clothes-removerAI Clothes Remover – Edit, Replace, or Change Outfits",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.fashiondiffusion.ai/ai-inpainting",
+              "title": "AI Inpainting – Edit, Remove & Add Clothing Details",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://nerdbot.com/2026/09/25/ai-outfit-editing-change-clothes-photos/",
+              "title": "AI Outfit Editing: How to Change Clothes in Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/ai-clothes-changer",
+              "title": "Free AI Clothes Changer Online Tool: Swap Outfits & Try on Clothes",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/clothing-on-models",
+              "title": "claid.ai · clothing-on-modelsAI Fashion Models: Generate On-Model Apparel Images | Claid.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pict.ai/remove-and-replace-clothes",
+              "title": "pict.ai › remove-and-replace-clothesFree Remove and Replace Clothes Online - Pict AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixelbin.io/ai-tools/fashion-photo-editor",
+              "title": "AI fashion photo editor: Edit outfit images online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/recolor",
+              "title": "Recolor Images and Change Clothes Color with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://sg.news.yahoo.com/chatgpt-now-ready-dress-virtual-211947222.html",
+              "title": "ChatGPT Is Now Ready to Dress You With Virtual Try-on",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/navratri-2026-best-ai-photo-editing-prompts-for-chatgpt-gemini-to-turn-your-photos-into-garba-night-portraits-traditional-indian-look-and-more/articleshow/134924983.cms",
+              "title": "Navratri 2026: Best AI photo editing prompts for ChatGPT, Gemini to turn your photos into Garba night portraits, traditional Indian look and more",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.androidauthority.com/google-photos-ai-wardrobe-regenerate-image-3717221/",
+              "title": "Google Photos is fixing one of the biggest problems with its AI wardrobe feature",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.aol.com/articles/chatgpt-now-help-virtually-try-222739000.html",
+              "title": "ChatGPT Can Now Help You Virtually Try On Clothes",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.newsbytesapp.com/news/science/chatgpt-can-now-show-how-clothes-look-on-you/story?summary=false&pagesource=more_stories_you_might_enjoy",
+              "title": "ChatGPT can now show how clothes look on you",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.aninews.in/news/business/how-ai-photo-editing-tools-are-changing-the-way-we-edit-photos20250909173250",
+              "title": "How AI Photo Editing Tools Are Changing the Way We Edit Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://newsable.asianetnews.com/amp/lifestyle/chatgpt-durga-puja-ai-photo-prompts-how-to-create-a-traditional-bengali-saree-look-articleshow-6ga5rl4",
+              "title": "Durga Puja 2026: ChatGPT Prompts To Transform Your Photo Into A Traditional Bengali Saree Look",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ndtv.com/offbeat/relive-the-golden-era-5-creative-ai-prompts-to-get-authentic-1970s-indian-retro-style-12148089?pfrom=home-ndtv_offbeat",
+              "title": "Relive The Golden Era: 5 Creative AI Prompts To Get Authentic 1970s Indian Retro Style",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 451,
+    "total_tokens": 511,
+    "cost": 0.01295,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01295,
+      "upstream_inference_prompt_cost": 0.00018,
+      "upstream_inference_completions_cost": 0.01277
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-14",
+  "source_results_file": "results/2026-10-14.csv",
+  "source_results_sha256": "4ea0b9bc735a8d5d07f439e343729d3f95d711966e625bfee23877a22e0bed63",
+  "missed_engine_answers": 179,
+  "distinct_questions": 60,
+  "cited_urls_attempted": 1725,
+  "usable_cited_pages": 1616,
+  "unavailable_or_unusable_cited_pages": 109,
+  "astria_urls_attempted": 101,
+  "usable_astria_pages": 86,
+  "question_url_comparison_rows": 1909,
+  "ranked_interventions": 14,
+  "primary_astria_first_50_answer_counts": {
+    "no": 11,
+    "partial": 49
+  },
+  "ranking_unit": "Distinct question IDs with relevant source evidence for the reviewed intervention. Counts overlap and must not be summed. These are coverage opportunities, not causal citation-win forecasts.",
+  "method": "All cited URLs fetched via Exa; anonymous direct HTML requests checked availability and metadata. LLM-assisted page extraction and comparisons; literal opening anchors checked, update labels validated, unsupported URLs discarded. Live Astria topic mapping and priority review performed editorially.",
+  "date_rule": "Visible updated/reviewed label where verified; otherwise HTML dateModified, separately labeled. Publication date and copyright year never substituted.",
+  "numbers_rule": "Representative source-stated numeric examples, not independently validated performance. Monetary examples stay in internal research and are not recommended for public content.",
+  "absence_rule": "not_found means not found in retrieved material, not confirmed absent. Unavailable or truncated material remains unknown.",
+  "scope_limit": "Live Astria inventory covers repository article URLs plus official product, academy, workspace and API/FAQ pages; it is not a proof that no other Astria URL exists.",
+  "extraction_model": "gpt-4.1-mini",
+  "rejected_gap_categories": [
+    {
+      "questions": [
+        2,
+        9,
+        24
+      ],
+      "reason": "Photo views, brief contents and reference checklists already exist in Astria's product, prompt and lookbook guides. Improve routing or opening clarity if useful; do not call these absent facts."
+    },
+    {
+      "questions": [
+        14,
+        25,
+        28
+      ],
+      "reason": "Competitor claims of accurate hidden backs, perfect lace or unchanged geometry are not verified capabilities. Do not count a missing guarantee as a content gap. For Q28 only the protected-original/local-edit procedure is retained."
+    },
+    {
+      "questions": [
+        26,
+        29
+      ],
+      "reason": "Fidelity checks, anatomy checks and pass/correct/reject review already exist. A vendor's 8/10 publishing threshold is not a justified universal product-truth standard."
+    },
+    {
+      "questions": [
+        31,
+        34,
+        35,
+        36,
+        38,
+        44,
+        49
+      ],
+      "reason": "Brand consistency, lookbook sequencing/story, reuse, SKU ledgers and pilot testing already have live coverage. Retained Q44 priority is a downloadable runnable manifest example, not the claim that labeling is missing."
+    },
+    {
+      "questions": [
+        12,
+        19,
+        25,
+        28
+      ],
+      "reason": "Do not turn instructions to preserve a product into promises of perfect garment/swimwear/lace/sole preservation. Walkthroughs must include review and capability limits."
+    }
+  ],
+  "literal_opening_verification": {
+    "pages_checked": 1649,
+    "question_windows_checked": 1914,
+    "usable_source_pages_with_verified_openings": 1616,
+    "window_rule": "First 50 visible whitespace-delimited words from a source-verified main-content anchor; markup/link targets/title/byline excluded. Direct HTML/PDF fallback used when needed; known drop-cap extraction spaces normalized."
+  }
+}

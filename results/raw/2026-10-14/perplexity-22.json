@@ -1,0 +1,219 @@
+{
+  "id": "gen-1791991091-SEn7kONnJgZEAmQg1EAL",
+  "object": "chat.completion",
+  "created": 1791991091,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Your AI product photos look good because the model is generating a *plausible* studio-style image, but it may not be reproducing the exact product details from your source photo. In product workflows, the most common fidelity failures are **logo/text distortion, missing elements, pattern or design changes, and color shifts**.[1]\n\nThe core reason is that many generative models are optimized to create a convincing image, not to preserve a product with perfect identity across every pixel.[2][7] In practice, that means the AI may “rebuild” details like labels, textures, proportions, reflections, or edges instead of copying them exactly, so the result can still look realistic while being slightly wrong.[1][3][9][13]\n\nCommon causes include:\n\n- **Weak product reference**: if the input photo is low-quality, cluttered, tinted, or filtered, the output often becomes more polished *and less accurate*.[11][16]\n- **Creative variation in the model**: general-purpose models are designed to invent plausible details, which can change color, texture, packaging text, or geometry.[7][9]\n- **Scene consistency problems**: lighting, shadows, scale, and perspective may not match the product, making it look “off” even when the image is attractive.[2][3][5]\n- **No persistent product memory**: each generation is effectively fresh, so small differences can accumulate across images and SKUs.[4][6]\n\nIf you want more accurate results, the best practice is to compare every AI image against a real reference photo and check **shape, color, materials, patterns, labels, and components** before publishing.[3][8][15] When only one detail is wrong, fix that area instead of regenerating the whole image.[13][14]\n\nIf you want, I can also give you a **quick checklist** to reduce product drift in your workflow.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/fidelity-gap-ai-product-photography",
+              "title": "How to close the fidelity gap in AI product photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://hackernoon.com/why-ai-product-photography-still-doesnt-feel-like-real-photography",
+              "title": "Why AI Product Photography Still Doesn't Feel Like Real Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-make-ai-product-images-look-real-for-e-commerce",
+              "title": "How to Make AI Product Images Look Real in 6 Steps | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://alstudio.ai/Blog/blog-ai-product-photography",
+              "title": "AI Product Photography: How to Scale Without Losing Consistency",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://getimg.ai/blog/how-to-make-ai-product-photos-look-real",
+              "title": "How to Make AI Product Photos Look Real | The Complete Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://snappyit.ai/blog/ai-product-photo-errors",
+              "title": "AI Product Photo Errors: Why Labels and Garment Details ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/automate-product-image-quality-control-enterprise-scale",
+              "title": "AI product image quality control at enterprise scale",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/ai-image-generator",
+              "title": "Best AI Image-Generator Tools for Ecommerce (2026) - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://nightjar.so/blog/why-ai-product-photos-dont-match-real-product",
+              "title": "Why AI Product Photos Don't Match the Real Product",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/consistent-ai-product-images",
+              "title": "Keep AI Product Images Consistent Across SKUs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://starryai.com/en/blog/ai-product-image-generator",
+              "title": "AI Product Image Generator: Workflow for Stunning Product - Starry AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.bignewsnetwork.com/news/279335815/from-one-product-photo-to-a-full-campaign-how-image-to-image-ai-helps-small-retailers-create-more",
+              "title": "From One Product Photo to a Full Campaign: How Image to Image AI Helps Small Retailers Create More",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-fix-inaccurate-ai-product-images",
+              "title": "www.photoroom.com › blog › how-to-fix-inaccurate-ai-product-imagesHow to fix inaccurate AI product images without starting over",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/product-fixer",
+              "title": "AI Product Fixer: Fix Product Inaccuracies Automatically - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tencentcloud.com/techpedia/147276?lang=en",
+              "title": "A Practical AI Product Photography Method for Details to ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://instant.so/blog/can-i-use-ai-for-product-photography",
+              "title": "Can I use AI for product photography? | Instant",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tomsguide.com/ai/i-spoke-to-a-product-marketing-expert-about-ai-food-photos-and-theres-more-at-stake-than-a-disappointing-burger",
+              "title": "I spoke to a product marketing expert about AI food photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/ai-product-photography",
+              "title": "Shopify Sidekick",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ltx.io/blog/ai-product-photography",
+              "title": "How To Do AI Product Photography: Make AI Product Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 411,
+    "total_tokens": 468,
+    "cost": 0.01234,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01234,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012169
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

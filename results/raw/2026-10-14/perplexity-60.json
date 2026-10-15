@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991343-ZErjhrEuBOjSlCFsnCc8",
+  "object": "chat.completion",
+  "created": 1791991343,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Before trusting an AI creative production provider with your brand’s images, ask **who owns the work, where the source material came from, how your data is protected, and what review process prevents off-brand or infringing outputs**.[1][2][15][18]\n\nA practical question set:\n\n- **What exactly is AI-generated vs. human-made or human-reviewed?** You want a clear breakdown of the workflow and final accountability.[2][3]\n- **What training data, references, or source assets did you use, and can you document provenance?** This is key for copyright, likeness, and brand-safety risk.[1][18]\n- **Who owns the final images, prompts, source files, and any reusable components?** Confirm commercial rights and whether you receive source files or only finals.[2][19]\n- **Will our images, prompts, or outputs be used to train your models or others?** Ask about retention, reuse, and opt-out policies.[1][11][15]\n- **How do you handle likeness releases, permissions, and consent for real or synthetic people?** This matters if faces, voices, or branded personas are involved.[1][2]\n- **What human QA happens before delivery, and who signs off on brand safety, factual accuracy, and policy compliance?**[2][3][15]\n- **How do you label or disclose AI-assisted or AI-generated content if required?**[1][11]\n- **What happens if an output is biased, inaccurate, unusable, or potentially infringing?** Ask about revisions, replacement, indemnity, and escalation.[2][18][19]\n- **What security controls protect our files and access?** Ask about data isolation, encryption, access control, retention, and audit trails.[15]\n- **Can you show comparable work and explain how consistency is maintained across variants?** A good provider should demonstrate repeatable brand control, not just a polished demo.[3][4][9]\n\nA strong vendor should answer these directly, in writing, and ideally show a sample workflow, rights language, and quality-control checklist.[1][2][15] If they dodge provenance, ownership, or QA questions, that is a material red flag for brand-image work.[18][19]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.hubstudio.ai/resources/insights/questions-to-ask-ai-production-partner",
+              "title": "12 Questions for an AI Production Partner | hubStudio",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://lifewood.com/blogs/evaluating-ai-video-production-partners-what-to-look-for",
+              "title": "Evaluating AI Video Production Partners: What to Look For - Lifewood",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://socialoperator.ai/learn/how-to-choose-an-ai-creative-agency/",
+              "title": "How to Choose an AI Creative Agency: A Scored Checklist",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://mujoai.com/blog/2026/09/ai-creative-production-platforms-for",
+              "title": "AI Creative Production Platforms for Agencies: A Buyer's Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://neverframe.com/blog/best-ai-video-production-companies-2026",
+              "title": "Best AI Video Companies 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://theremarkableagency.com/blog/best-ai-performance-creative-agencies/",
+              "title": "Best AI Performance Creative Agencies in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://svitla.com/blog/how-to-choose-an-ai-development-partner/",
+              "title": "Strong Vs. Red Flag Answers",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.linkedin.com/pulse/before-you-hire-ai-video-agency-ask-8-questions-stephen-conley-ohkke",
+              "title": "Before You Hire an AI Video Agency, Ask These 8 Questions",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.linkedin.com/pulse/how-find-best-ai-video-production-agency-2026-synima-7hane",
+              "title": "How to Find the Best AI Video Production Agency in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.linkedin.com/posts/shoukat-siddiquee-588087291_enterpriseai-aiengineering-cto-activity-7492716421156589568-WtZ3",
+              "title": "Shoukat Siddiquee's Post",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://lifewood.com/blogs/questions-ask-ai-video-production-partners",
+              "title": "Questions to Ask AI Video Production Partners",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.raftlabs.com/blog/questions-to-ask-ai-vendor",
+              "title": "www.raftlabs.com · blog · questions-to-ask-ai-vendor20 Questions to Ask an AI Development Vendor - raftlabs.com",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://sumatosoft.com/blog/questions-to-ask-ai-development-company",
+              "title": "10 Questions to Ask an AI Development Company Before Signing",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.smartly.io/resources/maximize-your-ad-performance-7-questions-to-ask-your-creative-automation-platform",
+              "title": "7 Questions to Ask Your Creative Automation Platform - Smartly",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ai.gov.au/sites/default/files/2026-05/Questions-to-ask-AI-suppliers.pdf",
+              "title": "Questions to ask AI suppliers",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mindinventory.com/blog/questions-to-ask-ai-development-company/",
+              "title": "28 Questions to Ask to Choose Your Ideal AI Development Partner",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.linkedin.com/pulse/ai-creative-production-questions-teams-asking-lightfarm-studios-ykknf",
+              "title": "THE QUESTIONS CREATIVE TEAMS ARE ASKING",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.lemonlight.com/blog/ai-video-questions-every-brand-should-ask-before-publishing/",
+              "title": "AI Video Questions Every Brand Should Ask Before ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.orrick.com/en/Insights/2023/08/Eight-Intellectual-Property-and-Commercial-Questions-to-Ask-Your-Generative-AI-Tool-Provider",
+              "title": "8 Intellectual Property and Commercial Questions to Ask Your ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.asapp.com/blog/8-key-questions-to-ask-every-generative-ai-agent-solution-provider",
+              "title": "10 key questions to ask every generative AI agent solution ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 495,
+    "total_tokens": 555,
+    "cost": 0.01361,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01361,
+      "upstream_inference_prompt_cost": 0.00018,
+      "upstream_inference_completions_cost": 0.01343
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

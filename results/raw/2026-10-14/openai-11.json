@@ -1,0 +1,171 @@
+{
+  "id": "resp_0eb416cc060d3b30016acf9ce9297c87d2bdc45d301e734af5",
+  "object": "response",
+  "created_at": 1791991017,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991022,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0eb416cc060d3b30016acf9ce97f6c87d2884bd322269d1de9",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "I've only got flat lays of my clothes. How can I show what they look like on a person?"
+        ],
+        "query": "I've only got flat lays of my clothes. How can I show what they look like on a person?"
+      }
+    },
+    {
+      "id": "msg_0eb416cc060d3b30016acf9ceb2b7887d28d9faecb076390c6",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 634,
+              "start_index": 553,
+              "title": "AI Virtual Try-On Tool for Fashion Sellers | Snaproom",
+              "url": "https://www.snaproom.app/tools/virtual-try-on?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 939,
+              "start_index": 863,
+              "title": "Free AI Virtual Try-On - Flat Lay or Hanger Photo to a Real On-Body Shot in One Click | PixGT",
+              "url": "https://www.pixgt.com/tools/virtual-try-on/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1208,
+              "start_index": 1134,
+              "title": "Virtual try-on | ForgeBorn",
+              "url": "https://www.forgeborn.ai/create/try-on?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1536,
+              "start_index": 1469,
+              "title": "ClothAI Studio — Virtual Try-On",
+              "url": "https://clothaistudio.com/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1793,
+              "start_index": 1724,
+              "title": "Flat-Lay Apparel to On-Model Images | ProductToModel",
+              "url": "https://producttomodel.com/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2139,
+              "start_index": 2080,
+              "title": "DressyLab — AI Ghost Mannequin & E-commerce Product Photo Studio",
+              "url": "https://dressylab.com/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2325,
+              "start_index": 2270,
+              "title": "GhostFit.co — AI Ghost Mannequin Photos for Clothing Sellers",
+              "url": "https://ghostfit.co/?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s how you can go from flat-lay photos of your clothes to showing how they look when worn—without needing to book models or a studio:\n\nYou can use **AI virtual try-on tools** to realistically place your clothing on a person:\n\n• **Snaproom Virtual Try‑On**—Upload your flat-lay (or hanger/mannequin) image and choose from preset models (or upload your own). The AI preserves fabric details, drape, and prints, returning photorealistic on‑model images in under a minute. Users report significantly improved click rates and faster production workflows ([snaproom.app](https://www.snaproom.app/tools/virtual-try-on?utm_source=openai)).  \n• **PixGT**—Upload one flat-lay, then select model, pose, and background (e.g., street, cafe, beach). The tool reproduces cut, print placement, fabric texture, and drape, giving you a realistic on‑body view in a chosen scene ([pixgt.com](https://www.pixgt.com/tools/virtual-try-on/?utm_source=openai)).  \n• **ForgeBorn**—Upload both a clothing flat-lay and a photo of a person (yourself or a model); ForgeBorn fits the garment onto the person with realistic draping, lighting, and pose retention ([forgeborn.ai](https://www.forgeborn.ai/create/try-on?utm_source=openai)).\n\nOther notable options include:\n\n• **ClothAI Studio**—Allows you to upload your garment and a model photo (like a selfie), then generates a photo‑realistic try-on image in about a minute; their initial preview is free, with paid credit options for bulk usage ([clothaistudio.com](https://clothaistudio.com/?utm_source=openai)).  \n• **ProductToModel**—Designed for sellers, it transforms a flat-lay into on‑model images with one free preview per SKU, and $29 per patented image for better accuracy and model output ([producttomodel.com](https://producttomodel.com/?utm_source=openai)).\n\nIf you prefer a **ghost mannequin effect** (still no actual model but the garment appears structured and 3D):\n\n• **DressyLab**—Reconstructs flat-lay garments onto an invisible form to create catalog-ready shots. You can then turn those into short motion videos for social or listings ([dressylab.com](https://dressylab.com/?utm_source=openai)).  \n• **GhostFit**—Generates clean, 3D-like ghost mannequin shots from flat-lay photos—ideal for e-commerce platforms and listings ([ghostfit.co](https://ghostfit.co/?utm_source=openai)).\n\n---\n\nSummary recommendations:\n\n- Want to *visualize clothes on a person*? Try **Snaproom**, **PixGT**, or **ForgeBorn**.  \n- Want to visualize the clothes on *yourself specifically*? Try **ClothAI Studio** (especially since it allows your own upload).  \n- Want a **stylized, mannequin-free aesthetic**? Choose **DressyLab** or **GhostFit**, which produce polished catalog-style images.\n\nThese tools make it easy to transform flat-lays into engaging, realistic on-body visuals—great for online listings, social media, or previewing your wardrobe without needing anyone else to model the piece."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17683,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2304
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 18347
+  },
+  "user": null,
+  "metadata": {}
+}

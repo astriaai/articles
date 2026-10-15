@@ -1,0 +1,309 @@
+{
+  "id": "gen-1791991152-lYeWJKobrRYd8bgc44TO",
+  "object": "chat.completion",
+  "created": 1791991152,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To make your product photos feel like they belong to **one brand**, define a **visual system** and apply it consistently across every SKU: same lighting, background, angles, cropping, and editing style.[3][4][9]\n\nThe most effective approach is to create a short **photography style guide** that documents:\n- **Color palette**: use fixed brand colors and keep color correction consistent so products and backgrounds feel cohesive.[2][9]\n- **Lighting**: choose one lighting setup and keep the direction, intensity, and shadow style the same across shoots.[4][5][7]\n- **Backgrounds and surfaces**: standardize on a neutral backdrop, or a small set of approved backdrop styles.[3][15]\n- **Composition**: use the same framing, product placement, aspect ratio, and negative space for every image.[4][10][18]\n- **Angles**: repeat a standard shot list, such as front, 45-degree, detail, and lifestyle views.[10][12]\n- **Editing**: save presets for white balance, exposure, contrast, saturation, and retouching so the finish looks uniform.[3][10][12]\n\nA practical workflow is:\n- Pick 3–5 reference images that represent your brand look.[9][12]\n- Write rules for what must stay fixed across photos.[7][10]\n- Use the same camera/lens setup when possible.[7][10]\n- Review new images before publishing to catch inconsistent backgrounds, shadows, or crop ratios.[14][20]\n\nOne important distinction: photos do **not** need to be identical. They should be *consistent in style*, while still adapting to product type and category.[18][20]\n\nIf you want the fastest improvement, start with these three things: **same background**, **same lighting**, and **same editing preset**.[3][4][10] That alone usually makes a catalog look far more unified.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/professional-product-photography-standards",
+              "title": "How to Achieve Professional Product Photography Standards in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.asbn.com/articles/ecommerce-photos-the-key-to-maintaining-brand-consistency-across-channels/",
+              "title": "the key to maintaining brand consistency across channels",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/express/learn/blog/brand-consistent-photography-tips-for-small-businesses",
+              "title": "How small businesses can create brand-consistent images every time",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://business.adobe.com/blog/basics/guide-effective-product-photography",
+              "title": "A guide to effective product photography for ecommerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/brand-compliance-automation",
+              "title": "How to ensure brand compliance in automated product photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://berrys.io/blog/consistent-product-photos-with-ai",
+              "title": "Consistent AI Product Photos Without a Photographer",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagtor.com/blog/how-professional-brands-maintain-consistent-sku-product-images/",
+              "title": "How professional brands maintain consistent SKU product images",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/product-photos-growth-lever",
+              "title": "Why consistent product photos drive brand growth",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/nz/blog/photography-style-guide",
+              "title": "Photography Style Guide: How To Create One for Your Brand - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/how-to-achieve-product-photography-consistency",
+              "title": "How to Achieve Consistency in Product Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixteller.com/blog/the-importance-of-consistency-in-e-commerce-image-editing-356",
+              "title": "The Importance of Consistency in E-Commerce Image ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.replicasurfaces.com/blogs/q-as/how-can-i-create-a-consistent-product-photography-style-for-my-brand",
+              "title": "How can I create a consistent product photography style for ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/consistent-ai-product-images",
+              "title": "Keep AI Product Images Consistent Across SKUs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://markmendozaphoto.com/commercial-product-photography/consistent-product-photography/",
+              "title": "How Consistent Product Photography Builds a Strong ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/product-photography-ideas",
+              "title": "E‑Commerce product photography for consistent catalog creation",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://polamarketing.com/what-is-product-photography-a-simple-guide-for-brands/",
+              "title": "What is Product Photography? (A simple guide for brands)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/product-consistency-ai-generated-images.html",
+              "title": "How to Keep Products Consistent in AI-Generated Images - PicWish",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.nngroup.com/articles/product-photos-listing-pages/",
+              "title": "6 Tips for Product Photos on Listing Pages",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://nightjar.so/blog/consistent-ai-product-photography-guide",
+              "title": "Consistent AI Product Photography: A Practical Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-create-consistent-product-images-across-categories",
+              "title": "How to create consistent product images across catalog categories",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.hostinger.com/ph/tutorials/best-ai-tools-for-ecommerce/",
+              "title": "13 best AI tools for ecommerce to grow your store",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.therundown.ai/tools/photoroom",
+              "title": "Photoroom: Product Photos, Pricing & Alternatives",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.justdial.com/Bhopal/Product-Photographers/nct-12086571",
+              "title": "Professional Product Photographers in Bhopal - Justdial",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.justdial.com/Arrah/Ecommerce-Photography-Services/nct-12863344",
+              "title": "Top Ecommerce Photography Services in Arrah, Arrah near me ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.justdial.com/Delhi/Product-Photographers/nct-12086571",
+              "title": "Professional Product Photographers in Delhi",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.aragon.ai/?via=uniteai",
+              "title": "The Leading AI Headshot Generator | Aragon.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.aninews.in/news/business/how-ai-photo-editing-tools-are-changing-the-way-we-edit-photos20250909173250",
+              "title": "How AI Photo Editing Tools Are Changing the Way We Edit Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.justdial.com/Mumbai/Commercial-Photographers/nct-10107389",
+              "title": "Top Commercial Photographers in Mumbai - Justdial",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.justdial.com/Kannauj/Garment-Photographers/nct-10891816",
+              "title": "Top Garment Photographers in Kannauj",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 426,
+    "total_tokens": 485,
+    "cost": 0.01257,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01257,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.012393
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "resp_02a286ebf7a6b56d016acf9d80d78c87d29b4e52b558dc17d5",
+  "object": "response",
+  "created_at": 1791991168,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991173,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_02a286ebf7a6b56d016acf9d81020887d2ba571a0fb4f8df2f",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "What makes a fashion lookbook feel like a campaign instead of a bunch of unrelated images?"
+        ],
+        "query": "What makes a fashion lookbook feel like a campaign instead of a bunch of unrelated images?"
+      }
+    },
+    {
+      "id": "msg_02a286ebf7a6b56d016acf9d82b75487d2bd0ca045aba5a5b5",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 671,
+              "start_index": 561,
+              "title": "How to Create a Fashion Lookbook with AI",
+              "url": "https://www.imagine.art/business/resources/how-to-create-a-fashion-lookbook?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 938,
+              "start_index": 836,
+              "title": "How to make an outfit lookbook from your photos · BrandShots",
+              "url": "https://www.brandshots.app/blog/outfit-lookbook-from-your-photos?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1352,
+              "start_index": 1242,
+              "title": "How to Create a Fashion Lookbook with AI",
+              "url": "https://www.imagine.art/business/resources/how-to-create-a-fashion-lookbook?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1781,
+              "start_index": 1668,
+              "title": "Four Pillars of a Collection — Mila Prints Design",
+              "url": "https://milaprintsdesign.com/journal/four-pillars-cohesive-collection?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2187,
+              "start_index": 2059,
+              "title": "How to create a fashion lookbook: a fashion designers guide | Make the Dot Blog",
+              "url": "https://www.makethedot.com/blog/how-to-create-a-fashion-lookbook-a-fashion-designers-guide?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s what makes a fashion lookbook feel cohesive and campaign-like—rather than a disconnected set of images—based on recent best practices and expert advice:\n\nYour lookbook needs a unifying concept and visual treatment. Rather than a collection of product shots, aim for a strong narrative or mood that carries through. Use consistent lighting, background, and styling to establish a continuous atmosphere—one backdrop, one lighting style, and one crop or framing style across all images—so the series reads as one editorial shoot, not several unrelated ones ([imagine.art](https://www.imagine.art/business/resources/how-to-create-a-fashion-lookbook?utm_source=openai)).\n\nUse one model throughout. Keeping the same face, hair, body, and energy across looks reinforces the idea of a sustained storyline, just like in a visual campaign ([brandshots.app](https://www.brandshots.app/blog/outfit-lookbook-from-your-photos?utm_source=openai)).\n\nThoughtfully sequence your images. Start with a compelling hero shot, follow with a rhythm of core looks (grouped by silhouette, color, or styling echo), and intersperse detail shots for texture and craftsmanship. End with a final statement image or a closing spread with brand info to wrap things up ([imagine.art](https://www.imagine.art/business/resources/how-to-create-a-fashion-lookbook?utm_source=openai)).\n\nEnsure the collection feels like a cohesive whole. Incorporate shared elements—such as recurring colors, accessories, silhouettes, or fabrics—so that each look is distinct yet recognizably part of the same “family.” This keeps the viewer’s eye moving through the story instead of experiencing jarring transitions ([milaprintsdesign.com](https://milaprintsdesign.com/journal/four-pillars-cohesive-collection?utm_source=openai)).\n\nFinally, anchor the lookbook to your creative vision. Begin with a clear concept or brief that defines the collection’s audience, inspiration, and emotional tone. This ensures every visual decision—from styling to shoot setup to layout—reinforces a single, coherent identity ([makethedot.com](https://www.makethedot.com/blog/how-to-create-a-fashion-lookbook-a-fashion-designers-guide?utm_source=openai)).\n\nBy combining these elements—consistent visuals, one model, structured sequencing, shared styling details, and a guiding concept—your lookbook will read like a polished campaign, not a collage of disconnected images."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17485,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 479,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17964
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991256-AlWwz2SoT89JU02YVaaz",
+  "object": "chat.completion",
+  "created": 1791991256,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Connect it by treating the AI image tool as a **workflow step** between your existing catalog system and your publishing channel, rather than as a separate app. The most common pattern is: your **PIM/CMS/DAM or catalog app sends product images via API**, the AI tool processes them in bulk, and the finished assets are returned to your system or delivered through callbacks/webhooks.[2][3][5]\n\nA practical setup looks like this:\n\n- **Trigger** on new products, image uploads, or catalog updates in your PIM/CMS/DAM.[2][3][5]\n- **Send** the image plus product metadata such as SKU, category, locale, and brand rules to the AI tool through an API.[5][6]\n- **Process** the images with tasks like background removal, cleanup, enhancement, resizing, smart cropping, or image generation, depending on what your catalog needs.[3][5][15]\n- **Return** the approved outputs to your catalog system for publishing, usually via API response or callback, then update the product record with the new asset URL or asset ID.[5][17]\n- **Automate in batches** for catalog refreshes and seller onboarding so you can process many SKUs in one request instead of handling one image at a time.[1][5]\n\nIf you already use a structured catalog workflow, the best integration points are usually **PIM, DAM, CMS, seller portal, or moderation queue**. Claid and Photoroom both describe API-based integration into those systems, and Claid specifically mentions support for marketplace and internal catalog workflows.[2][3][5][8]\n\nTwo implementation choices matter most:\n\n- **Fastest path:** choose a tool with ready-made API endpoints and connect it to your existing upload flow.[5][18]\n- **Most controlled path:** define “recipes” or rules for each catalog category so the AI applies consistent edits by product type, channel, or market.[15][19]\n\nFor most teams, the architecture is simple: **catalog system → API call to AI image service → approved asset back to catalog storage/publishing**.[5][17] If you want, I can sketch a concrete integration for Shopify, a PIM/DAM stack, or a custom catalog app.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixelpanda.ai/integrations",
+              "title": "Your Whole Catalog, Not One Product at a Time",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/ecommerce-ai-tools",
+              "title": "5 Best Ai Tools For...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/marketplace",
+              "title": "AI image automation for marketplaces",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/pixa-alternatives",
+              "title": "Pixelcut alternatives: 7 tools to scale product photography - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/api-workflows",
+              "title": "One API layer for automated image workflows",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://developer.nvidia.com/blog/build-an-ai-catalog-system-that-delivers-localized-interactive-product-experiences/",
+              "title": "Build an AI Catalog System That Delivers Localized, Interactive Product Experiences | NVIDIA Technical Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apps.shopify.com/pictu-ai",
+              "title": "Pictu: AI Product Images, Bulk - Shopify App Store",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/photoroom-vs-higgsfield",
+              "title": "Photoroom vs Higgsfield: a comparison for e‑commerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/ai-product-images-food-delivery",
+              "title": "How food platforms standardize product images at scale - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagen-ai.com/valuable-tips/automate-photo-editing-workflow/",
+              "title": "The Ultimate Guide to Automating Your Photo Editing Workflow in ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/best-ai-image-api-for-ecommerce",
+              "title": "Best AI image API for ecommerce in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://docs.docker.com/docker-hub/image-library/catalogs/",
+              "title": "Catalogs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.airtable.com/ai-plays/product-asset-generation",
+              "title": "Create Images and Copy for Product Catalogs: AI Play | Airtable",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://api4.ai/blog/auto-tagging-photos-3-faster-catalog-updates",
+              "title": "Auto-Tagging Photos: Speed Up Catalog Updates by 3x with AI — api4ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/best-ai-image-processing-platforms",
+              "title": "Best AI image processing platforms for 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/scaling-product-photos",
+              "title": "Scaling product photos: manual vs automation explained - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mssqltips.com/sqlservertip/11485/ai-image-generator-with-azure-openai-and-sql-server/",
+              "title": "AI Image Generator with Azure OpenAI and SQL Server",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.edenai.co/post/top-free-image-generation-tools-apis-and-open-source-models",
+              "title": "Best Free AI Image Generation APIs & Open-Source Models (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-product-photo-tools",
+              "title": "6 best AI product photography tools for ecommerce in 2026 - Claid.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://flowrunner.ai/integrations",
+              "title": "Integrations",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 488,
+    "total_tokens": 546,
+    "cost": 0.01349,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01349,
+      "upstream_inference_prompt_cost": 0.000174,
+      "upstream_inference_completions_cost": 0.013316
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

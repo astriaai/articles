@@ -1,0 +1,324 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011Cg2MWGJUuCCgvaNqPtSZW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "server_tool_use",
+      "id": "srvtoolu_01JeK23WCYZXV34SG1sEwiGU",
+      "name": "web_search",
+      "input": {
+        "query": "how to keep consistent face when generating different outfits poses AI image generation 2026"
+      }
+    },
+    {
+      "type": "web_search_tool_result",
+      "tool_use_id": "srvtoolu_01JeK23WCYZXV34SG1sEwiGU",
+      "content": [
+        {
+          "type": "web_search_result",
+          "title": "How to Generate the Same Character Across Multiple Images",
+          "url": "https://artsmart.ai/blog/ai-character-consistency/",
+          "encrypted_content": "EsUICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDD3wVUImds3g0ZWO3RoM/mXlVZ42NCGpCKXvIjCuorWK2lUrHPG6+vF8FjY938E2e/xC7C5lQIebgX5ijYkwQkl50bSo4QBmC+Bf0S0qyAefvHdr8xAgmpdbXFmSnkoy3pm8X04qQmzQSNuNN4ky5SPVzo+lT9fqp1lcXa00lWzS0x74mlPTDwmKHqLlUUsJ1c9zT68BO1WrY56zaHMAOtSx3kMtL2y6vXjPDqfbZ+fmvduYjJQMtdJNOXUOqNVTRScdhH9Tmj53lkGfmWHfhkGHEqUQpla6LbYgd6+nH9vobhbhMLZ7Vd6qff1Y2s2ughXDIZY47XZhHnvpDpxa2FWNWURWt/x5rIU0ZN9rdrm1NDUi2hfSFLGwcGSO2Rj7b8xuUzkBoWnkbHyWBu3JCcqNMrRZmsnVjPYMJ8LG/DfbCwqo6g4Mjb9SZLaNMkRaPoColRfQtk4CPgUL1hwodMaBmmhZVCPRdMJDSD1wE653ly1GAK2Hhkt5wbmJSmQ8plZ9b2ee7hO+xqc1425E4KRf10I38Wzos2DXAzIePro9aNMUfZxCTrkUArN0C+H98zzkX5hr+mxwwirhE+VKNOQnLf0Y0HRvdzEYt6WUtRLPamuz6EjFlHFU5D+FYqpZW2z0ROx97DqOWKrmFXslwfrtLTqffeyqQRbNFwdh0CzaszfX4HmHpJz+ZaqBIdpQ8jbuvfsWpYGV5Rg9p2bxs58awdPWi2jtRxkMIw4xSPgnaiaAp19gYqie+z97hEgBpLvUiclG7zPsy+5szKvDeHs/cfpo/KZcosCAnlDIt5N5ZAzpbIZqLCW82AYWQZZ+THvGNnRo8ZxUi4Htq8uE7Zvw2b1rOUHaeIASTTN8ya/yK+DfP5RQ2+VyGLsGe1D2J9g2oGAyXaqpHYPmM/2b+VxqbPM5QzrKI+UJ24WVScAafRq81Od0+LbLa8KXbZVQLtk39tnY+0wIW93OMinmYVtwUXBPCJhp7LgLbfHS/bpnfeqRYj83iWOkefSJOLqOxWA9FjrEyXM7vSp149Y3f3WqGCYZty+brTLJcmTTEkpL4O9MLLD4vbbgAuR30Dro3Q3SCOaqQptbecVSRaYLEs3GC05K/UdeJEiP0fKuBdGSJRzTuUeOTbVYIetyABaYIpvysVW/4G9W9RprK4TsrKRnbtVN1Iz95x02bnCcRm32jwCHoEGDXhxnUTjfpXmNlioe9fd0wdKj+HQ/6hrFfnBY90pNc9v2XHmI1IgFCgnyjn7HaQSexNyN1G3pfrG/l+fGTTkhbQmOg/672otbQifl3sTk/xYjN1/ImDNTqO5OQFbvaaB6vMxcMiQwQLz68nza+jB7+ns22Jg5riuhJLS3vA1J97/i7zW6iWp+MW3rdsDTYBcgmhgD",
+          "page_age": "183 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Create a Consistent AI Character (2026)",
+          "url": "https://manroe.io/blog/how-to-create-a-consistent-ai-character",
+          "encrypted_content": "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",
+          "page_age": "72 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Keep the Same Face in AI Images (2026)",
+          "url": "https://genimagepro.com/blog/how-to-keep-same-face-ai-images",
+          "encrypted_content": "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",
+          "page_age": "48 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Keep the Same Face in AI Images: A Simple Guide",
+          "url": "https://southprompts.com/keep-the-same-face-in-ai-images-a-simple-guide/",
+          "encrypted_content": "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",
+          "page_age": "72 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Maintain Character Consistency in AI Image Generation",
+          "url": "https://modernphototools.com/blog/maintain-character-consistency-in-ai-image-generation",
+          "encrypted_content": "EsAPCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDExQr19NoeEksg9XchoMVadh5cvpN9WO81kCIjCSQ02A+2FJuxb/j3uqpVjKrKT4l6nwp7Bq7LnXwsPZrVRgIiCL1PvywQNbq+XbD9sqww649Uk8ySMB5WjbH9aIU+0MU/mtiY1hMxWI7evTbGBIbMP2SLGSRCHGrD917oi6I1+Pz6xukfmcAO9nggwZ72kfGHcaLFulz16PsQg5JiktaTC/qspDnbl4PEH9vwixtW0zSF/rm48E8KCIbIyFr72x0O9Q1sdGqcve6V3MfUVAQ0fFkDJ3aQ40idggD6o/8/7rBcMkXS1ch8y+dBuZNQNX+gRNkO7h/lHI1ESz6CgMdSVphA/QFKWo5+pB+WdPQeCPWb2KUOKYCgBSKj39BsMq3soFvO8Zs3XToEIgK6uPV8/CNHE6SYzwdgwkZjG365yHsUzRNmf0McJDxGvzAECCvGIgYwX9wT52LiRgQKI5EZHHU9B2sI8BZQAs+9bkyIjj9PW9b095Ys+jHWN4PE9Jz5CCH/iSDRPEzoxZ0kDP4xkciQ31BwEDsXy6B/S9uQKNECY1PwbXADTdO1pA5a0Em5wNSi3Z5AO1mw5+WZg93PgnQTr5X3z5HX26B5BsMsCtoANxPXPHDKqpu/o96sHIEMDnVcuJ52vq//g4nzqjWiws/BuqKSbTm9Mx0NfNkjJRY/dabCvkI33c+rblbMKokhezMpn7F9kb4D11729LImxg/8O870Qt7W+5Df9mJbg1muCGAGvvamqNjj/T/Qo5p9WNUtteXJkBQEhHu1MPX6BRsu3HOZsUUtGU0Zwc7YiEx9O9a31FYH/CF+F9ACdhdgD+4xcFfg86QGvbn1hD6UNegI+UTCM77cPjhxw4meyJbY1dQbONTdctirAW1TCkehBaFz74PP0tPGaUrFHxz5afATsmKcEoPMBo0qQkI+6Q6daj/G7MlKZ5RWlNG2Q4b9ha5tcxtoSe0A+OxwV+6NTbNEwyTdvvF07wYqEE4iqoRepbaE3+ddZbFe8ZkYWBZr4DMWPzzLj2TXh16ZT8KNIZRtnydtvuO92W/GhrAAoDgOzXuUatRMC2V5XRsSxjNzM0cTViFZ0hrdFav6166Pj+9+sHd7GxcnEGxSo96jX3lp7uizsACyTuDGaw+d+pPctGwXUjtqT2umNJo9O4KnMXgeO8r1DT2zjN/Zx0AngcoAjivMSmrmDPThY+4GVcDu15ylBpp5qQA1k8nwr3T4cFM/6wapbMKWy/7wxUwUu5Qmzu/JADmZqLY4CXLGQjkrOcbQw/4tKiL6jZjqFcbSeex+GROuFcZfMFfxxsmhzehLMtfYuccT5ad+acGjsJiGWjGzos0KuEhEiXFpW80Qc+bfCaiylMdkoEZjFvMVpbjD+22mDJslq83ifBH544RlLprMRRYhUWh3H3ShBuy2PrpqHn6RppshE9F47KLQg50oaks56dwR/KDhXOyjZIcJo1Y7ICQOCJjkJyFqXRsGeaLYV3SU+//0HePQezr1tRi99dPu7rRtco1w9cHeuwqtEgIQV0sj19i1Gh9QqFyUAvplMgLfQC0e8iT8t5pFc+8tVhNQHbvi3uhqGAsUGEhpqa1W9F5F46N1wqtZrIhkZ4GeC4Vg2sEh2XZPQnjrngC0o3xarsstyB7b7BGpNbN9ZbfPiEmZmeNrzBk20ctg0J39GTdEchET4S1YdbN895qprMlZR9dHqVuKLs2jI6/uno3AQGhqo9JfYn6+D5ROY/Gr3P6liswWfMOA9ZRn04cn+iSSG8VHBSduJvPIkAmbymbRFeKIAUhFgl5VGg92NKVxqD59HYc6JqEI1z/bB2HRFEn/k/56B6RyqMYLPXcr8asD6Ezo52t8Iy2enT85sFuHW/Ag91TSOutACPxHAV+8XC1D7wfwe5CCI5H55EUwVjB3shfi7AWjtUzIbrqsIAKS55mAqBL5Zn+DXiIaiaFkzCRNke22kik/64OiEnKzsKc/ijmkugR28mVXDBahReM+AmiubWFZkHgiCGdsAvne1f4vgoIm0T++NLGFzgtbqsUA/fMq2scBawjHkAlM9qwfesklfpnONjXT7bYGxnaMlWzApXaFp/iz4rgLtfghYTiJxOW77Io3OUVNrE3IO9+aNAO4ZX5jWZ2NjlDCgWDjdzk6xZQoPOTOhIa1xrRvwWXhRGOij+8fmVos653gkrjM6hO6v/iIAiW7LUZDlxHU2YkR+53XlNhkUMpgNKmxWwq2JmdWQSpD9wnMBW5iMA6d0c/It4JVS627ZgjhT6uTp5ZOzPJcNyQHqlW/Y8q8VKCRAp1sWXpOGi0LbuAjjwc/82gx4C6qSZ3gtRa3/ZMHEMMlI34EFUl3BY3JFPSKKtHQSxkqKki0ZiYcCcR9V/W1ghpbtgkx8HKACtl7E3Uz1OhoNck+WCn7yUjjmbEM9zuVWOoSDc6m3SymMbmGXgznkKpdkSueVR4D2ss9pZiqpFDH1hfkevj2i/dfMjDryRaldra7bH4qOBNQonib2lEkg6zRPLnsEKOYh56gIlXIgxEhH7MYDQk8JuaSeHbJnjDiz6H1LmWWgimwWiEoceZxgD",
+          "page_age": null
+        },
+        {
+          "type": "web_search_result",
+          "title": "How AI Profile Picture Generators Work in 2026",
+          "url": "https://pose.ai/blog/how-ai-profile-picture-generators-work-2026",
+          "encrypted_content": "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",
+          "page_age": "41 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Character Consistency AI: Keep the Same Character Across Images",
+          "url": "https://nano2image.com/nano-banana/image-to-image/character-consistency",
+          "encrypted_content": "ErsICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDBCrTH54X6YVI3lnqhoMfPlouQ8BQAlusmW7IjCGC0pVfaGdl6RPAhUSt5gQiJko2qk5nC7voF+Qnp3pQTSM5K+zh2Of3jjR7rxWdVgqvgdHQdylb/UO9KM7TgidXc5mUF5XKICjVZXmbQhzbjdDD1MBTcC98JUOysmR17gs57csP2aGWDREwx/FxyVrcasui4plLRzMMbrS4zOQH5pGI5/bukYSB/I+tsCifE+1gJFok50KCSnkYcWodMUZ0rtMHnyEtbOI6PdUj5wOd8XUzhv9i4hZB02x4VCnJ5CvLJ8QrVm9zdMpOhkNKrcnQ1gZ3fIYjYmjTJry16REBYnrDzlXKbD/kT/ZvrsV9Y88QEzc4Nf0+JPPXSaufsueZE7bD0g6EvIwHyQFJK++E5dWy/Kdt6x2UfNcFsNgkP0hSmrpdTbT2thJUnpVMIQqIXrEgaL728oNcwYpP9TcrbVcN1OLDW11kTP4YS+RWHWUOi3YvyYYDjn6dpzD6qHETSTs8e/0Tmo8wshjDgXnOcIVFmgpqBp1U7cICpEx6aiK8a2eXz51sMAjnStWKqvbwVtwxHT6JbHtOrNlGGORW0z2kvhotZhGg7r+tVSq2MVjtgfqqwEPLoyRCGgIx+SRz5iQLxBjAJ6V6RLOX2mSxZyjjr7B6Vz+sHsoLiO8hkiBMFBeg+Op2vuDQNiaWLOds/L3BawN1bWjsgfZQWMra51RqcCMKbJM843/jgY4PNCUQGytxPFMC/ZcT7rg/ZbzeLrN4i0xfhwOQp6bfHwVzB3PEW1ry1gz/OuUKnpKrDjGaA4mOPkdwsI3sMgzeiextUQV78dkSm8EJwk5XK8/I+kbCYrSjZl4p8GpvhWFq8jkRZC4dduel5utB1vy86tlmD/pH5Ju/0ZJ1cnJI3oKFZ731bud2JOtorraiHzeFqWK1G4e10NHN3hz6DBIj08fwOYl17/t0jd4kqVVpgmQcCgdfRlR0xfe0kMbIN2O/dFze7k5rbIPc75Bng+XS8Vha3H95yRBdTrK3UomdUwJA3FGSfM6OQWeNuiqJGoiviQrKJDUl+sWeb+Wwt/lnfLfBgbm3KUQTSo+8zM73KSz5+TTD77mpI6Qg1SHMbkSlNoJ5qaSHFTuQsMdLcx70RA6aRR3fP7V84RR0+MH4Pm+NXrc2y+MvkasvfUYVzYtTfxq/g2OmtXgTtsbr9/8TAEyUlRSBVDYko9PWRyPJ3UEel1noKeN/wN0P8rGt6XsigO+fRFZex6Ibv/KHFpVez8JLQiK42EoTdh1EoDNVI00pSuvGPwMWWJmDzgsmuTxW2s3GKk5wMZVbLmZriI+3TyA+UKn9NJtRH9t1g/uoNraYeZPE/KI3TOWrUeZbdT019goGAM=",
+          "page_age": null
+        },
+        {
+          "type": "web_search_result",
+          "title": "face consistency in firefly image generation 1479298",
+          "url": "https://community.adobe.com/feature-requests-405/face-consistency-in-firefly-image-generation-1479298",
+          "encrypted_content": "EpMGCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIvwJUkEVid1dG3ocxoMbxWJuqAATz16gLDgIjDsSY0aFIkxu18M/83h4OATQeQ4brEe/v0qvGHB39yrFZWkJGarp6hdv+6qy2IsJd4qlgUAcSmMec1a3dS2D7MyJc+BOY1QuHbjblHfRm5k4I0nqwMUaLUh47beFlZWVdSuO64neTzfJ3mnJ9tPGR9bXFnjFeVsl3Q/TkjHSvTdExey6JfjwOcaDhet0yYN+9wHgCb2HIxVFNc0L4m/ZAXx3UEa00B4M4g569DuT0sFwcsZNEGd5PZbEP+I7opAzbsIOu8bsEzB4JAre8B3vWnsMpP4RO84ZqhasmpObOfD2nvQwoq7tYB5W5AtyFKJRYtgXr9qgm73SSri2xk2SFC2fsEgoktfvvIEw1L8AIQwj+nvNjoQ/6dpXqsZGLC9VJ7uGRUh+h59NaC1E7mLBzvn4gJ+0TWMqaDulYe4z3+ScP7lH0D+oyqHBjL9L+u5sU6keBlbn/g+ODgK5LMHZApW1Nk3ixM10pmIA6HNVCBcJbIUPaU2wIGWQcUPKwcrarArG3r5EwsZL3MkmDwiSyLbJY0SEj09K/QSpTh/tXw+PQ2jnaQ+Lsxn8bOUQQg7tScpyPeKjHhT4VJZQjTZ2VzkQbqLFCzAN8NbRrHjlWUF2eF87bIJM8Nx6kwvJiJdzFrdKVK2RSOZSJCC40tA94fUmv3ZoDerTj+ItfP2dO6/R92Sqn/OZfdruD4Z179AmRrT+kZDSwLw0EMoaMYZ/RHu8CNw6cAiQK6KIytD+F9+oU2lHko6DsDfPeV20MwUsX0V9VjrWaJg2lx9a5Hro0S3QLoypOi4ijvZEC3iSSvKuH7ExWHylZzzvBxiGwgkWeiT64QiOPoOrSw5HxKI53WQE81Bw8g0Ttb/Tl+ZZWWbhctw06nemjToeWl6LarVbdw9kMLBntW8MLeh7U9HfZ5tCGHDChGO04lfWFA/6S21Ie2NMbtvGe3YHBgD",
+          "page_age": null
+        },
+        {
+          "type": "web_search_result",
+          "title": "Ka4 rendernet ai create consistent ai characters",
+          "url": "https://www.ycombinator.com/launches/Ka4-rendernet-ai-create-consistent-ai-characters",
+          "encrypted_content": "EvcICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDDY6PuywW1I2gFc6RhoMoIXrKMvJRNZ+mYpmIjDeZhsfHHpB8f7Fd6KLKqLRafYbJ9/GIYAG6PhGabTscBPva9euI53om1p+fATG1u8q+gd2jxvXUorlukB22UUlLs12XGJsTUXD/We+Lg79FYzkwMdoVcfWcyclhmqSXTuW8z/OBvveavncnD9GMQhYdzD8bRfhWtsMbOMZpPGGRj9Qynsh4QzWFejf85XvLh5D54f80j1xH86AxxVSuDi5pIexEB9kVy3oHBGzhQkBAZ0UJQnvn8Wk7V/2A6c0g5h4pqBYqipu8f+kBuatKYH/4IXHSAJFvMW8iOXyRzHdN8nc2DXA0wpn0kS/EM1eWfbWCVJwirH9r5hNRE62QRRAb6bVSfcdPbNng+8wOUyXX+gMsn513W2v90wLMp0LbmrK8p2vO6jfcBmR6YGTmFLGWTCKZZN0tyZMyGfgSupKaKAXz25iDlXE8GJQN0yIPQXocbqjE5vhtAOYwuJpl7n8C53Wuk75XJ7y1O4rAaV9FXneJAuOqlo1CznKTKoOiV8QbZAOyvQExfGiKa7fiBKn1WGa0YAg8E5pbuui+E2ubrjIRnZ5d9yYL+YxQ7YwIPUxTUlpRbx7UpUN/7vVsWGu6Q59FWwxi5erdIMSgbVqgeNYgM9blMMMuxnKr6VINlu+HipN3YZVm7vh6UZOz3voneQkhDwtaf54ZQCrzhmNntO2IR7slTlOmDCr7rJmiyTatRVmfUcOUVBfMoG8DVCLkbj3m2A57IzPaN9WM8e9SMF+wRmCtpAJLuXexgoUQvNGTW+ogtadTdZfWXGtTo6knenTS3Kztqu1D4Wbr2exrfMxwRukJCWx0IdfHLlpKSaeWeicgfxJJvSe3WkrNimObo1vPSjd6h7UBsQ7sr4Z41s5pCsvlfwcEwQrDCHDVkY1hTByxuVzRcFNvCOW35DlDDly9bPH3WS2hE+nioaJ+JImdvulB1yZxfrS17a1HI9hGAPZ7gsJm5ewLmN4u4eNZMLnatLTAnp/rELxBktgpURVS4YtLC5NEOa1yP+21bwoZdjnSKaiF9CPz7lAZBMurP9La+6oXtHDR0VRPjROj4xfMDCrRqC+H8ch5bzkLqbZiLVjAgO7L1d/kw5PPLJqHqkjbOH291C/pis0g3MTjki9MlRBb50dXQYEauzR9jSFvzJPeT6pJ60ApRmY6ByaLG9OrsX9/WSjA+1IoaNMMFiarY/tCcOiM7RTF+ZFJO/ZtD0bQ3QAuk5WGzrxj719vUw0I3MT08h0gZF37uRN+jWVorZUAxk3hOfC2Uu49QnLdfsR6qeLZHULtyyP+i2mABSZhlEHSsHh9P1CztVaqOXZR4FJ/St8BA75KjKaGR8p20ZMnmQ6FAfNDlksnr3/+LvbISkSr8gdAt3nrere0UVijH9+h8Xir/blbqLR2xtcqq+JPAwvXixIxDxBGAM=",
+          "page_age": null
+        }
+      ],
+      "caller": {
+        "type": "direct"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Great question! Keeping the same face across different AI-generated outfits and poses is one of the most common challenges in AI image generation. Here's a practical breakdown:\n\n---\n\n## 🔑 The Core Principle: Lock the Identity, Change the Scene\n\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "# How to Create a Consistent AI Character (Same Face Every Time)\n## Create Your Own AI Characters\nThe core principle: create the character once, then ...",
+          "url": "https://manroe.io/blog/how-to-create-a-consistent-ai-character",
+          "title": "How to Create a Consistent AI Character (2026)",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDJh7ue1k5IPJtX4tvhoMlbLU0EVUyid+2wt3IjDIuUb6j3lXxXyfg5QEn3qmhZpJ2Ej+C7lLubDTIlWQsFserXz0v6hoan6UWVZFstMqFTt17PLmqWKAthUr3LEWrbEgr4+Z2hgE"
+        }
+      ],
+      "type": "text",
+      "text": "The key is to create the character once, then *reference* that identity for every future image instead of re-describing it. The character becomes a fixed anchor; only the scene changes around it."
+    },
+    {
+      "type": "text",
+      "text": "\n\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Because image models generate a new person on each run — there's randomness in every generation. Even the same prompt gives a different face unless yo...",
+          "url": "https://manroe.io/blog/how-to-create-a-consistent-ai-character",
+          "title": "How to Create a Consistent AI Character (2026)",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIbbRGO5CdM9Z5SK2xoMzoYbbGVKUwHyZQKcIjAZcQ0V5Iqw0Op0rba6EtVazmqAav9xIwJCf7SS7kUhG+nghzkQpAUkwWJpjGQXK3kqFR+tu4gwEZUup/yNUIOWWzFblGJ1jBgE"
+        }
+      ],
+      "type": "text",
+      "text": "This matters because image models generate a new person on each run — there's randomness in every generation. Even the same prompt gives a different face unless you lock and reuse a single identity."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n## ✅ Main Methods\n\n### 1. Use a Strong Reference Image\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Same person's face preserved across multiple AI-generated portraits with different outfits, backgrounds, and lighting\n\nThe most reliable way to keep t...",
+          "url": "https://genimagepro.com/blog/how-to-keep-same-face-ai-images",
+          "title": "How to Keep the Same Face in AI Images (2026)",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDC72v4U7Nr/0vMZBzxoMiuW1lWiErtVZyTMEIjAD9crblWH7jG/SKmJA9oo1Q46AG25jvze/Ed/CH2iquG8Oh1PiXz0bnZw7e89G6BsqFZcydZ7XcBnzGoLVQ7GiWy526g53ixgE"
+        }
+      ],
+      "type": "text",
+      "text": "The most reliable way to keep the same face in AI images is to use a strong reference image and change the scene around the person. The workflow is to start with a clear reference image, explicitly tell the AI which characteristics must remain unchanged, and vary the background, clothing, pose, and lighting around that identity."
+    },
+    {
+      "type": "text",
+      "text": "\n\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "For the strongest consistency, start with a front-facing or three-quarter portrait in even lighting, keep important facial features unobstructed, use ...",
+          "url": "https://genimagepro.com/blog/how-to-keep-same-face-ai-images",
+          "title": "How to Keep the Same Face in AI Images (2026)",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDDLFxAWcmD/s1wkylBoMZwIKUr6DhNfyrTSvIjD/azBT8+UbKq5Cv3wcI+OlxeuO/kc9WxddcRtEC1C1HcZUnB1RN0TLFmlTHPoGevAqE/Z+6Oxivb5Xlr8WNqTMg9G1itwYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "For the strongest consistency, start with a front-facing or three-quarter portrait in even lighting, keep important facial features unobstructed, and avoid changing the hairstyle, expression, age, and visual style all at once."
+    },
+    {
+      "type": "text",
+      "text": "\n\n### 2. Use Platform-Specific Character Reference Tools\n- **Midjourney**: "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "## Method 3: Midjourney (--cref)\n### How It Works:\n1. Copy the public image URL of your reference face.\n2. Add --cref \\[IMAGE\\_URL\\] to the end of you...",
+          "url": "https://southprompts.com/keep-the-same-face-in-ai-images-a-simple-guide/",
+          "title": "How to Keep the Same Face in AI Images: A Simple Guide",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDASshhGxM6dlWpcp1hoMzxuQXqTk4e2ngx6cIjAtEnz/sO7s6iJCD4JeU2pCPbKNxU84+rbSdvViux0bCob6P0xAesW6+PiA9rYONxwqFwLKY6hDLBJ+zsezs4ZW0lnRaqNvZl6aGAQ="
+        },
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Adjust character weight with --cw:\n  - --cw 100 (Default): Matches face, hair, and clothing.\n\n",
+          "url": "https://southprompts.com/keep-the-same-face-in-ai-images-a-simple-guide/",
+          "title": "How to Keep the Same Face in AI Images: A Simple Guide",
+          "encrypted_index": "EpABCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDMbie0H8xVsdQjaTxxoMiVigEUXJcIE72hPGIjA7IF7G8LSXITybGgRz+FvszkyrILrFNjwSnFQLEr1NSc8o0Ru1qE8lIZXYUFNymFAqFFOFvg4JyMNcpPhKHKtA+hO5RQFOGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Use the `--cref` parameter by copying the public image URL of your reference face and adding `--cref [IMAGE_URL]` to your prompt. You can also adjust character weight with `--cw 100`, which matches face, hair, and clothing by default."
+    },
+    {
+      "type": "text",
+      "text": "\n- **RenderNet**: "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Facelock enables a consistent face across all your creations. Whether you start with an AI-generated image or upload a photo, FaceLock maintains that ...",
+          "url": "https://www.ycombinator.com/launches/Ka4-rendernet-ai-create-consistent-ai-characters",
+          "title": "Ka4 rendernet ai create consistent ai characters",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDE2IlhgPKrDig39OthoML/hltFEH9QDk5IblIjCOnfDmcEZRaTOVMaxb8UiozZrWlw+RC/hPjkTkpiZeqFkeTvRG2m3M7mNKsgUAic4qFQ9jbK1k9r/qd+QPt8BpKRGCk+F/ohgE"
+        }
+      ],
+      "type": "text",
+      "text": "Its \"FaceLock\" feature enables a consistent face across all your creations — whether you start with an AI-generated image or upload a photo, FaceLock maintains that face's integrity in every new prompted image."
+    },
+    {
+      "type": "text",
+      "text": "\n- **ControlNet-based tools**: "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Use pose-conditioning pipelines (for example, ControlNet-style skeletal guidance) and map your locked character identity onto the target structure. Th...",
+          "url": "https://modernphototools.com/blog/maintain-character-consistency-in-ai-image-generation",
+          "title": "Maintain Character Consistency in AI Image Generation",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDNd5uhH0jJ+DPpjruhoMVXctbB+9t/glr5ZuIjDDZDfDeBPqKmWKU7obwUmOEOFouCltbVKuCUPfTqNASFHOQYUYy80XzjYXKd65RukqF/Vi4BYmcDOn7TVEGqqtgVkAZrEs8cxDGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Use pose-conditioning pipelines (ControlNet-style skeletal guidance) to map your locked character identity onto a target pose structure, which prevents pose-related anatomical drift."
+    },
+    {
+      "type": "text",
+      "text": "\n\n### 3. Fine-Tune a Model on Your Subject\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "An AI profile picture generator is a service that learns what you look like from a handful ...\n\n# How AI Profile Picture Generators Work in 2026\n## Ho...",
+          "url": "https://pose.ai/blog/how-ai-profile-picture-generators-work-2026",
+          "title": "How AI Profile Picture Generators Work in 2026",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDHPWiSTNJAo/qEOi1BoMSyILCK4HrAs1md4kIjCOXK0ICstipXiMA/qYaaUT2mhjDgwrL3zyF0bHdyt77Gjm2tblC732lWMJLwKPpoIqFehJLYzdcxoUx80ik8oQjVQsb7ST8xgE"
+        }
+      ],
+      "type": "text",
+      "text": "Services like AI profile picture generators learn what a person looks like from uploaded photos — most ask for 8–20 images. Variety matters more than count: different angles, expressions, lighting, and backgrounds give the system more information about the consistent features that make up your face."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n## ⚠️ Tips to Avoid \"Face Drift\"\n\n- "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "### Step 3: Generate new scenes, not new people\nOnce the identity is locked, change only the outfit, pose, setting, and lighting — never re-describe t...",
+          "url": "https://manroe.io/blog/how-to-create-a-consistent-ai-character",
+          "title": "How to Create a Consistent AI Character (2026)",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDOvZoRNIuQkZioj4CRoMfd/ewuFhpaPe5N3fIjApppfQ6LvWWOY06BCHabYVsfxs78H9SeyvtuF8D5mQm/rj3Ibm/XGWh0YS56kv9vIqE/nvq7WcsIBjLIY5cOeKjscDNLUYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Once the identity is locked, change only the outfit, pose, setting, and lighting — never re-describe the face."
+    },
+    {
+      "type": "text",
+      "text": "\n- "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "- **Watch the eyes and face shape.** These drift first — they're your early warning.\n",
+          "url": "https://manroe.io/blog/how-to-create-a-consistent-ai-character",
+          "title": "How to Create a Consistent AI Character (2026)",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDMRdbi5WZupA0ZYVjRoMPA4U/XNK42rqM4CoIjBKeTbh/D+ld5y7Ut5kZ5+S9Nm/gvbXY0sjWlFxtQgeLE7qGdH6VTu+L224R6ujUlYqFwLP1cfTQQLqsuCBh3YSWZ6UUpOp6+qJGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Watch the eyes and face shape especially — these drift first and are your early warning sign."
+    },
+    {
+      "type": "text",
+      "text": "\n- "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Use a Master Anchor character sheet, lock identity with structured prompts or reference parameters, and avoid generation chaining. Always return to yo...",
+          "url": "https://modernphototools.com/blog/maintain-character-consistency-in-ai-image-generation",
+          "title": "Maintain Character Consistency in AI Image Generation",
+          "encrypted_index": "EpIBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDM6AnzYzkRXxuRp8UhoMBiQeDYr19YZCMwASIjC+pBP4kwpsoXSpxa2pxan0uO4gXAZzOZRt/hj35UYjsP9WcOZe5VEr7CqKxfo/vXQqFpchNKN2aFAO3NrYF/YTG+LjMA+PpAgYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Always return to your original anchor reference for each new scene rather than chaining generations."
+    },
+    {
+      "type": "text",
+      "text": "\n- "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "- **Keep a reference sheet.** Save your best on-model images to compare against.\n",
+          "url": "https://manroe.io/blog/how-to-create-a-consistent-ai-character",
+          "title": "How to Create a Consistent AI Character (2026)",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDD3IhvsmVYkBjsfifxoMTIcp8JUnNyBVhkY0IjC0EoUkGVvypRBhQ35fABbUd4Dx8LrCIAzB3btnoNBiio5MSm1cTSGHmkYeCLYmM8wqF6D/SX9Hw0rgubVGegFsbBsK1eOU8qeaGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Keep a reference sheet of your best on-model images to compare against."
+    },
+    {
+      "type": "text",
+      "text": "\n\nIn short, the golden rule is: **one reference image in, one variable changed at a time.** The more you let the AI \"re-invent\" the face from scratch, the more it will drift."
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 10262,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 994,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "server_tool_use": {
+      "web_search_requests": 1,
+      "web_fetch_requests": 0
+    }
+  },
+  "diagnostics": null
+}

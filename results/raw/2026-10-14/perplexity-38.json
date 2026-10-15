@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991194-awpERmOvmMp7YujOHb0r",
+  "object": "chat.completion",
+  "created": 1791991194,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes—**you can reuse the same setup** for new products, but the best practice is to reuse the *structure* and keep the changing parts as variables rather than copying a prompt from scratch each time.[1][4][6]\n\nA practical pattern is:\n\n- Keep the prompt logic in **versioned code** or a prompt template library, so the core instructions stay consistent across products.[1][4][9]\n- Replace product-specific details with **typed inputs, placeholders, or validated fields** such as product name, audience, tone, and constraints.[1][3][6]\n- Test the template with multiple examples and add **fixtures/evaluations** so you can confirm it still works for new products.[1][4][5]\n- Use **versioning, review, and rollout controls** so prompt changes are easy to compare, ship, and roll back.[1][4][7]\n\nIf your team wants a reusable setup, the main decision is whether the prompt is meant to be a one-off or a repeatable workflow. OpenAI recommends storing production prompts in application code rather than creating reusable prompt objects, while AWS Bedrock, IBM watsonx, Mistral, and other tools explicitly support saving reusable prompt templates for reuse across workflows or projects.[1][6][9][16]\n\nSo the answer is: **yes, reuse the framework; don’t reuse a fixed prompt unchanged**. For new products, keep the reusable parts stable and swap in product-specific inputs through variables or structured parameters.[1][3][6]\n\nIf you want, I can turn your current prompt into a **reusable template** with placeholders for new products.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://developers.openai.com/api/docs/guides/prompting.md",
+              "title": "developers.openai.com › api › docsdevelopers.openai.com",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://docs.lovable.dev/prompting/prompting-library",
+              "title": "Prompt library",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.getly.store/blog/prompt-variables-and-templates",
+              "title": "Turn a One-Off Prompt Into a Reusable Template | Getly",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://developers.openai.com/api/docs/guides/prompt-engineering.md",
+              "title": "developers.openai.com › prompt-engineeringdevelopers.openai.com",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://trailhead.salesforce.com/content/learn/modules/prompt-engineering-techniques/improve-prompts-using-different-prompt-techniques",
+              "title": "Enhancing AI Prompts with Effective Techniques - Trailhead",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management.html",
+              "title": "Construct and store reusable prompts with Prompt management in ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.statsig.com/perspectives/standardizingaiinteractions",
+              "title": "Prompt templates: Standardizing AI interactions",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://gail.wharton.upenn.edu/prompt-library/",
+              "title": "Prompt Library - Wharton Generative AI Labs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ibm.com/docs/en/watsonx/saas?topic=lab-building-reusable-prompts",
+              "title": "Building reusable prompts - IBM",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://bit-social.com/blog/reusable-ai-prompt-templates-for-social-media/",
+              "title": "How to Create Reusable AI Prompt Templates for Social ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.scrum.org/resources/blog/practical-tip-how-create-library-reusable-ai-prompts",
+              "title": "[Practical Tip] How To Create A Library Of Reusable AI ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.taskade.com/blog/ai-prompt-generators",
+              "title": "www.taskade.com · blog · ai-prompt-generatorsAI Prompt Generator: 15 Best Tools + Free Prompts (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-openai-api",
+              "title": "Best practices for prompt engineering with the OpenAI API",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rocket.new/blog/practical-vibe-coding-prompt-examples-for-engaging-projects",
+              "title": "Practical Vibe Coding Prompt Examples For Engaging Projects",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://openai.com/academy/prompting/",
+              "title": "Prompting",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://docs.mistral.ai/getting-started/quickstarts/studio/create-reusable-prompt",
+              "title": "Create a reusable Prompt | Mistral Docs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://developers.openai.com/api/docs/guides/image-prompting",
+              "title": "Image prompting | OpenAI API",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+              "title": "Prompt engineering | OpenAI API",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://neon.com/blog/reusable-prompts-the-future-of-starter-templates",
+              "title": "Reusable Prompts: The Future of Starter Templates",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://community.openai.com/t/reusable-system-prompts-can-it-be-done/849327",
+              "title": "Reusable System Prompts - Can it be done?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 358,
+    "total_tokens": 417,
+    "cost": 0.01155,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01155,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.011373
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

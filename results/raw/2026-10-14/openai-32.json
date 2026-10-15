@@ -1,0 +1,150 @@
+{
+  "id": "resp_0df872a0deb9026b016acf9d7184e487d2838a42bcc95b8dbb",
+  "object": "response",
+  "created_at": 1791991153,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991157,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0df872a0deb9026b016acf9d71cb6887d28ee7f37a2c966444",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Can I use the same model across a whole collection without booking them for every shoot?"
+        ],
+        "query": "Can I use the same model across a whole collection without booking them for every shoot?"
+      }
+    },
+    {
+      "id": "msg_0df872a0deb9026b016acf9d73061487d28476c73db11980cc",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 714,
+              "start_index": 635,
+              "title": "Free AI Catalog Photoshoot for Garment Brands",
+              "url": "https://fashiolabs.com/catalog-photoshoot?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1279,
+              "start_index": 1194,
+              "title": "Model Safety First - CONTRACT",
+              "url": "https://www.modelsafetyfirst.com/contract?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1532,
+              "start_index": 1446,
+              "title": "Photography Model Release Template for Paid Commercial Shoots",
+              "url": "https://signwren.com/templates/model-release-form/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1760,
+              "start_index": 1674,
+              "title": "Free Model Release Form Generator — Shared & Exclusive Co-Model Agreements | BranditScan",
+              "url": "https://branditscan.com/free-model-release-form?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "You can definitely use the same model across your entire collection without booking them for each individual shoot—by using a **blanket modeling agreement** or **catalog-day model release**. These tools simplify logistics and can save time and money, while ensuring you still have the rights you need.\n\nKey strategies:\n\n1. **Catalog-model release for high-volume shoots**  \n   Commercial photographers often handle product catalog shoots with dozens of styles in one day. In these cases, a single model signs **one release** covering all looks, rather than signing per outfit or per SKU. This is common for e-commerce or catalog days. ([fashiolabs.com](https://fashiolabs.com/catalog-photoshoot?utm_source=openai))\n\n2. **Blanket or multi-session modeling agreement**  \n   If your collection spans multiple sessions or dates, you can draft a modeling agreement covering a broader **duration**, specifying all future shoots (for example, “for the fall collection shoots throughout October”). This clarifies:\n   - Scope of work (which shoots/looks)  \n   - Usage rights and media allowed  \n   - Territory, term (how long they waive usage rights)  \n   - Compensation, exclusivity, cancelation terms ([modelsafetyfirst.com](https://www.modelsafetyfirst.com/contract?utm_source=openai))\n\n3. **Use release form templates to streamline**  \n   Several resources provide free templates—like SignWren's model release (with fields for fee, usage, term, etc.) ([signwren.com](https://signwren.com/templates/model-release-form/?utm_source=openai))—or BranditScan’s generator for shared or exclusive multi-model agreements, useful if you're covering multiple looks or dates in one document ([branditscan.com](https://branditscan.com/free-model-release-form?utm_source=openai)).\n\nRecommendation:\n\n- Determine whether your collection will be shot in one day (use a **catalog‐style single‐day release**) or across multiple shoots (use a **longer-term modeling agreement**).\n- Clearly specify what you're covering: the time frame, images, usage scope, territory, and compensation.\n- Use a comprehensive form with all necessary rights and details to avoid having to re-book or re-sign per look.\n\nThis approach streamlines coordination and legal clarity, saving both parties hassle and ensuring your collective campaign remains flexible and cohesive."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17253,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 478,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17731
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -1,0 +1,253 @@
+{
+  "priorities": [
+    {
+      "id": "batch_catalog_kit",
+      "title": "Publish a runnable SKU/variant batch starter kit",
+      "questions": [
+        8,
+        13,
+        15,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47
+      ],
+      "type": "missing operational example",
+      "missing": "Downloadable SKU/colorway/reference/template manifest, folder mapping, runnable API/CLI example, status polling, retry handling and export naming. Use verified variant references rather than inventing colorways.",
+      "existing": "Production Workspaces already explains templates, fixed backgrounds and a SKU ledger; API docs document individual calls. The gap is an end-to-end runnable catalog example, not the idea of batching.",
+      "target": "https://www.astria.ai/articles/features/production-workspaces/",
+      "confidence": "high"
+    },
+    {
+      "id": "on_model_walkthrough",
+      "title": "Add an annotated reference-to-on-model walkthrough",
+      "questions": [
+        11,
+        12,
+        15,
+        17,
+        18,
+        19
+      ],
+      "type": "missing operational walkthrough",
+      "missing": "Show upload/reference creation, product and cast roles, template/model selection, generation and source-to-output review. Add shoe, bag-scale and swimwear examples and a supplier-input checklist; do not promise perfect preservation.",
+      "existing": "Flat Lay to On-Model, Footwear and Product Photography already explain inputs, use cases and limitations. They do not give the same task-specific, annotated execution paths as cited tool tutorials.",
+      "target": "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "confidence": "high"
+    },
+    {
+      "id": "accuracy_repairs",
+      "title": "Add a symptom-to-correction product-accuracy guide",
+      "questions": [
+        21,
+        23,
+        27,
+        28,
+        30
+      ],
+      "type": "missing operational facts",
+      "missing": "For changed buttons/prints, color casts, distorted labels, altered soles and flattering fit, explain what to recapture, what to protect as an original layer, what a supported local edit can fix, and what to reject. Include tested color-reference and label-compositing procedures.",
+      "existing": "Astria already has fidelity checklists, source-grounded model tests and warnings about hidden geometry. The gap is repair/capture procedures, not another generic checklist or a promise of exact AI reconstruction.",
+      "target": "https://www.astria.ai/articles/ai-product-photography/",
+      "confidence": "high"
+    },
+    {
+      "id": "phone_first_capture",
+      "title": "Add a phone-first clothing capture and planning guide",
+      "questions": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "type": "missing task coverage",
+      "missing": "Give a small-team setup, natural-light and camera guidance, garment preparation, a shoot-day batching plan, and a qualitative DIY/studio/AI decision matrix. Link the already-existing shot-list and brief material.",
+      "existing": "AI Fashion Photoshoots and the hybrid-studio guide focus on AI production and evidence capture. They are thinner on the practical DIY setup buyers ask about before choosing AI.",
+      "target": "https://www.astria.ai/articles/ai-fashion-photoshoot-guide/",
+      "confidence": "high"
+    },
+    {
+      "id": "rights_trust_checklist",
+      "title": "Publish a source-linked image-rights and provider-trust checklist",
+      "questions": [
+        15,
+        20,
+        32,
+        60
+      ],
+      "type": "missing buyer checklist",
+      "missing": "List questions about supplier-image permission, likeness authorization, output rights, data retention and training use, subcontractors, disclosure and review ownership. Answer Astria-specific items from current first-party policies; distinguish jurisdiction-dependent legal questions.",
+      "existing": "Virtual Try-On explains the privacy distinction and product-proof limits; the FAQ has retention information. There is no consolidated, source-linked checklist covering these buyer decisions.",
+      "target": "https://www.astria.ai/articles/virtual-try-on-for-fashion-brands/",
+      "confidence": "medium"
+    },
+    {
+      "id": "rush_without_studio",
+      "title": "Explain a rushed launch or freelance job without owning a studio",
+      "questions": [
+        4,
+        6,
+        58
+      ],
+      "type": "missing practical decision path",
+      "missing": "Separate ready-reference production from local physical capture, remote direction and outsourced rush photography. State the prerequisites for avoiding sample shipping and give a deadline/approval plan rather than a blanket delivery promise.",
+      "existing": "The hybrid workflow explains the roles of physical evidence and generated derivatives; lookbook guides cover production. The urgent, no-studio execution choices are not presented as a direct decision path.",
+      "target": "https://www.astria.ai/articles/ai-product-photography-vs-studio/",
+      "confidence": "medium"
+    },
+    {
+      "id": "collaborative_review_sop",
+      "title": "Document a designer/ecommerce/client review SOP",
+      "questions": [
+        46,
+        57,
+        59
+      ],
+      "type": "missing team workflow",
+      "missing": "Walk through sharing a project, comparing source and output, assigning product versus creative reviewers, writing actionable comments, and handing off approved files. Separate demonstrated product features from an external team procedure.",
+      "existing": "Production Workspaces describes shared context and approval criteria, but lacks a hands-on, role-based review and client-delivery walkthrough.",
+      "target": "https://www.astria.ai/articles/features/production-workspaces/",
+      "confidence": "high"
+    },
+    {
+      "id": "campaign_variant_walkthrough",
+      "title": "Show one product becoming a controlled campaign-variant set",
+      "questions": [
+        51,
+        52,
+        54
+      ],
+      "type": "missing operational example",
+      "missing": "Use one approved product reference to make static ad and seasonal variants, define which elements can change, generate a small controlled set, review product consistency and export channel crops.",
+      "existing": "Fashion Video Ads already explains hypotheses and one-variable tests; product/prompt guides describe invariants. Missing is the concrete static-creative generation and batching example, not A/B-testing theory.",
+      "target": "https://www.astria.ai/articles/fashion-video-ads-guide/",
+      "confidence": "high"
+    },
+    {
+      "id": "bottle_scene_recipe",
+      "title": "Add a bottle-photo-to-lifestyle recipe with label protection",
+      "questions": [
+        27,
+        55,
+        56
+      ],
+      "type": "missing task walkthrough",
+      "missing": "Show preparing a real bottle photo, dealing with glare and label legibility, building a lifestyle scene, retaining approved packaging/text, and reviewing the final asset. Use tested settings, not copied aperture ranges as universal rules.",
+      "existing": "Beauty and Supplement prompt guides provide rich briefs and accuracy safeguards. They are not full image-preparation, compositing and generation walkthroughs.",
+      "target": "https://www.astria.ai/articles/beauty-product-photography-prompts/",
+      "confidence": "high"
+    },
+    {
+      "id": "measured_production_case",
+      "title": "Publish a measured accepted-asset production case study",
+      "questions": [
+        50,
+        57,
+        59
+      ],
+      "type": "missing measured evidence",
+      "missing": "Report baseline and AI operator hours, reference preparation, review/rework, accepted assets, sample size and elapsed delivery for a real authorized project. Include the measurement worksheet; do not invent savings or reuse vendor claims.",
+      "existing": "Astria already explains cost per approved asset and runs model-quality benchmarks. Those are not a measured team-production before/after case study.",
+      "target": "https://www.astria.ai/articles/product-photography-cost-per-sku/",
+      "confidence": "medium"
+    },
+    {
+      "id": "reference_roles_walkthrough",
+      "title": "Demonstrate separate cast, product and art-direction references",
+      "questions": [
+        33,
+        37
+      ],
+      "type": "missing operational example",
+      "missing": "Show how to create/select the identity reference, keep it fixed across poses, translate a mood board into concrete photographic settings, and save the approved setup. Explain unsupported combinations rather than adding generic LoRA/seed claims.",
+      "existing": "Consistency and workspace pages already explain stored identity and reusable templates. The missing element is an annotated creation/selection example, not another statement that reuse is possible.",
+      "target": "https://www.astria.ai/articles/consistent-ai-fashion-models/",
+      "confidence": "medium"
+    },
+    {
+      "id": "kidswear_without_model",
+      "title": "Add a kidswear-without-a-child-shoot guide",
+      "questions": [
+        16
+      ],
+      "type": "missing specific topic",
+      "missing": "Explain flat-lay and mannequin alternatives, proportional/fit limits, input views, and verified provider restrictions. Do not assume Astria supports child-model generation or substitute adult bodies as fit evidence.",
+      "existing": "General on-model and casting guides do not directly address this kidswear production question.",
+      "target": "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "confidence": "medium"
+    },
+    {
+      "id": "image_to_video_walkthrough",
+      "title": "Add a single-product-image-to-social-video walkthrough",
+      "questions": [
+        53
+      ],
+      "type": "missing operational walkthrough",
+      "missing": "Show selecting a supported image-to-video route, supplying the approved first frame/reference, directing bounded motion, reviewing product drift and exporting a social crop. Record actual supported options.",
+      "existing": "Product-video and fashion-film guides discuss motion, shot planning and delivery, but do not provide this simplest single-image execution path.",
+      "target": "https://www.astria.ai/articles/apparel-product-video-guide/",
+      "confidence": "high"
+    },
+    {
+      "id": "coding_assistant_walkthrough",
+      "title": "Publish the coding-assistant catalog walkthrough",
+      "questions": [
+        48
+      ],
+      "type": "missing live task guide",
+      "missing": "Document connecting an assistant to supported Astria tools, reading a SKU manifest, generating a bounded pilot and organizing reviewed output files. Link the existing API documentation.",
+      "existing": "The closest live pages are API and workspace documentation. Local Codex/Claude workflow drafts exist, but this audit did not find them as usable live pages.",
+      "target": "https://docs.astria.ai/docs/api/overview/",
+      "confidence": "high"
+    }
+  ],
+  "rejections": [
+    {
+      "questions": [
+        2,
+        9,
+        24
+      ],
+      "reason": "Photo views, brief contents and reference checklists already exist in Astria's product, prompt and lookbook guides. Improve routing or opening clarity if useful; do not call these absent facts."
+    },
+    {
+      "questions": [
+        14,
+        25,
+        28
+      ],
+      "reason": "Competitor claims of accurate hidden backs, perfect lace or unchanged geometry are not verified capabilities. Do not count a missing guarantee as a content gap. For Q28 only the protected-original/local-edit procedure is retained."
+    },
+    {
+      "questions": [
+        26,
+        29
+      ],
+      "reason": "Fidelity checks, anatomy checks and pass/correct/reject review already exist. A vendor's 8/10 publishing threshold is not a justified universal product-truth standard."
+    },
+    {
+      "questions": [
+        31,
+        34,
+        35,
+        36,
+        38,
+        44,
+        49
+      ],
+      "reason": "Brand consistency, lookbook sequencing/story, reuse, SKU ledgers and pilot testing already have live coverage. Retained Q44 priority is a downloadable runnable manifest example, not the claim that labeling is missing."
+    },
+    {
+      "questions": [
+        12,
+        19,
+        25,
+        28
+      ],
+      "reason": "Do not turn instructions to preserve a product into promises of perfect garment/swimwear/lace/sole preservation. Walkthroughs must include review and capability limits."
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011Cg2MWYkCst6uuiu7dqYM2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "server_tool_use",
+      "id": "srvtoolu_018Ru8M6v14DLVANivtQXsoZ",
+      "name": "web_search",
+      "input": {
+        "query": "how to make a lookbook from existing product photos"
+      }
+    },
+    {
+      "type": "web_search_tool_result",
+      "tool_use_id": "srvtoolu_018Ru8M6v14DLVANivtQXsoZ",
+      "content": [
+        {
+          "type": "web_search_result",
+          "title": "Create a Lookbook with Free Templates",
+          "url": "https://www.catalogmachine.com/lookbook-template",
+          "encrypted_content": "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",
+          "page_age": null
+        },
+        {
+          "type": "web_search_result",
+          "title": "Digital Lookbook: Create One Online (2026) - Shopify",
+          "url": "https://www.shopify.com/blog/lookbooks-how-to-use-high-quality-lifestyle-photos-to-boost-sales",
+          "encrypted_content": "EukICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDCEz1h60mRsSwBC52BoMTDKioNq9bRR7k7DgIjAqRsCAv9XTTKEfT1vFA/a3qgjYCCSDoJb1SMtNKV2zFrkI4RFXtvojZdpfwN8bgf0q7AfSMLAqMjgiisv+IlaYzoXJsy7pomrYhIdTVw0wWjlixkl1ZSHNfTIIUlOAbY8MzHOl/t+EYtoA/4aPn+LweVfx9dptY1sslhrRNmS8r2hCdOPrfkF6uVjdKpVPphty69slZCuPZJhbPiYfL5wt2xopi0qz2oCbym9ULaAOcN99Ax6wC544DcVx8ReDUWWyi7eVyWn7Y0Lt4SBemEOscibGtBvpOFfxy2Uktr5b3vOJKbT1Ql9OQ0VmSLp/HWl27UNwdPxkzV0ybWwLH+OnsOY3w8axG30P4rAy52qZrpw5eaxWTkeIqCixzItMtjYyQcUNnZOoBvn2RiYDRxNZLyqv7wHpcDtOs4wTnqNJL9Ap7WGQb01Az5iKRapNpTSlPa5925NzAWIRO8bRRi2XrLI+QBc7TtHbYvM0DisbeKoYxXIFazWy1B5AnMPDVZbaMTX6WrBQbOb9cwLjS+CCj4aViDQQzLBrDFzHlAnOgMEy1jjMN5A4N5HfF87SJmPg8xxUA8HBEyMc5Rlh93hUWp6HqZzlLUCqi0su9nqeV0vpQOr+2HyLUZVXu3SNY+bRMnrfiVUzg22PiqW25nV3Jf+6jaOyhz8PPqdnAy/M0Ma9Z1RalBUm801+4dsJX5IqcfsdcNhUaqgDstkteGv7ZOOtK6wItNwKR6ADCvyuBJSrScBo2Y+1qAgPKcswIWa0VzYiHjspWeMFZ4mWqKtcbcMb4YQHKjSl2aPYRcmr0CnpV9x3EwS3Xo13PLX742ilVNGuYZC8F68WdiSzpu/SfvI43K8GDgabZcRi/YszZ5gplGy2s1cB0ZZHyHS99mkYvuWnoYPXH9UIwiejLLnw7ipMnYuzuNSsjRYPHVf5X1Ne2hK7SElbGMCXgu0Gdu+DVap5IebNY98H123nQTHb2aZQbsbiNViQXZk4fd2CuVTMqhXOTnIJNyLlJNwoQaVvS8WWnfT/sQ+UyB8h/uh74b9isV1v+bmbZawfqpZdxlVAmXNqyK1RNKHtdsZbsp+dfqBXSsjMyZtB22ZOpnIOXMo2CFAYGphMsMcX3EWb8tUVloOmOK0kH+GYLMP1Iozyeg/Pv7593nS/lh0DRv+XlAzHclWnCXD76nPdWsnqKy83DveSrdGI+U0OI4OOfOfz14/++8492y0ILZ5SDvj9Mb6uGC/uf2xLWMNhhU5Z1c+FAseKUTq6b8KikWkbmGwF1pDoGUKBR+Px03j6q83pI8Ui99QiODXjs9P3DIRMu1fC4qe6myZeRsRdolcZnAj8V8IzXPWy/x25MkoFx0/CaIAZM9QbNIUpTqZP9Mc6Gmjd+OW8vuqRKP9Uml9/dhgD",
+          "page_age": "467 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How To Create a Lookbook For Your Handmade Products - Made Urban",
+          "url": "https://www.madeurban.com/blog/how_to_create_a_lookbook_for_your_handmade_product/",
+          "encrypted_content": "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",
+          "page_age": "783 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How To Make a Lookbook",
+          "url": "https://www.printingcenterusa.com/blog/how-to-make-a-lookbook/",
+          "encrypted_content": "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",
+          "page_age": "762 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Online Lookbook Creator. Make a Digital Lookbook - Flipsnack",
+          "url": "https://www.flipsnack.com/digital-lookbook",
+          "encrypted_content": "Er4ICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIxdTelG8yyBlNQ3iBoMUfI47V7gFbkxxBoeIjA9NSkHmcftl+Wq/W7OS5V859y94Mg/IRLddV938L0FYjPRMzz+T/LVX3GyrTX4J7MqwQfo3DlatFPXzLxwwJSIbDxhvNbzjWijQOwOEcVXWIgTw9+VFDbqze1ex7Eyo4SyJNZJsdQuFIGOQvTTdnw6tL30fd+ygiw/RwUo8J2H8bXWHQ8hNNXFZeQLkPNp1KV/ICZv+rxFe95LkXvdL5nULj0GWtv62bhZAeWj8XjniO65v1BVEyEJO4+ZAjeHxI8Fl/UoRWlh1rP5Tg2l+idWKDLGuzlJODHiPhBbkmvdLpQiqxWunqW2vYldm+r4RRuvRkqmaODWxUlPkVzs3vCsaaaEgjb3T9OzYUqnxVyvA03tBFoafsSyUwRcgb/UKvso+RJ8MzDcgXqIKKDpMNZ7snnW7FAOW7/OGWTki/47GGPD85EOIAWN3NBx969gCe8Vvu/Nyj1pgf1A1vIaCtTNF/4QpUzdp1LXINGquWTbDu1xvoSSmbtqcveb06Y9nwhOj+KDlWRSNg50jNXwLFjJ+y6qWhIVMntvH9Tp3h9uknDUhBLMiSWfDEG0eFet70WPP/dWeu2P6EA47hMexd9ONFZPlg6vtlx8jPaxGMHduKB5FikM0ENCtZ46j3wndks8N37PapJl4JgSJEZ/4h9D7qt8TBxy5meBsTI9Rndg6wISZczEloet72b8l4vmMfjxib27Awynd2tX3KVc5SJzFkYN5vRQ0V6n+U59FnCJFBSk7w2ThVuiVokGjt4tczNte9KZH3/ZQm4sC1RM9Ob+VEPAbls+MBdowAOYUb6Z8mSa7Zc5R+sSzsKEc4bh27Ar329Dj44VlbI64mF5wkVwci6mAVXQTqu09zx5ZHocowvNxMEtAHyIX5MhldwBCvHq6qnO3pUKiSMjz8yTKxRwBZivi81zWGqWpBjuCmazeJ0yI66t/9oUsj/sXfKGEhbYtfz7hhhrn3TUh3xbmiBccxPVsfoakNzlPCU7VrkGNEXPVIE+jzDOtSypg6LqB1UrD7PZ4OmzlVvmirrDqfIkO+t7OgKtp7crcCkN+YOT3pEkoCc7Ft2kEa8DlLQHFW6OaKLg3Ea1Mra82jeAIL+CF5eTvdl3TNiUKljVJJmMZaERKCe4qAzxtKkj7rOjYL27zrdDXBUgsQkcdbxxEoDAkPv9FUGE0kurBs1OqM1NCnHvs+FFdcAya31ip7TGfboCFVWx84gruEKvQz4SSa6mBzXoGD7koHbzd9WAptNtrueu19bWAv/uaJRuVSKG9m/2p8X91ZySuTECjKUo3vYE8RRh9PpzoKpKyk63yTu5jhyZxhUG391C+uX5yJuRwg6+KIEyGAM=",
+          "page_age": "2234 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "AI Lookbook Generator, Images and Videos: The New Black AI",
+          "url": "https://thenewblack.ai/blog/editorial-lookbook-videos",
+          "encrypted_content": "EtYICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDCKUL7n/vdoahg2D2hoMKDpWNoitdgS0shdKIjARxuNCHtVY6blZgU7pOu9eTqHYS4O29xGqx1Hwnd5K4zqGP+PVvBBvikfZlT5Vtqcq2QfmxSzcW7QHQP13dzQct/lrVUkkaPb9mJ8CgRSD6iTszPE7nnJucU0dQPes/J61P5Ole9cR9eZ8BlltS3SEvP8YfgpWde6ovlrzMjjdxXh4+SZcnP6atRFOJCwXk3d5BO6IzuHvwgF3OTXFdEvotPh+sHC5O3/Wp69JPlEtMemj9wuQflRHGA/vOtBjnFl/mMMKq5+uF1gYaACoJ0c9WhU97pg+E6Rp4r34+moV5nN6jongTNK6T4STmxPYil5g1Jj5Z3ryza6EpK5S/10ycPtzAEo1SKPkR9lEkUtvnIzmq6lt/a3BBjKs6lX24LFK1Gp0aV+Rc0r3nK5OjTdmF7zHa8ogWKipvQ/NckFMF/33hywgp9iqZArB/L58FUY4nDXZVH76h6MYH1DnIlhsOTNYr+69vA7JB+p47o7ctCiyKKzg2oMEMmUQSh45u3XhSHoPtl8h/aK9fXJTazbu1lTc689l6gbmpmGCfYxNFbNXuKBlvhyjxA8ytZ2X9Z4qe50huWLRE12U6tb75MfnA83sLhVATOX2ni/5gcSKom/W+wX3sQeFE9QGSIQNEdunFWNnQk+czvkR9/DS+VMBZ0y+gNELz5qycUJvfCLMFRCxIaPi5rwLtsIxAMyUxwd4OVS/v7gfDIQNUR0yiXx768Mo7uaIbPoP62csqCu1uyBrdo7nX6wj9+Ebc2W8wHTfYhx9Wpp3GuA+dNGr9Ao7wc5ymSpwn6LYDmpv8nXlpj+yZ8Okpb0/c2PE3efDTKAeCcjC6L76+kIvljvdc5JzBucnpFk9lbLyRpatoIKuSx0YSsTLTgkqKAnTLhSyuzvk+f7fbaeP3cOZ85QjeggM8rsMeKe414cXOrMsjDfp0Mp+0VAeSqLeXX+xLrnYoZFg1peHkTudMCFA4jO+IahFajABOKQfQdyH++Seto45UNklDtwYy8tzb4m4gjGxUfxpEggVr8tLb7bjPJaA0wFT2Fxl45t/5V1zoj1mz2ss9pmgVKdJAvYvzLo2MDU07ssX5g+f/2PCLz++Ck0wIRstJRjPWFknbEsUa7oRI1czlcyc68wpbTCwHcvHeSNEzn99owLwVyT3tdXG6EGSyCtWH2aGqA22/X4aJ2YHV4Wxw3OeaMvOQxidTLeofDRFOu3QPMvq6HsjOKuyGfuHxD2XHEAJihs1kI670IwqkcFs5EL56VmpJrNsO2d5YVd3i2FIFf+jAh2OqUb499NTc23FyiP0+EPmTbt6nAlAF2n2vvPs/Z4WtPUV2VzU/yYHanMrWE8mQFaryYaupNs8HknLXLy1xDpCOKPIHSZ2GAM=",
+          "page_age": "18 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to make free digital fashion lookbooks for your brand [Free template] - Marq",
+          "url": "https://www.marq.com/blog/how-to-make-free-digital-lookbooks-for-your-brand",
+          "encrypted_content": "EsgICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDOLbLZd6wQT4zdrx7hoMRgukh3XT1WUHrT86IjA8MeXAJ/vCS4UCxGPSEJg+9tlZIqe4/c1L3Ljc1jiDbXUgZIwtq3k8p94Ksf1JjeAqywdGR60gNB5/TL2CtrQ1aLrSuRWWmvJCrAD082T6NuClWW5N7RuurIdEwZzTDgAvmqh5upAKyrDTsVX2K5O5U1FPcnRtBCPj9RofSYFfBmc63OrdXRG6a9sB4EnwwQBnxeOZoIA1FUIn/ezGWzvWrmWJ8tMtzh5W2Jb6hFljRfTW0hX15Tg3Jqtlp7hb5LJ2Agl+zkViYqoU2SMIulo8PhLawAgTgY68H5MPLieFGwC04oyICLfycL8h54/zC0iVUt6UX3pJkm+6ayzkaHslrmPsxMxs1TwlTz4KpUeBGIK950R/EAVKpGyd2sSvZGi5cWYE/xN79TeiThl7sk0eK8YWcratWKEu7I4Xj3Fu2Cj0Llj7k3Z0ih3TzlAnFmZVXbT4W8ZksGnTsz8kvO8zL8uovr/goTVqq7bEB/CkeNA8QIDzRRVSiKXFzmXkbp89nHwiMkr7tHgf1LLjotQFZ54MBvmuKgBjsB98Ez/CjkbBz3kOgstptWEC7yen/P4W5UrRt4RC91BKRfv5gqkpTi85Y5GcDWH2bl+4g8Sy68CBG8LRN6vdwb7ChCMf9uNFLzBtCafdVycbfFzauBFhbNKmTR2LgzBuJPUEUBi167BZ8OpOpb+VcumJUYICo9rg7ByvGgUHERynModE3/crk4w7Ztzm1ovB7WTbBcFK9eUulVokFonsO85dCmyFI6m7+iNjH2iDTLsfCvmmgGKyg9cOLYmtwb0VK37pKr4/CCvGE+6ww6Yw2CNyCvEzZwIC74vopsl/Uk9MRZpzGu6ofClpkYQ6gJl6smBgDpRh7WVb+2Q3iwm0Wp5YmNDUF9UD6JelROYaK0oUiymo7m+hD73cjJaKKrjNVJyabDNIUljdvSJ/nGTADS7zjVL4kw4TEz7hGusiw5jdkLL1mB1iNTzhrmCT9RwxZ5ZQYf3rHrUeVjRiW8Ppgikj6v1tM960L7IGQG/Ze7rcabvRgUOuZnO2tRiPn7MuxD8xZZ1zF/v1MKc814Qnc4/R+gtVVR+q8VCkUXtGbIU1RLV/sW/ZGIWuAI/YB/wzEXCHx1itiTro5weGNZcfpVZ7XJRViLpgxNtTWjBuAKQ96E8oiEIFpwWY30v+XlQkoJ/S+vXFKkatYFHJLIV0slb72EPVDKeIIPR4v6GXSeIDb3q/9+ZxaayPjBhrOPultJKQyAi3p+pL4lgmwmIfPQ94ruO10jW9viBCJP6aAl/lEE7FSdFziHbcu7mM1CksyZRDLCp61ZOpWYjhY8oimBWKY7zpEHotWjG4zCRU8kVZb7tyTxgD",
+          "page_age": "446 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Make an AI Lookbook — Turn Product Photos into On-Model Shots",
+          "url": "https://laongen.com/blog/laongen-ai-lookbook-guide/",
+          "encrypted_content": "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",
+          "page_age": "81 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to make a lookbook?",
+          "url": "https://publuu.com/knowledge-base/how-to-make-a-lookbook/",
+          "encrypted_content": "EroICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDAC5y7jZgmbpWUESLBoMC6O9BqpnxnAyeIE8IjBvfwGRhRPUY5YV2e1d+BazCQ5dz0Cr9Ap/F+2IgTQ2GNwM05JHXia6vXcPmxWBko0qvQeKuHJLYM0jh5/IvGT5NDAZM6d6WKf70E+LODUOyub8dk1O9+XoYR8hqUT4My9iHhTcBq1kRUTpUWaOHDZlNSOj1QPVPYz81q4Zg2u++yUZwg52cCqc2pqk/g54gAKW3AmJRpO2dlw2uA8YuKGiW0InRJEMAHn6A7+lEMnxNhq6wKCHEfZbh1L+orRGJwn75HraTUbAN9ZN74fkPUsVlITTHMTXHhzW4YBSEOidOmOYlpsu2BHldLc0v0SLmZWhZ8VKJ3JkcD5EXWAV5+tSwQcXhb4KBbm4JxbqBBFeB5mdZiMeb9K8azAl90BitmWqctnNoZbPvO+YVaPhEv1mtAKqmC21XDJvnHNt2F1/r1iDCXAq4I6fZiivVREfdIoa/qPvYyl1p54KfHZTumeCHim75ZhWmdSj8Fdd+ZtT93cHMKAa5S93HxgJbZxtgu4gKoLRoeNXjsQB5MLp7EGkEco+BtVjlCZvvIzOvSJduzPlyuUkcDZ533uyv+tvta273Oq5GuAOettiu5iRLmixF2dLz+gGLRj7CuM25Ud9LbeVWoUPzPqMApg84XvqR8VxJVnGbDFcdqaaOpifji+CXNd9ng0ex7x2fFLZ7q2YrZtS5+DBpWtfdjKtPRxcKDD9x31Au68KzhgJtRc2bEr2aoeBpQ3uQmlz06xHYUKSDUpU9/nrcCvRCRrOGLv+7zZPgWiAA69KYbVLRaOzm2JQVaX4edLUQBGCO8qOwRgXAqwoS/557EdnKE/fSBpazbowve21+Oh6r6mV7ROHrlL7S4N0PuHBqZ2P32m2eKk1fhutk7TuNG0DLy4kiQWu0hp3UpQGKrfTH3zqx72EJu9WbLagnWidh8PyCNxwKWwQ8Aubo8/0ZFbtGuV+5m8LGzx6MFO/8MHfNso9241TbxXY7U7wDCVlXMNz1j/mjDcY3W2Iq/K6DuU9fGmkmx219G9t6ra6ba6WS+3ebk9Lv962IFoqMm5p4TigqNlPZAdOC+DeBs3mbYTVxKwbmTFGfnTx52dt7HqPfeIRXhgdeQ9LIVO7vh/U0G9eHjWhbs4A7dW0s1Ttezc2nmwSRG40zx7JGuUYIw/hxQe9/rN7jB6Uf3bh1kcskemErxfzemZQBF/JQtb0K3tU0eC7aIspQ/uToWQQUKT0m8CH6dn4QDl9aUmK8yeFCeGrTDM+yUqBpEF3m+4oC/3LUZjT2KYOmD4VwUrhQ/ivLql5/wxtHGQpYRbNHYWmPzUrp3BNUO0S/TyUREY+DHUmr+Dp2Q27WK8YAw==",
+          "page_age": "169 days ago"
+        }
+      ],
+      "caller": {
+        "type": "direct"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Great news — you don't need a new photoshoot to build a lookbook. Here's a practical, step-by-step guide to turning your existing product photos into a polished lookbook:\n\n---\n\n### 1. 🗂️ Plan Your Layout & Story\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Design your lookbook\nEvery design decision, such as layout, color palette, photography location, and copy, should reflect the brand’s existing visual ...",
+          "url": "https://www.shopify.com/blog/lookbooks-how-to-use-high-quality-lifestyle-photos-to-boost-sales",
+          "title": "Digital Lookbook: Create One Online (2026) - Shopify",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDKW0sjqWYer5K5uwyxoMDX5CjgfevQslLN0lIjDGjvxMtbGssmiF1Pbpj3fAp+rTE5FAaUfsQ/0G6UhNsMFFdqMbknEFIpmZrtzbmrMqE3vHFIPjp1yxquMLhli7O3M8fNwYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Every design decision — layout, color palette, and copy — should reflect your brand's existing visual identity, including its values, voice, and tone."
+    },
+    {
+      "type": "text",
+      "text": " Before you open any tool, decide on a theme or narrative that ties your products together (e.g., a season, a lifestyle, a collection).\n\n---\n\n### 2. 📐 Choose a Format\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "**Layout Design**\n\nMost lookbooks are a standard 8.5×11 which makes it easy to portray standing or active models. The photos should take up most of th...",
+          "url": "https://www.printingcenterusa.com/blog/how-to-make-a-lookbook/",
+          "title": "How To Make a Lookbook",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDKIaicCxbmX1bNPFmxoM67OLHc+rYoK94dw9IjAtiiNHyHeSkNw9Tkf+HSPOU8S5Z3SpP62YWOmCP/Gehyu4y2E1avLkktpjS7FnSPQqFXczh2ND7eMG6cBnv2ufDdQIaO7qwBgE"
+        }
+      ],
+      "type": "text",
+      "text": "Most lookbooks use a standard 8.5×11 format, with photos taking up most of the page and text kept out of the way."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Usually, designers present one product per page. It could be one large image or several smaller photos, but the focus should be clear on one thing. ",
+          "url": "https://www.catalogmachine.com/lookbook-template",
+          "title": "Create a Lookbook with Free Templates",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIu57s1KStzKN+rb4BoMV/wLgMPsMxwfffkxIjAWIGcAV320EDhYNtZL6LGZzI8yXvg+AG5VlNSItjaqpBW7mxEJ9rWGtc2HmK/4K04qF/NWvQ/K8XIkSFNRg79FNOT1lxhL3D0VGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Designers typically present one product per page — either one large image or several smaller photos — with a clear focus."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 3. 🛠️ Pick Your Design Tool\nYou have several good options depending on your budget and skill level:\n\n- **Canva** — "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "You can use an editor like Canva to create your pages, combining text and photos, and then piece the pages together to form your lookbook.",
+          "url": "https://www.madeurban.com/blog/how_to_create_a_lookbook_for_your_handmade_product/",
+          "title": "How To Create a Lookbook For Your Handmade Products - Made Urban",
+          "encrypted_index": "EpABCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDKlvwDCLrJIkJUChgxoMhsrAz7lRe5qugdXCIjBKFQrDu4p0WBgztOhmHQsOFKPZa6ZSgB4mbVJ+XHbnUh+Jpe9RgVAlqYsoTQWnu8gqFHqmFyVT6edinAdqb1pw+793b/NsGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "You can use Canva to create your pages, combining text and photos, then piece the pages together to form your lookbook."
+    },
+    {
+      "type": "text",
+      "text": "\n- **Catalog Machine** — "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Catalog Machine is a simple all-in-one software for creating and sharing Online and PDF Product Lookbooks.\n\n- Free professional-looking and fully cust...",
+          "url": "https://www.catalogmachine.com/lookbook-template",
+          "title": "Create a Lookbook with Free Templates",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDE2MMoMj1ZAP+yItghoMiKNRXn/unovT+xhvIjBd7JMiDC0HeRG2pMqsQPNTYt97FvRy8TiInssjxj+7D+JZJ+NDInzDq/WR70CSJtUqFUaVq1cTKhpEGJh4B9W4k4XWg0BOTRgE"
+        }
+      ],
+      "type": "text",
+      "text": "A simple all-in-one software for creating and sharing online and PDF product lookbooks, with free professional-looking and fully customizable templates, and even an AI Concierge that builds your lookbook from a conversation."
+    },
+    {
+      "type": "text",
+      "text": "\n- **Flipsnack** — "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Upload PDF lookbook Transfer your PDF to Flipsnack’s platform and watch it transform into a flippable publication. Edit text, images, layouts, and pag...",
+          "url": "https://www.flipsnack.com/digital-lookbook",
+          "title": "Online Lookbook Creator. Make a Digital Lookbook - Flipsnack",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIL/i2i+GZH3vpoRoxoMbn4ul2ecav0r24/sIjDMfQfd3X0QOQo/byfCvej+GyMk+u2iIaIvmX1JRRZi/9unSYFMYQd/igBwDTDgsNwqFTS9fr79dr1fofEUi8C+yh1qF1qF8RgE"
+        }
+      ],
+      "type": "text",
+      "text": "You can upload a PDF to Flipsnack's platform and watch it transform into a flippable publication, editing text, images, layouts, and pages directly inside."
+    },
+    {
+      "type": "text",
+      "text": "\n- **Adobe InDesign / Scribus** — "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "## Use Publuu to present your digital lookbook to the world\nYou can use a lookbook template with help of software like InDesign or Scribus. Then you n...",
+          "url": "https://publuu.com/knowledge-base/how-to-make-a-lookbook/",
+          "title": "How to make a lookbook?",
+          "encrypted_index": "EpIBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDCkFkX/IrJ93YpP42BoMSKqbFUh/yuFXHTlnIjADRuYnpEFBOe+01bupzqDjyv7Zg2rolAVieUiAXjzon952LtRSVVVUMFy9psUVaUoqFm0MkeKQkqousqEndGAJARJsz2gxtpgYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "You can use InDesign or Scribus with a lookbook template, import your photos into PDF format, and then convert it to a flip-style lookbook online using tools like Publuu."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 4. ✍️ Add Just Enough Text\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "If you’re creating one to send to existing customers, then you’ll likely want to include a short product description and price next to each photo. On ...",
+          "url": "https://www.madeurban.com/blog/how_to_create_a_lookbook_for_your_handmade_product/",
+          "title": "How To Create a Lookbook For Your Handmade Products - Made Urban",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDG+PWGtQ4Kuc9vycxBoMET91jDTlucwEoJMaIjCM5ryNIPy2WL6SmlBj2QbmL78MmAtMSh0H7o1qrW4h1DSP4+M+jKTWj5OxtXlYhmIqF4rdED8YohAmQ8Kj7jY5qCwntw3iN8P0GAQ="
+        }
+      ],
+      "type": "text",
+      "text": "If you're creating a lookbook to send to existing customers, include a short product description and price next to each photo. If sending to retailers, keep text minimal and include a separate line sheet with more details."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 5. 📱 Make It Shoppable (for Digital Lookbooks)\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Make it shoppable\n- **Product links.** Even without a dedicated app, images in a Shopify theme can be linked directly to product pages using built-in ...",
+          "url": "https://www.shopify.com/blog/lookbooks-how-to-use-high-quality-lifestyle-photos-to-boost-sales",
+          "title": "Digital Lookbook: Create One Online (2026) - Shopify",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDBvfV2i7XK7T3++EuBoM80Kff8tKCEKB18NoIjAraIgt7t80sWW+iHZoNEo0qUEmqM/wwnusXnTlyqntTtYnRznLnUVK/UfOK5WdkakqFRbnzipCU2dRI8802W+m79Bj1wyWRhgE"
+        }
+      ],
+      "type": "text",
+      "text": "Add product links — even without a dedicated app, images can be linked directly to product pages, which works well for straightforward layouts where each image corresponds to a single product."
+    },
+    {
+      "type": "text",
+      "text": " Also, "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Optimize for mobile and measure results\nOn a phone screen, check that images load at the right size, text is legible without zooming, and hotspots or ...",
+          "url": "https://www.shopify.com/blog/lookbooks-how-to-use-high-quality-lifestyle-photos-to-boost-sales",
+          "title": "Digital Lookbook: Create One Online (2026) - Shopify",
+          "encrypted_index": "EpABCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDNgzM54hhxpYUb4znRoM3inAwVfUEdpMRjS8IjBw//D+IRijeqdujdcxjrvi0AsNDXEceACwf8ptLbhnCURyFM0LwCX0IgS4hzu/egMqFHFImMTdevlBefViK9p0l7Ocd7cjGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "on a phone screen, check that images load at the right size, text is legible without zooming, and product links are easy to tap."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n### 💡 Bonus: Use AI to Upgrade Flat Lay Photos\nIf your existing photos are flat lays or mannequin shots, AI tools can help. "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "# AI Lookbook Generator, Images and Videos: The New Black AI\nAn AI lookbook generator turns the product images of a collection into the pictures and v...",
+          "url": "https://thenewblack.ai/blog/editorial-lookbook-videos",
+          "title": "AI Lookbook Generator, Images and Videos: The New Black AI",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDAGTGt0iCEs65t2DsBoMi6WXnNP2ktAXK3odIjBA+8xSrdPygVWd+jVyAGqtKNzrFTQYs2mOxRjVeGTSDCXah2J/JrBB5Skr3wjUxp0qE2+tSdCsIHsyvILNyHMZz3nCuVUYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "An AI lookbook generator can turn the product images of a collection into polished lookbook pictures — keeping one model, one setting, and one lighting style consistent across every piece."
+    },
+    {
+      "type": "text",
+      "text": " Tools like **LaonGEN** are specifically designed for this: "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "LaonGEN is an AI image generation platform built specifically for fashion e-commerce. The main feature is **Lookbook Generation**: upload a garment ph...",
+          "url": "https://laongen.com/blog/laongen-ai-lookbook-guide/",
+          "title": "How to Make an AI Lookbook — Turn Product Photos into On-Model Shots",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDOoFS/j2PCPGsPfe3BoMY4hQgPv1vB7CsMMzIjAHHoSWOzr1GkBDBWcsHVGWHBsZmOuAFkSKMZ2U5DQ07UgimG4SCaEN2JJRQz1g/zkqF3yY2UpsbbwFO77Vjqw/iTM/mSeMU8YuGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "it's an AI image generation platform built for fashion e-commerce, where you upload a garment photo and get back images of a model wearing it."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\nThe bottom line: **Canva** is the easiest starting point for most sellers, while **Catalog Machine** or **Flipsnack** are great if you want a more polished, shareable digital result. If your photos need a lifestyle upgrade, an AI tool can fill that gap without a costly new shoot."
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 10407,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1055,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "server_tool_use": {
+      "web_search_requests": 1,
+      "web_fetch_requests": 0
+    }
+  },
+  "diagnostics": null
+}

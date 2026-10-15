@@ -1,0 +1,192 @@
+{
+  "id": "gen-1791991046-JErw9QoHwD9GkExnkNWd",
+  "object": "chat.completion",
+  "created": 1791991046,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes — **you can create on-model photos from supplier images** for an online boutique, and several AI tools are designed specifically to do this from supplier photos, flat lays, ghost-mannequin shots, or existing product images.[2][3][6][12]\n\nThe practical caveat is that the result is only as good as the source image. Tools and workflow guides recommend starting with a **clean, accurate garment photo** and then checking the output carefully for color, seams, prints, logos, labels, and fit details so the AI does not alter the product in ways that misrepresent it.[11][12][14] In other words, supplier images can work well, but you should validate the final image against the original product photo before publishing.[7][14]\n\nA good workflow is:\n\n- Use a tool that explicitly supports **supplier photos** or **model swap** workflows.[2][3][4][6]\n- Prefer supplier images that are sharp, evenly lit, and show the garment clearly and fully.[7][11]\n- Review outputs at full resolution to catch mistakes in pattern placement, texture, or construction details.[11][12][14]\n- Keep the final image consistent with your store’s style and with the actual item being sold.[14]\n\nIf your supplier photo already shows a person wearing the item, some tools can also **swap the model** or generate new model imagery from that source.[2][4][8] If the supplier image is just a flat garment shot, look for **flatlay-to-model** or **ghost-mannequin-to-model** support instead.[2][6][16]\n\nFor an online boutique, this can be a strong way to create more polished listings without arranging new photoshoots, especially when you need consistent visuals across many SKUs.[2][7]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://on-model.com/blog/import-images-url-google-drive",
+              "title": "Over The Api",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.onmodel.ai/blog/?post=onmodel-ai-fashion-models-for-apparel-ecommerce",
+              "title": "The AI fashion model app for Shopify clothing stores",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://uwear.ai/",
+              "title": "Uwear.ai: AI Fashion Model Generator for Clothing Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apps.shopify.com/model-swap",
+              "title": "apps.shopify.com · model-swapOnModel ‑ AI Models Photos - Shopify App Store",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://gitnux.org/best/ai-apparel-model-photo-generator/",
+              "title": "Key Features To Look For",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apps.shopify.com/moda-ai",
+              "title": "apps.shopify.com · moda-aiMODA: AI Model Photos+Video - Shopify App Store",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.gotolstoy.com/blog/on-model-catalog-photos-at-high-sku-scale",
+              "title": "AI Fashion Catalog Production at Scale | On-Model Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://on-model.com/blog/five-input-types-one-platform",
+              "title": "5 Product Photography Inputs for AI On-Model Imagery",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-small-shopify-sellers-can-create-all-the-product-images-a-listing-needs",
+              "title": "How to Create Shopify Product Images With AI ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.accentuate.io/ja/blogs/compare/shopify-product-display-apps-onmodel-ai-models-photos-vs-advance-ai-copywriter",
+              "title": "Shopify Product Display Apps: OnModel ‑ AI Models Photos vs Advance AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-fashion-model-generators",
+              "title": "AI fashion model generator guide: 6 best tools for 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/on-model-ai-tools",
+              "title": "Best AI tools for on-model photography (2026 guide)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/stock-photos/models",
+              "title": "Download Stock Photos of Men & Women Modelling",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-edit-supplier-photos-e-commerce",
+              "title": "How to Edit Supplier Product Photos for E‑commerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/how-to-find-product-by-image",
+              "title": "How to Find a Product by Image: 7 Methods That Work (2026 ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/flatlay-to-model-ai-tools",
+              "title": "Flatlay-to-model AI: 9 best tools to put clothes on ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 394,
+    "total_tokens": 450,
+    "cost": 0.01208,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01208,
+      "upstream_inference_prompt_cost": 0.000168,
+      "upstream_inference_completions_cost": 0.011912
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

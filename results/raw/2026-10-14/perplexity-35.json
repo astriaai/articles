@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991174-H5Meby3zRP9g7DSY9yY4",
+  "object": "chat.completion",
+  "created": 1791991174,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A lookbook feels like a **campaign** when it has a single visual idea, consistent art direction, and a clear emotional point of view across every image—not just a set of separate product shots.[1][3][8]\n\nWhat usually creates that campaign feeling is:\n\n- **A strong concept**: the images all support one season story, mood, or message instead of just documenting items.[3][14][17]\n- **Visual consistency**: similar lighting, color palette, styling, model choice, and backdrop make the spread read as one shoot.[1][2][4][10]\n- **Intentional pacing**: a hero image up front, a balanced sequence of looks, and details placed as punctuation rather than random inserts.[1][16]\n- **Styled context**: outfits are shown in lifestyle, editorial, or narrative settings, which makes the collection feel aspirational and atmospheric.[3][4][12][17]\n- **Unified design language**: typography, margins, and layout stay consistent so the book feels art-directed, not assembled page by page.[2][4][6]\n- **Brand voice**: short mood copy or a concept note helps connect the visuals to the brand’s identity and campaign message.[1][16]\n\nBy contrast, a lookbook feels **unrelated** when each image looks like it came from a different shoot: different lighting, inconsistent posing, mixed backdrops, and no clear sequence or visual rhythm.[1][2][8][17]\n\nA useful rule is this: a **lookbook documents the collection**, while a **campaign sells the feeling of the collection**.[8][17] If every frame looks like it belongs to the same world, the lookbook starts to feel like a campaign.[1][4][10]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.imagine.art/business/resources/how-to-create-a-fashion-lookbook",
+              "title": "How to Create a Fashion Lookbook with AI - ImagineArt",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/how-create-lookbook-fashion",
+              "title": "Step 1: Research and plan...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/products/firefly/features/moodboard/examples/fashion.html",
+              "title": "What is a fashion mood board (with examples) - Adobe Firefly",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.dash.app/blog/digital-lookbooks-for-fashion-brands",
+              "title": "Create a digital lookbook for your DTC fashion brand (with ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ielfs.com/news/what-are-the-fashion-lookbook-and-campaign-and-what-is-the-role-of-a-fashion-stylist/",
+              "title": "What are the fashion lookbook and campaign, and what is ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.indeed.com/career-advice/career-development/what-is-a-lookbook",
+              "title": "What Is a Lookbook? (And How To Create One) - Indeed",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.makethedot.com/blog/how-to-create-a-fashion-lookbook-a-fashion-designers-guide",
+              "title": "How to create a fashion lookbook: a fashion designers guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designer.flyingsolo.nyc/backstage/99igrigfuva739m60dmuw0qy1bkas0",
+              "title": "Lookbook vs. Campaign vs. Fashion Editorial",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/lookbooks-how-to-use-high-quality-lifestyle-photos-to-boost-sales",
+              "title": "Digital Lookbook: Create One Online (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://creativesoncall.com/industries/unlock-your-retail-potential-with-gorgeous-fashion-lookbooks/",
+              "title": "Fashion Lookbook Design Projects",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.marq.com/blog/how-to-make-a-lookbook/",
+              "title": "How to make free digital fashion lookbooks for your brand ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.quable.com/en/blog/create-a-lookbook",
+              "title": "How do you build a quality lookbook? - Quable",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://publuu.com/knowledge-base/fashion-lookbook-examples/",
+              "title": "5 Amazing Fashion Lookbook Examples - Publuu",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.publitas.com/blog/how-to-create-a-fashion-lookbook/",
+              "title": "How To Create A Fashion Lookbook For Digital Channels",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://luxurysociety.com/en/the-anatomy-of-a-digital-fashion-week-campaign/",
+              "title": "The Anatomy of a Digital Fashion Week Campaign",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.blurb.com/blog/lookbook-examples-for-every-budget/",
+              "title": "Lookbook Examples & Ideas for Every Budget | Blurb Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://miolook.com/en/kampejn",
+              "title": "Fashion Campaign: What It Is, Its Main Types, and Its Importance",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.behance.net/search/projects/lookbook%20campaign?locale=en_US",
+              "title": "Lookbook Campaign Projects",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://blog.hurree.co/how-to-build-the-perfect-fashion-marketing-campaign",
+              "title": "How To Build The Perfect Fashion Marketing Campaign",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://dribbble.com/tags/fashion-campaign",
+              "title": "Fashion Campaign",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 390,
+    "total_tokens": 450,
+    "cost": 0.01203,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01203,
+      "upstream_inference_prompt_cost": 0.00018,
+      "upstream_inference_completions_cost": 0.01185
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

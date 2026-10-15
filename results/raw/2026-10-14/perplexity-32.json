@@ -1,0 +1,210 @@
+{
+  "id": "gen-1791991157-W3DB9f0S8BSajEZBXMQO",
+  "object": "chat.completion",
+  "created": 1791991157,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes — if you mean **using the same model identity repeatedly across an entire product collection**, several AI fashion tools now support that, so you do **not** need to “rebook” a new model for every shoot. On-Model says its identities are reusable across a whole catalog and multiple seasons, and Claid says you can produce consistent on-model images across an entire catalog with the same face, look, and brand feel.[1][8]\n\nThe practical distinction is whether you want:\n- **the same human model in real life**, which still requires normal booking and usage rights; or\n- **the same AI model identity** across many images, which these platforms are explicitly designed to reuse.[1][8][12]\n\nA few examples:\n- On-Model says you can pick a model once and reuse that same face across hundreds of products and seasons.[1]\n- Photo AI says you can reuse a model endlessly across different outfits and multiple images.[3]\n- Claid says its fashion API can keep the same face, look, and brand feel across every product, including custom model photos you have rights to use.[8]\n- Photoroom says its AI fashion models can be used across your catalogue, with the same assets reused for every SKU via the API.[9]\n\nIf your goal is **brand consistency**, this is actually the main advantage: you can keep one recognizable “brand model” across your collection instead of changing talent from shoot to shoot.[1][5][7]\n\nTwo caveats matter:\n- **Rights and consent still apply** if you are using a real person’s likeness or uploaded custom model photos.[8]\n- Results vary by tool: some are built for fixed model identities, while others are more about style consistency or prompt consistency rather than the exact same face.[4][11]\n\nIf you want, I can help you compare the best option for **same-face consistency**, **catalog-scale automation**, or **budget**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://on-model.com/models",
+              "title": "AI Fashion Models: Browse 60+ Models | On-Model",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://aitwo.co/ai-tools/ai-virtual-model/model-consistency",
+              "title": "Model Consistency AI - Same Model Multiple Shots",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://photoai.com/ai-model-agency",
+              "title": "AI Model Agency - Create Your AI Model Portfolio ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/products/firefly/partner-models.html",
+              "title": "Experiment with leading AI models in Adobe Firefly",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://uwear.ai/blog/ai-product-photography-guide",
+              "title": "AI Fashion Product Photography: Catalog Guide for Brands (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ai.google.dev/gemini-api/docs/long-context",
+              "title": "Long context | Gemini API | Google AI for Developers",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://instant.so/blog/how-to-create-ai-product-photography-with-ai-models",
+              "title": "How to create AI product photography with AI models",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/api-products/ai-fashion-models",
+              "title": "AI Fashion Models API | Automate on-model photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/ai-virtual-models",
+              "title": "How to replace fashion photoshoots with AI virtual models",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.leeboonstra.dev/images/TechAI-Goolge-whitepaper_Prompt%20Engineering_v4.pdf",
+              "title": "Prompt Engineering - leeboonstra.dev",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/in/products/firefly/discover/ai-product-photography.html",
+              "title": "Try Firefly to create AI product photography.",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.gotolstoy.com/blog/ai-model-photos-for-products-the-future-of-e-commerce-content-creation",
+              "title": "AI Model Photos: The Future of E-Commerce Content",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/multiple-input-ai-edit",
+              "title": "Multi-input AI Edit: combine products and transfer details in one go",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://piktid.com/blog/ai-model-face-swap/",
+              "title": "How to do AI Model Face Swap Online for photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.meshy.ai/tutorials/multi-view-image-to-3d",
+              "title": "How to Use Multi-View Image to 3D in Meshy (2026 Guide)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://arxiv.org/pdf/2307.05735",
+              "title": "Effective Latent Differential Equation Models",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://docs.sciml.ai/DiffEqFlux/stable/utilities/MultipleShooting/",
+              "title": "Multiple Shooting Functionality · DiffEqFlux.jl",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/tools-ai-fashion-photography",
+              "title": "7 Best Tools for AI Fashion Photography | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 409,
+    "total_tokens": 468,
+    "cost": 0.01231,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01231,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.012133
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

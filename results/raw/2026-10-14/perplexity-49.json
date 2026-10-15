@@ -1,0 +1,210 @@
+{
+  "id": "gen-1791991267-fFjPmbZYfjT4AxlPC79D",
+  "object": "chat.completion",
+  "created": 1791991267,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The safest way to test an **AI photography workflow** is to run a **small pilot on representative images**, compare the results to your originals, and define pass/fail criteria before you scale. Use a handful of your real files first—especially hard cases like noisy low-light shots, heavily compressed files, or images that need tighter crops—and review them at **100% zoom** before committing your whole library.[2]\n\nA practical test plan:\n- **Pick 3–5 representative images** or products, including one difficult edge case.[5][6]\n- **Use the same source files and brief** across tools so the comparison is fair.[5][6]\n- **Start with a short, controlled test**, not final production output: one hook, one composition, one platform format, one final deliverable.[1]\n- **Compare output quality against the source**, checking geometry, color, labels, texture, crop, and readability.[6][7]\n- **Measure workflow costs**, including reruns, manual retouching, export compatibility, turnaround time, and how many assets are actually publishable.[4][7]\n- **Test repetition**, not just one good image, to see whether the workflow stays consistent across multiple files or SKUs.[6]\n\nIf your workflow will be used for product or ecommerce photography, also verify **rights, privacy, and commercial-use terms** before uploading your full catalog.[6][7] For scale testing, check whether batch processing, API calls, and queue behavior still hold up at the volume you expect after launch.[7]\n\nA good rule: if the pilot does not produce a reliable set of usable outputs with acceptable review time and accurate results, do not migrate the entire collection yet.[6][7]\n\nIf you want, I can turn this into a **one-page pilot checklist** you can use with any AI photo tool.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://github.com/cliprise/awesome-ai-product-photography-prompts",
+              "title": "cliprise/awesome-ai-product-photography-prompts: AI ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://letsenhance.io/blog/all/ai-photography-workflow/amp/",
+              "title": "How photographers can use AI to speed up editing, upscaling, and ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://static1.squarespace.com/static/590e6d22db29d6aee92503bd/t/69d5436f027ec34d2bfad763/1775584111297/amd-ai-creative-hustler-analysis-v2-d1e.pdf",
+              "title": "Table Of Contents",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://filterpixel.com/best-ai-photo-culling-software",
+              "title": "How We Tested These Tools",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/best-ai-alternatives-to-product-photography-studios",
+              "title": "7 best AI alternatives to product photography studios in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-product-photo-tools/",
+              "title": "6 best tools for AI product photography in 2026: Testing and feature ...claid.ai › blog › article › ai-product-photo-tools",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-evaluate-an-enterprise-ai-product-photography-tool",
+              "title": "How to Evaluate an Enterprise AI Product Photography Tool",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/ai-product-photography",
+              "title": "Shopify Sidekick",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.livescience.com/technology/we-used-ai-as-our-photography-assistant-for-a-week-what-worked-and-what-did-not",
+              "title": "Testing AI as a photography assistant",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://excire.com/en/best-culling-software/",
+              "title": "The Best Culling Software for Photographers in 2026 - Excire",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ltx.io/blog/ai-product-photography",
+              "title": "How To Do AI Product Photography: Make AI Product Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagen-ai.com/valuable-tips/ai-photo-retouching/",
+              "title": "AI Photo Retouching: The Pro Photographer's Guide to ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/best-photo-editors",
+              "title": "The 7 best AI photo editing software for product photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagen-ai.com/valuable-tips/best-ai-photo-selection/",
+              "title": "10 Best AI Photo Selection in 2026 - Imagen AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagen-ai.com/valuable-tips/automate-photo-editing-workflow/",
+              "title": "The Ultimate Guide to Automating Your Photo Editing Workflow in ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagen-ai.com/valuable-tips/photography-workflow-automation/",
+              "title": "The Ultimate Guide to Photography Workflow Automation in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/ai-photo-editors-small-businesses",
+              "title": "5 best AI photo editors for small businesses & e‑commerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/photoroom-vs-openai",
+              "title": "Photoroom vs OpenAI for Product Visuals",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 393,
+    "total_tokens": 451,
+    "cost": 0.01207,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01207,
+      "upstream_inference_prompt_cost": 0.000174,
+      "upstream_inference_completions_cost": 0.011896
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

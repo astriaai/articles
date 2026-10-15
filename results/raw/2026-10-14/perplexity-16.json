@@ -1,0 +1,138 @@
+{
+  "id": "gen-1791991053-twXc8zEmi0xAHavhf2zg",
+  "object": "chat.completion",
+  "created": 1791991053,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can photograph kids’ clothes **without a child model shoot** by building a catalog around **flat lays, hanging shots, and ghost-mannequin photos**; these are standard ecommerce methods that show the garment clearly without needing a model.[4][6][10] For kidswear specifically, retailer guidance also supports photographing items **pinned, laid flat, or on invisible mannequins** as long as the garment is presented neatly and proportionally.[3]\n\nA practical workflow is:\n\n- **Use flat lays for most SKUs**: lay the item on a clean, neutral background, straighten sleeves and waistbands, and shoot from directly overhead for a consistent storefront look.[6][9][10]\n- **Use hanging shots** for items where drape matters, especially if you need a quick, low-cost setup with minimal equipment.[7][9]\n- **Use ghost-mannequin images** when you want shape without showing a body; this is widely used for apparel and can make kidswear look more polished than a simple flat lay.[4][10]\n- **Add detail shots**: close-ups of fabric, buttons, zippers, cuffs, waistbands, and labels help customers judge quality and fit without a model.[8][10]\n- **Keep styling simple and accurate**: steam or iron garments, remove lint, tie drawstrings neatly, and avoid distorting proportions.[3][8]\n- **Use consistent lighting and framing** so every product looks uniform across the catalog; a tripod and rear camera help keep images sharp and repeatable.[10]\n\nIf you want more “real-life” context without a child shoot, some brands use **lifestyle shots of the clothes alone in-use contexts** or AI-generated on-model imagery, but for children’s categories, guidance from one industry source recommends caution and favors **real, consenting child models only when on-model imagery is truly needed**.[1][2]\n\nIf you want, I can turn this into a **simple DIY shot list** for a phone, white backdrop, and one light.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apiway.ai/de/blog/ai-fashion-photography-kidswear-baby-clothing",
+              "title": "AI-Modefotografie für Kinderbekleidung und Babykleidung…",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.graswald.ai/blog/on-model-imagery-for-childrenswear-how-to-cover-your-whole-kidswear-catalogue-without-the-shoot",
+              "title": "On-model imagery for childrenswear: how to cover your whole kidswear catalogue without the shoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://partner.zalando.com/university/article/kids-image-guide",
+              "title": "Kids image guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/clothing-photography",
+              "title": "www.photoroom.com › blog › clothing-photographyClothing Photography: How to Capture Apparel | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apiway.ai/ja/blog/ai-kids-baby-fashion-photoshoots",
+              "title": "AIキッズとベビーファッションの写真撮影: 2026年の運用ガイド",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.profoto.com/us/en/studio-solutions/tips-tricks/how-to-photograph-kidswear-flat-lay",
+              "title": "How to photograph kidswear flat lay - Profoto",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://clippingmagic.com/resources/clothing-photography-tops-pants-and-the-like",
+              "title": "Clothing Photography: Tops, Pants, and the Like - Clipping Magic",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adorama.com/alc/clothing-photography/",
+              "title": "Clothing Photography: How to Take Pictures of Clothes",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/clothing-photography-without-a-model.html",
+              "title": "picwish.com › clothing-photography-without-a-modelClothing Photography Without a Model | 5 Methods",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/clothing-photography",
+              "title": "www.shopify.com · blog · clothing-photographyClothing Photography: How To Photograph Clothes - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 436,
+    "total_tokens": 495,
+    "cost": 0.01272,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01272,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.012543
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

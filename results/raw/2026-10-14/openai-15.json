@@ -1,0 +1,178 @@
+{
+  "id": "resp_05a9048cdfe6b842016acf9d028f2487d2a0966abfe578118e",
+  "object": "response",
+  "created_at": 1791991042,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991047,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_05a9048cdfe6b842016acf9d03367c87d280040034b50816be",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Can I make on-model photos from supplier images for my online boutique?"
+        ],
+        "query": "Can I make on-model photos from supplier images for my online boutique?"
+      }
+    },
+    {
+      "id": "msg_05a9048cdfe6b842016acf9d04871087d2b5bcdf0fd050d356",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 590,
+              "start_index": 486,
+              "title": "Can I Use Product Images on My Website? Copyright Rules - LegalClarity",
+              "url": "https://legalclarity.org/can-i-use-product-images-on-my-website/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 897,
+              "start_index": 729,
+              "title": "Is It Legal to Use Supplier Product Images for Dropshipping? | Dropshipping & Ecommerce Blog | Doba",
+              "url": "https://www.doba.com/blog/doba-guides-and-tools/tools-and-integrations/is-it-legal-to-use-supplier-product-images-for-dropshipping-39820?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1409,
+              "start_index": 1241,
+              "title": "Is It Legal to Use Supplier Product Images for Dropshipping? | Dropshipping & Ecommerce Blog | Doba",
+              "url": "https://www.doba.com/blog/doba-guides-and-tools/tools-and-integrations/is-it-legal-to-use-supplier-product-images-for-dropshipping-39820?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1642,
+              "start_index": 1474,
+              "title": "Is It Legal to Use Supplier Product Images for Dropshipping? | Dropshipping & Ecommerce Blog | Doba",
+              "url": "https://www.doba.com/blog/doba-guides-and-tools/tools-and-integrations/is-it-legal-to-use-supplier-product-images-for-dropshipping-39820?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1979,
+              "start_index": 1878,
+              "title": "Using Supplier Product Images: The Legal Risks | Retouchable AI",
+              "url": "https://retouchable.ai/blog/supplier-product-images-legal-risk/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2294,
+              "start_index": 2237,
+              "title": "On-Model | Fashion Visuals at Scale with AI",
+              "url": "https://on-model.com/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2475,
+              "start_index": 2401,
+              "title": "",
+              "url": "https://onmodel.ai/misc/faq/?header=show&utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2820,
+              "start_index": 2719,
+              "title": "The supplier photos you can't actually use · Plien Roob",
+              "url": "https://plienroob.com/en/company/blog/supplier-photos-watermarks?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "You *can* create on‑model photos for your boutique using supplier-supplied product images—**but only if you have clear legal rights to use and alter those images**. Whether you're using AI tools or manual editing, here’s what to know:\n\n•  Image rights don’t automatically transfer  \n  Product photographs are typically copyrighted the moment they’re taken by the photographer or studio—not the supplier or manufacturer—so selling the product doesn’t give you legal rights to its photos ([legalclarity.org](https://legalclarity.org/can-i-use-product-images-on-my-website/?utm_source=openai)).  \n  Suppliers may forward images, but unless they own the copyright or hold a license that allows you to use and modify them, it's risky ([doba.com](https://www.doba.com/blog/doba-guides-and-tools/tools-and-integrations/is-it-legal-to-use-supplier-product-images-for-dropshipping-39820?utm_source=openai)).\n\n•  Permission must cover commercial use and editing  \n  If the supplier (or image owner) gives you permission, it must explicitly allow:\n    – commercial use (e.g., in your listings and ads)  \n    – modification (like cropping, background changes, watermark removal)  \n    – sublicensing if required  \n    – the duration and channels of use ([doba.com](https://www.doba.com/blog/doba-guides-and-tools/tools-and-integrations/is-it-legal-to-use-supplier-product-images-for-dropshipping-39820?utm_source=openai)).  \n  Verbal “sure, go ahead” isn’t sufficient—get it in writing ([doba.com](https://www.doba.com/blog/doba-guides-and-tools/tools-and-integrations/is-it-legal-to-use-supplier-product-images-for-dropshipping-39820?utm_source=openai)).\n\n•  You may expose yourself to legal claims  \n  Even if the supplier seems fine with reuse, they may not hold full rights (e.g., from the brand or photographer), and dangling uncertainties can trigger takedowns or infringement claims ([retouchable.ai](https://retouchable.ai/blog/supplier-product-images-legal-risk/?utm_source=openai)).\n\n•  AI tools may generate images, but rights still matter  \n  If using AI platforms (like OnModel, ProductToModel, etc.), you must own or have licensed the input image and ensure the provider’s terms grant you commercial and editable rights for the output ([on-model.com](https://on-model.com/?utm_source=openai)).  \n  Some platforms (OnModel) promise you own generated assets—but only if inputs were legitimately yours ([onmodel.ai](https://onmodel.ai/misc/faq/?header=show&utm_source=openai)).\n\n•  Best safeguard: use your own photos or get image rights  \n  Consider shooting at least one original photo yourself—even a basic phone snap of the garment—to serve as a legally yours “source” image for AI transformations or on‑model edits ([plienroob.com](https://plienroob.com/en/company/blog/supplier-photos-watermarks?utm_source=openai)).\n\nIn short: yes, you *can* produce on‑model images from supplier images—but only with proper, written permission that covers all use cases. Alternatively, using your own original photo gives you a safe and defensible starting point."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17309,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 619,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17928
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -18,3 +18,20 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Citation-audit runtime files and fetched-page caches.
+# Dated result responses and structured research tables remain versioned.
+/scripts/__pycache__/
+/tests/__pycache__/
+/results/*.lock
+/results/*.tmp
+/research/citation-gaps-*/documents.json
+/research/citation-gaps-*/exa/
+/research/citation-gaps-*/astria-exa/
+/research/citation-gaps-*/html-metadata/
+/research/citation-gaps-*/pdf-cache/
+/research/citation-gaps-*/features/
+/research/citation-gaps-*/comparisons/
+/research/citation-gaps-*/opening-checks/
+/research/citation-gaps-*/selections/
+/research/citation-gaps-*/selection-errors/

@@ -1,0 +1,164 @@
+{
+  "id": "resp_0365fa37c13168a0016acf9df8ab8c87d28b5c3a3c1a737fcd",
+  "object": "response",
+  "created_at": 1791991288,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991293,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0365fa37c13168a0016acf9df8dc8c87d2bc0b5f747a236830",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Can I turn a fashion product image into a short video for social media?"
+        ],
+        "query": "Can I turn a fashion product image into a short video for social media?"
+      }
+    },
+    {
+      "id": "msg_0365fa37c13168a0016acf9dfac56487d290018c0cc8121979",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 472,
+              "start_index": 407,
+              "title": "AI Fashion UGC Video Generator from Product Photos | FashionUGC",
+              "url": "https://www.fashionugc.org/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 793,
+              "start_index": 691,
+              "title": "AI Video Generator for Fashion Product Photos | Photoroom",
+              "url": "https://www.photoroom.com/tools/video-generator/templates/fashion?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1047,
+              "start_index": 977,
+              "title": "FuturMotion for Fashion | Turn Flat-Lays Into Fashion Films",
+              "url": "https://futurmotion.com/fashion?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1323,
+              "start_index": 1247,
+              "title": "Video Generation | Alovia",
+              "url": "https://alovia.ai/products/video-generation?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1589,
+              "start_index": 1521,
+              "title": "AI Fashion Video Generation | noshoot | NoShoot",
+              "url": "https://noshoot.co/use-cases/video?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1845,
+              "start_index": 1793,
+              "title": "Pixla AI — AI Influencer, Fashion Video & Virtual Try-On Studio",
+              "url": "https://pixla.ai/lp/?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Yes — you *can* turn a fashion product image into a short social‑media video without filming anything new. A number of AI tools now offer this capability:\n\n• **FashionUGC** lets you upload one or more clean garment photos—one sharp image is sufficient—and select a creative style, video length (10–30 s), and aspect ratio to generate UGC‑style clips ready for Reels, TikTok, Shorts, ads, and ecommerce use. ([fashionugc.org](https://www.fashionugc.org/?utm_source=openai))\n\n• **Photoroom** offers fashion video templates that animate your existing product or model images. You simply choose a motion template, upload up to four angles, and generate videos formatted for different platforms. ([photoroom.com](https://www.photoroom.com/tools/video-generator/templates/fashion?utm_source=openai))\n\n• **FuturMotion** transforms still fashion photos (e.g., flat‑lays) into animated clips with motion like fabric sway or 360° spins, optimized for social feeds like Reels and TikTok. ([futurmotion.com](https://futurmotion.com/fashion?utm_source=openai))\n\n• **Alovia** turns a *single* still image into a 5‑ or 10‑second fashion video, letting you pick focus areas (body, accessories, etc.) and optionally add AI‑generated background music or voiceover. ([alovia.ai](https://alovia.ai/products/video-generation?utm_source=openai))\n\n• **NoShoot** produces 3–7‑second animated clips directly from fashion images, preconfigured for vertical social formats like TikTok Reels and YouTube Shorts — including batch processing options. ([noshoot.co](https://noshoot.co/use-cases/video?utm_source=openai))\n\nOther tools worth exploring include **Pixla AI**, **Photo Animate**, **Performance Loop**, **Snappyit**, and **Blumo**, each offering unique features from on‑model animation to full campaign creatives. ([pixla.ai](https://pixla.ai/lp/?utm_source=openai))\n\n Practical tips to guide your choice:\n\n1. **Define your needs** — Do you want a quick Reels clip, a 360° view for product pages, UGC‑style content, or full advertising assets?\n2. **Start with what you have** — Most tools accept single flat‑lays; feeding multiple angles (front, side, detail) can improve realism.\n3. **Check format options** — Look for tools that support vertical (9:16), square, or landscape and output MP4.\n4. **Try free trials** — Tools like FashionUGC, Alovia, Photo Animate, and Performance Loop offer demo or starter credits to test with no commitment.\n5. **Review fidelity** — Make sure details like texture, logos, and seams remain accurate through the animation, especially before using commercially.\n\nIn short, yes — you can convert a fashion image into a polished short video using readily available AI tools. Let me know if you'd like help comparing options in more depth!"
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17312,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 641,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17953
+  },
+  "user": null,
+  "metadata": {}
+}

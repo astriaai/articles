@@ -1,0 +1,171 @@
+{
+  "id": "resp_0c870feeb7c4f942016acf9cba2f5487d285e3919da26f8b79",
+  "object": "response",
+  "created_at": 1791990970,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791990974,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0c870feeb7c4f942016acf9cba714087d28ee5e941f6a09cf4",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "We have a new collection arriving next week and no shoot booked. What are our options?"
+        ],
+        "query": "We have a new collection arriving next week and no shoot booked. What are our options?"
+      }
+    },
+    {
+      "id": "msg_0c870feeb7c4f942016acf9cbc08d487d2a9ea2d4656c8e2c8",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 486,
+              "start_index": 419,
+              "title": "ShootXpress - Instant Content Creators & Reel Makers",
+              "url": "https://www.shootxpress.com/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 859,
+              "start_index": 766,
+              "title": "Fashion + E-Commerce Photography — Align Productions",
+              "url": "https://align.productions/services/fashion-ecommerce?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1202,
+              "start_index": 1108,
+              "title": "Book Online | Longliveproductions",
+              "url": "https://www.longliveproductions.com/book-online?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1479,
+              "start_index": 1406,
+              "title": "EXA for Brands — Cast Models for Shoots, Shows & Content | EXA Models",
+              "url": "https://www.examodels.com/for-brands?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1702,
+              "start_index": 1630,
+              "title": "Book Models in NJ & NY | Send a Campaign Brief",
+              "url": "https://hirehernow.com/for-brands/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2083,
+              "start_index": 1996,
+              "title": "Best Fashion Photographers in the United States (Oct 2026) - Upwork",
+              "url": "https://www.upwork.com/hire/fashion-photographers/us/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2467,
+              "start_index": 2374,
+              "title": "Ship to Studio - One Stop Solution for Brands — ArtChick® Studio",
+              "url": "https://www.artchickphotography.com/inquirenow?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here are realistic, flexible options to consider when a new collection is dropping next week without a shoot booked:\n\n• Instant booking platforms like **ShootXpress** can connect you with vetted photographers and videographers within minutes. You simply select a plan, submit details (date, location, needs), and get matched fast—with guaranteed delivery timelines (as quick as 48 hours) and escrow-protected payments. ([shootxpress.com](https://www.shootxpress.com/?utm_source=openai))\n\n• **Full-service production studios** like **Align Productions** offer a streamlined end-to-end solution—creative direction, model casting, styling, retouching, and delivery included. You can get proposals within 24 hours and configure your shoot based on your budget per look. ([align.productions](https://align.productions/services/fashion-ecommerce?utm_source=openai))\n\n• For highly efficient, affordable options, check **LongLiveProductions**. They offer predefined packages (e.g., 2-hour designer campaign shoots starting at $199) that include models and photographers—ideal for quick turnaround and tight budgets. ([longliveproductions.com](https://www.longliveproductions.com/book-online?utm_source=openai))\n\n• If you need models fast, **EXA Models** allows you to shortlist talent, send a brief with your dates and budget, and receive availability and pricing within 24 hours—no subscription or platform fees. ([examodels.com](https://www.examodels.com/for-brands?utm_source=openai))  \n  Similarly, local platforms like **HireHerNow** (NJ/NY area) streamline model booking with clear briefs and prompt matching, without upfront fees. ([hirehernow.com](https://hirehernow.com/for-brands/?utm_source=openai))\n\n• If you prefer flexibility in hiring a photographer, freelance marketplaces like **Upwork** allow rapid job postings—you’ll receive proposals from fashion photographers across the U.S., often within hours. This is great if you're looking to negotiate scope, rates, and availability quickly. ([upwork.com](https://www.upwork.com/hire/fashion-photographers/us/?utm_source=openai))\n\nWhat suits best depends on your priorities:\n• For fastest execution and low hassle, try ShootXpress or LongLive.\n• For a polished, full-service approach, Align Productions or ArtChick Studio (Philadelphia-based, with “ship-to-studio” capability and hybrid photo/video packages) are ideal. ([artchickphotography.com](https://www.artchickphotography.com/inquirenow?utm_source=openai))\n• If you're focused on specific models or local talent, use EXA or HireHerNow for targeted casting.\n\nLet me know your location and budget, and I can help pinpoint the best platform or provider for your shoot next week."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17155,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 543,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17698
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -1,0 +1,201 @@
+{
+  "id": "gen-1791991146-TQmQAcOiVCn6F9MN4LB1",
+  "object": "chat.completion",
+  "created": 1791991146,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To avoid making clothes look **better-fitting than they really are** in generated images, keep the workflow anchored to the garment’s *actual construction* and compare every output against the real product. The most reliable advice in the results is to use complete source images, neutral poses, and explicit fit constraints so the model does not “helpfully” slim, tailor, or reshape the garment[1][3][7].\n\nPractical ways to do that:\n\n- Use **full, accurate garment photos** first: front, back, and detail shots, with the entire silhouette visible and no cropped hems or hidden seams[2][7].\n- Start from **real measurements** and a garment identity sheet, then prompt for specific construction details such as chest ease, straight side seams, dropped shoulders, and actual hem width[1].\n- Prefer a **neutral standing pose** with arms slightly away from the torso; avoid dramatic poses that create the illusion of a tighter waist or slimmer cut[1][7].\n- Preserve the garment’s **natural drape**: explicitly ask for fabric weight, fold behavior, and whether the item is structured or relaxed, so loose clothes do not get rendered as fitted[8][10][11].\n- Review the image at full resolution and check **landmarks**: shoulder seams, armholes, side seams, cuffs, hemline, buttons, pockets, and logo placement should match the source[1][3][8].\n- Reject outputs where the system changes the **silhouette, material, print, or construction**; regenerate from better source images rather than retouching the mistake into the final listing[3].\n- Avoid source photos with **wide-angle distortion**, heavy wrinkles, accessories, or cropped edges, since these can confuse the generator about true fit[4][6].\n\nA useful rule of thumb: if the image makes a relaxed garment look tailored, the output is probably overfitting the body rather than accurately representing the product[1][3]. For ecommerce, that matters because the goal is to show the *true fit*, not the most flattering fit[1][14].",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://kraflayer.com/blog/preserve-clothing-fit-in-ai-generated-model-images",
+              "title": "AI Clothing Model Images: 7 Fit Checks That Matter - KrafLayer",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/blog/how-to-create-professional-clothing-photos-with-ai-fashion-models",
+              "title": "how to create professional clothing photos with AI fashion models",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://snappyit.ai/blog/how-to-create-ai-fashion-models",
+              "title": "How To Create AI Fashion Models: Skip The Studio, Keep The Quality | Snappyit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rewarx.com/blogs/stop-ai-fashion-models-from-looking-stretched",
+              "title": "Stop AI Fashion Models from Looking Stretched: The Real Fix",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adenslab.com/blog/ai-image-generators-meta-ads-what-works-flagged-approved",
+              "title": "AI Image Generators for Meta Ads: What Works, What Gets Flagged ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://artsmart.ai/blog/how-ai-photo-slimming-works/",
+              "title": "How AI Photo Slimming Works: Natural Body Reshaping Explained",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://support.google.com/merchants/answer/16159685?hl=en",
+              "title": "How Google's Try-on tool works",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rewarx.com/blogs/why-ai-fashion-models-look-wrong-fix",
+              "title": "Why Your AI Fashion Models Look Wrong - Fix Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://piktid.com/blog/ai-body/",
+              "title": "AI Fashion Body Model",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixofix.com/blog/ai-models-for-fashion-how-to-use-virtual-models-for-your-ecommerce-catalog",
+              "title": "AI Models for Fashion: How to Use Virtual Models for Your ... - Pixofix",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixofix.com/blog/ai-influencer-fashion-ecommerce",
+              "title": "How to Create an AI Influencer Brand Ambassador for Fashion ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://outfit-video.crossplug.com/category/uncategorized/",
+              "title": "Category: Uncategorized",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rewarx.com/blogs/ai-fashion-models-look-wrong-technical-reason",
+              "title": "Why Your AI Fashion Models Look Wrong - Technical Fix ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/ai-clothing-model-photos-guidelines",
+              "title": "AI Clothing Model Photos for E-Commerce: Platform Rules ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://cloudinary.com/guides/image-generation/how-to-make-ai-images-look-real",
+              "title": "How to Make AI Images Look Real - Cloudinary",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wix.com/wixel/resources/how-to-edit-ai-generated-images",
+              "title": "Customize with effects",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/virtual-model",
+              "title": "AI-Generated Fashion Models For Product Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 438,
+    "total_tokens": 499,
+    "cost": 0.01275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01275,
+      "upstream_inference_prompt_cost": 0.000183,
+      "upstream_inference_completions_cost": 0.012567
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

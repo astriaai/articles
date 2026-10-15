@@ -1,0 +1,178 @@
+{
+  "id": "resp_05a65a82b902c765016acf9cda785087d28360e0389b5dc5f1",
+  "object": "response",
+  "created_at": 1791991002,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991006,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_05a65a82b902c765016acf9cdaa65887d2a9bdf0331b95eaf6",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "What should I put in a photography brief so the images actually look like my brand?"
+        ],
+        "query": "What should I put in a photography brief so the images actually look like my brand?"
+      }
+    },
+    {
+      "id": "msg_05a65a82b902c765016acf9cdbd28087d2878389135eeab9f7",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 546,
+              "start_index": 430,
+              "title": "How to Write a Photography Brief (With Template) | PhotographerRanked",
+              "url": "https://photographersranked.com/blog/how-to-write-a-photography-brief?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 828,
+              "start_index": 712,
+              "title": "How to Brief a Photographer on Your Brand's Visual Identity",
+              "url": "https://derkach-photo.com/blog/how-to-brief-a-photographer-on-your-brand-en?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1149,
+              "start_index": 1033,
+              "title": "How to Brief a Photographer on Your Brand's Visual Identity",
+              "url": "https://derkach-photo.com/blog/how-to-brief-a-photographer-on-your-brand-en?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1416,
+              "start_index": 1321,
+              "title": "Making Your Photos Look Like One Brand | Annie Watson",
+              "url": "https://anniewatson.com/guides/visual-brand-consistency/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1739,
+              "start_index": 1604,
+              "title": "Consistent Brand Photography System: 7 Essential Elements",
+              "url": "https://philhalfmann.com/how-visual-consistency-in-branding-drives-brand-recall-and-conversion/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2078,
+              "start_index": 1962,
+              "title": "How to Write a Photography Brief (With Template) | PhotographerRanked",
+              "url": "https://photographersranked.com/blog/how-to-write-a-photography-brief?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2401,
+              "start_index": 2298,
+              "title": "How to Write a Product Photography Brief (+Template)",
+              "url": "https://evolveamz.com/product-photography-creative-brief-template/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2649,
+              "start_index": 2533,
+              "title": "How to Write a Photography Brief (With Template) | PhotographerRanked",
+              "url": "https://photographersranked.com/blog/how-to-write-a-photography-brief?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s a concise, practical guide (approx. 300 words) to what you should include in a photography brief so your images consistently reflect your brand:\n\n1. Project and Business Context  \nStart with a clear overview: what’s the shoot for, who is the brand, and what are the goals? Include business outcomes—e.g. “should convey confidence and ease” or “highlight technical expertise.” This grounding gives purpose, not just visuals ([photographersranked.com](https://photographersranked.com/blog/how-to-write-a-photography-brief?utm_source=openai)).\n\n2. Brand Personality and Attributes  \nDefine two or three key traits—playful, refined, bold—so the photographer can translate them into lighting, posing, and tone ([derkach-photo.com](https://derkach-photo.com/blog/how-to-brief-a-photographer-on-your-brand-en?utm_source=openai)).\n\n3. Aesthetic References (and Anti-References)  \nAttach 2–5 reference images and note what you like (e.g., color tone, mood, framing). Also share one or two “don’t want” images to clearly set boundaries ([derkach-photo.com](https://derkach-photo.com/blog/how-to-brief-a-photographer-on-your-brand-en?utm_source=openai)).\n\n4. Visual Consistency Elements  \nConsistent image factors—like color temperature, framing scale, formality, environment, and recency—make disparate photos feel cohesive ([anniewatson.com](https://anniewatson.com/guides/visual-brand-consistency/?utm_source=openai)). Further, establish \"creative constants\"—lighting style, composition rules, styling principles—that remain steady, and identify elements that can adapt, such as seasonal props or casting ([philhalfmann.com](https://philhalfmann.com/how-visual-consistency-in-branding-drives-brand-recall-and-conversion/?utm_source=openai)).\n\n5. Usage, Formats, and Technical Specs  \nClarify exactly where each image will be used (website, social, print), specify aspect ratios or dimensions, file types, quantities, and any retouching or resolution requirements ([photographersranked.com](https://photographersranked.com/blog/how-to-write-a-photography-brief?utm_source=openai)).\n\n6. Shot List and Must-Haves  \nCreate a prioritized shot list—specific frames or story moments—focusing on each photo’s purpose rather than generic tasks (“show product in hand because buyers want scale,” for example) ([evolveamz.com](https://evolveamz.com/product-photography-creative-brief-template/?utm_source=openai)).\n\n7. Logistics, Budget, and Timeline  \nInclude date, location, context, budget or range, delivery deadlines, and approval contacts ([photographersranked.com](https://photographersranked.com/blog/how-to-write-a-photography-brief?utm_source=openai)).\n\nBy combining these elements—strategy, aesthetic precision, use-case clarity, and logistics—you’ll enable a photographer to deliver images that truly look and feel like your brand."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17372,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 570,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17942
+  },
+  "user": null,
+  "metadata": {}
+}

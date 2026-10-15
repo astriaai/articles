@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991074-ASOZZPyFs9ULBBNaEpP8",
+  "object": "chat.completion",
+  "created": 1791991074,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes — you can create **believable lifestyle photos** for swimwear from product pictures, and several AI product-photo tools explicitly support swimwear use cases from a single clean product image.[1][2][4][6]\n\nThe key requirement is **source quality**: the best results start with a sharp, well-lit product photo where the swimsuit is fully visible and important details are not cropped or obscured.[8][12][15][16] For swimwear specifically, tools and guides recommend using clean flat-lay, ghost-mannequin, or otherwise clear product shots so the AI can preserve shape, straps, ties, logos, and texture while placing the item into beach, poolside, or resort scenes.[4][8][13][17]\n\nFor realism, the generated image should match:\n- **product shape and proportions**[12][15]\n- **color and material texture**[15][16]\n- **lighting direction and contact shadows**[9][14][15]\n- **scene context** such as sand, water, sun, or poolside settings that fit swimwear naturally[1][6][8]\n\nMost tools work by uploading one product image, choosing a scene or visual direction, and generating staged lifestyle visuals without a separate photoshoot.[1][2][7][18] Some also let you refine the result by adjusting shadows, framing, pose, background, or model styling.[3][9][12][18]\n\nThe main limitation is that AI can still distort small details, especially with bikinis, ties, hardware, or thin straps, so you should inspect outputs carefully before publishing.[12][15][17] For swimwear sets, one guide recommends photographing top and bottom separately and generating them onto a model in two passes if needed.[17]\n\nIf your goal is **believable e-commerce content**, the practical workflow is:\n1. Start with a clean, high-resolution product photo.[8][12][15]\n2. Generate a simple beach/resort/poolside scene.[1][6][14]\n3. Check accuracy of fit, proportions, shadows, and details before use.[12][15][17]\n\nIf you want, I can also suggest the **best workflow for swimwear product photos** or compare a few tools for this use case.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://vovv.ai/ai-product-photo-generator",
+              "title": "AI Product Photo Generator for E-commerce Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://vovv.ai/ai-product-photography",
+              "title": "AI Product Photography Generator for E-commerce Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://rawshot.ai/best/swimwear-ai-product-photography-generator",
+              "title": "Swimwear AI Product Photography Generator | Rawshot.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/catalog/swimwear",
+              "title": "AI Model Photography for Swimwear - WearView",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/product-photography-generator/lifestyle",
+              "title": "AI Lifestyle Product Photography Generator: Real Scenes, No Studios",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://vovv.ai/ai-product-photography/swimwear",
+              "title": "AI Swimwear Product Photography for Resort Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/ai-product-photography/lifestyle",
+              "title": "AI Product Photography for Lifestyle Brands - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rewarx.com/blogs/ai-bikini-lifestyle-photos-guide",
+              "title": "AI Bikini Lifestyle Photos Guide for Ecommerce Sellers",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://image2.app/ai-lifestyle-product-photos",
+              "title": "AI Lifestyle Product Photos from One Product Image | Image2",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://genimagepro.com/blog/lifestyle-product-photography-guide",
+              "title": "genimagepro.com › blog › lifestyle-productLifestyle Product Photography Guide | GenImagePro",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://image.magica.com/ai-product-lifestyle-image-generator",
+              "title": "Free AI Product Lifestyle Image Generator (No Login Required)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://getimg.ai/use-cases/ai-lifestyle-product-photography",
+              "title": "AI Lifestyle Product Photography Generator | getimg.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://snappyit.ai/blog/ai-swimwear-model-generator",
+              "title": "Hands-On Tool Reviews",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://nightjar.so/blog/ai-lifestyle-product-photography-guide",
+              "title": "AI Lifestyle Product Photography: Complete 2026 Guide - Nightjar.so",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-create-lifestyle-product-photos-with-ai",
+              "title": "How to Create Lifestyle Product Photos With AI | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/fashion/ai-lifestyle-photo-generator",
+              "title": "Need Ai Fashion Photography...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apiway.ai/blog/ai-swimwear-photoshoot-bikini-without-studio",
+              "title": "AI swimwear photoshoot — Apiway",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/create-lifestyle-product-images",
+              "title": "How to Create Lifestyle Product Images Without a Studio ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://productshotai.app/blog/best-ai-lifestyle-photo-generators/",
+              "title": "Best AI Lifestyle Photo Generators for Product and Model ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/lifestyle-product-photography-guide",
+              "title": "How to Master Lifestyle Product Photography in 2026 | Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 509,
+    "total_tokens": 564,
+    "cost": 0.0138,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0138,
+      "upstream_inference_prompt_cost": 0.000165,
+      "upstream_inference_completions_cost": 0.013635
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

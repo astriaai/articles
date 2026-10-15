@@ -1,0 +1,157 @@
+{
+  "id": "resp_0903764696653809016acf9d0fd8c887d2836ff05a728f1277",
+  "object": "response",
+  "created_at": 1791991055,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991059,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0903764696653809016acf9d100f6887d2ac6c4ef4314d027c",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "What is the easiest way to show shoes being worn when I only have packshots?"
+        ],
+        "query": "What is the easiest way to show shoes being worn when I only have packshots?"
+      }
+    },
+    {
+      "id": "msg_0903764696653809016acf9d11a51887d2bcd3afef302f0258",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 634,
+              "start_index": 561,
+              "title": "AI product photography for footwear · NoShot",
+              "url": "https://noshot.co/en/categories/footwear?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 853,
+              "start_index": 782,
+              "title": "AI Shoe Model | AutWorks",
+              "url": "https://autworks.com/en/shoe-model/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1080,
+              "start_index": 994,
+              "title": "Footwear Product Photography | Fotogenic AI",
+              "url": "https://fotogenic.ai/footwear-product-photography/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1372,
+              "start_index": 1270,
+              "title": "Shoe Photography for Ecommerce: The AI Workflow",
+              "url": "https://modelia.ai/blog/shoe-photography-ai-workflow-ecommerce-guide?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1664,
+              "start_index": 1576,
+              "title": "AI Footwear Photography: Packshots, On-Foot, and the Shoes That Fight Back | Astria articles",
+              "url": "https://www.astria.ai/articles/ai-footwear-photography/?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s a practical, balanced answer (~300 words):\n\nIf all you have are clean packshots (studio product-only images), but you need to show how the shoes look when worn, the simplest and most scalable solution today is to use AI-powered on-foot imagery—no model shoot required.\n\nSeveral platforms let you upload a single packshot and automatically generate photorealistic visuals of the shoe being worn. For example:\n- NoShot turns your studio packshot into on-foot, on-model imagery—including running, walking poses, and appropriate lighting—in under 15 seconds ([noshot.co](https://noshot.co/en/categories/footwear?utm_source=openai)).\n- AutWorks’ “AI Shoe Model” similarly styles your product shot onto premium AI model feet while preserving proportions, materials, and silhouette ([autworks.com](https://autworks.com/en/shoe-model/?utm_source=openai)).\n- Fotogenic.ai also converts one product photo into a full set (product-page, on-foot, lifestyle, campaign), maintaining material accuracy ([fotogenic.ai](https://fotogenic.ai/footwear-product-photography/?utm_source=openai)).\n- Other tools like Modelia, Studiofy, Astria, Hilight, Veeton, and Photta offer similar workflows—upload packshot, choose style or pose, then generate on-foot visuals quickly and at scale ([modelia.ai](https://modelia.ai/blog/shoe-photography-ai-workflow-ecommerce-guide?utm_source=openai)).\n\nWhy go this route? On-foot images are typically the most expensive and logistically challenging to produce, yet they’re highly impactful—helping shoppers assess fit, scale, style, and reducing returns ([astria.ai](https://www.astria.ai/articles/ai-footwear-photography/?utm_source=openai)). AI tools make them fast, consistent, and cost-effective.\n\nIn summary, the easiest way—especially when you only have packshots—is to leverage AI-based visual commerce platforms that generate realistic on-foot shoe images instantly. Choose a service like NoShot, AutWorks, Studiofy, or similar, and within seconds, you'll get polished, believable on-foot images suitable for e-commerce, marketing, and campaign use.\n\nLet me know if you'd like help comparing pricing, output styles, or integration options across these tools!"
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17519,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2304
+    },
+    "output_tokens": 489,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 18008
+  },
+  "user": null,
+  "metadata": {}
+}

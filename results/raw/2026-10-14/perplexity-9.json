@@ -1,0 +1,210 @@
+{
+  "id": "gen-1791991007-4VIiElaAVWCX1VQN3SaX",
+  "object": "chat.completion",
+  "created": 1791991007,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To make photos feel *on-brand*, your brief should tell the photographer not just **what to shoot**, but **how your brand should look and feel**. The most useful briefs include brand background, the shoot goal, target audience, mood/style references, a shot list, and technical deliverables like file sizes and formats.[1][11][16]\n\nInclude these sections:\n\n- **Brand basics**: company name, mission, values, personality, and target audience so the photographer understands the brand context.[11][8]\n- **Purpose of the shoot**: where the images will be used, such as website, social, ads, packaging, or email, plus the emotion you want them to evoke.[11][10]\n- **Visual direction**: mood board, 5–7 reference images, preferred color palette, typography or overlay needs, lighting style, composition rules, and what to avoid.[1][11][16][17]\n- **Shot list**: required angles, scenes, product details, models, props, and any must-have compositions.[1][13][14]\n- **Technical specs**: final image count, aspect ratios, file formats, resolution, background requirements, and retouching/editing limits.[1][11][14]\n- **Logistics**: location, timing, budget, approvals, and who signs off on final images.[1][5][6]\n\nIf you want the images to *actually* match your brand, the most important thing is to be specific about **visual rules**: lighting, color tone, framing, editing style, and examples of what “good” and “off-brand” look like.[11][16][17] A style guide or brand guidelines document works even better when attached to the brief.[12][16]\n\nA practical rule: if a photographer could read your brief and still produce generic stock-like images, the brief is too vague.[14][11]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.hellobonsai.com/brief-template/photography",
+              "title": "Photography Brief Template - Bonsai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.template.net/edit-online/325784/photoshoot-brief",
+              "title": "Free Photoshoot Brief Template to Edit Online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://hivo.co/templates/product-photography-brief-template",
+              "title": "Product Photography Brief Template - HIVO",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://hivo.co/templates/photography-brief-template",
+              "title": "Photography Brief Template | HIVO",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://paperform.co/templates/role/art-director/",
+              "title": "Art Director Forms & Templates - Paperform",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://paperform.co/templates/commercial-photography-project-brief/",
+              "title": "Commercial Photography Project Brief Form Template | Paperform",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.dash.app/resources/photography-brief",
+              "title": "Photographer brief template - Dash.app",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://milanote.com/templates/photography/photoshoot-brief",
+              "title": "Photoshoot Brief - Template & Example",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.holabrief.com/creative-brief/photography-template",
+              "title": "The Best Photography Brief Template of 2023 + GUIDE",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.hellobonsai.com/brief-template/pdf",
+              "title": "Creative Brief Template - Bonsai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ocus.com/resources/brand-photography-guidelines",
+              "title": "Brand Photography Guidelines: How to Brief Your ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://miro.com/templates/creative-brief/",
+              "title": "FREE Creative Brief Template | Miro",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://milanote.com/templates/photography/model-brief",
+              "title": "Model Brief – Free Template & Example – Milanote",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://paperform.co/templates/product-photography-brand-consistency-checklist/",
+              "title": "paperform.co · templates · product-photography-brandProduct Photography Brand Consistency Checklist Form Template ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.smartsheet.com/content/brand-brief-templates",
+              "title": "Free Brand Brief Templates",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/photography-style-guide",
+              "title": "Photography Style Guide: How To Create One for Your Brand",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://brandfolder.com/resources/brand-brief/",
+              "title": "brandfolder.com › resources › brand-briefHow to Write an Impressive Branding Brief with Free Templates and...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fr.smartsheet.com/content/brand-brief-templates",
+              "title": "Modèles gratuits de briefs de marque - Smartsheet",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 418,
+    "total_tokens": 477,
+    "cost": 0.01245,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01245,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.012273
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
