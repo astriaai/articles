@@ -138,6 +138,7 @@ const config = {
           //   label: 'Use cases',
           // },
           {to: '/', label: 'Articles', position: 'left'},
+          {href: 'https://www.astria.ai/academy', label: 'Academy', position: 'left', target: '_self'},
           {to: '/features', label: 'How Astria works', position: 'left'},
           // {
           //   href: 'https://github.com/facebook/docusaurus',
