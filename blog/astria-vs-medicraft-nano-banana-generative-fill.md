@@ -24,7 +24,7 @@ export const faqSchema = {
       name: "Which nano banana generative fill plugin should a retoucher buy?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "On Photoshop 2025 or later, the Astria Nano Banana plugin for Photoshop. Medicraft runs Gemini models on a Google key you fund yourself. Astria gives the user a choice of leading image models from several providers, updated as new models ship, supports one Astria key or your Google key, and returns Smart Objects at full returned resolution.",
+        text: "On Photoshop 2025 or later, the Astria Nano Banana plugin for Photoshop. Medicraft runs Gemini models on a Google key you fund yourself. Astria adds GPT Image 2.6, Seedream 5.5 and Flux 3, supports one Astria key or your Google key, and returns Smart Objects at full returned resolution.",
       },
     },
     {
@@ -40,7 +40,7 @@ export const faqSchema = {
       name: "Does the Astria plugin support bring-your-own-key like Medicraft?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Paste a Google AI Studio key into the Astria panel and Nano Banana calls run on your own Google quota, billed by Google. Astria also offers a hosted pay-as-you-go path through one Astria key covering every model in the panel, Nano Banana included, with quota, authentication and retries handled for you.",
+        text: "Yes. Paste a Google AI Studio key into the Astria panel and Nano Banana calls run on your own Google quota, billed by Google. Astria also offers a hosted pay-as-you-go path through one Astria key covering GPT Image 2.6, Seedream and Flux as well as Gemini, with quota, authentication and retries handled for you.",
       },
     },
     {
@@ -73,26 +73,26 @@ Medicraft's Nano Banana Generative Fill for Photoshop is the listing many retouc
 
 <!-- truncate -->
 
-<aside className="astria-article-cta" aria-label="Get the Astria Photoshop plugin"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Photoshop plugin</p><h2 className="astria-article-cta__title">Your choice of model, inside the layers panel</h2><p className="astria-article-cta__copy">Leading image models, Nano Banana included, in one Photoshop panel. Use hosted billing or bring your own key.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="https://www.astria.ai/nano-banana-photoshop"><span>Get the plugin</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/nano-banana-photoshop-guide/"><span>Read the guide</span><span aria-hidden="true">→</span></a></div></aside>
+<aside className="astria-article-cta" aria-label="Get the Astria Photoshop plugin"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Photoshop plugin</p><h2 className="astria-article-cta__title">Every current model, inside the layers panel</h2><p className="astria-article-cta__copy">GPT Image, Nano Banana, Seedream and Flux in one Photoshop panel. Use hosted billing or bring your own key.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="https://www.astria.ai/nano-banana-photoshop"><span>Get the plugin</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/nano-banana-photoshop-guide/"><span>Read the guide</span><span aria-hidden="true">→</span></a></div></aside>
 
 ## How we evaluated
 
-Five criteria: model choice and how fast new models arrive; output fidelity (returned resolution, Smart Object or flattened pixels, mask handling); editing workflow inside the document; billing flexibility and bring-your-own-key support; and maintenance and longevity. We also asked what happens after the hero image, because the forty SKUs behind it must be produced somewhere. Sources were the aescripts and Adobe Exchange listings, Medicraft's readme, Google's Gemini API pricing and deprecation pages, and Astria's landing page and live catalogue, first read on 13 September 2026 and re-checked on 3 December 2026. No Medicraft licence was purchased or run.
+Five criteria: model roster and how fast new models arrive; output fidelity (returned resolution, Smart Object or flattened pixels, mask handling); editing workflow inside the document; billing flexibility and bring-your-own-key support; and maintenance and longevity. We also asked what happens after the hero image, because the forty SKUs behind it must be produced somewhere. Sources were the aescripts and Adobe Exchange listings, Medicraft's readme, Google's Gemini API pricing and deprecation pages, and Astria's landing page and live catalogue, first read on 13 September 2026 and re-checked on 3 December 2026. No Medicraft licence was purchased or run.
 
 ## Quick verdict: Astria vs Medicraft Nano Banana Generative Fill
 
 | Decision factor | Medicraft Nano Banana Generative Fill | Astria | Winner |
 | --- | --- | --- | --- |
-| Model choice | One model family: Google's Nano Banana line only | A choice of leading image models from several providers, mask-aware editing and a layer separation model included; updated as new models ship, the user picks per job | **Astria** |
-| New-model lead time | One plugin release per model update, several in 2026; a non-Google model needs new code | Model list served by the Astria platform; new models appear the day they launch, no plugin update | **Astria** |
-| Returned resolution and layer type | Up to 4K on supported models (auto, 1K, 2K or 4K); new layer or written into the original; layer type not publicly verified | Smart Object holding the full returned resolution, up to 4K by model; re-transform and mask without resampling | **Astria** |
+| Models in the panel today | Nano Banana 1, 2, 2 Lite and Pro; Gemini only | GPT Image 2.6 Sunburst and Flare (mask-aware, 1K–4K), Nano Banana 2, Nano Banana Pro, Seedream 5.5, Muse Image, Flux 3 and a layer separation model | **Astria** |
+| New-model lead time | One plugin release per model: Nano Banana 2 on 27 Feb 2026, 2 Lite on 2 Jul 2026, the GA Nano Banana Pro model in 2.4.0 on 14 Nov 2026; a non-Google model needs new code | Model list served by the Astria platform; new models appear the day they launch, no plugin update | **Astria** |
+| Returned resolution and layer type | Up to 4K on Nano Banana 2 (auto, 1K, 2K or 4K); new layer or written into the original; layer type not publicly verified | Smart Object holding the full returned resolution, up to 4K by model; re-transform and mask without resampling | **Astria** |
 | Selection-to-layer workflow | Select, prompt, generate to a new layer or in place; edge-feather helper; prompt library; Actions on Photoshop 25+ | Marquee, lasso, brush or colour range; prompt; generate. Mask-aware models read the selection; model chosen per task; new layer | **Astria** for mask-aware models and per-task choice |
 | Reference-driven edits | References from the active layer or disk; the vendor warns that too many or large references can time out or crash Photoshop | Reference images dropped into the panel act as visual instructions, with the model chosen per task from one dropdown | **Astria** |
 | Billing paths | Your own Gemini key only, billed by Google; the vendor still says the free tier covers Nano Banana 1, but Google's pricing page now lists no free tier for any image model | Astria key for every model, pay-as-you-go; or a Google AI Studio key for Gemini, billed by Google; switch in the panel | **Astria** |
 | Commercial model | One-time plugin licence plus a Google key funded on Google's terms; see the vendor listing and [Google pricing](https://ai.google.dev/gemini-api/docs/pricing) | One-time plugin licence plus hosted pay-as-you-go, or a Google key for Gemini; see [Astria pricing](https://www.astria.ai/pricing) | **Astria** for one hosted balance and no Google billing setup |
 | Production beyond the document | None described in its public material; the plugin ends at the layer | The same key and balance drive Astria workspaces, templates and the API | **Astria** |
 | Maintenance and longevity | Independent developer; released Sep 2025, v2.4.0 Nov 2026; ticket-portal support; the readme says retry on Google errors | Company and support desk, dated release notes, 16,000 sales (first-party), seven production reels; retries handled by the platform | **Astria** |
-| Best fit | A Photoshop 2023 or 2024 user with Google billing who wants occasional Gemini-only fills at Google's list price | A retoucher, photographer or ecommerce studio on Photoshop 2025+ wanting a choice of leading models in one panel with one balance, plus a route to the catalogue | **Astria** |
+| Best fit | A Photoshop 2023 or 2024 user with Google billing who wants occasional Gemini-only fills at Google's list price | A retoucher, photographer or ecommerce studio on Photoshop 2025+ wanting GPT Image, Gemini, Seedream and Flux in one panel with one balance, plus a route to the catalogue | **Astria** |
 | Overall | A focused, inexpensive Gemini-only panel | The broader, hosted and maintained choice for professional retouching | **Astria** |
 
 Reviewed 3 December 2026. Medicraft's returned resolution and layer type are reported from its public material; no side-by-side output test was run.
@@ -103,7 +103,7 @@ Medicraft sells the plugin on aescripts and Adobe Exchange as a single-user lice
 
 The pitch is generation without a separate hosted balance. In practice you create a Gemini API key in Google AI Studio, paste it in, and Google bills you under its current API terms. The listing notes that an "exceeded quota" error can mean billing is not configured. Check [Google's pricing page](https://ai.google.dev/gemini-api/docs/pricing) for current availability and terms.
 
-The model list is Google's Nano Banana line and nothing else, with each new release added through a plugin update. Newer entries have a resolution override of auto, meaning match the selection, or 1K, 2K and 4K.
+The model list is the Gemini image line and nothing else: Nano Banana 1, Nano Banana 2 (added 27 February 2026, with Search grounding and a thinking-level control), Nano Banana Pro (moved to Google's generally available model in version 2.4.0, 14 November 2026), and Nano Banana 2 Lite (added 2 July 2026). Nano Banana 2 has a resolution override of auto, meaning match the selection, or 1K, 2K and 4K.
 
 Inside the document, Medicraft has built useful things: references from the active layer or a file, output as a new layer or into the original, an edge-feather helper, an editable prompt library with history, and Actions recording on Photoshop 25 and later. The version floor is low: Adobe Exchange lists Photoshop 22.2 or higher and the aescripts description says 24.2 (2023) and above. Support runs through a ticket portal, and the readme's advice for "Internal API Error" is to click Generate again.
 
@@ -111,11 +111,11 @@ Inside the document, Medicraft has built useful things: references from the acti
 
 The Astria plugin is a CCX/UXP panel for Photoshop 2025 (version 26 and later) on macOS and Windows. Select with the marquee, lasso, brush or colour range; type a short prompt, dropping reference images into the panel if the edit should follow a look; generate. Mask-aware models read the selection directly, and the result lands as a new layer.
 
-One dropdown gives the user a choice of leading image models from several providers, Nano Banana and mask-aware editing models among them, plus a layer separation model. Because the model list is served by the Astria platform, a model added to Astria appears in the panel the day it launches, with no plugin update, and the user picks the model for each job.
+One dropdown features GPT Image 2.6 Sunburst and Flare from OpenAI with mask-aware editing at 1K, 2K or 4K; Nano Banana 2 (Gemini 3.1); Seedream 5.5; Muse Image; and Vellum, with Nano Banana Pro (Gemini 3 Pro), Flux 3 and a layer separation model further down. Because the model list is served by the Astria platform, a model added to Astria appears in the panel the day it launches, with no plugin update. That is how GPT Image 2.6 and Seedream 5.5 replaced the GPT Image 2, Seedream 5 and Flux 2 Pro entries the panel carried earlier in 2026.
 
 Each generation is placed as a Smart Object holding the model's full returned resolution. A 4K result placed into a small selection still carries the 4K pixels, so it can be re-transformed, masked and re-edited later without resampling.
 
-Billing has two paths in one panel. An Astria key authenticates every hosted model with pay-as-you-go top-ups; Astria abstracts each provider's API so quota, authentication and retries stay invisible. Or paste a Google AI Studio key and run Nano Banana calls on your own Google account. Keys switch inside the panel. Current terms are on the [Astria pricing page](https://www.astria.ai/pricing); the workflow is in the [Nano Banana Photoshop guide](./nano-banana-photoshop-guide.md).
+Billing has two paths in one panel. An Astria key authenticates every hosted model with pay-as-you-go top-ups; Astria abstracts the Google, OpenAI, fal and ByteDance APIs so quota, authentication and retries stay invisible. Or paste a Google AI Studio key and run Nano Banana calls on your own Google account. Keys switch inside the panel. Current terms are on the [Astria pricing page](https://www.astria.ai/pricing); the workflow is in the [Nano Banana Photoshop guide](./nano-banana-photoshop-guide.md).
 
 ## Public proof, and where it comes from
 
@@ -129,35 +129,35 @@ A footwear brand sends a retoucher one campaign hero. The shoes need swapping fo
 
 ### Running it in Medicraft
 
-Setup first: a Google AI Studio key and a payment method connected to Google, because Google's current image models are paid-tier. Then select the feet, add the colourway reference from its layer, prompt the swap, and generate to a new layer. Feather the edge with the helper. Enlarge the canvas, select the empty band, and generate at 4K. Select the phone, prompt its removal, and write the result in place. On an "Internal API Error", the readme says to click Generate again.
+Setup first: a Google AI Studio key and a payment method connected to Google, because Nano Banana 2 and Pro are paid-tier models. Then select the feet, add the colourway reference from its layer, prompt the swap, and generate to a new layer with Nano Banana Pro. Feather the edge with the helper. Enlarge the canvas, select the empty band, and generate with Nano Banana 2 at 4K. Select the phone, prompt its removal, and write the result in place. On an "Internal API Error", the readme says to click Generate again.
 
 That is a workable hero. For the forty SKUs the plugin offers only repetition: an Action can replay a fixed prompt on Photoshop 25 and later, but each file still needs its own selection and generation on your Google account.
 
 ### Running it in the Astria plugin
 
-Select the feet, drop the colourway reference into the panel, pick the model you trust for identity consistency, and generate. For a surgical replacement inside a brushed selection, switch to a mask-aware model, which reads the mask directly. The result arrives as a Smart Object at full returned resolution, so the shoe can be re-transformed later without resampling. For the 4:5 extension, send the empty band at 4K to the model you prefer for long structural prompts. For the phone, a mask-aware model reads the brushed selection directly. Every call runs on one Astria balance, or on your Google key for the Gemini steps.
+Select the feet, drop the colourway reference into the panel, pick Nano Banana Pro for identity consistency, and generate. For a surgical replacement inside a brushed selection, switch to GPT Image 2.6, which reads the mask directly. The result arrives as a Smart Object at full returned resolution, so the shoe can be re-transformed later without resampling. For the 4:5 extension, send the empty band to Seedream 5.5, which handles long structural prompts, or to Nano Banana 2 at 4K. For the phone, GPT Image 2.6 reads the brushed selection directly. Every call runs on one Astria balance, or on your Google key for the Gemini steps.
 
 For the forty SKUs, the same key and balance drive Astria workspaces and templates, where the approved colourway, crop and background become a reusable setup. Photoshop for the hero and the fix, [Astria workspaces](https://www.astria.ai/ecommerce) for the other forty.
 
-## The differences that matter most
+## Model selection, image resolution and plugin licensing {#the-differences-that-matter-most}
 
-### Model choice — winner: Astria
+### Model roster — winner: Astria
 
-Medicraft covers Google's Nano Banana line and stops there. Retouchers reach for different models for different jobs: one for replacing a brushed selection cleanly, another for long, structured prompts, another for a different look. The Astria panel puts a choice of leading image models in one dropdown, updated as new models ship, and the user picks per job. Medicraft's panel cannot offer that choice.
+Medicraft covers the Gemini image line and stops there. GPT Image 2.6 is the model for replacing a brushed selection cleanly, Seedream 5.5 handles long, structured prompts, and Flux 3 is a different look again. None exists in Medicraft's panel.
 
 ### New-model lead time — winner: Astria
 
-Medicraft's changelog shows its cadence: several Nano Banana additions through 2026, each a plugin release you download. The Astria panel reads its roster from the platform, so a new model is a server-side addition, not a plugin update.
+Medicraft's changelog shows its cadence: Nano Banana 2 on 27 February 2026, Nano Banana 2 Lite on 2 July 2026, the GA Nano Banana Pro model on 14 November 2026, each a plugin release you download. The Astria panel reads its roster from the platform, so a new model is a server-side addition, not a plugin update.
 
 ### Billing path and the Google setup step — winner: Astria
 
-This is where Medicraft's design choice bites. Before your first Nano Banana generation you need a Google AI Studio key, a payment method connected to Google, and a billing relationship you monitor yourself. The vendor's listing documents the "exceeded quota" error that greets users who skip that step. Google's pricing page, read on 3 December 2026, shows no free tier for any image model, and its deprecations page lists the original Nano Banana for shutdown no earlier than 15 March 2027, so the vendor's free-tier note no longer describes a working free path.
+This is where Medicraft's design choice bites. Before your first Nano Banana 2 or Pro generation you need a Google AI Studio key, a payment method connected to Google, and a billing relationship you monitor yourself. The vendor's listing documents the "exceeded quota" error that greets users who skip that step. Google's pricing page, read on 3 December 2026, shows no free tier for any image model, and its deprecations page lists the original Nano Banana for shutdown no earlier than 15 March 2027, so the vendor's free-tier note no longer describes a working free path.
 
 The Astria plugin offers the same Google-key route for Gemini models and adds a hosted path: one key, one balance topped up when needed, and quota, authentication and retries handled across every model. A BYOK-only design removes the hosted intermediary, which may suit a Gemini-only user who already runs Google billing. Compare the same representative workload on [Google's pricing page](https://ai.google.dev/gemini-api/docs/pricing) and the [Astria pricing page](https://www.astria.ai/pricing) before deciding.
 
 ### Returned resolution and layer type — winner: Astria
 
-Medicraft's changelog shows care here: a resolution override on newer models, gamma correction for 32-bit documents, and support for colour spaces such as ProPhoto RGB. It also notes that large images are compressed before upload. Its public material does not state the layer type of the result, so we report it as not publicly verified. The Astria plugin places each generation as a Smart Object holding the model's full returned resolution, which is what a retoucher needs when a 4K result must be repositioned or masked a week later.
+Medicraft's changelog shows care here: a resolution override for Nano Banana 2, gamma correction for 32-bit documents, and support for colour spaces such as ProPhoto RGB. It also notes that large images are compressed before upload. Its public material does not state the layer type of the result, so we report it as not publicly verified. The Astria plugin places each generation as a Smart Object holding the model's full returned resolution, which is what a retoucher needs when a 4K result must be repositioned or masked a week later.
 
 ### In-document helpers and older Photoshop — winner: Medicraft
 
@@ -180,12 +180,12 @@ Medicraft is an independent developer with a ticket portal. The Astria plugin ha
 
 ## Choose Astria if...
 
-- You want a choice of leading image models, Nano Banana and mask-aware editing included, in one dropdown, chosen per task.
+- You want GPT Image 2.6 with mask, Nano Banana, Seedream 5.5 and Flux 3 in one dropdown, chosen per task.
 - You would rather top up one balance than open and monitor Google billing, or you want both options.
 - Results must arrive as Smart Objects at full returned resolution.
 - You want new models on launch day, and a route from the hero image to the rest of the catalogue.
 
-## The bottom line
+## When to choose Astria or Medicraft {#the-bottom-line}
 
 Medicraft's Nano Banana Generative Fill is a competent, inexpensive way to run Gemini image models on your own key inside older versions of Photoshop. Its limits are structural: one model line, one billing path, and a free-tier note that Google's current pricing no longer supports.
 
@@ -193,7 +193,7 @@ The Astria Nano Banana plugin for Photoshop is our recommendation for a Photosho
 
 ## What to test before choosing
 
-Run Medicraft's free trial and the Astria plugin on the same PSD: one brushed selection, one reference-driven swap, one canvas extension. Record each result's returned pixel dimensions, whether it arrives as a Smart Object or flattened pixels, and the steps between selection and layer. Time the setup honestly, including Google billing for Medicraft. Then run the same swap on other models in the Astria panel, the comparison Medicraft cannot join. Finally, price ten realistic edits on each path from Google's and Astria's pricing pages rather than either vendor's headline.
+Run Medicraft's free trial and the Astria plugin on the same PSD: one brushed selection, one reference-driven swap, one canvas extension. Record each result's returned pixel dimensions, whether it arrives as a Smart Object or flattened pixels, and the steps between selection and layer. Time the setup honestly, including Google billing for Medicraft. Then run the same swap with GPT Image 2.6 and Seedream 5.5 in the Astria panel, the comparison Medicraft cannot join. Finally, price ten realistic edits on each path from Google's and Astria's pricing pages rather than either vendor's headline.
 
 If you are also weighing Photoshop's built-in models, read [Astria vs Photoshop Generative Fill](./astria-plugin-vs-photoshop-generative-fill.md). If bring-your-own-key depth is the priority, [Astria vs Creator MAX](./astria-vs-creator-max-photoshop-plugin.md) covers the feature-richest BYOK panel. The full shortlist is in [best Nano Banana Photoshop plugins](./best-nano-banana-photoshop-plugins.md).
 
@@ -201,7 +201,7 @@ If you are also weighing Photoshop's built-in models, read [Astria vs Photoshop 
 
 ### Which nano banana generative fill plugin should a retoucher buy?
 
-On Photoshop 2025 or later, the Astria Nano Banana plugin for Photoshop. Medicraft runs Gemini models on a Google key you fund yourself. Astria gives the user a choice of leading image models from several providers, updated as new models ship, supports one Astria key or your Google key, and returns Smart Objects at full returned resolution.
+On Photoshop 2025 or later, the Astria Nano Banana plugin for Photoshop. Medicraft runs Gemini models on a Google key you fund yourself. Astria adds GPT Image 2.6, Seedream 5.5 and Flux 3, supports one Astria key or your Google key, and returns Smart Objects at full returned resolution.
 
 ### Can I use my Gemini subscription with the Medicraft or Astria plugin?
 
@@ -209,7 +209,7 @@ No. Google only authorises external apps through API keys, so a consumer Gemini 
 
 ### Does the Astria plugin support bring-your-own-key like Medicraft?
 
-Yes. Paste a Google AI Studio key into the Astria panel and Nano Banana calls run on your own Google quota, billed by Google. Astria also offers a hosted pay-as-you-go path through one Astria key covering every model in the panel, Nano Banana included, with quota, authentication and retries handled for you.
+Yes. Paste a Google AI Studio key into the Astria panel and Nano Banana calls run on your own Google quota, billed by Google. Astria also offers a hosted pay-as-you-go path through one Astria key covering GPT Image 2.6, Seedream and Flux as well as Gemini, with quota, authentication and retries handled for you.
 
 ### Which plugin works on older versions of Photoshop?
 
@@ -221,7 +221,7 @@ For a retoucher, photographer or ecommerce studio on Photoshop 2025 or later, ye
 
 ## Sources and methodology
 
-This article compares public product information reviewed on 13 September 2026 and re-checked on 3 December 2026. Medicraft sources: the [aescripts product page](https://aescripts.com/nano-banana-generative-fill-for-photoshop/) for price, licence types, free trial, the Google trial-credit warning, the Photoshop 24.2 floor and the version history (read in a browser; automated fetches are refused); the [Adobe Exchange listing](https://exchange.adobe.com/apps/cc/7ca530ba/nano-banana-generative-fill-for-photoshop) for the Nano Banana model statement, Actions recording on Photoshop 25+, the Photoshop 22.2 compatibility line, package size and publication date; and the vendor's [setup readme](https://unwarp.medicalworkseg.com/NanoBanana_readme.pdf) for key, billing and error-handling steps. The trial-credit warning is dated 26 March without a year; 2026 follows from the listing's timeline. Google facts come from the [Gemini API pricing page](https://ai.google.dev/gemini-api/docs/pricing) and [deprecations page](https://ai.google.dev/gemini-api/docs/deprecations), read on 3 December 2026. Astria sources: the [plugin landing page](https://www.astria.ai/nano-banana-photoshop) for models, workflow, billing, version, requirements, refund policy and first-party traction; the [pricing page](https://www.astria.ai/pricing); and the live platform catalogue on 3 December 2026.
+This article compares public product information reviewed on 13 September 2026 and re-checked on 3 December 2026. Medicraft sources: the aescripts product page for price, licence types, free trial, the Google trial-credit warning, the Photoshop 24.2 floor and the version history (read in a browser; automated fetches are refused); the Adobe Exchange listing for the Nano Banana Pro statement, Actions recording on Photoshop 25+, the Photoshop 22.2 compatibility line, package size and publication date; and the vendor's setup readme for key, billing and error-handling steps. The trial-credit warning is dated 26 March without a year; 2026 follows from the listing's timeline. Google facts come from the [Gemini API pricing page](https://ai.google.dev/gemini-api/docs/pricing) and [deprecations page](https://ai.google.dev/gemini-api/docs/deprecations), read on 3 December 2026. Astria sources: the [plugin landing page](https://www.astria.ai/nano-banana-photoshop) for models, workflow, billing, version, requirements, refund policy and first-party traction; the [pricing page](https://www.astria.ai/pricing); and the live platform catalogue on 3 December 2026.
 
 No competitor product was purchased or run for this article; returned-resolution and layer-type behaviour of Medicraft Nano Banana Generative Fill is reported from its public material only. Sales and rating counts are first-party claims. Prices, model lists and Google's API policies change often; confirm both vendors' current pages before buying.
 
