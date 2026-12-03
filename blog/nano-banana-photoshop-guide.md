@@ -55,7 +55,7 @@ export const faqSchema = {
       name: "How is this different from Photoshop's built-in generative fill?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Less than it used to be on model choice, and more on everything else. Since Photoshop 27.x, Generative Fill's model picker includes Nano Banana 2, Nano Banana Pro, FLUX.2 pro and FLUX.1 Kontext alongside Firefly. The Astria plugin adds GPT Image 2 with mask support and Seedream 5 and Seedream 5 Pro, none of which are in Photoshop's picker; places results as Smart Objects at the model's full returned resolution; bills per image or through your own Google key instead of monthly generative credits; and picks up new models from the Astria platform the day they launch, without a plugin update.",
+        text: "Less than it used to be on model choice, and more on everything else. Since Photoshop 27.x, Generative Fill's model picker includes Nano Banana 2, Nano Banana Pro, FLUX.2 pro and FLUX Kontext pro alongside Firefly, and Photoshop now offers GPT Image 2 in Prompt to edit and Generate Image, though not in Generative Fill. The Astria plugin adds mask-aware GPT Image 2.6 Sunburst and Flare that work inside your selection, plus Seedream 5.5 and Flux 3, none of which Photoshop offers; places results as Smart Objects at the model's full returned resolution; bills per image or through your own Google key instead of monthly generative credits; and picks up new models from the Astria platform the day they launch, without a plugin update.",
       },
     },
     {
@@ -88,7 +88,7 @@ The [V2 update](./nano-banana-photoshop-v2.md) rebuilds the panel with async gen
 
 Make a selection, describe the edit, and the result comes back into the document. The plugin handles the export, the API call, and the re-import, and it returns generations as layers so the rest of your normal workflow — masks, blend modes, adjustment layers, non-destructive corrections — still applies.
 
-The panel currently carries six models: GPT Image 2 (mask-aware, at 1K, 2K or 4K), Nano Banana 2, Nano Banana Pro, Seedream 5 Pro, Seedream 5 and Flux 2 Pro, with the current line-up shifting as new releases land. Results land as Smart Objects holding the model's full returned resolution, so a 4K result dropped into a small selection still carries every pixel. The panel reads its model list from Astria, so a new model appears in the dropdown on launch day with no plugin update. That is deliberate: the plugin's usefulness is partly that you do not have to migrate your workflow every time a better model appears.
+The panel's featured models are currently GPT Image 2.6 Sunburst and Flare (mask-aware, at 1K, 2K or 4K), Nano Banana 2, Seedream 5.5, Muse Image and Vellum, with Nano Banana Pro, Flux 3 and a layer separation model further down the list. The line-up shifts as new releases land: GPT Image 2, Seedream 5 Pro, Seedream 5 and Flux 2 Pro have already been superseded. Results land as Smart Objects holding the model's full returned resolution, so a 4K result dropped into a small selection still carries every pixel. The panel reads its model list from Astria, so a new model appears in the dropdown on launch day with no plugin update. That is deliberate: the plugin's usefulness is partly that you do not have to migrate your workflow every time a better model appears.
 
 ## Why model choice matters
 
@@ -96,8 +96,8 @@ The models are not interchangeable, and having several in one panel is most of t
 
 - **Instruction-following edits** — "remove the object", "change the wall to sage green", "make it evening" — are where the Gemini-line models are strongest. Natural-language editing against an existing image is what they are built for.
 - **Photographic generation** — new content that has to sit convincingly alongside a photograph — is where the Flux line has generally been strong.
-- **Mask-aware surgical replacement** — swap the shoes from a reference, take the phone out of a hand — is where GPT Image 2 earns its place. It reads a brushed selection directly, so the edit stays inside the mask and the rest of the frame is left alone.
-- **Long, structured prompts** — a multi-clause brief for a packaging variant or a full re-light, with materials, light direction and framing spelled out — are where Seedream 5 tends to hold together.
+- **Mask-aware surgical replacement** — swap the shoes from a reference, take the phone out of a hand — is where GPT Image 2.6 earns its place. It reads a brushed selection directly, so the edit stays inside the mask and the rest of the frame is left alone.
+- **Long, structured prompts** — a multi-clause brief for a packaging variant or a full re-light, with materials, light direction and framing spelled out — are where Seedream 5.5 tends to hold together.
 - **Speed and throughput** — some models return in seconds; others are slower and better. For a hundred small corrections, the fast one is the right call.
 
 The practical habit is to try the cheap fast model first and escalate only when it fails. Most edits do not need the best available model, and running everything through the most expensive option is how a plugin subscription starts feeling expensive.
@@ -138,6 +138,7 @@ See [Astria pricing](https://www.astria.ai/pricing) for current plugin pricing, 
 - **Photoshop version.** The maintained plugin is the CCX/UXP build for Photoshop 2025 (v26 and later), on macOS and Windows, with no GPU required. The older JSX script still works with Replicate credits for earlier releases.
 - **Model availability changes.** Names in the panel will shift. Discover what is available in the plugin rather than assuming a specific model is present.
 - **Not every edit should be generative.** A clone stamp is still faster and more predictable for small repairs, and a real mask beats a generated one for anything with a hard edge.
+- **Last fact check.** Model line-up, Photoshop requirements and Adobe's partner models were last checked on December 3, 2026.
 - **How it compares.** For how the plugin stacks up against Photoshop's own model picker, see [Astria Plugin vs Photoshop Generative Fill](./astria-plugin-vs-photoshop-generative-fill.md).
 
 For the API-level equivalent of this work, see [fine-tuning FLUX.1 on Astria](./fine-tuning-flux.md).
@@ -162,7 +163,7 @@ The maintained CCX/UXP build targets Photoshop 2025 (version 26 and later) on ma
 
 ### How is this different from Photoshop's built-in generative fill?
 
-Less than it used to be on model choice, and more on everything else. Since Photoshop 27.x, Generative Fill's model picker includes Nano Banana 2, Nano Banana Pro, FLUX.2 pro and FLUX.1 Kontext alongside Firefly ([Adobe's list of non-Adobe models](https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html)). The Astria plugin adds GPT Image 2 with mask support and Seedream 5 and Seedream 5 Pro, none of which are in Photoshop's picker; places results as Smart Objects at the model's full returned resolution; bills per image or through your own Google key instead of monthly generative credits; and picks up new models from the Astria platform the day they launch, without a plugin update. The full comparison is in [Astria plugin vs Photoshop Generative Fill](./astria-plugin-vs-photoshop-generative-fill.md).
+Less than it used to be on model choice, and more on everything else. Since Photoshop 27.x, Generative Fill's model picker includes Nano Banana 2, Nano Banana Pro, FLUX.2 pro and FLUX Kontext pro alongside Firefly, and Photoshop now offers GPT Image 2 in Prompt to edit and Generate Image, though not in Generative Fill ([Adobe's list of non-Adobe models](https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html)). The Astria plugin adds mask-aware GPT Image 2.6 Sunburst and Flare that work inside your selection, plus Seedream 5.5 and Flux 3, none of which Photoshop offers; places results as Smart Objects at the model's full returned resolution; bills per image or through your own Google key instead of monthly generative credits; and picks up new models from the Astria platform the day they launch, without a plugin update. The full comparison is in [Astria plugin vs Photoshop Generative Fill](./astria-plugin-vs-photoshop-generative-fill.md).
 
 ### Do I need to update the plugin when a new model comes out?
 

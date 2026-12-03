@@ -17,19 +17,13 @@ keywords:
 
 import VideoModelComparison from '@site/src/components/VideoModelComparison';
 
-Five endpoints received the exact nine-second prompt from Astria's **Live** workspace. Veo received the required eight-second timing variant. Kling received a 480-character version after an Astria blank-line parser incorrectly classified the formatted prompt as a multi-shot prompt. All seven requests retained the same four references and action order.
-
-This is a transparent calibration set, not a ranking. The results have not yet received blinded picture review.
-
 <!-- truncate -->
-
-<ArticleEvidence profile="video" />
 
 <VideoModelComparison
   title="The Live runway brief across seven video models"
   description="Five exact-prompt outputs plus clearly labeled Veo duration and Kling parser variants. Each tile uses the familiar native player for play, timeline, volume, and fullscreen."
   items={[
-    {label: 'Seedance 2 Fast', src: '/articles/video/model-benchmarks/2026-09/live-workspace/seedance-2-fast-720p-live-runway.mp4', poster: '/articles/video/model-benchmarks/2026-09/live-workspace/seedance-2-fast-first-frame.jpg', meta: 'Astria default · 1280×720 · 24fps · prompt 46608981', promptUrl: 'https://www.astria.ai/prompts/46608981'},
+    {label: 'Seedance 2 Fast', src: '/articles/video/model-benchmarks/2026-09/live-workspace/seedance-2-fast-720p-live-runway.mp4', poster: '/articles/video/model-benchmarks/2026-09/live-workspace/seedance-2-fast-first-frame.jpg', meta: 'Astria default at capture · 1280×720 · 24fps · prompt 46608981', promptUrl: 'https://www.astria.ai/prompts/46608981'},
     {label: 'Seedance 2.5', src: '/articles/video/model-benchmarks/2026-09/live-workspace/seedance-2-5-720p-live-runway.mp4', poster: '/articles/video/model-benchmarks/2026-09/live-workspace/seedance-2-5-first-frame.jpg', meta: '1280×720 · 24fps · prompt 46608977', promptUrl: 'https://www.astria.ai/prompts/46608977'},
     {label: 'Wan 3.0', src: '/articles/video/model-benchmarks/2026-09/live-workspace/wan-3-0-720p-live-runway.mp4', poster: '/articles/video/model-benchmarks/2026-09/live-workspace/wan-3-0-first-frame.jpg', meta: '1280×720 · 30fps · prompt 46608979', promptUrl: 'https://www.astria.ai/prompts/46608979'},
     {label: 'MiniMax H3 Max', src: '/articles/video/model-benchmarks/2026-09/live-workspace/minimax-h3-max-768p-live-runway.mp4', poster: '/articles/video/model-benchmarks/2026-09/live-workspace/h3-max-first-frame.jpg', meta: '1344×768 · 24fps · prompt 46608978', promptUrl: 'https://www.astria.ai/prompts/46608978'},
@@ -38,6 +32,14 @@ This is a transparent calibration set, not a ranking. The results have not yet r
     {label: 'Veo 3.1 Lite', src: '/articles/video/model-benchmarks/2026-09/live-workspace/veo-3-1-lite-720p-live-runway.mp4', poster: '/articles/video/model-benchmarks/2026-09/live-workspace/veo-3-1-lite-first-frame.jpg', meta: '8-second timing variant · 1280×720 · 24fps · prompt 46609256', promptUrl: 'https://www.astria.ai/prompts/46609256'},
   ]}
 />
+
+<ArticleEvidence profile="video" />
+
+Five endpoints received the exact nine-second prompt from Astria's **Live** workspace. Veo received the required eight-second timing variant. Kling received a 480-character version after an Astria blank-line parser incorrectly classified the formatted prompt as a multi-shot prompt. All seven requests retained the same four references and action order.
+
+This is a transparent calibration set, not a ranking. The results have not yet received blinded picture review.
+
+**Catalog check, December 3, 2026:** all seven tested model families are still listed in Astria's video catalog. The default has changed: Seedance 2 Fast was the default at capture; Astria now defaults to Seedance 2.5 Draft (480p). Newer options not in this calibration include Kling 4.0, Seedance 2.5 Flash, and Gemini Omni 1.2 Flash. The outputs and timings below are September 2026 findings and have not been rerun.
 
 ## The exact reference-aware prompt
 

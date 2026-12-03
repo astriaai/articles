@@ -1,0 +1,210 @@
+{
+  "id": "gen-1791991293-CZZRGL15e0u02mm742cm",
+  "object": "chat.completion",
+  "created": 1791991293,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes — you can turn a **fashion product image into a short video** for social media using image-to-video AI tools. Several platforms explicitly support uploading a garment, accessory, or model photo and generating short clips ready for Reels, TikTok, Shorts, ads, or product pages.[1][2][3][11]\n\nThe workflow is usually simple:\n- **Upload** one clear product image, or multiple angles for better accuracy.[1][11][14]\n- **Choose motion or a template** such as a slow turn, push-in, walk, or fashion-specific preset.[1][2][3]\n- **Set format** like vertical aspect ratio, length, and quality for social platforms.[1][3][12]\n- **Generate and preview** the video, then download or publish it.[1][2][6][8]\n\nFor fashion specifically, tools like Photoroom, FASHN, insMind, and TikTok’s Image-to-Video feature say they are designed for clothing and apparel clips, and some recommend using multiple photos or clear on-model shots to preserve product details.[1][2][3][8][11][14] TikTok’s seller workflow notes that apparel sellers need at least one valid image, while non-apparel sellers need at least three, and it can produce two videos after generation.[8]\n\nA practical caveat: results are best when the source image is sharp, well-lit, and shows the product clearly. If the garment is partially hidden, heavily wrinkled, or shot from a difficult angle, the animation may be less accurate.[1][14] For social media, vertical 9:16 output is usually the safest choice.[3][12][14]\n\nIf you want, I can also recommend the **best tool** depending on whether you have a **flat-lay, hanger shot, or on-model photo**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/video-generator/templates/fashion",
+              "title": "AI Video Generator for Fashion Product Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fashn.ai/short-videos",
+              "title": "AI Fashion Video Generator: Photo to Video | FASHN",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.insmind.com/ai-video-generator/fashion",
+              "title": "Create Fashion AI Videos Online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://thenewblack.ai/ai-design-features",
+              "title": "Features | The New Black AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://alovia.ai/products/video-generation",
+              "title": "Video Generation",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://snappyit.ai/image-to-video",
+              "title": "AI Image to Video - Animate Fashion Photos | Snappyit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.creative-tim.com/ui/video/apparel-usecase",
+              "title": "AI Fashion & Apparel Photo & Video Generator",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://seller-uk.tiktok.com/university/essay?knowledge_id=1240384623314711",
+              "title": "Image-to-Video (formerly known as AI Fashion Video Maker)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fashfx.com/examples/product-to-video",
+              "title": "Product to Video",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.og1o.com/en/products/digital-commerce/ai-content-creation-platform/features/ai-video-studio",
+              "title": "AI Product Video Generator: AI Video Studio | one.O Create",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/video-generator",
+              "title": "AI Product Video Generator for E‑Commerce | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/video-ad-maker/fashion-video",
+              "title": "AI Fashion Video Generator for Social, Brands & Online Stores | Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://openai.com/business/plugins/higgsfield/",
+              "title": "openai.com › business › pluginsHiggsfield plugin for ChatGPT | OpenAI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/turn-product-photos-into-videos-with-ai",
+              "title": "How to Turn Product Photos Into Videos With AI | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/api/video-generator",
+              "title": "www.photoroom.com · api · video-generatorImage to Video API | Generate Product Videos from Photos ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/how-to-generate-product-video-from-image",
+              "title": "How to Generate Product Videos from Images with AI (2026 Guide)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://kling.ai/explore/fashion_image_to_video",
+              "title": "Fashion Image to Video – AI-Generated Transformations",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.topview.ai/ai-product-video",
+              "title": "AI Product Video Generator: Turn Product Images or URLs into Videos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 413,
+    "total_tokens": 470,
+    "cost": 0.01237,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01237,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012199
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

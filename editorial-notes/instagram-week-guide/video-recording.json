@@ -1,0 +1,164 @@
+{
+  "videoEpoch": 1794929820512,
+  "beats": [
+    {
+      "id": "connect",
+      "text": "Start in your brand workspace with your finished videos. Open Download and export, then Connect Instagram. The workspace owner does this once.",
+      "shot": "10-connect",
+      "duration": 8.60576,
+      "startWall": 1794929834798,
+      "durationActual": 8.606
+    },
+    {
+      "id": "authorize",
+      "text": "Sign in to the brand's Instagram Business or Creator account. Review the permissions, then return to Astria. This step is explained here. The demo does not connect a real account.",
+      "duration": 10.370476,
+      "startWall": 1794929843405,
+      "durationActual": 10.377
+    },
+    {
+      "id": "connected",
+      "text": "Open Connectors, then Manage connectors. Check the Instagram username before posting.",
+      "shot": "11-connected",
+      "duration": 5.740544,
+      "startWall": 1794929886958,
+      "durationActual": 5.744
+    },
+    {
+      "id": "single",
+      "text": "To share one video, select it. Open More download and upload options, then Post to Instagram.",
+      "duration": 6.386712,
+      "startWall": 1794929911093,
+      "durationActual": 6.409
+    },
+    {
+      "id": "caption",
+      "text": "Leave Reel selected. Write your caption, and choose Post now.",
+      "shot": "13-reel",
+      "duration": 4.288889,
+      "startWall": 1794929917511,
+      "durationActual": 6.519
+    },
+    {
+      "id": "post",
+      "text": "Press the Post now button. Open View Instagram posts. Publishing means it is still being sent. Wait for Published before considering it finished.",
+      "shot": "14-publishing",
+      "duration": 8.787891,
+      "startWall": 1794929924030,
+      "durationActual": 8.788
+    },
+    {
+      "id": "seven",
+      "text": "For a whole week, select seven finished videos. Click Monday's video first, then Tuesday's, and continue through Sunday. Open the same menu and choose Post to Instagram.",
+      "duration": 10.427528,
+      "startWall": 1794929960966,
+      "durationActual": 10.428
+    },
+    {
+      "id": "separate",
+      "text": "Choose Separate posts. Each video becomes its own Reel. Leaving Carousel selected would put the videos together in one post.",
+      "duration": 7.521497,
+      "startWall": 1794929971395,
+      "durationActual": 7.542
+    },
+    {
+      "id": "shared",
+      "text": "Write one caption that fits all seven videos. For different captions, schedule each video separately.",
+      "duration": 6.288435,
+      "startWall": 1794929978943,
+      "durationActual": 6.29
+    },
+    {
+      "id": "date",
+      "text": "Choose Schedule. Set First post at to your Monday date and time. Astria uses your computer's time zone.",
+      "duration": 6.476599,
+      "startWall": 1794929985233,
+      "durationActual": 6.487
+    },
+    {
+      "id": "interval",
+      "text": "Set Time between posts to one day. Check that the last date is Sunday. These dates are examples; choose your upcoming week.",
+      "shot": "15-week-schedule",
+      "duration": 7.4912019999999995,
+      "startWall": 1794929991720,
+      "durationActual": 7.841
+    },
+    {
+      "id": "submit",
+      "text": "Check the videos, caption and dates. Press Schedule seven posts. This tutorial simulates the confirmation. Nothing is sent to Instagram.",
+      "duration": 8.868254,
+      "startWall": 1794929999561,
+      "durationActual": 8.876
+    },
+    {
+      "id": "check",
+      "text": "Open View Instagram posts. Check for seven Scheduled Reels, one each day. You can close the browser after saving.",
+      "shot": "16-week-ready",
+      "duration": 7.574966,
+      "startWall": 1794930008437,
+      "durationActual": 7.575
+    },
+    {
+      "id": "finish",
+      "text": "Return through Download and export, then Instagram posts. Cancel stops a scheduled post. Cancel series stops the remaining scheduled posts in that group. Check back after the first posting time.",
+      "duration": 12.03551,
+      "startWall": 1794930016013,
+      "durationActual": 12.038
+    }
+  ],
+  "submissions": [
+    {
+      "media_type": "REELS",
+      "media": [
+        {
+          "prompt_id": 99000,
+          "blob_id": 99000
+        }
+      ],
+      "caption": "A closer look at our favorite dress. Discover the collection.",
+      "publish_at": null,
+      "stale_after_minutes": 1440,
+      "series_interval_minutes": null,
+      "idempotency_key": "eecfd59e-c1d6-4d7b-91c6-036824c4416e"
+    },
+    {
+      "media_type": "POSTS",
+      "media": [
+        {
+          "prompt_id": 99000,
+          "blob_id": 99000
+        },
+        {
+          "prompt_id": 99001,
+          "blob_id": 99001
+        },
+        {
+          "prompt_id": 99002,
+          "blob_id": 99002
+        },
+        {
+          "prompt_id": 99003,
+          "blob_id": 99003
+        },
+        {
+          "prompt_id": 99004,
+          "blob_id": 99004
+        },
+        {
+          "prompt_id": 99005,
+          "blob_id": 99005
+        },
+        {
+          "prompt_id": 99006,
+          "blob_id": 99006
+        }
+      ],
+      "caption": "Seven days, one favorite dress. Which detail catches your eye?",
+      "publish_at": "2026-11-23T08:00:00.000Z",
+      "stale_after_minutes": 1440,
+      "series_interval_minutes": 1440,
+      "idempotency_key": "98f75ef6-dc70-421f-ab9c-ff5481f578c8"
+    }
+  ],
+  "duration_seconds": 113.52
+}

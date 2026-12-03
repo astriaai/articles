@@ -1,0 +1,210 @@
+{
+  "id": "gen-1791991162-3uajto3CPGio09WbI7vI",
+  "object": "chat.completion",
+  "created": 1791991162,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The most reliable way is to **anchor one “master” face** with a clean reference image, then keep that reference fixed while you change only the **outfit** and **pose** in later generations.[2][11] If your tool supports it, also **lock the seed** for repeatability, or use a **LoRA / identity adapter** for stronger long-term consistency.[2][17]\n\nA practical workflow is:\n\n- Generate a **hero image** first: front-facing or three-quarter view, even lighting, clear face, no heavy shadows.[2][4][9]\n- Save 3–5 good **reference images** of the same character from different angles.[2][7][9]\n- In new prompts, keep a short **identity block** unchanged: face shape, skin tone, hair, age, and other distinctive traits.[6][16]\n- Change **one variable at a time**: outfit only, then pose, then background, then lighting.[1][6][8]\n- Run **small test batches** before generating many images, and reject outputs where the face drifts.[2][9]\n- If the model still changes the face, use a **face-swap** or edit-only workflow so the body/outfit stays, but the face is preserved.[2][5]\n\nFor best results, avoid changing **pose, hairstyle, expression, lighting, and camera angle all at once**, because that is when identity drift is most common.[4][6] If your tool has a character-reference feature, use the same reference image across generations and describe the new outfit as an isolated change while explicitly saying the face must stay the same.[4][11]\n\nIf you tell me which generator you’re using, I can give you a prompt template for that specific tool.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://sozee.ai/resources/keep-same-face-ai-images/",
+              "title": "Keep Your Face Consistent Across AI Photo Generations",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ryla.ai/en/blog/ai-influencer-consistency/",
+              "title": "AI Influencer Consistency: Keep One Face (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://melies.co/ai-consistent-image-generator",
+              "title": "AI Consistent Image Generator: Same Face Every Time • Melies",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://genimagepro.com/blog/how-to-keep-same-face-ai-images",
+              "title": "How to Keep the Same Face in AI Images (2026) | GenImagePro",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://dreamina.capcut.com/ai-image/best-ai-tools-consistent-characters-across-images",
+              "title": "Best AI Tools for Consistent Characters Across Multiple ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://queststudio.io/blog/character-consistency",
+              "title": "How to Create Consistent AI Characters: 7-Step Workflow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.vidu.com/blog/consistent-character-ai",
+              "title": "Consistent Character AI: Workflows & Tips",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pict.ai/blog/how-to-keep-same-face-in-ai-images/",
+              "title": "pict.ai › blog › how-to-keep-same-face-in-ai-imagesHow to Keep the Same Face Across AI Images - pict.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ud.com.hk/en/blogs/insight/article/ai-character-consistency-2026-09-02",
+              "title": "AI Character Consistency: Same Face in Every Image",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://astorie.ai/blog/how-to-build-consistent-ai-character",
+              "title": "consistent AI character - Astorie",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apiframe.ai/guides/character-consistency-ai-image-api",
+              "title": "Character Consistency in AI Image APIs - Apiframe",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixo.video/blog/ai-character-consistency",
+              "title": "How to Keep Characters Consistent in AI Video (2026 Guide)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://magichour.ai/blog/how-to-keep-characters-consistent-in-ai-video",
+              "title": "magichour.ai · blog · how-to-keep-charactersHow to keep characters consistent in AI video",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ltx.io/blog/how-to-create-a-consistent-character",
+              "title": "How To Create A Consistent AI Character In LTX Studio | LTX Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.byteplus.com/en/topic/578660",
+              "title": "Character Consistency in AI Video: Keep Faces & Identity - BytePlus",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.vidu.com/tools/consistent-character-ai",
+              "title": "Consistent Character AI for Same Characters - Vidu AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://support.google.com/accounts/thread/409468646/facial-consistency-in-gemini?hl=en",
+              "title": "Facial consistency in Gemini - Google Account Community",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ud.com.hk/en/blogs/insight/article/2026-07-03-ai-character-consistency",
+              "title": "AI Character Consistency: A 2026 Workflow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 388,
+    "total_tokens": 445,
+    "cost": 0.01199,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01199,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.011819
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

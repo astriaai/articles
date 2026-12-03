@@ -16,7 +16,9 @@ keywords:
 
 We benchmark public image models with inputs a fashion team can inspect: one identity, one garment, one accessory, one semantic prompt, one canvas request, and one predetermined output per endpoint.
 
-The current public comparison covers GPT Image 2.5 Sunburst and Flare, GPT Image 2, Nano Banana 2, Seedream 5 Pro, Muse Image, MAI-Image-2.6, and MAI-Image-2.6-Flash. All compatible requests ran in Astria workspace `896` (Articles).
+The current public comparison, captured in September 2026, covers GPT Image 2.5 Sunburst and Flare, GPT Image 2, Nano Banana 2, Seedream 5 Pro, Muse Image, MAI-Image-2.6, and MAI-Image-2.6-Flash. All compatible requests ran in Astria workspace `896` (Articles).
+
+_Reviewed December 3, 2026._ The method below is unchanged, but several captured endpoints are no longer listed in the Astria composer: GPT Image 2.6 Sunburst and Flare have succeeded GPT Image 2.5 on Astria, Seedream 5.5 has succeeded Seedream 5 Pro, and GPT Image 2 and both MAI variants are not currently listed. The recorded results remain dated findings for the endpoints that produced them.
 
 <!-- truncate -->
 
@@ -60,7 +62,7 @@ The live request inserts `<faceid:5639061:1> woman`, `<faceid:5639041:1> dress`,
 | Aspect ratio | 16:9 requested for every model |
 | Output count | One per endpoint |
 | Selection | The only returned output; no choice among alternates |
-| Resolution | Highest exposed endpoint setting: 4K for GPT Image 2.5, GPT Image 2, and Nano Banana 2; 2K for Seedream 5 Pro; native when no shared selector exists |
+| Resolution | Highest setting each endpoint exposed at capture: 4K requested for GPT Image 2.5, GPT Image 2, and Nano Banana 2; 2K requested for Seedream 5 Pro; native when no shared selector exists |
 | Reference incompatibility | Record it; never replace the cell with text-to-image |
 | Public asset | Optimized WebP derivative made from the downloaded original |
 

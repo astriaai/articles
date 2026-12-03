@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991288-wV3CxmKis0BHnbj8OaEd",
+  "object": "chat.completion",
+  "created": 1791991288,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can create **seasonal campaign photos without a new shoot** by treating your existing product images as the “master asset” and changing only the *scene, lighting, props, and layout* around them. AI product photography tools are built for this use case: they can keep the product constant while generating holiday, summer, fall, or promotional variations from the same source image.[1][2][6]\n\nA practical workflow is:\n\n- Start with one **clean, accurate product photo** that shows color, shape, and packaging clearly.[6][9]\n- Upload it into an AI editor or seasonal campaign tool and **lock the product** so it stays unchanged.[4][6]\n- Generate new versions by changing the **background and mood**: beach for summer, fireplace for winter, festive decor for holidays, etc.[2][4]\n- Build a **prompt library** for recurring seasons so your team can reuse proven settings like “spring pastel lifestyle,” “Black Friday dark premium,” or “holiday gift scene.”[2][9]\n- Export variants for different channels: ads, email, social, homepage banners, and marketplace listings.[3][8]\n\nThis approach works well when the product itself does not change, but the campaign context does. For example, one product shot can be turned into multiple seasonal assets in minutes or hours rather than scheduling a new photo day each season.[2][8]\n\nFor best results, keep these guardrails in mind:\n\n- Use **high-quality source images** with enough space for cropping.[9]\n- Keep packaging, labels, and product color accurate if the image is customer-facing.[18]\n- Create seasonal sets in batches, then choose the strongest versions for each channel.[9]\n- If you need people in the image, some tools can also generate lifestyle scenes or model-based seasonal visuals, but product fidelity should be checked carefully.[11][15][17]\n\nIf you want, I can turn this into a **simple 5-step workflow** for your brand or write **ready-to-use seasonal prompts** for spring, summer, fall, and holiday campaigns.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://genimagepro.com/blog/ai-image-generation-use-cases-business",
+              "title": "25 AI Image Generation Use Cases for Businesses (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://artifio.ai/blog/ai-product-photography-ecommerce",
+              "title": "AI Product Photography for E-Commerce | Artifio.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.snapstudioai.com/solutions/seasonal-photo-refresh-brand-marketer",
+              "title": "Seasonal Photo Refresh for Brand Marketers | SnapStudioAI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://getimg.ai/blog/how-to-create-seasonal-product-images-with-ai",
+              "title": "How to Create Seasonal Product Images With AI (2026 ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://creativeeditzone.com/seasonal-campaign-photo-editing/",
+              "title": "Seasonal Campaign Photo Editing | Creative Edit Zone",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-scale-product-images-peak-season",
+              "title": "How to Scale Product Image Production for Peak Season | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.massiveart.com/en/saisonales-bildmaterial-ki",
+              "title": "AI-generated images for seasonal performance marketing",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/ai-photo-editor-holiday-sales",
+              "title": "5 ways to use AI product photography for the holidays",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.usepixora.com/resource/seasonal-product-photography-guide",
+              "title": "Seasonal Product Photography Guide | Pixora",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shutterstock.com/search/campaign-season",
+              "title": "80,215 Campaign Season Royalty-Free Images, Stock Photos & Pictures | Shutterstock",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.blendnow.com/blog/ai-fashion-model-photo-prompts",
+              "title": "45 Detailed AI Prompts for Fashion and Apparel Model Shots",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://morphic.com/resources/how-to/create-seasonal-campaign-imagery",
+              "title": "Create Seasonal Campaign Imagery with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://zsky.ai/ai-for-salons",
+              "title": "AI for Salons [Free Marketing] 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/outdoor-product-photography-guide",
+              "title": "How to Create Outdoor Product Scenes Without a Photoshoot Using AI | Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://piktid.com/blog/seasonal-fashion-photography-tips/",
+              "title": "Seasonal Fashion Photography: AI Catalog Refresh Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://wingsair.net/2026/07/23/why-travel-and-hospitality-businesses-are-turning-to-ai-image-tools-for-marketing-content/",
+              "title": "Why Travel and Hospitality Businesses Are Turning to AI ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://scalio.app/use-case/seasonal-fashion-photography/",
+              "title": "AI Seasonal Fashion Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixoate.com/blog/seasonal-product-photography-campaign-delays",
+              "title": "Seasonal product photography workflow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shutterstock.com/de/category/backgrounds-textures/seasonal-backgrounds",
+              "title": "Seasonal Backgrounds Aufnahmen, Bilder, Fotos - Shutterstock",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pexels.com/search/seasonal%20marketing/",
+              "title": "Free Seasonal Marketing Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 444,
+    "total_tokens": 501,
+    "cost": 0.01283,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01283,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012659
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

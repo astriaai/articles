@@ -1,0 +1,57 @@
+מתחילים בעמוד מוצר (PDP) שמציג בגד על דוגמנית או דוגמן. הסקיל **Create Lookbook** שומר את אופן הצילום, את הדמות שבחרתם, את פריטי הסטיילינג ואת זוויות הצילום. למוצר הבא מעלים צילום מוצר ומשתמשים שוב באותן בחירות.
+
+הסרטונים מציגים את הפעולות ב־**Astria Agent**. מסכי הבחירה הם דוגמאות שהוכנו מראש באפליקציה מקומית. כדי לעבוד עם **ChatGPT** או **Claude Code**, חברו קודם את Astria לעוזר. בצ׳אט המחובר הדביקו ״השתמש בסקיל create-lookbook של Astria בסביבת העבודה שלי עבור Bobo Choses״, ולאחר מכן את הקישור לעמוד המוצר. אם האפשרויות מוצגות כטקסט, השיבו בשם האפשרות. אין צורך לנסח פרומפט ליצירת תמונה. [חיבור Astria לעוזר](https://www.astria.ai/mcp)
+
+## 1. יוצרים סביבת עבודה עם כתובת החנות
+
+פתחו את Astria ולחצו על **שם סביבת העבודה**. בחשבון חדש הוא מופיע בשם **Personal**. בחרו **+ New workspace**, הדביקו בשדה **Title or URL** את `https://bobochoses.com` ולחצו **Create workspace**. אם נפתח תהליך ייבוא האתר, לחצו **New chat**. ודאו ששם סביבת העבודה הוא כעת **Bobo Choses**. [פתיחת Astria](https://www.astria.ai/)
+
+<video controls playsInline preload="metadata" poster="/articles/img/lookbook-agent-course/workspace-poster.webp" aria-label="יצירת סביבת עבודה באמצעות כתובת החנות של Bobo Choses" style={{width: '100%', height: 'auto'}}><source src="/articles/video/lookbook-agent-course/workspace.mp4" type="video/mp4" /></video>
+
+## 2. לוחצים על Create Lookbook ומדביקים עמוד מוצר
+
+בצ׳אט החדש פתחו **Skills** אם כרטיסי הסקילים מוסתרים. לחצו **Create Lookbook**. בשאלה **What are we starting from?** בחרו **Product page URL**, הדביקו את הקישור לעמוד החולצה והמשיכו. כתובת החנות שימשה ליצירת סביבת העבודה. הקישור לעמוד המוצר מגדיר איזה לוק הסוכן ינתח. [עמוד חולצת הפופלין עם סיומת התחרה של Bobo Choses](https://bobochoses.com/products/b226ad035-lace-ending-poplin-shirt)
+
+<video controls playsInline preload="metadata" poster="/articles/img/lookbook-agent-course/start-poster.webp" aria-label="לחיצה על Create Lookbook, בחירת Product page URL והדבקת עמוד החולצה" style={{width: '100%', height: 'auto'}}><source src="/articles/video/lookbook-agent-course/start.mp4" type="video/mp4" /></video>
+
+![עמוד המוצר של חולצת הפופלין עם סיומת התחרה של Bobo Choses, לצד גלריית זוויות הצילום.](/img/lookbook-agent-course/product-page.webp)
+
+הסוכן פותח את הגלריה ובונה רשימת צילומים מתוך התמונות על הדוגמנית ותמונות הפרטים. תמונת גוף מלא מגדירה כמה מהלוק צריך להופיע בפריים. תקריב של הצווארון הופך לצילום פרטים נפרד. תמונות המוצר מלפנים ומאחור עוזרות לזהות את החולצה עצמה.
+
+## 3. בוחרים דמות ובודקים את צילומי המוצר
+
+בשאלה **Choose your model** לחצו **Create a new model like the reference**. הסוכן יוצר שלוש דמויות חדשות לפי מאפיינים מתמונת המקור. בשלב **Pick your model** בחרו את הפנים שתרצו לשמור לאורך הצילומים. אם כבר יש דמות מאושרת בסביבת העבודה, אפשר לבחור **Choose an existing model**.
+
+<video controls playsInline preload="metadata" poster="/articles/img/lookbook-agent-course/model-poster.webp" aria-label="בחירת יצירת דמות חדשה בהשראת תמונת המקור מעמוד המוצר" style={{width: '100%', height: 'auto'}}><source src="/articles/video/lookbook-agent-course/model.mp4" type="video/mp4" /></video>
+
+לאחר הבחירה, הסוכן מפרק את הלוק ל־**פקשוטים (packshots)**, צילומים של כל פריט בנפרד ללא אדם. כשכבר יש צילום מוצר נקי הוא משתמש בו. אם פריט מופיע רק על הדוגמנית, הוא מבודד אותו מהתמונה. כך אפשר להחליף בהמשך את החולצה ולהמשיך להשתמש באותם מכנסיים ונעליים.
+
+![שלושה צילומי מוצר על רקע נקי — חולצה בגוון אוף־וייט עם תחרה, מכנסיים בצבע בורדו ונעלי שרוכים חומות עם סוליות כהות.](/img/lookbook-agent-course/packshots.webp)
+
+*אלה צילומי מוצר של Bobo Choses מתוך הקורס, שמדגימים פקשוטים מתאימים. בצילום נעליים ודאו שרואים את שתי הנעליים יחד, כולל צורת החרטום, השרוכים והסוליה. אם הסוכן לא מצליח לבודד פריט בצורה נקייה, בחרו **Drop a photo of it** והעלו צילום שלו.*
+
+## 4. בודקים את התצוגות המקדימות ונועלים את הלוק
+
+<figure data-source-reference="/articles/img/workshops/first-ai-lookbook/product-references.webp">
+  <div dir="ltr" style={{display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem'}}>
+    <img src="/articles/img/lookbook-agent-course/on-model.webp" alt="תמונת המקור מעמוד Bobo Choses עם החולצה הבהירה והמכנסיים בצבע בורדו" loading="lazy" />
+    <img src="/articles/img/workshops/first-ai-lookbook/first-look-01.webp" alt="דוגמה מהקורס עם דמות הלובשת את החולצה, המכנסיים והנעליים בצילום סטודיו של גוף מלא" loading="lazy" />
+  </div>
+  <figcaption>משמאל מופיעה תמונת המקור מעמוד המוצר. מימין מופיעה דוגמה שנוצרה על בסיס רפרנסים בצילומי הקורס המקורי, ומשמשת כאן להדגמת בדיקת התצוגה המקדימה. <a href="/articles/create-first-ai-lookbook-astria/">למדריך הצילום המקורי</a></figcaption>
+</figure>
+
+הסוכן מרכיב מחדש את הפריטים על הדמות שבחרתם ומייצר תצוגה מקדימה לכל צילום שתוכנן. השוו כל תוצאה לעמוד המוצר. האם התחרה בצווארון נשמרה? האם רואים את שולי החולצה? האם שתי הנעליים מופיעות בתמונת הגוף המלא?
+
+<video controls playsInline preload="metadata" poster="/articles/img/lookbook-agent-course/lock-poster.webp" aria-label="בחירת Lock the template לאחר בדיקת הצילום" style={{width: '100%', height: 'auto'}}><source src="/articles/video/lookbook-agent-course/lock.mp4" type="video/mp4" /></video>
+
+לחצו על צילום כדי לבקש תיקון, או בחרו **Lock the template**. לאחר מכן בחרו **Keep** עם הרזולוציה ויחס התמונה המוצגים, או **Render again in 4K**. ההגדרות שתבחרו ישמשו כברירת המחדל למוצר הבא.
+
+## 5. מעלים את המוצר הבא לאותו צ׳אט
+
+גררו **פקשוט של החולצה החדשה** לתיבת ההודעה ולחצו **Send**. הפעולה מפעילה את `run-lookbook` אוטומטית. למשל, החולצה האדומה הרקומה יכולה להחליף את החולצה הבהירה, תוך שמירה על הדמות, המכנסיים, הנעליים והקומפוזיציה.
+
+<img src="/articles/img/lookbook-agent-course/next-shirt.webp" alt="צילום מוצר קדמי של חולצה אדומה של Bobo Choses עם רקמת פרחים בחזה" width="240" loading="lazy" />
+
+בשאלה **Run these?** בדקו את המוצר החדש, את הסעיף המתאים בתבנית, את רשימת הצילומים ואת הדוגמאות השמורות. לחצו **Approve** כדי ליצור תמונה סופית אחת לכל צילום בסעיף נעול. אם מופיעים מוצר או זווית צילום שגויים, בחרו **Change something**.
+
+<video controls playsInline preload="metadata" poster="/articles/img/lookbook-agent-course/next-product-poster.webp" aria-label="העלאת החולצה האדומה לצ׳אט, שליחה ובדיקת תוכנית הצילום לפני אישור" style={{width: '100%', height: 'auto'}}><source src="/articles/video/lookbook-agent-course/next-product.mp4" type="video/mp4" /></video>

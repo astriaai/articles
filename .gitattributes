@@ -1,0 +1,3 @@
+# Preserve captured answer/evidence bytes, including CSV record line endings.
+/results/*.csv -text -whitespace
+/research/citation-gaps-*/*.csv -text -whitespace

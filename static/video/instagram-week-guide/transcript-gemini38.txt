@@ -1,0 +1,35 @@
+00:00:00.000 — Plan
+Let's plan your Instagram week with the Astria agent. Ask for a set of seven ideas, with a different look each day and one consistent mood. You can explore a storyboard, which is a video plan written shot by shot, or a Match Cut, where the same pose connects different outfits. Start with text planning only.
+
+00:00:22.653 — Create
+Refine the plan together. For an easy first week, ask for seven single-photo posts and save the video ideas for later. Keep your colors, setting and lighting consistent. Then choose seven finished images from your workspace and check each one against its product photos. A plan in chat does not schedule anything.
+
+00:00:45.491 — Connect
+Now connect Instagram. Open your brand workspace. In the image feed, open Download and export, then choose Connect Instagram. This walkthrough uses a demo connection. It will not send any posts to Instagram.
+
+00:01:01.095 — Authorize
+On Instagram, sign in to the brand's Business or Creator account and allow Astria to publish. Then return to Astria. We are describing this step, rather than recording a real account sign-in. If access is refused, ask Astria support to check connector availability.
+
+00:01:18.233 — Connected
+Open Connectors, then Manage connectors. Check the Instagram username. Make sure it is the brand you want to post to. The workspace owner connects the account once; members can then schedule posts.
+
+00:01:33.200 — Select
+Back in your image feed, select seven approved pictures. Click Monday's first, then Tuesday's, and continue through Sunday. The selection order becomes the posting order. Open More download and upload options, then choose Post to Instagram.
+
+00:01:52.445 — Type
+Choose Separate posts. Several images initially open as a carousel, which puts them together in one post. Separate posts gives each picture its own place in the schedule.
+
+00:02:04.265 — Caption
+Add a caption that works for every image. This batch uses the same caption on all seven posts. If you want different captions, schedule each image on its own instead. The written guide walks you through that option too.
+
+00:02:18.284 — Schedule
+Choose Schedule. Set First post at to the Monday and time you want. Astria uses your computer's time zone, so check that first. Set Time between posts to one day, then check the last date is Sunday. The dates shown here are examples.
+
+00:02:36.759 — Submit
+Check your images, shared caption and dates. The late-post setting skips a post if it is too far behind schedule. When everything looks right, click Schedule seven posts. This tutorial uses an isolated demo: its confirmation is simulated, and nothing is sent to Instagram.
+
+00:02:56.118 — Check
+Open View Instagram posts. Look for seven Scheduled entries, with the correct images and dates. The latest date appears first. Scheduled means queued; Published means it has gone out. You can close the browser after saving.
+
+00:03:13.742 — Finish
+Need a change? Cancel a post that is still scheduled, then create its replacement. Cancel series stops the remaining scheduled posts in that group. Your week is ready. Check back after the first posting time to see that it was published.

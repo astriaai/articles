@@ -23,7 +23,7 @@ export const faqSchema = {
       name: "Is Looklet an Astria alternative?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Only partly. Looklet is a capture-to-delivery system: garments are photographed in a Looklet studio, then styled digitally onto digitized models. Astria produces brand-directed imagery from product photos you already have, with no capture operation to install.",
+        text: "Only partly. Looklet styles garments digitally onto models for catalog imagery. Its Virtual Studio works from existing front and back ghost product images, and its Enterprise option adds an in-house Looklet capture studio. Astria produces brand-directed imagery from product photos you already have and carries the same direction into campaign, social, and motion.",
       },
     },
     {
@@ -31,7 +31,7 @@ export const faqSchema = {
       name: "Does Looklet require a physical studio?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Its enterprise offering includes a fully equipped Looklet studio and describes shooting items in that studio before digital styling. That is an operational commitment Astria does not ask for, because Astria starts from existing product photography.",
+        text: "Not for every option. Looklet's Virtual Studio works from existing front and back ghost product images with no hardware. Its Enterprise option includes a fully equipped Looklet studio, where garments are shot before digital styling. Astria starts from existing product photography and has no capture tier.",
       },
     },
     {
@@ -47,7 +47,7 @@ export const faqSchema = {
       name: "How do Astria and Looklet pricing compare?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Looklet publishes Virtual Studio image bundles and sells its enterprise tier through sales, including studio hardware. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.",
+        text: "Looklet publishes self-serve Virtual Studio plans and offers a custom Enterprise tier, including studio hardware, through its sales team. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.",
       },
     },
     {
@@ -66,9 +66,9 @@ export const faqSchema = {
   dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}
 />
 
-Looklet is the incumbent in this category, and it earned that position honestly: digitized real models, a mature styling pipeline, and enterprise retailers running it across multiple studios. It is also the comparison where the difference is structural rather than stylistic. Looklet is a capture-to-delivery system that begins with photographing your garments. Astria is a production system that begins with the product photography you already have.
+Looklet is the incumbent in this category, and it earned that position honestly: digitized real models, a mature styling pipeline, and enterprise retailers running it across multiple studios. Looklet now offers two entry points: a Virtual Studio that styles existing ghost product images, and an Enterprise option built around an in-house Looklet capture studio. Both are optimized for on-model catalog imagery. Astria is a production system that begins with the product photography you already have and extends one approved direction beyond the catalog.
 
-**The short answer:** Astria is the clear overall winner for fashion brands producing on-brand imagery across a collection and its channels. Choose Looklet if you are a large retailer that wants to install and run an in-house capture studio for very high catalog throughput.
+**The short answer:** Astria is the clear overall winner for fashion brands producing on-brand imagery across a collection and its channels. Choose Looklet if you are a large retailer that wants an in-house capture studio and digitized real models for very high catalog throughput.
 
 <!-- truncate -->
 
@@ -99,26 +99,26 @@ We used six B2B buying questions: what infrastructure the workflow requires befo
 
 | Decision factor | Looklet | Astria | Winner |
 | --- | --- | --- | --- |
-| What it takes to start | Garments shot in a Looklet studio; enterprise tier includes studio hardware | Existing product photography, uploaded into a brand workspace | **Astria** |
+| What it takes to start | Virtual Studio: existing front and back ghost product images; Enterprise: garments shot in a Looklet studio | Existing product photography, uploaded into a brand workspace | **Astria** |
 | Professional fashion production | On-model catalog imagery with shop-the-look metadata | Brand-directed production across ecommerce, lookbook, campaign, and social | **Astria** |
 | Creative direction | Digital styling of captured garments onto digitized models | Build and reuse casting, styling, scene, crop, lighting, and format as one approved treatment | **Astria** |
-| Casting and assets | Digitized model portfolio with extensive expressions and body movements | Models across ages and body types, locations, poses, and reusable brand references | **Astria** |
+| Casting and assets | Digitized real models (Enterprise) and AI-generated models, with extensive expressions and movements | Models across ages and body types, locations, poses, and reusable brand references | **Astria** |
 | Category coverage | Apparel catalog production | Fashion-specific templates for apparel, beauty, jewelry, footwear, sports, luxury, and editorial | **Astria** |
 | Campaign and editorial work | Not the product's purpose in the material reviewed | Campaign, editorial, and social treatments from the same approved setup | **Astria** |
 | Motion | Not publicly verified in the material reviewed | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Team production | Studio operator roles; multiplayer review not publicly verified | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
-| Collection scale | Throughput depends on studio capture capacity and processing queue | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | [See current Looklet pricing](https://www.looklet.com/pricing/) | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Collection scale | Throughput depends on studio capture capacity or prepared ghost imagery, plus the processing queue | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
+| Commercial model for brands | [See current Looklet pricing](https://www.looklet.com/looklet-pricing/) | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Best fit | Retail groups running in-house capture studios at very high catalog volume | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | The mature choice for industrial catalog capture | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 4, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
-## Looklet: digital styling on top of a capture operation
+## Looklet: digital styling, with or without a capture studio
 
-Looklet has been doing this since 2009, and its architecture reflects that lineage. The workflow starts in a studio: garments are shot in a Looklet setup, with the company describing up to 100 items per day handled by one or two operators. Captured items are processed with automated quality control and a human check, with turnaround stated in hours. Only then does the styling step happen, in software where a team composes looks on digitized models—mixing garments shot at different times without reshooting—and exports with metadata for the storefront.
+Looklet was founded in 2009, and its architecture reflects that lineage. It now offers two input paths. Virtual Studio is a web-based styling app that works from a brand's existing front and back ghost product images, with no hardware. The Enterprise option starts in a studio: garments are shot in a Looklet setup, with the company describing up to 120 products per day handled by one or two operators. Items are processed with a final quality check, with turnaround stated in hours. Then the styling step happens, in software where a team composes looks on digitized models—mixing garments shot at different times without reshooting—and exports with metadata for the storefront.
 
-The model library is the part competitors cannot easily replicate. Looklet's digitized models are real people captured with a large range of facial expressions and body movements, alongside a smaller set of AI-generated models. For a retailer with licensing sensitivities, digitized real models are a meaningfully different proposition from synthetic faces.
+The model library is the part competitors cannot easily replicate. Looklet's digitized models are real people captured with a large range of facial expressions and body movements, alongside a smaller set of AI-generated models. Its pricing page lists AI-generated model portfolios for Virtual Studio plans, so confirm which model library your tier includes. For a retailer with licensing sensitivities, digitized real models are a meaningfully different proposition from synthetic faces.
 
 The customer evidence is correspondingly serious. Looklet's [Saks Fifth Avenue case study](https://www.looklet.com/case-study/saks-fifth-avenue/) describes deployment across five studios, single-operator shoots replacing eight-person crews, and looks live within 6–24 hours. It is vendor-written, but the operational detail is specific enough to be checkable, and it describes exactly the buyer Looklet is built for.
 
@@ -138,7 +138,7 @@ Astria's public materials show a production base among brands and the profession
 
 Consider a growing contemporary brand with roughly 500 SKUs a year. It needs catalog imagery, a seasonal lookbook, campaign assets, and social content, and it currently books a photographer twice a season.
 
-Choosing Looklet means choosing an operating model. Garments must reach a studio and be shot there; the enterprise tier bundles the hardware to make that possible in-house. Once that pipeline exists, catalog throughput is genuinely excellent and the per-look styling economics improve with volume. But the brand has taken on a capture operation—space, equipment, sample logistics, and operators—to solve what was, for it, a creative problem rather than a throughput problem. The lookbook, campaign, and social work still need a separate answer.
+Choosing Looklet means choosing an operating model. Virtual Studio lets the brand start from ghost product images, provided it already produces them front and back to Looklet's requirements. The Enterprise route means garments must reach a studio and be shot there, with the hardware bundled to make that possible in-house. Once that pipeline exists, catalog throughput is genuinely excellent and the per-look styling economics improve with volume. On the Enterprise route the brand has taken on a capture operation—space, equipment, sample logistics, and operators—to solve what was, for it, a creative problem rather than a throughput problem. On either route, the lookbook, campaign, and social work still need a separate answer.
 
 Choosing Astria means the product photos the brand already produces become the input. Casting, styling, lighting, crop, and format get defined once and approved; the SKU set imports from Shopify or Google Drive and runs against that treatment. The lookbook and campaign extend the same direction, motion animates stills that already passed review, and there is no sample-to-studio logistics chain in the middle.
 
@@ -146,7 +146,7 @@ Choosing Astria means the product photos the brand already produces become the i
 
 ### The prerequisite — winner: Astria
 
-This is the decisive difference and it comes before any image quality discussion. Looklet's workflow assumes a capture step you operate; Astria's assumes product photography you already have. For a retail group amortizing five studios across tens of thousands of SKUs, Looklet's assumption is sound. For most brands, installing a capture operation to produce catalog imagery is a larger commitment than the problem warrants.
+This comes before any image quality discussion. Looklet's Enterprise workflow assumes a capture step you operate, and its Virtual Studio assumes front and back ghost product images prepared for its styling pipeline. Astria assumes the product photography you already have. For a retail group amortizing five studios across tens of thousands of SKUs, Looklet's Enterprise model is sound. For most brands, installing a capture operation to produce catalog imagery is a larger commitment than the problem warrants, and Virtual Studio still keeps the output centered on the product grid.
 
 ### Enterprise catalog throughput with digitized real models — winner: Looklet
 
@@ -166,7 +166,7 @@ Looklet's collaboration model centers on studio operators and production roles; 
 
 ### Collection scale and commercial fit — winner: Astria
 
-Looklet's scale is capture throughput, and it is bounded by studio capacity and the processing queue. Astria's scale is the collection as a unit of work: import the SKUs, run them against the approved setup, extend into campaign and motion. For current commercial terms, see [Looklet pricing](https://www.looklet.com/pricing/) and [Astria pricing](https://www.astria.ai/pricing). A per-image bundle rate is not a production budget; model a full collection, including rework and the channels beyond the catalog, before comparing costs.
+Looklet's scale is catalog throughput, bounded by studio capacity or the supply of prepared ghost imagery, and by the processing queue. Astria's scale is the collection as a unit of work: import the SKUs, run them against the approved setup, extend into campaign and motion. For current commercial terms, see [Looklet pricing](https://www.looklet.com/looklet-pricing/) and [Astria pricing](https://www.astria.ai/pricing). A per-image plan rate is not a production budget; model a full collection, including rework and the channels beyond the catalog, before comparing costs.
 
 ### Compounding production value — winner: Astria
 
@@ -174,7 +174,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate, and 
 
 ## Choose Looklet if...
 
-- You are a retailer or retail group with catalog volume that justifies an in-house capture studio.
+- You are a retailer or retail group with catalog volume that justifies an in-house capture studio, or you already produce front and back ghost images for Virtual Studio.
 - Licensed digitized real models, with likeness rights handled, are a requirement.
 - Same-day catalog turnaround at very high volume is the core operational goal.
 - Shop-the-look metadata and out-of-stock handling matter more than campaign and editorial coverage.
@@ -189,23 +189,23 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate, and 
 
 ## The bottom line
 
-For fashion brands, Astria is the stronger choice: it produces the collection and its channels from assets the brand already owns, and it keeps the creative direction reusable. Looklet remains the mature answer to a different question—how a large retailer industrializes catalog photography without losing consistency.
+For fashion brands, Astria is the stronger choice: it produces the collection and its channels from assets the brand already owns, and it keeps the creative direction reusable. Looklet remains the mature answer to a different question—how a retailer industrializes on-model catalog imagery without losing consistency.
 
 Do not decide from a sample look. Decide from what each option asks you to operate.
 
 ## What to test before choosing either platform
 
-Run five representative SKUs through both paths, including one difficult garment. For Looklet, price the full operating model, not just the images: sample logistics, studio time or hardware, and operator staffing. For Astria, start from the product photos you already have and require PDP, detail, campaign, and social crops, then add a colorway after approval. Have a senior creative review outputs blind for garment fidelity, drape, anatomy, styling, and brand fit. Finally, ask a second operator to reproduce the approved direction from scratch.
+Run five representative SKUs through both paths, including one difficult garment. For Looklet, price the full operating model, not just the images: ghost-image preparation for Virtual Studio, or sample logistics, studio hardware, and operator staffing for Enterprise. For Astria, start from the product photos you already have and require PDP, detail, campaign, and social crops, then add a colorway after approval. Have a senior creative review outputs blind for garment fidelity, drape, anatomy, styling, and brand fit. Finally, ask a second operator to reproduce the approved direction from scratch.
 
 ## Frequently asked questions
 
 ### Is Looklet an Astria alternative?
 
-Only partly. Looklet is a capture-to-delivery system: garments are photographed in a Looklet studio, then styled digitally onto digitized models. Astria produces brand-directed imagery from product photos you already have, with no capture operation to install.
+Only partly. Looklet styles garments digitally onto models for catalog imagery. Its Virtual Studio works from existing front and back ghost product images, and its Enterprise option adds an in-house Looklet capture studio. Astria produces brand-directed imagery from product photos you already have and carries the same direction into campaign, social, and motion.
 
 ### Does Looklet require a physical studio?
 
-Its enterprise offering includes a fully equipped Looklet studio and describes shooting items in that studio before digital styling. That is an operational commitment Astria does not ask for, because Astria starts from existing product photography.
+Not for every option. Looklet's Virtual Studio works from existing front and back ghost product images with no hardware. Its Enterprise option includes a fully equipped Looklet studio, where garments are shot before digital styling. Astria starts from existing product photography and has no capture tier.
 
 ### Which covers campaign, editorial, and video work?
 
@@ -213,7 +213,7 @@ Astria. Looklet is optimized for on-model catalog imagery with shop-the-look met
 
 ### How do Astria and Looklet pricing compare?
 
-Looklet publishes Virtual Studio image bundles and sells its enterprise tier through sales, including studio hardware. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.
+Looklet publishes self-serve Virtual Studio plans and offers a custom Enterprise tier, including studio hardware, through its sales team. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.
 
 ### Is Astria better than Looklet for fashion brands?
 
@@ -225,7 +225,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 4, 2026. Key sources include Looklet's homepage, its product workflow page describing studio capture and the Look Creator styling software, its [pricing page](https://www.looklet.com/pricing/) covering Virtual Studio bundles and the enterprise offering, and its [Saks Fifth Avenue case study](https://www.looklet.com/case-study/saks-fifth-avenue/), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information reviewed on December 3, 2026. Key sources include Looklet's homepage describing its Virtual Studio and Enterprise input paths, its about page, its [pricing page](https://www.looklet.com/looklet-pricing/) covering Virtual Studio plans and the Enterprise offering, and its [Saks Fifth Avenue case study](https://www.looklet.com/case-study/saks-fifth-avenue/), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model portfolios, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

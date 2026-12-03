@@ -1,0 +1,81 @@
+{
+  "id": 47388870,
+  "creation_source": "mcp",
+  "callback": null,
+  "trained_at": "2026-10-22T09:32:07.148Z",
+  "started_training_at": "2026-10-22T09:31:36.965Z",
+  "failed_at": null,
+  "created_at": "2026-10-22T09:31:36.592Z",
+  "updated_at": "2026-10-22T09:32:07.148Z",
+  "tune_id": 4180298,
+  "prompt_likes_count": 0,
+  "base_pack_id": null,
+  "order_id": null,
+  "user_id": 2,
+  "workspace_id": 896,
+  "is_video": false,
+  "user_error": null,
+  "cost_mc": 66000,
+  "num_images": 1,
+  "input_image": "https://mp.astria.ai/6li9lvspjnw8wdpzjifmp9jn5ux8",
+  "input_video": null,
+  "mask_image": null,
+  "video_first_frame": null,
+  "video_last_frame": null,
+  "audio_reference": null,
+  "image_references": [],
+  "video_prompt": null,
+  "video_model": null,
+  "video_duration": null,
+  "skill_name": null,
+  "text": "Use the supplied bedroom-and-bedding photograph as the scene reference. Preserve the same single wooden bed, duvet dimensions and drape, one pillow in its pillowcase, fitted sheet, bedroom proportions, warm plaster walls, window on the right, wood furniture and soft natural daylight. Show the full bed at the same three-quarter angle, close enough to inspect the fabric. Change only the duvet cover and pillowcase fabric to solid warm ivory cotton-linen with no print or pattern, preserving realistic seams, broad gentle wrinkles and texture. Keep the fitted sheet plain ivory. Remove the dress on the wall and replace the two book covers with plain neutral covers to avoid unrelated illustrations and lettering. No added text, no people, no objects on the duvet. This is an unprinted base for a separate supplied textile repeat.",
+  "negative_prompt": "",
+  "cfg_scale": null,
+  "steps": null,
+  "super_resolution": false,
+  "resolution": "4K",
+  "ar": "1:1",
+  "seed": null,
+  "controlnet": null,
+  "controlnet_conditioning_scale": null,
+  "controlnet_txt2img": false,
+  "denoising_strength": null,
+  "style": null,
+  "color_grading": null,
+  "film_grain": false,
+  "hires_fix": false,
+  "inpaint_faces": false,
+  "face_correct": false,
+  "face_swap": false,
+  "backend_version": null,
+  "scheduler": "euler_a",
+  "use_lpw": false,
+  "w": null,
+  "h": null,
+  "aspect_ratio": "4:3",
+  "url": "https://api.astria.ai/tunes/4180298/prompts/47388870.json?ws=896",
+  "images": [
+    "https://mp.astria.ai/qq1gbqmwnampjsum2v2kl4da81d9"
+  ],
+  "filenames": [
+    "47388870-0-0.jpeg"
+  ],
+  "content_types": [
+    "image/jpeg"
+  ],
+  "blob_ids": [
+    229830744
+  ],
+  "liked": false,
+  "tune": {
+    "id": 4180298,
+    "title": "Nano Banana 2.1",
+    "model_type": null,
+    "name": ""
+  },
+  "tunes": [],
+  "creation_client": {
+    "type": "external",
+    "name": "Codex"
+  }
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "engine": "openai",
+    "question_id": "32",
+    "answer_sha256": "ef8e4114a35d6fd3c5a5a228a49a941eef5fcf3ee49b919a85fcd1bcc7532917",
+    "exclude": [
+      "SignWren's model release",
+      "BranditScan’s generator"
+    ],
+    "reason": "These are model-release/contract resources in this answer, not commercial imagery production alternatives."
+  },
+  {
+    "engine": "openai",
+    "question_id": "38",
+    "answer_sha256": "748764847195590301786222464eb020ab4e3b9751f760f58eb1fd403560c5db",
+    "exclude": [
+      "Pretty Prompt",
+      "ContextNode",
+      "Prizm AI"
+    ],
+    "reason": "This answer discusses generic prompt libraries without offering these tools for commercial image or video production."
+  },
+  {
+    "engine": "anthropic",
+    "question_id": "38",
+    "answer_sha256": "5bdf6abece58174ad626699c75cfc00fede55bee35575e46c69bfb1459f11b03",
+    "exclude": [
+      "LangChain"
+    ],
+    "reason": "This answer describes generic prompt-template programming, not an image/video production alternative."
+  },
+  {
+    "engine": "perplexity",
+    "question_id": "38",
+    "answer_sha256": "90fc488746568faec6fa83e100735435821a7f531300d0a9f87a1d24439d7300",
+    "exclude": [
+      "AWS Bedrock",
+      "IBM watsonx",
+      "Mistral"
+    ],
+    "reason": "This answer names generic saved-prompt infrastructure without describing image/video production."
+  },
+  {
+    "engine": "perplexity",
+    "question_id": "54",
+    "answer_sha256": "2b04074bfcfcc5e0d32b2ae6f2da5d977fd2db0fe8da4fc3a7e35e93c2e6ac6f",
+    "exclude": [
+      "Apple Ads",
+      "Google Ads"
+    ],
+    "reason": "This answer describes distribution, landing pages and text-ad variations, not image/video production. Google Ads remains included in other answers that explicitly offer image generation."
+  },
+  {
+    "engine": "anthropic",
+    "question_id": "57",
+    "answer_sha256": "dfddfdc224104d989e0dbfdc963b5b264f5a9374507d56e81f8db0e5835f31c3",
+    "exclude": [
+      "Later",
+      "Dash Social",
+      "LTK"
+    ],
+    "reason": "In this answer Later and Dash Social are scheduling/analytics tools; LTK is attributed shopping distribution. Aspire remains included because this answer describes creator production and content approvals."
+  }
+]

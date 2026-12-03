@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991079-Z1MxjbrZjGtkxQr5xglT",
+  "object": "chat.completion",
+  "created": 1791991079,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Before using **AI model photos** on clothing product pages, check four things first: **truthfulness**, **rights/consent**, **platform rules**, and **clear disclosure**. AI images should not misrepresent the garment or be presented as authentic documentary photos, and several institutions explicitly require AI-generated assets to be labeled as such.[1][5][20]\n\n- **Does the photo accurately show the product?**  \n  The image should match the real garment’s color, print, fit, and key details. Guidance on AI fashion/product imagery warns not to use AI to make products look different from what they are, and to avoid replacing real-life product representation with AI-generated scenes.[3][11][16]\n\n- **Do you have the rights to every person and input involved?**  \n  If the image depicts an identifiable person, you generally need permission/model release; using someone’s likeness or face swap without consent is specifically flagged as prohibited in multiple guidelines.[8][10][12] If you used real-person reference photos, make sure you had permission to do so.[12]\n\n- **Does the AI tool and your sales channel allow commercial use?**  \n  Check the tool’s terms of service and the destination platform’s rules before publishing. A practical checklist from industry guidance is: the AI plan must allow commercial exploitation, the output must not infringe third-party rights, and the marketplace/ad platform must permit AI-generated content.[9][11]\n\n- **Should it be labeled as AI-generated?**  \n  Many policies recommend or require a visible label or metadata disclosure for AI-generated imagery, especially when the image could be mistaken for a real photo.[1][2][14][20] A simple label like “Image created with AI” can reduce buyer confusion.[11]\n\nAlso review the image for **copyright/trademark issues**, background artifacts, and any misleading elements before publishing.[10][12][15] If you keep records of the source photo, prompt, tool, and final output, you’ll be in a much stronger position if a platform or customer questions the listing.[11][16]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://communications.as.cornell.edu/image-resources",
+              "title": "Image Sourcing Guidelines and Resources",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+              "title": "Guidelines for using NASA Images and Media ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tryly.ai/blog/ai-fashion-photos-usage-rights-ad-policy",
+              "title": "AI Fashion Photo Usage Rights & Ad Policy: Complete Guide [2026]",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://tellow.ai/usage-policy/",
+              "title": "Usage Policy - AI Content & Fair Use Guidelines",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://seas.harvard.edu/office-communications/ai-marketing-guidelines",
+              "title": "AI Marketing Guidelines | Harvard John A. Paulson School of ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ott.com/ai-image-policy",
+              "title": "Use of AI in Visual Content",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://piktid.com/blog/ai-model-face-swap/",
+              "title": "How to do AI Model Face Swap Online for photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/generative-ai-content-guidelines.html",
+              "title": "Adobe Stock generative AI content guidelines",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixelbin.io/blog/can-you-use-ai-generated-images-commercially",
+              "title": "www.pixelbin.io › blog › can-you-use-ai-generatedCan you use AI generated images commercially? Rights guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html",
+              "title": "Adobe Generative AI User Guidelines",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.vestiai.com.br/en/blog/usage-rights-best-practices-ai-images",
+              "title": "Usage rights for AI-generated images: what fashion stores ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://christytuckerlearning.com/considerations-for-using-ai-images-ethically/",
+              "title": "Considerations for Using AI Images Ethically",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://piktid.com/blog/how-to-create-an-ai-model-for-only-fans/",
+              "title": "How to Create an AI Model for Only Fans — Safe and Legal - PiktID",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://gta-psg.georgia.gov/document/document/generative-ai-guidelines-responsible-use-gs-25-001/download",
+              "title": "[PDF] Georgia Technology Authority - Generative AI Guidelines for ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://current.org/2024/02/a-users-guide-to-ai-image-generators/",
+              "title": "A user's guide to AI image generators - Current.org",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://nightjar.so/blog/ai-product-photography-legal-guide",
+              "title": "AI Product Photography Legal Guide 2026 - Nightjar.so",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://cloud.google.com/use-cases/text-to-image-ai",
+              "title": "Text-to-image AI | Google Cloud",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.perplexity.ai/help-center/en/articles/10354840-uploading-images-on-perplexity",
+              "title": "www.perplexity.ai · help-center · enUploading Images on Perplexity - Perplexity Help Center",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.apsu.edu/pr-marketing/website/guidelines/ai-images.php",
+              "title": "Guidelines for Using AI-Generated Images",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mcgill.ca/web-services/article/news-policies-directives-tips/best-practices-ai-generated-images-mcgill-websites",
+              "title": "Best practices for AI-generated images on McGill websites",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 447,
+    "total_tokens": 504,
+    "cost": 0.01288,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01288,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012709
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

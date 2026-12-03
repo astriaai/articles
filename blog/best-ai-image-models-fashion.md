@@ -18,6 +18,8 @@ keywords:
 
 **GPT Image 2.5 Sunburst and Flare lead this reference-matched fashion comparison.** The same Sloane identity, yellow sleeveless belted dress, circular-detail gold bag, semantic prompt, 16:9 request, and one-output rule were then used for GPT Image 2, Nano Banana 2, Seedream 5 Pro, Muse, MAI-Image-2.6, and MAI-Image-2.6-Flash.
 
+**Availability check, December 3, 2026:** these are September 2026 findings and have not been rerun. Several tested endpoints are no longer listed in the Astria composer. GPT Image 2.5 Sunburst and Flare have been succeeded on Astria by GPT Image 2.6 Sunburst and Flare, and Seedream 5 Pro by Seedream 5.5. GPT Image 2, MAI-Image-2.6, and MAI-Image-2.6-Flash are not currently listed. Muse Image remains available, and the Nano Banana 2 tune used here is still Astria's catalog default, now routed to Google's Nano Banana 2.1. Requalify the current models on your own references before relying on the rankings of individual cells below.
+
 The result is an inspectable comparison, not a collage of unrelated showcase images. Every output below points to the complete visible source set and reports the prompt ID, requested and actual resolution, and a fidelity limitation.
 
 <!-- truncate -->
@@ -87,7 +89,9 @@ It does not prove a universal ranking. One output cannot estimate retry rates, a
 
 ## Production recommendation
 
-Start with the model whose visible tradeoff matches the job. Use Sunburst for aggressive editorial energy, Flare for product-complete GPT Image 2.5 framing, Nano Banana 2 when accessory presence matters, Seedream for a complete 2K route, Muse when reference separation matters more than exact canvas shape, and MAI only after its native resolution is sufficient for the destination.
+Start with the model whose visible tradeoff matches the job. In this September test, Sunburst suited aggressive editorial energy, Flare product-complete GPT Image 2.5 framing, Nano Banana 2 accessory presence, Seedream a complete-look route, Muse reference separation where exact canvas shape mattered less, and MAI only destinations its native resolution could serve.
+
+On Astria today (checked December 3, 2026), test GPT Image 2.6 Sunburst and Flare where you would have used GPT Image 2.5, and Seedream 5.5 where you would have used Seedream 5 Pro. We have not run this brief on those successors, so treat the roles above as hypotheses for them.
 
 Then rerun the actual SKU and identity. Keep the source set, semantic prompt, aspect ratio, and output count fixed, and review the original download rather than a web derivative.
 

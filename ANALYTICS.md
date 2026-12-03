@@ -40,9 +40,15 @@ custom events with explicit `send_to` routing, using one gtag.js script.
 Use the **existing main-site web stream's measurement ID**, after verifying its
 ownership and consent setup. Sharing that stream and its default first-party
 cookies across the same `www.astria.ai` host makes article-to-product journeys
-observable in the main property. No cross-domain linker or internal UTM tags
-are needed for `/articles/` → `/prompts` on the same host. Do not add UTMs to
-internal CTAs: they obscure the original acquisition source.
+observable in the main property without a cross-domain linker.
+
+The sidebar’s **Start creating** and skill buttons forward the landing URL’s
+`utm_*` parameters with their original values and encoding. On an untagged
+visit each link uses `utm_source=astria_articles`, `utm_medium=internal`, the
+article slug as `utm_campaign`, and `utm_content=sidebar_cta`. A recognized ad
+click ID without UTMs is forwarded on its own. The handoff uses the existing
+attribution capture across article navigation and keeps the destination’s
+existing query parameters.
 
 The reported 93% Direct share is an audit input, not a proven diagnosis from
 repository code. Separate collection can obscure journeys; untagged campaigns,

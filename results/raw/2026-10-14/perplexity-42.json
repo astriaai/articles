@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991222-Q9mTKDmKTZgnI6kqbOw8",
+  "object": "chat.completion",
+  "created": 1791991222,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The fastest way to scale product images across many colors is to create **one high-quality base photo per angle**, then generate the color variants from that single source instead of reshooting every SKU. Tools like Photoroom explicitly recommend photographing the product once, defining the real colorways, generating variants, validating the color against a physical reference, and attaching each image to the correct product variant before publishing[1].\n\nA practical workflow is:\n\n- Shoot a **clean master image** with fixed framing, lighting, and background so every variant starts from the same baseline[3][4].\n- Use a **precise color reference** such as a hex code, Pantone value, supplier swatch, or reference photo before generating variants[1][9].\n- Generate only the shades that actually exist, rather than making extra “close enough” versions[1].\n- Keep the composition locked: same angle, crop, shadows, and padding across all colors so shoppers can compare variants easily[4][14].\n- Use **batch editing** or a catalog tool to apply the same background, export settings, and marketplace formatting across many images at once; Photoroom says its Batch mode can process up to 250 images at once[2].\n- Add a quality-control step: compare the generated image to the real product or swatch, and check white balance, brightness, and hue before publishing[1][8][9].\n\nIf you’re using AI or automated recoloring, consistency matters more than speed alone. Guidance from design and photo-editing sources emphasizes neutral lighting, locked white balance, and a standard sRGB/export workflow to reduce color shifts across screens[4][8][18][20].\n\nIf you want, I can turn this into a **step-by-step production SOP** for your studio, agency, or Shopify catalog.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-create-product-color-variants-without-reshooting",
+              "title": "How to Create Product Color Variants Without Reshooting | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/use-cases/product-variant-image-generation",
+              "title": "E‑commerce product variant image generation at catalog scale",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/scale-ecommerce-product-image-generator",
+              "title": "How to Scale E-commerce with a Product Image Generator",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mageplaza.com/blog/ecommerce-product-photography.html",
+              "title": "eCommerce Product Photography: Best Practices for Better ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/product-photography-ideas",
+              "title": "E‑Commerce product photography for consistent catalog creation",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/consistent-ai-product-images",
+              "title": "Keep AI Product Images Consistent Across SKUs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.artiencegroup.com/en/column/chromatics/business/003.html",
+              "title": "Product Colors To develop optimal color variations - Artience",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/professional-product-photography-standards",
+              "title": "How to Achieve Professional Product Photography Standards in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixelz.com/photo-color-correction-service/",
+              "title": "Photo Color Correction Services",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.whitewall.com/us/magazine/guides/digital-image/image-optimizations",
+              "title": "Image optimizations | WhiteWall Guides",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ixdf.org/literature/topics/color-modes",
+              "title": "What are Color Modes? — updated 2026 | IxDF",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/create-realistic-ai-product-photos",
+              "title": "How to Create Realistic AI Product Photos: Step-by-Step Pro Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/white-background-product-photography",
+              "title": "www.designkit.com · blog · white-background-productWhite Background Product Photography Guide & Tips 2026 ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/product-catalog/shopify/add-color-variants",
+              "title": "Create Color Variants for Shopify Product Images",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/ecommerce-photos-without-photoshoot",
+              "title": "Create Ecommerce Product Photos Without a Photoshoot ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagify.io/blog/best-practices-product-images/",
+              "title": "12 Best Practices for Your Product Images",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://business.adobe.com/blog/basics/guide-effective-product-photography",
+              "title": "Photo Editing For The Best...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/115603781-how-to-color-correct-product-images-in-adobe-lightroom-and-minimize-returns",
+              "title": "How to batch edit in Lightroom...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/product-image-optimisation-guide-for-e-commerce-success",
+              "title": "Product Image Optimisation Guide for E-Commerce ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/one-photo-into-etsy-listing-images",
+              "title": "How to Turn One Photo into 10 Etsy Listing Images Fast",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 376,
+    "total_tokens": 433,
+    "cost": 0.01181,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01181,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.011639
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

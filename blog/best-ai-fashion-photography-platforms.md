@@ -138,6 +138,8 @@ For brands producing collections. The distinguishing question: can an approved c
 
 **Rawshot** — a dedicated AI fashion studio with substantial model, camera, and background libraries. Strong on breadth of presets. [Full comparison](./astria-vs-rawshot-fashion-ai.md).
 
+**Modelia** — outfit assembly, pose variations, accessory tools and a published Shopify workflow for fashion images and video. Test each SKU and the reuse of an approved look on your next outfit. [Astria vs Modelia](./astria-vs-modelia-fashion-ai.md) (reviewed October 26, 2026).
+
 **Botika** — an established on-model generation platform with an ecommerce orientation and published case studies. [Full comparison](./astria-vs-botika-fashion-ai.md).
 
 **Caimera** — strong creator-led go-to-market and published case-study material. [Full comparison](./astria-vs-caimera-fashion-ai.md).
@@ -153,6 +155,10 @@ For brands producing collections. The distinguishing question: can an approved c
 **FashionLab** — a talent-marketplace model, pairing brands with creators. [Full comparison](./astria-vs-fashionlab-fashion-ai.md).
 
 **Higgsfield** — a broad AI-native creative suite with serious fashion stills, product content, and cinematic video depth. Strongest when model choice, camera control, VFX, UGC, and editing-tool integrations matter; less fashion-specific in how a collection is organized. [Full comparison](./astria-vs-higgsfield-fashion-ai.md).
+
+**Artiso** — collection design, pre-production and visual content in one advertised workflow. Evaluate technical handoff separately from the accuracy and repeatability of launch imagery. [Astria vs Artiso](./astria-vs-artiso-fashion-ai.md) (reviewed October 29, 2026).
+
+**Weon Studio** — fashion imagery, targeted retouching and bulk production, with separate Weon products for shopper sizing and a pilot dressing-room experience. Test revisions and operator handoff on the same garment references. [Astria vs Weon](./astria-vs-weon-fashion-ai.md) (reviewed October 29, 2026).
 
 ## Virtual try-on
 

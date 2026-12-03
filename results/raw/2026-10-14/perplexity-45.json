@@ -1,0 +1,219 @@
+{
+  "id": "gen-1791991242-YSnDFrQht7E0V3QzA2eq",
+  "object": "chat.completion",
+  "created": 1791991242,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes — you can automate product photography workflows from either a **folder** or a **spreadsheet** of products, and several tools support batch processing and API-driven pipelines. For example, n8n workflows can pull images from **Google Drive** or **Google Sheets**, generate prompts, create new product scenes, and save results back automatically[1][7]. Platforms like **Photoroom** also support batch editing and API integration so you can process new SKUs as they arrive from a **PIM, DAM, or e-commerce system** rather than handling each image manually[8][9][11].\n\nIf your source is a **folder**, the most straightforward setup is:\n- Watch a cloud folder such as Google Drive, Dropbox, or SharePoint for new product images[1][3][10].\n- Run background removal, cropping, relighting, or scene generation automatically[3][8][11].\n- Export the finished images back to the same folder or into a catalog system[1][8].\n\nIf your source is a **spreadsheet**, you can use rows as the input list:\n- Store fields like product name, image URL, prompt, or output status in Google Sheets or a CSV[7].\n- Trigger automation when new rows appear or when a sheet is updated[7][10].\n- Generate or edit product photos in batch and write the output links back into the sheet[7].\n\nA practical choice depends on your goal:\n- Use **folder-based automation** if you already have product images organized in Drive/Dropbox and want minimal setup[1][10].\n- Use **spreadsheet-based automation** if you need more control over metadata, prompts, approvals, or batch tracking[7].\n- Use **API-based tools** like Photoroom or similar services if you want the workflow embedded into your commerce stack and scaled across many SKUs[8][9][11].\n\nThe main limitation is that automation quality still depends on input quality: clean source images, consistent file naming, and clear metadata improve results[1][16][18].",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://n8n.io/workflows/6151-make-every-product-photo-look-like-a-luxury-ad-fully-automated-ai-google-drive/",
+              "title": "How It Works",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.intempt.com/studio/catalog-production",
+              "title": "AI Catalog Production at Scale | Intempt Studio",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://docs.pdf4me.com/integration/power-automate/image/crop-image/",
+              "title": "Crop Image in Power Automate",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/",
+              "title": "Japan Racing JR-26 17x10 Machined Silver",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://paperform.co/templates/product-photography-intake-form/",
+              "title": "Product Photography Intake Form Template for eCommerce Brands ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://paperform.co/templates/product-photography-scope-of-work-form/",
+              "title": "Product Photography Scope of Work Form Template | Paperform",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://n8n.io/workflows/3700-automated-generation-of-ai-advertising-photos-for-product-marketing/",
+              "title": "Automated generation of AI advertising photos for product ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/ai-product-photography/e-commerce",
+              "title": "AI Product Photography for E‑Commerce Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/ai-product-photography",
+              "title": "AI Product Photography to Boost Online Sales",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-product-photography",
+              "title": "AI Product Photography for E-commerce: Important Things ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/use-photoroom-api-product-photography",
+              "title": "How to use Photoroom's API to scale AI product photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/automating-image-creation",
+              "title": "Automated Image Creation for Product Photography | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/best-ai-product-photography-tools-for-ecommerce",
+              "title": "www.designkit.com · blog · best-ai-productBest AI Product Photography Tools for Ecommerce Brands in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/category/8",
+              "title": "Automate your workflow - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/how-can-automated-product-photography-help-you-cost-optimization",
+              "title": "How can automated product photography help you with ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/ecommerce-photos-without-photoshoot",
+              "title": "Create Ecommerce Product Photos Without a Photoshoot ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/buyers-guide-what-to-look-for-when-buying-a-product-photography-system",
+              "title": "Buyer's guide: what to look for when buying a product ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/create-realistic-ai-product-photos",
+              "title": "How to Create Realistic AI Product Photos: Step-by-Step Pro Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/brand-compliance-automation",
+              "title": "How to ensure brand compliance in automated product photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 429,
+    "total_tokens": 484,
+    "cost": 0.0126,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0126,
+      "upstream_inference_prompt_cost": 0.000165,
+      "upstream_inference_completions_cost": 0.012435
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

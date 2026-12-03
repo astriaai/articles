@@ -17,6 +17,12 @@ const comparisonCluster = new Set([
   'best-nano-banana-photoshop-plugins.md',
 ]);
 
+// Market surveys of what third-party studios charge for creative work may cite
+// typical price ranges. The pricing rule covers Astria's own rates.
+const marketPriceSurveys = new Set([
+  'ai-fashion-photography-cost.md',
+]);
+
 test('articles do not publish fixed prices, credit allowances, or promotional generation amounts', () => {
   const forbidden = [
     /(?:US)?[$€£]\s?\d/,
@@ -27,7 +33,7 @@ test('articles do not publish fixed prices, credit allowances, or promotional ge
   ];
   const violations = [];
 
-  for (const article of articles) {
+  for (const article of articles.filter(({name}) => !marketPriceSurveys.has(name))) {
     for (const pattern of forbidden) {
       if (pattern.test(article.body)) violations.push(`${article.name}: ${pattern}`);
     }

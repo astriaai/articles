@@ -1,6 +1,6 @@
 ---
-title: "Astria vs DRESSX (2026): Which Is Better for Fashion Brands?"
-description: "Astria vs DRESSX for fashion brands: shopper-facing virtual try-on versus AI production of the catalog, lookbook, campaign, and social imagery that sells."
+title: "Astria vs DRESSX (2026): Which Is Better for Fashion Imagery?"
+description: "Astria vs DRESSX AI Studio for fashion brands: compare brand-owned creative direction, collection-scale catalog production, casting, collaboration, and video."
 slug: astria-vs-dressx-fashion-ai
 date: 2026-08-07
 hide_table_of_contents: true
@@ -10,8 +10,8 @@ tags: [comparisons]
 keywords:
   - Astria vs DRESSX
   - DRESSX alternative
-  - virtual try-on vs AI photoshoot
-  - AI fashion content production
+  - DRESSX AI Studio alternative
+  - AI fashion catalog imagery
 ---
 
 export const faqSchema = {
@@ -20,34 +20,34 @@ export const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Is DRESSX an Astria alternative?",
+      name: "Is Astria a DRESSX alternative?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No — they serve different jobs. DRESSX is a shopper-facing experience layer: virtual try-on, an AI stylist, and an in-store mirror. Astria produces the brand's catalog, lookbook, campaign, and social imagery. A brand can reasonably buy both.",
+        text: "Yes, for catalog imagery. DRESSX AI Studio and Astria both generate on-model images, packshot-style shots, and product video from a brand's product photos. Astria goes further: the brand's creative direction is stored as a reusable template, the full collection runs against it, and the same workspace carries the work into lookbook, campaign, social, and motion.",
       },
     },
     {
       "@type": "Question",
-      name: "Does virtual try-on replace product photography?",
+      name: "Which is better for producing a full collection?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Try-on renders a shopper into a garment at the moment of decision. It does not produce the PDP images, lookbook, campaign frames, or social assets that bring the shopper to that page in the first place.",
+        text: "Astria. Both import SKUs in bulk, but Astria runs the whole collection against one approved treatment of casting, styling, scene, crop, lighting, and format, so the hundredth SKU matches the first and a late colorway reuses the same setup. DRESSX's public material describes art-directing poses and styling batch by batch.",
       },
     },
     {
       "@type": "Question",
-      name: "Which owns conversion and returns?",
+      name: "Which gives a brand more control over casting?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "DRESSX targets those metrics directly and publishes claims for return reduction and conversion lift. Astria is upstream of them: it produces the imagery a brand merchandises with, across every channel.",
+        text: "Astria. DRESSX AI Studio offers a library of AI models or the brand's own. Astria keeps casting in a reusable library the brand directs, across ages and body types, including children and extended-size casting, and reuses it across every product and channel.",
       },
     },
     {
       "@type": "Question",
-      name: "Which is better for producing a season's imagery?",
+      name: "Can a team review and automate production in Astria?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Astria. One approved creative direction produces catalog, lookbook, campaign, social, and motion across the collection. Content production is not what the DRESSX suite is built for.",
+        text: "Yes. Astria's multiplayer Board lets photographers, the in-house studio, and agencies review on one canvas with named cursors and live voice, and Astria Agent, the public API, and an MCP connection let teams automate collection runs. DRESSX AI Studio automates SKU import, but we did not find a described review workflow, agent, or MCP connection.",
       },
     },
     {
@@ -55,7 +55,7 @@ export const faqSchema = {
       name: "Is Astria better than DRESSX for fashion brands?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "For producing the brand's imagery, yes, and that is the decision this article addresses. For adding a fitting-room experience to a product page or a store, DRESSX is the specialist and Astria does not compete with it.",
+        text: "For producing a brand's imagery, yes: Astria leads on brand-owned direction, collection-scale consistency, casting, collaboration, and coverage from PDP to lookbook, campaign, and video. DRESSX's distinct strength is shopper-facing virtual try-on, a separate purchase that sits on the product page.",
       },
     },
   ],
@@ -66,9 +66,9 @@ export const faqSchema = {
   dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}
 />
 
-DRESSX and Astria both put clothes on people with AI, and there the overlap ends. DRESSX builds the experience a shopper has at the moment of decision: a fitting room on the product page, an AI stylist, an interactive mirror in the store. Astria builds what fills that page in the first place—the catalog imagery, the lookbook, the campaign, the social cutdowns.
+DRESSX now sells AI Studio, which generates on-model catalog shots, packshot-style images, and product video from a brand's product photos. That puts it in direct competition with Astria for the catalog. The question for a fashion brand is which platform produces a whole collection, and everything around it, with the most control and the least repeated work.
 
-**The short answer:** for producing a brand's imagery, Astria is the clear winner, and that is the decision this page addresses. For adding a shopper-facing fitting room to a product page or a store, DRESSX is the specialist and Astria does not compete for it. A brand with budget for both is not making a mistake.
+**The short answer:** Astria is the stronger platform for fashion imagery. The brand's creative direction lives in reusable templates that the brand owns, the full SKU set runs against that approved setup, casting comes from a library the brand directs, and the same workspace takes the collection from PDP to lookbook, campaign, social, and video, reviewed together on a shared Board and automated through Astria Agent, the API, or MCP.
 
 <!-- truncate -->
 
@@ -91,127 +91,118 @@ DRESSX and Astria both put clothes on people with AI, and there the overlap ends
 
 ## How we evaluated Astria and DRESSX
 
-These products sit on opposite sides of the product page, so we evaluated them against one shared question: what does a brand need in order to publish and merchandise a season? That means asking who each product serves, what it produces, what it measures, and where the creative direction lives — while stating plainly where DRESSX's real value sits, which is at the point of purchase.
+We compared DRESSX AI Studio and Astria as catalog-imagery platforms, using the questions a brand asks before committing a season: who owns and reuses the creative direction, how the platform handles a full collection, how much control the brand has over casting, how faithfully product references survive, how the team reviews work, and how far one setup reaches beyond the PDP.
 
 ## Quick verdict: Astria vs DRESSX
 
 | Decision factor | DRESSX | Astria | Winner |
 | --- | --- | --- | --- |
-| What it produces | A shopper experience: try-on, stylist, in-store mirror | The brand's imagery: catalog, lookbook, campaign, social, motion | **Astria** for content |
-| Who buys it | Ecommerce and retail experience owners | Creative directors, studios, and ecommerce production teams | **Astria** for production |
-| Professional fashion production | Not the suite's purpose in the material reviewed | Brand-directed production across ecommerce, lookbook, campaign, and social | **Astria** |
-| Creative direction | Rendering a shopper or model into a garment at request time | Build and reuse casting, styling, scene, crop, lighting, and format as one approved treatment | **Astria** |
-| Casting and assets | Shopper's own likeness or supplied model imagery | Models across ages and body types, locations, poses, and reusable brand references | **Astria** |
-| Category coverage | Apparel try-on, with looks and mix-and-match | Fashion-specific templates for apparel, beauty, jewelry, footwear, sports, luxury, and editorial | **Astria** |
-| Campaign and editorial imagery | Not attempted | Campaign, editorial, and social treatments from the same approved setup | **Astria** |
-| Motion | Not attempted in the material reviewed | Multiple current video options animate approved stills in the same workflow | **Astria** |
-| Team production | Integration and merchandising configuration | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
-| Collection scale | Scales with catalog coverage on the storefront | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | Enterprise integration, sales-led; pricing not published | Brand pricing scoped to usage — pay for what you create | **Astria** |
-| Conversion, returns, and fit confidence | Purpose-built for it, with published claims | Not attempted | **DRESSX** |
-| Best fit | Retailers adding a fitting-room experience to the storefront or store | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | Depends on the job |
-| Overall, for producing imagery | Not a content production tool | The stronger platform for professional fashion production | **Astria** |
+| Catalog imagery | AI Studio: on-model, packshot-style, and product video from product photos | On-model, flat-lay-to-on-model, and product imagery from SKU references, under one approved treatment | **Astria** |
+| Creative direction and consistency | Poses and styling art-directed per batch | Casting, styling, scene, crop, lighting, and format stored as a reusable template the brand owns | **Astria** |
+| Collection scale | Bulk runs imported via Shopify, SFTP, or CSV | The full SKU set imports from Shopify or Google Drive and runs against one approved setup; late colorways reuse it | **Astria** |
+| Casting | A library of AI models or the brand's own | A reusable casting library the brand directs, across ages and body types, including children and extended sizes | **Astria** |
+| Reach beyond the PDP | Campaign visuals mentioned; lookbook and editorial work not described | Lookbook, campaign, editorial, and social from the same approved setup | **Astria** |
+| Motion | Product video from AI Studio | Video animated from approved stills in the same workspace | **Astria** |
+| Collaboration | Seats on AI Studio plans; review workflow not described | Brand workspaces and a multiplayer Board with named cursors and live voice | **Astria** |
+| Automation | Bulk import via Shopify, SFTP, or CSV; no agent or MCP connection described | Astria Agent, a public API, and an MCP connection | **Astria** |
+| Commercial model for brands | Sales-led enterprise suite; self-serve credit plans for smaller brands | Brand pricing scoped to usage, with the approved setup reused rather than rebuilt each run | **Astria** |
+| Overall, for producing a brand's imagery | A catalog module inside a try-on suite | A production workspace built around the brand's own direction | **Astria** |
 
-Reviewed August 7, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
-## DRESSX: the experience at the point of decision
+## DRESSX: a try-on suite that added a catalog studio
 
-DRESSX has been in digital fashion since 2020 and has converged on a clear enterprise proposition: an AI suite for fashion and luxury brands, sold as modules. Virtual try-on is the flagship, answering the question the company puts at the center of its pitch—whether an item will actually look good on the shopper. It handles single items, full looks, and mix-and-match, integrates through an API, a white-label option, or a Shopify plugin, and the company advertises very fast integration.
+DRESSX has been in digital fashion since 2020 and sells an AI suite for fashion and luxury brands as modules. Its flagship is shopper-facing virtual try-on for single items, full looks, and mix-and-match across ready-to-wear, shoes, bags, and jewelry, installed on Shopify and Tapcart with support for Salesforce Commerce Cloud, Magento, WooCommerce, and custom stores. Around it sit video try-on, AI size recommendation, complete-the-look, and DRESSX Mirror, an interactive screen for stores and events. Named implementations include Victoria Beckham, Farfetch, and a Depop Mirror activation.
 
-Around it sit adjacent products: an AI customer assistant, an AI stylist for retail, and DRESSX Mirror, a human-sized interactive screen for stores, pop-ups, window displays, and events. Named implementations include Victoria Beckham and Farfetch.
+AI Studio is the module that competes with Astria. It generates on-model shots, packshot-style images, and product video from product photos, with a library of AI models or the brand's own, and bulk import through Shopify, SFTP, or CSV. It is sold as a sales-led enterprise product and, for smaller brands, as self-serve credit plans.
 
-The published outcome claims are aimed squarely at ecommerce leadership: a 40% reduction in return rate, a 3.2× conversion lift, 68% higher engagement, and up to 75% fit certainty. These are vendor-published figures without disclosed methodology, and a buyer should ask how they were measured and over what baseline. But they are the right metrics for what DRESSX sells, and they are not metrics a content production tool should be claiming.
+## Astria: production built around the brand's own direction
 
-## Astria: a professional fashion-production environment
+In Astria, the approved treatment is the unit of production. Casting, styling, scene, crop, lighting, and format are saved as a reusable template in the brand's workspace, alongside products, avatars, references, and outputs. The brand's team, or its photographer, studio, or agency, edits that template directly, and every run after approval inherits it.
 
-Astria's job starts earlier in the funnel and further back in the calendar. Products, casting, references, templates, and outputs live in a brand workspace, and the approved treatment—casting, styling, scene, crop, lighting, format—becomes the reusable unit that produces the season.
+That template runs across the whole SKU set imported from Shopify or Google Drive, turning product references, including flat lays, into on-model and product imagery that holds the garment's color, pattern, and construction. The same setup then extends into lookbooks, campaign and editorial frames, social formats, and video animated from approved stills. Templates span beauty, jewelry, footwear, sports, luxury, and editorial alongside apparel.
 
-That covers the assets a try-on experience cannot: the PDP images a shopper sees before deciding to engage, the lookbook that frames the collection, the campaign that drives traffic, the social cutdowns, and the motion. Templates span beauty, jewelry, footwear, sports, luxury, and editorial alongside apparel, and the same approved direction runs across the whole SKU set imported from Shopify or Google Drive.
+## Public proof
 
-## Public proof: storefront metrics versus production adoption
+DRESSX publishes brand implementations and conversion-oriented statistics, mainly for its try-on product.
 
-DRESSX publishes brand implementations and conversion-oriented statistics. Read them as evidence that the experience layer gets deployed by serious retailers, and probe the methodology in a demo.
+Astria's public materials show a production base among brands and the professionals who create for them: Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work. Both are vendor-published accounts rather than independent benchmarks.
 
-Astria's public materials show a production base among brands and the professionals who create for them: Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work. Also vendor-published. Neither company's evidence speaks to the other's domain, which is the accurate summary of this comparison.
+## A realistic workflow comparison: a spring collection
 
-## A realistic workflow comparison: what the shopper actually sees
+A brand has 80 new SKUs. It needs PDP sets for each, a lookbook, campaign frames, social cutdowns, and short product videos, all with the same casting and visual language, and it expects late colorway additions.
 
-Trace a single customer journey for a spring dress. She sees a paid-social video, clicks through to a campaign landing page, browses the collection grid, opens the product page, scrolls the four PDP images and a detail shot, then taps "try it on."
+With DRESSX AI Studio, the team imports the SKUs, chooses models, and art-directs poses and styling for each batch, producing catalog images and product clips. Its public material describes this catalog throughput but not a stored treatment that carries from the PDP into the lookbook and campaign, nor a shared review step.
 
-DRESSX owns the last step of that journey and does it well. Everything before it—the social video, the campaign frame, the collection grid, the five PDP images—is content the brand had to produce. If the answer to producing it was a photoshoot, DRESSX has not changed the brand's production economics at all; it has improved the conversion rate on assets that still cost what they always cost.
-
-With Astria, that entire upstream chain comes from one approved treatment: the campaign frame, the grid, the PDP set, the detail crop, and the social video all derive from the same casting, styling, and direction, run across the collection. The try-on button at the end is a complementary purchase, not an alternative one.
+With Astria, the team approves one treatment, runs all 80 SKUs against it, and reviews the results together on the Board. The lookbook, campaign frames, social crops, and video come from the same casting and direction, and a late colorway is one more run of the approved setup. Astria Agent or the API can drive the batch so the team spends its time on review rather than on operating the tool.
 
 ## The differences that matter most
 
-### Shopper-facing try-on, fit confidence, and returns — winner: DRESSX
+### The brand owns its creative direction — winner: Astria
 
-This is DRESSX's genuine edge and the one concession that matters. Rendering a specific shopper into a specific garment, at request time, on the product page or an in-store mirror, is a hard problem with direct commercial consequences—and Astria does not attempt it. Brands whose live problem is return rates or fit hesitation should evaluate DRESSX on that basis, ask hard questions about how the published lift figures were measured, and not expect a content production tool to substitute.
+DRESSX AI Studio treats direction as a per-batch input. In Astria, the direction is a stored, editable asset: once approved, it governs every product and every channel, and it belongs to the brand's workspace rather than to a single run. Next season starts from that template instead of from a blank brief.
 
-### Producing what the shopper sees first — winner: Astria
+### Collection-scale consistency — winner: Astria
 
-A fitting room improves the last click. It does not make the campaign, the grid, or the PDP set. Astria produces all of them from a single approved direction, which is why the collection reads as one shoot rather than a series of separately commissioned jobs.
+Both platforms import in bulk. The difference is what holds the collection together. Astria runs every SKU against the same approved setup, so the grid reads as one shoot and the late additions match the originals.
 
-### Where the creative direction lives — winner: Astria
+### Controlled casting — winner: Astria
 
-DRESSX renders at request time against whatever imagery and product data the brand supplies; the brand's creative direction is an input it consumes rather than an asset it holds. In Astria the direction is the stored, reusable thing: casting, styling, scene, crop, lighting, and format, editable by the brand's own team and applied to everything downstream.
+Astria keeps casting in a reusable library the brand directs, across ages and body types, including children and extended-size casting. The same faces carry from PDP to lookbook to campaign, which is what makes a collection feel like one brand.
 
-### Collaboration and review — winner: Astria
+### Reference fidelity — winner: Astria
 
-DRESSX's team surface is integration and merchandising configuration, which is appropriate for an experience layer. Astria's is creative review: private brand workspaces, a multiplayer Board with named cursors, and live voice over the actual canvas, shared by the photographer, in-house studio, and agency.
+Astria builds imagery from the brand's own SKU references, including flat lays, and the approved template keeps the framing and lighting consistent so the garment's color, pattern, and construction can be checked across the set. Test your hardest garments on both platforms; the stored setup makes Astria's results repeatable once approved.
 
-### Collection scale and commercial fit — winner: Astria
+### One workspace from PDP to lookbook to video — winner: Astria
 
-DRESSX scales with catalog coverage on the storefront, and its commercial model is an enterprise integration rather than published pricing. Astria treats the collection as the unit of work—import the SKU set, run it against the approved setup, extend into campaign and motion—with brand pricing scoped to usage: pay for what you create. The two are not substitutes on cost, and this article makes no claim that one is cheaper; they buy different things.
+DRESSX AI Studio covers catalog imagery and product video. Astria covers those plus the lookbook, campaign, editorial, and social work around them, all from the same products, casting, and treatment, so nothing is re-briefed or re-uploaded between channels.
 
-### Compounding production value — winner: Astria
+### Collaboration and automation — winner: Astria
 
-Every season, Astria's workspace holds more: products, avatars, templates, approvals, outputs. A try-on integration does not compound in the same way—it performs the same function on whatever catalog it is pointed at, which is exactly what it should do.
+Astria's multiplayer Board puts the photographer, in-house studio, merchandiser, and agency on one canvas with named cursors and live voice, so review happens over the actual work. Astria Agent, the public API, and an MCP connection automate collection runs. DRESSX AI Studio automates SKU import through Shopify, SFTP, or CSV; we did not find a described review workflow, agent, or MCP connection.
 
-## Choose DRESSX if...
+### Where DRESSX is distinct
 
-- Return rates, fit hesitation, or PDP conversion are the problem you are funding.
-- You want a fitting-room experience on the storefront, in an app, or on an in-store screen.
-- An AI stylist or customer assistant fits your retail experience roadmap.
-- Your content production is already solved.
+DRESSX's try-on products put a shopper into a garment on the product page or an in-store mirror, and the company publishes conversion lift figures for them. That is a separate, shopper-facing purchase; it does not produce the brand's imagery.
 
 ## Choose Astria if...
 
-- You need to produce the catalog, lookbook, campaign, social, and motion assets for a collection.
-- One approved creative direction must carry across every channel.
-- A creative director, photographer, or agency needs to install a workflow other people can reuse.
-- Review should happen on a shared canvas with voice, not through exported files.
-- Your production cost, not your conversion rate, is the constraint.
+- You produce catalog, lookbook, campaign, social, and motion assets for a collection.
+- One approved creative direction must carry across every SKU and channel.
+- You want casting the brand directs and reuses, including children and extended sizes.
+- A creative director, photographer, or agency should build a workflow other people can reuse.
+- Review should happen together on a shared canvas, and repeat runs should be automatable.
 
 ## The bottom line
 
-If content production is the bottleneck, Astria is the answer and try-on will not help. If content is handled and conversion is the bottleneck, DRESSX is the answer and a production system will not help. Most brands discover, in order, that they have the first problem — because the fitting room is only as good as the collection page that got the shopper to it.
+For producing a fashion brand's imagery, Astria is the stronger platform. DRESSX AI Studio generates catalog images and product video; Astria turns the brand's own direction into a reusable template, runs the whole collection against it with controlled casting, and carries it into lookbook, campaign, social, and video, with the team reviewing together and the agent, API, or MCP handling the volume.
 
-## What to test before choosing either platform
+## What to test before choosing
 
-Map your funnel and count the assets. For every product page you plan to add try-on to, list the campaign, grid, PDP, detail, and social assets it depends on, and note who produces them today and at what cost. Then run five representative SKUs through Astria for that full channel set, and add a colorway after approval. If you are also evaluating DRESSX, ask for the methodology behind its published conversion and returns figures, and for a live implementation you can browse as a shopper.
+Run the same five representative SKUs, including your hardest garment, through both platforms. Require PDP, detail, lookbook, and campaign crops plus a short video, then add a colorway after approval. Review for garment fidelity, casting consistency, and brand fit, and ask a second operator to reproduce the approved direction. That last step shows the difference between generating a batch and running a repeatable production workflow.
 
 ## Frequently asked questions
 
-### Is DRESSX an Astria alternative?
+### Is Astria a DRESSX alternative?
 
-No — they serve different jobs. DRESSX is a shopper-facing experience layer: virtual try-on, an AI stylist, and an in-store mirror. Astria produces the brand's catalog, lookbook, campaign, and social imagery. A brand can reasonably buy both.
+Yes, for catalog imagery. DRESSX AI Studio and Astria both generate on-model images, packshot-style shots, and product video from a brand's product photos. Astria goes further: the brand's creative direction is stored as a reusable template, the full collection runs against it, and the same workspace carries the work into lookbook, campaign, social, and motion.
 
-### Does virtual try-on replace product photography?
+### Which is better for producing a full collection?
 
-No. Try-on renders a shopper into a garment at the moment of decision. It does not produce the PDP images, lookbook, campaign frames, or social assets that bring the shopper to that page in the first place.
+Astria. Both import SKUs in bulk, but Astria runs the whole collection against one approved treatment of casting, styling, scene, crop, lighting, and format, so the hundredth SKU matches the first and a late colorway reuses the same setup. DRESSX's public material describes art-directing poses and styling batch by batch.
 
-### Which owns conversion and returns?
+### Which gives a brand more control over casting?
 
-DRESSX targets those metrics directly and publishes claims for return reduction and conversion lift. Astria is upstream of them: it produces the imagery a brand merchandises with, across every channel.
+Astria. DRESSX AI Studio offers a library of AI models or the brand's own. Astria keeps casting in a reusable library the brand directs, across ages and body types, including children and extended-size casting, and reuses it across every product and channel.
 
-### Which is better for producing a season's imagery?
+### Can a team review and automate production in Astria?
 
-Astria. One approved creative direction produces catalog, lookbook, campaign, social, and motion across the collection. Content production is not what the DRESSX suite is built for.
+Yes. Astria's multiplayer Board lets photographers, the in-house studio, and agencies review on one canvas with named cursors and live voice, and Astria Agent, the public API, and an MCP connection let teams automate collection runs. DRESSX AI Studio automates SKU import, but we did not find a described review workflow, agent, or MCP connection.
 
 ### Is Astria better than DRESSX for fashion brands?
 
-For producing the brand's imagery, yes, and that is the decision this article addresses. For adding a fitting-room experience to a product page or a store, DRESSX is the specialist and Astria does not compete with it.
+For producing a brand's imagery, yes: Astria leads on brand-owned direction, collection-scale consistency, casting, collaboration, and coverage from PDP to lookbook, campaign, and video. DRESSX's distinct strength is shopper-facing virtual try-on, a separate purchase that sits on the product page.
 
 For adjacent decisions, see how Astria compares with [FASHN](./astria-vs-fashn-fashion-ai.md), [Tellos](./astria-vs-tellos-fashion-ai.md), and [Botika](./astria-vs-botika-fashion-ai.md).
 
@@ -219,7 +210,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 7, 2026. Key sources include DRESSX's homepage describing its AI suite, its [B2B virtual try-on page](https://dressx.com/b2b/virtual-try-on) with integration options and published outcome claims, and its [Mirror product page](https://dressx.com/b2b/mirror), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for the DRESSX B2B suite in this review.
+This article compares public product information available on December 3, 2026. Key sources include DRESSX's homepage describing its AI suite, its [AI try-on page](https://dressx.com/product/ai-try-on) with integration options and published outcome claims, its [AI Studio enterprise page](https://dressx.com/product/ai-studio) and [small-business AI Studio page](https://dressx.com/product/ai-studio-smb), its [case studies](https://dressx.com/case-studies), and its [Mirror article](https://dressx.com/news/how-dressx-mirror-is-transforming-virtual-try-on-in-physical-retail), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. Enterprise pricing for the DRESSX suite is not published; see the small-business AI Studio page for its current plan terms.
 
 Product scope, integrations, published metrics, and commercial terms can change. Confirm current terms and request methodology for any performance claim before making a decision.
 

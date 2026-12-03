@@ -30,11 +30,29 @@ export const faqSchema = {
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}} />
 
+<!-- truncate -->
+
+## Watch the V2 demonstration
+
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', borderRadius: 12}}>
+  <iframe src="https://www.youtube-nocookie.com/embed/J2U5tbCqEek" title="Nano Banana for Photoshop V2: precise AI editing and layer separation" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0}} />
+</div>
+
+The demo shows reference edits and layer separation. Its interface reflects the recorded build; agent and video workflows described in this guide are available in the updated plugin. The [public V2 release announcement](https://www.astria.ai/updates/96) covers the rebuilt panel and selection pipeline.
+
+### Layer separation animation {#layer-separation-video}
+
+<figure className="benchmark-card--source" style={{maxWidth: 640, margin: '2rem auto'}}>
+  <video controls playsInline preload="none" poster="/articles/img/photoshop-v2/layer-breakdown-poster.webp" width="640" height="424" style={{width: '100%', height: 'auto'}} aria-label="Annotated layer separation example from the V2 release announcement">
+    <source src="/articles/video/photoshop-v2/layer-breakdown.mp4" type="video/mp4" />
+    <a href="/articles/video/photoshop-v2/layer-breakdown.mp4">Watch the annotated layer separation example</a>.
+  </video>
+  <figcaption>Play the release animation to see the subject, product and scene breakdown. Shown at the original source width.</figcaption>
+</figure>
+
 The **Nano Banana Photoshop plugin V2** is a complete rewrite of Astria's Photoshop plugin. The new interface brings references, model settings and generation progress into one composer. You can keep working while an image generates, return the result as an editable layer, and use agent mode to automate Photoshop functions.
 
 The update also improves selection placement and color handling, adds a workflow for separating a flat image into positioned layers, and lets you start video creation from the image already open in Photoshop.
-
-<!-- truncate -->
 
 <figure className="benchmark-card--source" style={{margin: '1.5rem 0'}}>
   <a href="/articles/img/photoshop-v2/composer-and-result.webp"><img src="/articles/img/photoshop-v2/composer-and-result.webp" alt="Nano Banana Photoshop V2 composer with an earring reference, edited portrait and masked Smart Object above the original background" width="1819" height="902" fetchPriority="high" style={{display: 'block', width: '100%', height: 'auto'}} /></a>
@@ -119,15 +137,7 @@ The result arrives as positioned cutout Smart Objects above a base, arranged in 
   <figcaption>Actual Photoshop captures from 01:20 in the V2 demo. The scene and enlarged layer panel belong to the same frame: one person's layer is hidden, while the other people, wheat, sky and forest remain available separately.</figcaption>
 </figure>
 
-The release announcement illustrates another example below: a fashion photograph separated into the subject, handbag, stools and scene elements. Its colored outlines explain the breakdown; they are annotations, not the Photoshop masks. The ten-layer result belongs to this example, rather than a fixed layer count for every image.
-
-<figure className="benchmark-card--source" style={{maxWidth: 640, margin: '2rem auto'}}>
-  <video controls playsInline preload="none" poster="/articles/img/photoshop-v2/layer-breakdown-poster.webp" width="640" height="424" style={{width: '100%', height: 'auto'}} aria-label="Annotated layer separation example from the V2 release announcement">
-    <source src="/articles/video/photoshop-v2/layer-breakdown.mp4" type="video/mp4" />
-    <a href="/articles/video/photoshop-v2/layer-breakdown.mp4">Watch the annotated layer separation example</a>.
-  </video>
-  <figcaption>Play the release animation to see the subject, product and scene breakdown. Shown at the original source width.</figcaption>
-</figure>
+The [layer separation video](#layer-separation-video) shows another example: a fashion photograph separated into the subject, handbag, stools and scene elements. Its colored outlines explain the breakdown; they are annotations, not the Photoshop masks. The ten-layer result belongs to this example, rather than a fixed layer count for every image.
 
 ## Start a video from your Photoshop image
 
@@ -154,14 +164,6 @@ Download the latest maintained CCX build from the [Nano Banana Photoshop plugin 
 Open a working copy of an image, make a selection, add a reference if the chosen model supports it, and describe one specific change. Review the returned Smart Object beside the original. Then try layer separation or open the agent for a document organization task.
 
 See [Astria pricing](https://www.astria.ai/pricing) for current terms. The [Photoshop plugin guide](./nano-banana-photoshop-guide.md) covers the broader editing workflow.
-
-## Watch the V2 demonstration
-
-<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', borderRadius: 12}}>
-  <iframe src="https://www.youtube-nocookie.com/embed/J2U5tbCqEek" title="Nano Banana for Photoshop V2: precise AI editing and layer separation" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0}} />
-</div>
-
-The demo shows reference edits and layer separation. Its interface reflects the recorded build; agent and video workflows described above are available in the updated plugin. The [public V2 release announcement](https://www.astria.ai/updates/96) covers the rebuilt panel and selection pipeline.
 
 ## Frequently asked questions
 

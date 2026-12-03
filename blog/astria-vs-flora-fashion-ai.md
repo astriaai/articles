@@ -39,7 +39,7 @@ export const faqSchema = {
       name: "How does per-seat pricing affect a production team?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "FLORA prices per seat with usage credits on top, and team access depends on the plan. When a photographer, in-house team, and agency all need access, seats become a gate on collaboration. Astria's brand pricing is scoped to usage.",
+        text: "FLORA prices per seat with metered usage on top, and team access depends on the plan. When a photographer, in-house team, and agency all need access, seats become a gate on collaboration. Astria's brand pricing is scoped to usage.",
       },
     },
     {
@@ -107,19 +107,19 @@ We used six B2B buying questions: where each product is strongest in the calenda
 | Collaborator access | Per-seat licensing; team access depends on the plan | Brand workspaces open to the photographer, in-house studio, and agency | **Astria** |
 | Review experience | Real-time team iteration on the canvas | Multiplayer canvas with named cursors and live voice over the actual looks | **Astria** |
 | Collection scale | Batch one approved look across SKUs on the canvas | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | Per-seat subscription plus metered usage credits | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Commercial model for brands | Per-seat subscription plus metered usage | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Best fit | Design teams and agencies exploring and developing creative | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A strong creative canvas with a fashion module | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 8, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## FLORA: a creative canvas that reaches into fashion
 
 FLORA describes itself as the AI-powered canvas for designers, brand teams, and agencies, and it has built a genuine fashion solution on top of that foundation. The pitch for fashion teams is end to end: from a sketch to a render, through colorways and fabrics, to on-model and campaign imagery, with batch application of one approved look across every SKU. It splits the experience into a Fashion Studio for everyday work and a Canvas for deeper ideation where models and steps chain together into reusable workflows.
 
-The platform breadth is real: FLORA advertises access to 50+ models spanning image, video, and multimodal reasoning under one subscription, with recognizable video models available for cinematic work. It reports venture backing, and its published references include Pentagram, Lionsgate, Base Design, and Hebbia.
+The platform breadth is real: FLORA advertises a large and growing model roster spanning image, video, and multimodal reasoning under one subscription, including well-known video models for cinematic work. It reports venture backing, and its published references include Pentagram and Lionsgate, with case studies from Base Design and other studios.
 
-That reference list is the most useful signal for a fashion buyer. Pentagram is a design consultancy; Lionsgate is entertainment; Hebbia is enterprise software. They are impressive names and they attest to FLORA's quality as a creative environment. What the fashion solution page offers instead of brand case studies is credits to individual designers. For a brand evaluating who has actually run a season on the platform, that is a thinner evidence base than the platform's overall profile suggests.
+That reference list is the most useful signal for a fashion buyer. Pentagram is a design consultancy; Lionsgate is entertainment; Base Design is a branding agency. They are impressive names and they attest to FLORA's quality as a creative environment. What the fashion solution page offers instead of brand case studies is credits to individual designers. For a brand evaluating who has actually run a season on the platform, that is a thinner evidence base than the platform's overall profile suggests.
 
 ## Astria: a professional fashion-production environment
 
@@ -137,7 +137,7 @@ Astria's public materials show a production base among fashion brands and the pr
 
 Consider a contemporary label developing a 120-piece resort collection. The design team explores silhouettes and prints in the autumn; the production team needs catalog, lookbook, campaign, and social assets in the spring; a freelance photographer sets the visual direction; an agency handles paid social.
 
-FLORA is genuinely strong in the autumn half. Sketch-to-render, colorway exploration, and print and pattern replacement are exactly the design-stage problems a creative team has, and having 50+ models on one canvas makes exploration cheap. The spring half is where the shape of the product starts to matter. Batch across SKUs exists, but the casting depth is shallower, category templates outside apparel are thinner, and—most practically—every additional collaborator is a seat. Check [FLORA pricing](https://flora.ai/pricing) for current seat and usage terms when adding the photographer, agency collaborators, and merchandiser.
+FLORA is genuinely strong in the autumn half. Sketch-to-render, colorway exploration, and print and pattern replacement are exactly the design-stage problems a creative team has, and having a broad model roster on one canvas makes exploration fast. The spring half is where the shape of the product starts to matter. Batch across SKUs exists, but the casting depth is shallower, category templates outside apparel are thinner, and—most practically—every additional collaborator is a seat. Check [FLORA pricing](https://flora.ai/pricing) for current seat and usage terms when adding the photographer, agency collaborators, and merchandiser.
 
 Astria inverts the emphasis. It contributes little to the autumn exploration, and it is built for the spring: the approved treatment runs across the 120 pieces imported from Shopify or Google Drive, campaign and social extend the same direction, motion animates approved stills, and the photographer and agency work inside the brand workspace rather than against a seat count.
 
@@ -153,7 +153,7 @@ Beyond apparel, fashion production is beauty, jewelry, footwear, sports, luxury,
 
 ### Who gets to be in the room — winner: Astria
 
-This is where per-seat licensing quietly shapes the work. Fashion production is collaborative across company lines—photographer, in-house studio, agency, merchandiser—and a model that charges per seat and caps self-serve teams at eight makes each additional participant a cost decision. Astria's brand workspaces are built for that cast of collaborators, with a multiplayer Board, named cursors, and live voice over the actual looks.
+This is where per-seat licensing quietly shapes the work. Fashion production is collaborative across company lines—photographer, in-house studio, agency, merchandiser—and a model that charges per seat, with enterprise terms for larger teams, makes each additional participant a cost decision. Astria's brand workspaces are built for that cast of collaborators, with a multiplayer Board, named cursors, and live voice over the actual looks.
 
 ### Evidence in your own industry — winner: Astria
 
@@ -165,7 +165,7 @@ FLORA batches one approved look across SKUs, which is the right idea. Astria imp
 
 ### Commercial model for brands — winner: Astria
 
-FLORA's shape is a creative-suite subscription: per seat, per month, with metered usage credits layered on and enterprise options for larger teams. That is coherent for a design department with stable headcount, and awkward for a production that expands and contracts around a season and pulls in outside collaborators. Astria's brand pricing is scoped to usage—pay for what you create. This article makes no claim that Astria is cheaper; it observes that seats plus credits is not a production budget. Model a full collection, including every collaborator who needs access, before comparing.
+FLORA's shape is a creative-suite subscription: per seat, per month, with metered usage drawn from a plan-level pool and enterprise options for larger teams. That is coherent for a design department with stable headcount, and awkward for a production that expands and contracts around a season and pulls in outside collaborators. Astria's brand pricing is scoped to usage—pay for what you create. This article makes no claim that Astria is cheaper; it observes that seats plus metered usage is not a production budget. Model a full collection, including every collaborator who needs access, before comparing.
 
 ### Compounding production value — winner: Astria
 
@@ -206,7 +206,7 @@ Astria. FLORA's marquee references are design and entertainment names such as Pe
 
 ### How does per-seat pricing affect a production team?
 
-FLORA prices per seat with usage credits on top, and team access depends on the plan. When a photographer, in-house team, and agency all need access, seats become a gate on collaboration. Astria's brand pricing is scoped to usage.
+FLORA prices per seat with metered usage on top, and team access depends on the plan. When a photographer, in-house team, and agency all need access, seats become a gate on collaboration. Astria's brand pricing is scoped to usage.
 
 ### Which is better for exploring a new collection's design?
 
@@ -222,7 +222,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 8, 2026. Key sources include FLORA's [fashion solution page](https://flora.ai/solution-fashion) describing Fashion Studio, Canvas, and batch application across SKUs, its homepage and published references, and its [pricing page](https://flora.ai/pricing) covering per-seat tiers, seat caps, and included usage, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information reviewed on December 3, 2026. Key sources include FLORA's [fashion solution page](https://flora.ai/solution-fashion) describing Fashion Studio, Canvas, and batch application across SKUs, its homepage and published references, and its [pricing page](https://flora.ai/pricing) covering per-seat tiers, enterprise thresholds, and included usage, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, seat limits, model availability, and workflow features can change, and launch offers may expire. Confirm current terms and test representative garments before making a production decision.
 

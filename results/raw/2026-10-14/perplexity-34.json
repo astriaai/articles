@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991166-vO5TeeVsxYWXVeFwimGd",
+  "object": "chat.completion",
+  "created": 1791991166,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can make a lookbook from the product photos you already have by **organizing them into a clear story, designing them in a simple layout tool, and exporting them as a PDF or interactive digital lookbook**.[2][3][6]\n\nA practical workflow is:\n\n- **Pick the goal first**: decide whether the lookbook is for customers, buyers, press, or your own store, because that affects the tone, ordering, and copy.[18][10]\n- **Sort your existing photos by outfit/product story**: lead with a strong hero image, then add full looks, detail shots, and lifestyle or close-up images so the pages feel coherent.[2][20]\n- **Use a clean design tool**: Canva, InDesign, Google Slides, Lucidpress/Marq, or similar tools are commonly used to arrange images into a lookbook layout.[6][11][15]\n- **Keep the design image-first**: use minimal text, generous white space, and 1–3 images per page so the photography stays the focus.[2][18]\n- **Export in the right format**: for print, export a print-ready PDF with proper bleed and high-resolution images; for digital, upload the PDF to an online lookbook platform to add links, video, and branding.[2][6][8]\n\nIf your product photos are already strong but only show flat lays or studio shots, you can still turn them into a polished lookbook. Some AI tools can also convert product photos into on-model or editorial-style images, which may help if you want a more fashion-forward presentation.[1][9][16]\n\nA simple structure that works well:\n- Cover\n- Brand or collection intro\n- Hero looks\n- Detail shots\n- Product pages or shoppable sections\n- End page with logo or call to action\n\nFor best results, make sure the source images are high resolution; print-focused lookbooks typically require **300 DPI** and correct bleed/safe zones.[2][18] If you want, I can also give you a **Canva-only workflow** or a **print-ready layout checklist**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://thenewblack.ai/ai-lookbook",
+              "title": "Free AI Lookbook Generator: Photos & Online Lookbook",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.printingcenterusa.com/blog/how-to-make-a-lookbook/",
+              "title": "How To Make a Lookbook",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/lookbooks-how-to-use-high-quality-lifestyle-photos-to-boost-sales",
+              "title": "Digital Lookbook: Create One Online (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://flora.ai/techniques/product-lookbook-grid",
+              "title": "Digital Lookbook Creator | FLORA - Editorial Grids",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.printingcenterusa.com/printing/lookbook-printing",
+              "title": "Custom Lookbook Printing | Create Your Look Book",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://heyzine.com/feature/digital-lookbook",
+              "title": "Heyzine Online Lookbook Maker | Create a digital lookbook",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/how-create-lookbook-fashion",
+              "title": "How to create a fashion lookbook: a step-by-step guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.flipsnack.com/digital-lookbook",
+              "title": "Online Lookbook Creator. Make a Digital Lookbook",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://laongen.com/blog/laongen-ai-lookbook-guide/",
+              "title": "Turn Product Photos into On-Model Shots | LaonGEN Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.contentful.com/blog/how-to-create-digital-lookbook/",
+              "title": "How to create a digital lookbook",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.marq.com/blog/how-to-make-a-lookbook/",
+              "title": "How to make free digital fashion lookbooks for your brand ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://publuu.com/knowledge-base/how-to-make-a-lookbook/",
+              "title": "How to make a lookbook?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.identixweb.com/create-a-stunning-digital-lookbook/",
+              "title": "Create a Stunning Digital Lookbook in 2025: A Step-by-Step Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://wishpond.com/blog/hook-them-with-the-look-creating-a-lookbook-in/",
+              "title": "Hook Them With the Look: Creating A Lookbook In Google Slides - wishpond.com",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://publuu.com/knowledge-base/interactive-digital-lookbook/",
+              "title": "How to Elevate Your Brand with an Interactive Digital Lookbook?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.fashiondiffusion.ai/lookbook",
+              "title": "AI Fashion Lookbook Generator - Free Lookbook Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.dash.app/blog/digital-lookbooks-for-fashion-brands",
+              "title": "Create a digital lookbook for your DTC fashion brand (with ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.greenerprinter.com/blog/how-to-make-a-lookbook-a-beginners-guide/",
+              "title": "How to Make a Lookbook: A Beginner's Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.strikingly.com/content/blog/fashion-lookbook/",
+              "title": "Drive Sales To Your Store With An Amazing Fashion ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://lenflash.com/blog/fashion-lookbook-photo.html",
+              "title": "How to Shoot a Lookbook for Your Fashion Brand",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 456,
+    "total_tokens": 513,
+    "cost": 0.01301,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01301,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012839
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,624 @@
+{
+  "source_video_sha256": "615de9250350c58b4abb5d9b4abe9397f03d3b23f0b3e94db57caebf44331bbc",
+  "scene_video_sha256": [
+    "593bd58c443579d345a789a19fc913aaa273fbfa8f10a9eb1c4a59448e08784a",
+    "515d2342150d1bb50d1a0e80624c1a2f246af286623bec24153cb73a20dc758f",
+    "e2083b05a140a5e86541a458b029d1f1f73fed2f6e8312265ff253d6d749e494",
+    "8975e03b9d309669381ac898b6abb7f7af135b0e3c8c6999fb999e5e53aca252",
+    "d31f48f3b55b460ea0a18cdc4783262cdb432f580b918f24a14c02c1bac5c036",
+    "12dbfc7c2ebaad59bc46c31d2c3b068ff69524dca236a1b6317d2ff0c0954bee",
+    "1bac039e553ffbee48b858a20a7769c6bb703bfdceb27f911bf10f1851ed4467",
+    "06959b4216be011ae828ea77c6c75695d01e8ccb0b5d6037be1fb94e88b6affe",
+    "e5c0714ba351d0e6cfeb46f439c4fafbcfa1672e37a3541d6e19b5718d3c3d60",
+    "9135bd72728b1e484aee6ace1ff3cb1faca6732b62281d4faaeabdff6e2d5894",
+    "15a09d9d9fbac829b123d745b9dc4480a2ef9361281cfb95ff9f9b79c099d4d8",
+    "4ba8ac76e5aefe7c1121cbb285c1d4c0a724b147af23e78f3e41e3ee8eb0aab1",
+    "98f5800b3fee646855d1d346599a7d0c70ba509349156bb89ae701e58abc3175",
+    "1572cdad2ccd7c17f3fc8c6a16f740c33c026aff4d71642927c38cc1c10d928f"
+  ],
+  "locales": {
+    "en": {
+      "style": "Warm, clear, conversational screen tutorial in English, around 150 words per minute. Pronounce Astria AS-tree-uh. Keep a natural short pause between sentences and a clearly audible longer silent pause at every long pause cue between scenes. Read all words in order, with a consistent tone throughout. Speak only the script, and do not vocalize the pause cues.",
+      "prompt_id": 47743611,
+      "url": "https://mp.astria.ai/391grgqeskq00vd6olguo27qh8t7",
+      "voice": "Sulafat",
+      "model": "gemini-3.8-flash-tts",
+      "workspace": 896,
+      "audio_sha256": "e6e51e1a539bbac9276c451b24c5f0482d1d4c47c32b6a432b9ad3c81391e6b3",
+      "scenes": [
+        {
+          "id": "connect",
+          "start": 0.228,
+          "end": 8.988,
+          "cues": [
+            {
+              "start": 0.228,
+              "end": 3.13,
+              "text": "Start in your brand workspace with your finished videos."
+            },
+            {
+              "start": 3.13,
+              "end": 6.65,
+              "text": "Open Download and export, then Connect Instagram."
+            },
+            {
+              "start": 6.65,
+              "end": 8.988,
+              "text": "The workspace owner does this once."
+            }
+          ]
+        },
+        {
+          "id": "authorize",
+          "start": 9.249,
+          "end": 18.057,
+          "cues": [
+            {
+              "start": 9.249,
+              "end": 12.65,
+              "text": "Sign in to the brand's Instagram Business or Creator account."
+            },
+            {
+              "start": 12.65,
+              "end": 15.53,
+              "text": "Review the permissions, then return to Astria."
+            },
+            {
+              "start": 15.53,
+              "end": 18.057,
+              "text": "This demo uses a simulated connection."
+            }
+          ]
+        },
+        {
+          "id": "connected",
+          "start": 18.552,
+          "end": 23.933,
+          "cues": [
+            {
+              "start": 18.552,
+              "end": 21.37,
+              "text": "Open Connectors, then Manage connectors."
+            },
+            {
+              "start": 21.37,
+              "end": 23.933,
+              "text": "Check the Instagram username before posting."
+            }
+          ]
+        },
+        {
+          "id": "single",
+          "start": 24.464,
+          "end": 30.56,
+          "cues": [
+            {
+              "start": 24.464,
+              "end": 26.49,
+              "text": "To share one video, select it."
+            },
+            {
+              "start": 26.49,
+              "end": 30.56,
+              "text": "Open More download and upload options, then Post to Instagram."
+            }
+          ]
+        },
+        {
+          "id": "caption",
+          "start": 31.044,
+          "end": 35.486,
+          "cues": [
+            {
+              "start": 31.044,
+              "end": 32.89,
+              "text": "Leave Reel selected."
+            },
+            {
+              "start": 32.89,
+              "end": 35.486,
+              "text": "Write your caption and choose Post now."
+            }
+          ]
+        },
+        {
+          "id": "post",
+          "start": 36.052,
+          "end": 44.592,
+          "cues": [
+            {
+              "start": 36.052,
+              "end": 39.81,
+              "text": "Press the Post now button, then open View Instagram posts."
+            },
+            {
+              "start": 39.81,
+              "end": 41.93,
+              "text": "Publishing means it's still being sent."
+            },
+            {
+              "start": 41.93,
+              "end": 44.592,
+              "text": "Wait until the status changes to Published."
+            }
+          ]
+        },
+        {
+          "id": "seven",
+          "start": 45.114,
+          "end": 55.047,
+          "cues": [
+            {
+              "start": 45.114,
+              "end": 47.97,
+              "text": "For a whole week, select seven finished videos."
+            },
+            {
+              "start": 47.97,
+              "end": 52.13,
+              "text": "Start with Monday's video, then Tuesday's, and continue through Sunday."
+            },
+            {
+              "start": 52.13,
+              "end": 55.047,
+              "text": "Open the same menu and choose Post to Instagram."
+            }
+          ]
+        },
+        {
+          "id": "separate",
+          "start": 55.555,
+          "end": 61.884,
+          "cues": [
+            {
+              "start": 55.555,
+              "end": 57.25,
+              "text": "Choose Separate posts."
+            },
+            {
+              "start": 57.25,
+              "end": 59.37,
+              "text": "Each video becomes its own Reel."
+            },
+            {
+              "start": 59.37,
+              "end": 61.884,
+              "text": "Carousel would group the videos in one post."
+            }
+          ]
+        },
+        {
+          "id": "shared",
+          "start": 62.399,
+          "end": 68.088,
+          "cues": [
+            {
+              "start": 62.399,
+              "end": 65.13,
+              "text": "Write one caption that fits all seven videos."
+            },
+            {
+              "start": 65.13,
+              "end": 68.088,
+              "text": "For different captions, schedule each video separately."
+            }
+          ]
+        },
+        {
+          "id": "date",
+          "start": 68.535,
+          "end": 75.62,
+          "cues": [
+            {
+              "start": 68.535,
+              "end": 69.85,
+              "text": "Choose Schedule."
+            },
+            {
+              "start": 69.85,
+              "end": 73.37,
+              "text": "Set First post at to your Monday date and time."
+            },
+            {
+              "start": 73.37,
+              "end": 75.62,
+              "text": "Astria uses your computer's time zone."
+            }
+          ]
+        },
+        {
+          "id": "interval",
+          "start": 76.24,
+          "end": 83.568,
+          "cues": [
+            {
+              "start": 76.24,
+              "end": 78.97,
+              "text": "Set Time between posts to one day."
+            },
+            {
+              "start": 78.97,
+              "end": 81.13,
+              "text": "Check that the last date is Sunday."
+            },
+            {
+              "start": 81.13,
+              "end": 82.45,
+              "text": "These dates are examples."
+            },
+            {
+              "start": 82.45,
+              "end": 83.568,
+              "text": "Choose your own week."
+            }
+          ]
+        },
+        {
+          "id": "submit",
+          "start": 84.041,
+          "end": 92.082,
+          "cues": [
+            {
+              "start": 84.041,
+              "end": 86.53,
+              "text": "Review the videos, caption, and dates."
+            },
+            {
+              "start": 86.53,
+              "end": 88.89,
+              "text": "Press Schedule seven posts."
+            },
+            {
+              "start": 88.89,
+              "end": 90.53,
+              "text": "The confirmation is simulated."
+            },
+            {
+              "start": 90.53,
+              "end": 92.082,
+              "text": "Nothing is sent to Instagram."
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "start": 92.665,
+          "end": 99.829,
+          "cues": [
+            {
+              "start": 92.665,
+              "end": 94.73,
+              "text": "Open View Instagram posts."
+            },
+            {
+              "start": 94.73,
+              "end": 97.81,
+              "text": "Look for seven Scheduled Reels, one a day."
+            },
+            {
+              "start": 97.81,
+              "end": 99.829,
+              "text": "You can close the browser after saving."
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "start": 100.378,
+          "end": 111.492,
+          "cues": [
+            {
+              "start": 100.378,
+              "end": 103.81,
+              "text": "Return through Download and export, then Instagram posts."
+            },
+            {
+              "start": 103.81,
+              "end": 106.17,
+              "text": "Cancel stops one scheduled post."
+            },
+            {
+              "start": 106.17,
+              "end": 109.37,
+              "text": "Cancel series stops the remaining posts in the group."
+            },
+            {
+              "start": 109.37,
+              "end": 111.492,
+              "text": "Check back after the first posting time."
+            }
+          ]
+        }
+      ]
+    },
+    "he": {
+      "style": "Natural native Israeli Hebrew in a warm, clear female tutorial voice. Conversational neutral accent, medium unhurried pace. Read the English interface labels naturally in English and then return to Hebrew. Keep a short pause between sentences and a clearly audible longer silent pause at every long pause cue between scenes. Read all words in order. Speak only the script, and do not vocalize the pause cues.",
+      "prompt_id": 47743612,
+      "url": "https://mp.astria.ai/mcx9ctuwidnlfwfc6c9yas8vb5is",
+      "voice": "Sulafat",
+      "model": "gemini-3.8-flash-tts",
+      "workspace": 896,
+      "audio_sha256": "a76d4a9fd20b62bf0f0b20a8c14c3ce073f7d9c68546f8b0a854f6660832f588",
+      "scenes": [
+        {
+          "id": "connect",
+          "start": 0.243,
+          "end": 12.053,
+          "cues": [
+            {
+              "start": 0.243,
+              "end": 4.05,
+              "text": "פותחים את סביבת העבודה של המותג, שבה נמצאים הסרטונים המוכנים."
+            },
+            {
+              "start": 4.05,
+              "end": 8.39,
+              "text": "לוחצים על Download and export ואז על Connect Instagram."
+            },
+            {
+              "start": 8.39,
+              "end": 12.053,
+              "text": "בעל סביבת העבודה מבצע את החיבור פעם אחת."
+            }
+          ]
+        },
+        {
+          "id": "authorize",
+          "start": 12.577,
+          "end": 22.456,
+          "cues": [
+            {
+              "start": 12.577,
+              "end": 16.17,
+              "text": "נכנסים לחשבון העסקי או לחשבון היוצר של המותג באינסטגרם."
+            },
+            {
+              "start": 16.17,
+              "end": 20.23,
+              "text": "בודקים את ההרשאות, מאשרים וחוזרים לאסטריה."
+            },
+            {
+              "start": 20.23,
+              "end": 22.456,
+              "text": "בהדגמה החיבור מדומה."
+            }
+          ]
+        },
+        {
+          "id": "connected",
+          "start": 23.06,
+          "end": 29.837,
+          "cues": [
+            {
+              "start": 23.06,
+              "end": 26.13,
+              "text": "פותחים את Connectors ואז את Manage connectors."
+            },
+            {
+              "start": 26.13,
+              "end": 29.837,
+              "text": "לפני הפרסום, בודקים ששם המשתמש באינסטגרם נכון."
+            }
+          ]
+        },
+        {
+          "id": "single",
+          "start": 30.365,
+          "end": 38.206,
+          "cues": [
+            {
+              "start": 30.365,
+              "end": 32.67,
+              "text": "כדי לשתף סרטון אחד, מסמנים אותו."
+            },
+            {
+              "start": 32.67,
+              "end": 38.206,
+              "text": "פותחים את More download and upload options ובוחרים Post to Instagram."
+            }
+          ]
+        },
+        {
+          "id": "caption",
+          "start": 38.717,
+          "end": 43.302,
+          "cues": [
+            {
+              "start": 38.717,
+              "end": 43.302,
+              "text": "משאירים את Reel מסומן, כותבים כיתוב ובוחרים Post now."
+            }
+          ]
+        },
+        {
+          "id": "post",
+          "start": 43.908,
+          "end": 54.047,
+          "cues": [
+            {
+              "start": 43.908,
+              "end": 47.93,
+              "text": "לוחצים על הכפתור Post now ופותחים את View Instagram posts."
+            },
+            {
+              "start": 47.93,
+              "end": 51.55,
+              "text": "כשמופיע Publishing, הפרסום עדיין בתהליך."
+            },
+            {
+              "start": 51.55,
+              "end": 54.047,
+              "text": "מחכים לסטטוס Published."
+            }
+          ]
+        },
+        {
+          "id": "seven",
+          "start": 54.615,
+          "end": 64.239,
+          "cues": [
+            {
+              "start": 54.615,
+              "end": 59.746,
+              "text": "כדי לתזמן שבוע שלם, מסמנים שבעה סרטונים לפי הסדר, מיום שני ועד יום ראשון."
+            },
+            {
+              "start": 59.93,
+              "end": 64.239,
+              "text": "פותחים שוב את אותו תפריט ובוחרים Post to Instagram."
+            }
+          ]
+        },
+        {
+          "id": "separate",
+          "start": 64.811,
+          "end": 72.754,
+          "cues": [
+            {
+              "start": 64.811,
+              "end": 65.93,
+              "text": "בוחרים Separate posts."
+            },
+            {
+              "start": 65.93,
+              "end": 68.83,
+              "text": "כל סרטון יתפרסם כריל נפרד."
+            },
+            {
+              "start": 68.83,
+              "end": 72.754,
+              "text": "האפשרות Carousel מאגדת את הסרטונים בפוסט אחד."
+            }
+          ]
+        },
+        {
+          "id": "shared",
+          "start": 73.288,
+          "end": 80.029,
+          "cues": [
+            {
+              "start": 73.288,
+              "end": 75.93,
+              "text": "כותבים כיתוב אחד שמתאים לכל שבעת הסרטונים."
+            },
+            {
+              "start": 75.93,
+              "end": 80.029,
+              "text": "אם רוצים כיתובים שונים, מתזמנים כל סרטון בנפרד."
+            }
+          ]
+        },
+        {
+          "id": "date",
+          "start": 80.569,
+          "end": 88.859,
+          "cues": [
+            {
+              "start": 80.569,
+              "end": 81.63,
+              "text": "בוחרים Schedule."
+            },
+            {
+              "start": 81.63,
+              "end": 85.89,
+              "text": "בשדה First post at קובעים תאריך ושעה ליום שני."
+            },
+            {
+              "start": 85.89,
+              "end": 88.859,
+              "text": "אסטריה משתמשת באזור הזמן של המחשב."
+            }
+          ]
+        },
+        {
+          "id": "interval",
+          "start": 89.466,
+          "end": 99.789,
+          "cues": [
+            {
+              "start": 89.466,
+              "end": 92.33,
+              "text": "בשדה Time between posts בוחרים יום אחד."
+            },
+            {
+              "start": 92.33,
+              "end": 95.41,
+              "text": "בודקים שהתאריך האחרון חל ביום ראשון."
+            },
+            {
+              "start": 95.41,
+              "end": 97.39,
+              "text": "התאריכים כאן להמחשה."
+            },
+            {
+              "start": 97.39,
+              "end": 99.789,
+              "text": "בוחרים את השבוע שמתאים לכם."
+            }
+          ]
+        },
+        {
+          "id": "submit",
+          "start": 100.076,
+          "end": 110.348,
+          "cues": [
+            {
+              "start": 100.076,
+              "end": 106.47,
+              "text": "בודקים את הסרטונים, הכיתוב והתאריכים, ולוחצים על Schedule seven posts."
+            },
+            {
+              "start": 106.47,
+              "end": 110.348,
+              "text": "האישור בהדגמה מדומה, ושום סרטון לא נשלח לאינסטגרם."
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "start": 110.639,
+          "end": 120.674,
+          "cues": [
+            {
+              "start": 110.639,
+              "end": 117.67,
+              "text": "פותחים את View Instagram posts ובודקים שיש שבעה רילס בסטטוס Scheduled, אחד בכל יום."
+            },
+            {
+              "start": 118.01,
+              "end": 120.674,
+              "text": "אחרי השמירה אפשר לסגור את הדפדפן."
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "start": 121.011,
+          "end": 134.845,
+          "cues": [
+            {
+              "start": 121.011,
+              "end": 125.57,
+              "text": "חוזרים דרך Download and export ואז Instagram posts."
+            },
+            {
+              "start": 125.57,
+              "end": 128.27,
+              "text": "הכפתור Cancel מבטל פוסט אחד."
+            },
+            {
+              "start": 128.27,
+              "end": 132.17,
+              "text": "הכפתור Cancel series מבטל את יתר הפוסטים בסדרה."
+            },
+            {
+              "start": 132.17,
+              "end": 134.845,
+              "text": "חוזרים לבדוק אחרי מועד הפרסום הראשון."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

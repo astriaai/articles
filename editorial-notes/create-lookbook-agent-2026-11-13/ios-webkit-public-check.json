@@ -1,0 +1,48 @@
+{
+  "engine": "WebKit 26.4, iPhone 13 browser emulation (not a physical iPhone)",
+  "results": [
+    {
+      "source": "https://www.astria.ai/articles/video/create-lookbook-agent/01-create-lookbook-compatible.mp4",
+      "duration": 52.31333333333333,
+      "samples": [
+        0.19544124975037147,
+        8.291055125184357,
+        20.300569458398968,
+        49.600703924952015
+      ],
+      "muted": false,
+      "error": null,
+      "width": 1152,
+      "height": 720
+    },
+    {
+      "source": "https://www.astria.ai/articles/video/create-lookbook-agent/02-add-one-look-compatible.mp4",
+      "duration": 41.022333333333336,
+      "samples": [
+        0.2527711830192225,
+        8.28874500002712,
+        20.28121641650796,
+        38.10363499024509
+      ],
+      "muted": false,
+      "error": null,
+      "width": 1152,
+      "height": 720
+    },
+    {
+      "source": "https://www.astria.ai/articles/video/create-lookbook-agent/03-folder-feedback-compatible.mp4",
+      "duration": 75.39433333333334,
+      "samples": [
+        0.22929885333328368,
+        8.271253583487123,
+        20.282678208313882,
+        72.57062575854914
+      ],
+      "muted": false,
+      "error": null,
+      "width": 1152,
+      "height": 720
+    }
+  ],
+  "errors": []
+}

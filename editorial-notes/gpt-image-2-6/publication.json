@@ -1,0 +1,111 @@
+{
+  "release": "gpt-image-2-6-20261105T173043Z",
+  "base_release": "reusable-skills-general-guide-20261105-1340",
+  "source_article_sha256": "95c34d279c2723071edc1dacf85300661a9e5cae720ecc6679752f370a3ab562",
+  "article_url": "https://www.astria.ai/articles/gpt-image-2-6-product-details/",
+  "site": "/private/tmp/gpt26-publish-site",
+  "existing_sitemap_urls_retained": 165,
+  "changed_paths": [
+    "assets/js/0c3a1104.2c0feb93.js",
+    "assets/js/13cbf653.c40d0041.js",
+    "assets/js/159ad249.c31b5135.js",
+    "assets/js/2990b57c.5f39b2ef.js",
+    "assets/js/40779bd9.6560b8f1.js",
+    "assets/js/4809.2e34be58.js",
+    "assets/js/4e5d1042.4c039477.js",
+    "assets/js/57b07891.589b74aa.js",
+    "assets/js/601ee384.f0fdbd98.js",
+    "assets/js/66471966.84927b28.js",
+    "assets/js/6cfb23cb.9b562d19.js",
+    "assets/js/7ac5d012.0c5881ff.js",
+    "assets/js/8e42c930.ee18b125.js",
+    "assets/js/95ff0618.415d0e58.js",
+    "assets/js/9966f789.cff56894.js",
+    "assets/js/99b21ffb.c2fc705d.js",
+    "assets/js/9ac4b0ec.edd2ffa0.js",
+    "assets/js/a597e1d6.3f8c161f.js",
+    "assets/js/ac16892a.e39bb5e7.js",
+    "assets/js/b5deae39.aa82a0a9.js",
+    "assets/js/be5f36ff.6e9af908.js",
+    "assets/js/d62ea126.d86f977b.js",
+    "assets/js/e465a905.5081b7b4.js",
+    "assets/js/e7e3e451.f3cc21f1.js",
+    "assets/js/ef13c032.b0eee3b5.js",
+    "assets/js/f0d19343.13616717.js",
+    "assets/js/fd39e9e1.963ec982.js",
+    "assets/js/main.9c64cac7.js",
+    "assets/js/main.9c64cac7.js.LICENSE.txt",
+    "assets/js/runtime~main.dcf82cfa.js",
+    "gpt-image-2-6-product-details/index.html",
+    "img/gpt-image-2-6/perfume-output-detail.webp",
+    "img/gpt-image-2-6/perfume-source-detail.webp",
+    "img/gpt-image-2-6/perfume-source.webp",
+    "img/gpt-image-2-6/perfume-sunburst.webp",
+    "img/gpt-image-2-6/shirt-output-detail.webp",
+    "img/gpt-image-2-6/shirt-source-detail.webp",
+    "img/gpt-image-2-6/shirt-source.webp",
+    "img/gpt-image-2-6/shirt-sunburst.webp",
+    "img/gpt-image-2-6/watch-output-detail.webp",
+    "img/gpt-image-2-6/watch-source-detail.webp",
+    "img/gpt-image-2-6/watch-source.webp",
+    "img/gpt-image-2-6/watch-sunburst.webp",
+    "sitemap.xml"
+  ],
+  "tests": 48,
+  "typecheck": "passed",
+  "build": "passed",
+  "search_audit": "passed",
+  "live_verified": true,
+  "http_status": 200,
+  "images_verified": [
+    {
+      "path": "/articles/img/gpt-image-2-6/perfume-output-detail.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/perfume-source-detail.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/perfume-source.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/perfume-sunburst.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/shirt-output-detail.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/shirt-source-detail.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/shirt-source.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/shirt-sunburst.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/watch-output-detail.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/watch-source-detail.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/watch-source.webp",
+      "result": "200 image/webp"
+    },
+    {
+      "path": "/articles/img/gpt-image-2-6/watch-sunburst.webp",
+      "result": "200 image/webp"
+    }
+  ],
+  "sitemap_verified": true
+}

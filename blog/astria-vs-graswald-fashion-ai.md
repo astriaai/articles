@@ -31,7 +31,7 @@ export const faqSchema = {
       name: "Which suits a brand without an enterprise procurement cycle?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Astria. Graswald's go-to-market is demo-led and aimed at enterprise fashion brands, with no published pricing in the material reviewed. Astria is used by brands alongside the studios, photographers, and educators who produce for them.",
+        text: "Astria. Graswald's go-to-market is demo-led and aimed at enterprise fashion brands, with plans quoted by volume rather than published prices. Astria is used by brands alongside the studios, photographers, and educators who produce for them.",
       },
     },
     {
@@ -66,7 +66,7 @@ export const faqSchema = {
   dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}
 />
 
-Graswald is the most direct positional competitor Astria has: an AI production studio for fashion brands, where you configure brand standards once—avatars, lighting, poses—and generate across the catalog. The thesis is close enough that the comparison has to be made on execution rather than category. Three things separate them: who is allowed to adopt the product, how far the work extends past apparel PDPs, and whether the people outside your company can join the production.
+Graswald is the most direct positional competitor Astria has: an AI content production platform for fashion teams, where you configure brand standards once—avatars, lighting, poses—and generate across the catalog. The thesis is close enough that the comparison has to be made on execution rather than category. Three things separate them: who is allowed to adopt the product, how far the work extends past apparel PDPs, and whether the people outside your company can join the production.
 
 **The short answer:** Astria is the clear overall winner for fashion brands, with broader category coverage, external collaboration and handoff, and no enterprise procurement cycle. Choose Graswald if your priority is retailer-compliant wholesale localisation at enterprise scale.
 
@@ -101,27 +101,27 @@ We used six B2B buying questions: who can actually adopt the product, how creati
 | --- | --- | --- | --- |
 | Who can adopt it | Enterprise fashion brands via demo and sales conversation | Brands, studios, photographers, and educators producing fashion work | **Astria** |
 | Professional fashion production | On-brand ecommerce and wholesale product imagery at catalog volume | Brand-directed production across ecommerce, lookbook, campaign, and social | **Astria** |
-| Creative direction | Brand standards configured once: avatars, lighting, poses, presets | Build and reuse casting, styling, scene, crop, lighting, and format as one approved treatment | **Astria** |
+| Creative direction | Brand standards configured once: avatars, lighting, angles, crops, poses | Build and reuse casting, styling, scene, crop, lighting, and format as one approved treatment | **Astria** |
 | Category coverage | Apparel and product imagery in the material reviewed | Fashion-specific templates for apparel, beauty, jewelry, footwear, sports, luxury, and editorial | **Astria** |
 | Casting and assets | Custom brand avatars built with the vendor | Models across ages and body types, locations, poses, and reusable brand references | **Astria** |
-| Natural-looking people | Avatar quality plus resolution upscaling | Face-inpainting and refinement layer inside the production workflow | **Astria** |
+| Natural-looking people | Custom avatar quality | Face-inpainting and refinement layer inside the production workflow | **Astria** |
 | Motion | Video listed among supported formats | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | External collaborators | Internal teams and vendor studio partnerships | Photographer, in-house studio, and agency share one workspace, references, and approvals | **Astria** |
-| Review experience | Built-in collaboration and review tools | Multiplayer canvas with named cursors and live voice over the actual looks | **Astria** |
+| Review experience | Create, review, and approve workflow | Multiplayer canvas with named cursors and live voice over the actual looks | **Astria** |
 | Collection scale | Batch generation, including CSV-driven runs | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | Not published; sales-led engagement | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Commercial model for brands | Quote-based credit plans; sales-led engagement | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Best fit | Enterprise brands localising wholesale imagery to retailer specifications | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A strong enterprise catalog engine | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 5, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Graswald: enterprise brand standards, configured once
 
-Graswald describes itself as the AI production studio for fashion brands, and the workflow matches: a team establishes brand standards—custom avatars, lighting, studio scene, poses—then generates across the catalog, including batch runs driven by CSV upload. Supported output spans PDP on-model imagery, packshots, lookbooks, lifestyle content, and video, with 4K resolution and PIM/DAM integrations.
+Graswald describes itself as an AI content production platform for fashion teams, and the workflow matches: a team establishes brand standards—custom avatars, lighting, angles, crops, poses—then generates across the catalog, including batch runs driven by CSV upload. Supported output spans PDP on-model and detail imagery, packshots, campaign-style content, and video, with PIM and DAM connections and delivery through Creative Force or FTP.
 
-The customer evidence is genuinely strong for this category. The [VAUDE case study](https://www.graswald.ai/case-study/vaude-produces-on-model-imagery-in-hours) reports 50% lower content production costs and 30% more content published live, with the brand generating from flat-lays and factory sample photos on two custom avatars that replicate its studio scene digitally—work the internal team now runs in-house. The [PUMA case study](https://www.graswald.ai/case-study/puma-uses-graswald-ai-to-localise-product-imagery-in-the-us-driving-relevance-and-conversion) describes something more unusual: adapting central global creative to individual US retailer specifications for wholesale, so partners receive imagery that meets their guidelines without a round of rework.
+The customer evidence carries recognizable enterprise names. The [VAUDE case study](https://www.graswald.ai/case-study/vaude-produces-on-model-imagery-in-hours) describes the brand generating on-model imagery on two custom avatars, with batch runs driven by CSV upload. The [PUMA case study](https://www.graswald.ai/case-study/puma-uses-graswald-ai-to-localise-product-imagery-in-the-us-driving-relevance-and-conversion) describes something more unusual: adapting central global creative to individual US retailer specifications for wholesale, so partners receive imagery that meets their guidelines without a round of rework.
 
-Two caveats a buyer should carry into a demo. The PUMA story, unlike the VAUDE one, publishes no quantitative outcomes. And the homepage headline figures—90% cost reduction, 10x faster, 100% brand consistency—are vendor absolutes. "100% brand consistency" is not a testable claim; your own difficult garments are.
+One caveat a buyer should carry into a demo: neither story publishes quantitative outcomes. Both describe time and cost savings in qualitative terms, so ask for measured before-and-after numbers, and judge consistency on your own difficult garments rather than on a case study.
 
 ## Astria: a professional fashion-production environment
 
@@ -131,7 +131,7 @@ Coverage is the other divergence. Astria's templates span beauty, jewelry, footw
 
 ## Public proof: enterprise logos versus production breadth
 
-Graswald publishes named enterprise stories—VAUDE with real numbers, PUMA on wholesale localisation—plus a strategic partnership with Orendt Studios. That is a serious set of references for large-brand catalog work, and it is vendor-published rather than independently verified.
+Graswald publishes named enterprise stories—VAUDE on on-model production, PUMA on wholesale localisation—and a client list that includes Karl Lagerfeld, TOM TAILOR, Orlebar Brown, and Orendt Studios. That is a serious set of references for large-brand catalog work, and it is vendor-published rather than independently verified.
 
 Astria's public materials show a production base among brands and the professionals who create for them: Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work on the platform. Also vendor-published. The distinction worth noting is the shape of the base: Graswald's evidence concentrates in large enterprises with internal content teams, Astria's spans brands and the external creatives they hire.
 
@@ -139,7 +139,7 @@ Astria's public materials show a production base among brands and the profession
 
 Consider a mid-size brand whose visual direction comes from an outside photographer it has used for six seasons. The brand wants to produce most of its catalog and campaign imagery with AI, but it wants that photographer's eye encoded in the result, and it wants its own two-person ecommerce team running the work by spring.
 
-With Graswald, the path runs through the vendor: an enterprise conversation, then a collaboration to build custom avatars and replicate the studio scene and lighting digitally. That produces a strong result—VAUDE's story describes exactly this and the outcome was good—but the brand's photographer is not naturally a participant in it, and the configuration lives in an enterprise engagement rather than in a workspace the brand's creative partner can operate.
+With Graswald, the path runs through the vendor: an enterprise conversation, then a collaboration to build custom avatars and replicate the studio scene and lighting digitally. That can produce a strong result—VAUDE's story describes this kind of avatar build—but the brand's photographer is not naturally a participant in it, and the configuration lives in an enterprise engagement rather than in a workspace the brand's creative partner can operate.
 
 With Astria, the photographer works directly in the brand's workspace: sets the casting, builds the templates, uses Describe to pull direction out of a rights-cleared reference from a previous season, and reviews with the ecommerce team on the multiplayer Board with live voice. When the season starts, the two-person team runs the approved treatment across the SKU set imported from Shopify or Google Drive. The photographer's judgment is now the brand's asset, and the handoff happened inside the tool rather than as a document.
 
@@ -147,7 +147,7 @@ With Astria, the photographer works directly in the brand's workspace: sets the 
 
 ### Who is allowed to adopt it — winner: Astria
 
-Graswald's go-to-market is demo-led and enterprise-shaped; we found no published pricing in the material reviewed. That is a reasonable choice for a company selling into PUMA, and it is a real barrier for the brand that wants to start next week, and for the studio or photographer who wants to build a practice on the tool. Astria is used by brands and by the creatives who serve them, which changes who can put the system in place.
+Graswald's go-to-market is demo-led and enterprise-shaped; its pricing page quotes plans by volume rather than publishing prices. That is a reasonable choice for a company selling into PUMA, and it is a real barrier for the brand that wants to start next week, and for the studio or photographer who wants to build a practice on the tool. Astria is used by brands and by the creatives who serve them, which changes who can put the system in place.
 
 ### Enterprise wholesale localisation and PIM/DAM depth — winner: Graswald
 
@@ -159,7 +159,7 @@ Graswald's published work centers on apparel and product imagery. Astria's templ
 
 ### Collaboration, external partners, and handoff — winner: Astria
 
-Graswald lists built-in collaboration and review tools, and for an internal content team that may be sufficient. Astria's model assumes the work crosses company boundaries: private brand workspaces that an external photographer or agency can be invited into, a multiplayer Board with named cursors, and live voice over the actual canvas. The test is not whether reviewers can comment; it is whether the person who defined the look and the person who will run it next season can be in the same room.
+Graswald shows a create, review, and approve workflow, and for an internal content team that may be sufficient. Astria's model assumes the work crosses company boundaries: private brand workspaces that an external photographer or agency can be invited into, a multiplayer Board with named cursors, and live voice over the actual canvas. The test is not whether reviewers can comment; it is whether the person who defined the look and the person who will run it next season can be in the same room.
 
 ### Collection scale — winner: Astria
 
@@ -167,7 +167,7 @@ Both products batch. Graswald's published route includes CSV-driven runs, which 
 
 ### Commercial model for brands — winner: Astria
 
-Graswald does not publish pricing, so a brand cannot model cost before entering a sales process. Astria's brand pricing is scoped to usage—pay for what you create, sized to the production engagement. Neither approach is inherently cheaper, and this article makes no such claim: the difference is that one can be estimated against a real collection before you commit, and the other cannot. Model a full collection, including rework and the channels beyond the catalog, before comparing.
+Graswald meters work against a shared credit balance but quotes plans by volume, so a brand cannot model cost before entering a sales process. Astria's brand pricing is scoped to usage—pay for what you create, sized to the production engagement. Neither approach is inherently cheaper, and this article makes no such claim: the difference is that one can be estimated against a real collection before you commit, and the other cannot. Model a full collection, including rework and the channels beyond the catalog, before comparing.
 
 ### Compounding production value — winner: Astria
 
@@ -196,7 +196,7 @@ These two deserve a real bake-off. Run the same difficult garment through both, 
 
 ## What to test before choosing either platform
 
-Run five representative SKUs—including one sheer, knit, or layered garment, and one from a non-apparel category if you have one—through both products. Require PDP, detail, campaign, and social crops, then add a colorway after approval. Test the vendor absolutes: put your hardest fabric against a "100% brand consistency" claim. Have a senior creative review outputs blind for garment fidelity, drape, anatomy, styling, and brand fit. Finally, invite your external photographer or agency into the workflow and ask them to reproduce the approved direction.
+Run five representative SKUs—including one sheer, knit, or layered garment, and one from a non-apparel category if you have one—through both products. Require PDP, detail, campaign, and social crops, then add a colorway after approval. Test consistency directly: put your hardest fabric through the configured setup more than once. Have a senior creative review outputs blind for garment fidelity, drape, anatomy, styling, and brand fit. Finally, invite your external photographer or agency into the workflow and ask them to reproduce the approved direction.
 
 ## Frequently asked questions
 
@@ -206,7 +206,7 @@ Yes — it is the closest positional competitor in this category. Both configure
 
 ### Which suits a brand without an enterprise procurement cycle?
 
-Astria. Graswald's go-to-market is demo-led and aimed at enterprise fashion brands, with no published pricing in the material reviewed. Astria is used by brands alongside the studios, photographers, and educators who produce for them.
+Astria. Graswald's go-to-market is demo-led and aimed at enterprise fashion brands, with plans quoted by volume rather than published prices. Astria is used by brands alongside the studios, photographers, and educators who produce for them.
 
 ### Can an external photographer or agency build the workflow?
 
@@ -226,7 +226,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 5, 2026. Key sources include Graswald's homepage and its stated production workflow, its [VAUDE case study](https://www.graswald.ai/case-study/vaude-produces-on-model-imagery-in-hours), and its [PUMA case study](https://www.graswald.ai/case-study/puma-uses-graswald-ai-to-localise-product-imagery-in-the-us-driving-relevance-and-conversion), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find a public pricing page for Graswald in this review.
+This article compares public product information available on December 3, 2026. Key sources include Graswald's homepage and its stated production workflow, its [VAUDE case study](https://www.graswald.ai/case-study/vaude-produces-on-model-imagery-in-hours), and its [PUMA case study](https://www.graswald.ai/case-study/puma-uses-graswald-ai-to-localise-product-imagery-in-the-us-driving-relevance-and-conversion), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. Graswald's [pricing page](https://www.graswald.ai/pricing) describes quote-based, credit-metered plans without published prices.
 
 Pricing, plan limits, model libraries, integrations, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

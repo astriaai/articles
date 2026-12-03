@@ -1,0 +1,78 @@
+{
+  "01-start-lookbook": [
+    {
+      "start": 0.348,
+      "end": 4.598,
+      "text": "Open a new chat and choose Create Lookbook under Skills."
+    },
+    {
+      "start": 5.119,
+      "end": 11.056,
+      "text": "Paste a product page or add photos of the outfit being worn. Then click Continue."
+    },
+    {
+      "start": 11.652,
+      "end": 15.046,
+      "text": "Choose a model and follow the options in chat."
+    },
+    {
+      "start": 16.137,
+      "end": 22.531,
+      "text": "Check the first photos against your example. The agent can reuse these shots for the next outfits."
+    }
+  ],
+  "02-attach-collection": [
+    {
+      "start": 0.414,
+      "end": 6.499,
+      "text": "In the same workspace, open a new chat. Click the plus by the message box."
+    },
+    {
+      "start": 7.589,
+      "end": 9.435,
+      "text": "Choose Local files."
+    },
+    {
+      "start": 10.458,
+      "end": 16.953,
+      "text": "Click Connect a folder. Pick your collection folder and allow access when asked."
+    },
+    {
+      "start": 17.842,
+      "end": 25.293,
+      "text": "Keep each outfit in its own subfolder. Click Add this folder to attach the whole collection."
+    },
+    {
+      "start": 26.516,
+      "end": 32.767,
+      "text": "Check that the folder name is in the message box. Type “run lookbook” and click Send."
+    }
+  ],
+  "03-edit-run-table": [
+    {
+      "start": 0.361,
+      "end": 8.519,
+      "text": "Each row is one outfit. Check the product photos, the saved references, and the planned views."
+    },
+    {
+      "start": 9.115,
+      "end": 17.633,
+      "text": "Click Brief and type your direction. Here we ask to keep the shirt untucked. Changes save automatically."
+    },
+    {
+      "start": 18.394,
+      "end": 23.995,
+      "text": "Tick one circle at the left. Click Run one row to start just that outfit."
+    },
+    {
+      "start": 24.585,
+      "end": 29.226,
+      "text": "Select more rows for a few outfits, or use Run all for the whole collection."
+    },
+    {
+      "start": 30.32,
+      "end": 34.85,
+      "text": "When your photos appear in chat, open them and check the garment details."
+    }
+  ]
+}

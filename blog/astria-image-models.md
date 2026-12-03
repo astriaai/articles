@@ -18,7 +18,9 @@ keywords:
   - MAI Image 2.6
 ---
 
-**Start with GPT Image 2.5 when you want a polished, reference-led fashion campaign frame.** Sunburst is the more aggressive editorial variant; Flare gives the garment and accessory more room. GPT Image 2, Nano Banana 2, Seedream 5 Pro, Muse, and MAI Image remain useful routes when their visible tradeoffs fit the job.
+**In our September 2026 test, GPT Image 2.5 gave the most polished reference-led fashion campaign frames.** Sunburst was the more aggressive editorial variant; Flare gave the garment and accessory more room. GPT Image 2, Nano Banana 2, Seedream 5 Pro, Muse, and MAI Image each showed visible tradeoffs that suit particular jobs.
+
+_Reviewed December 3, 2026._ Astria's model line-up has moved since that test. GPT Image 2.5 has been succeeded on Astria by **GPT Image 2.6 Sunburst and Flare**, and Seedream 5 Pro by **Seedream 5.5**. GPT Image 2 and both MAI variants are no longer listed. **Nano Banana 2** (now routed to Google's Nano Banana 2.1) is Astria's catalog default for ecommerce and fashion, and Muse Image remains available. See [current Astria image models](#current-astria-image-models) below.
 
 The guidance below comes from one controlled Sloane/dress/bag brief. It is deliberately narrower than the earlier mixed-source scorecard, which has been retired from the public article family.
 
@@ -28,18 +30,18 @@ The guidance below comes from one controlled Sloane/dress/bag brief. It is delib
 
 ## Model-selection table
 
-| If the approval risk is… | Start with… | Evidence from this matched cell |
-| --- | --- | --- |
-| Strong editorial energy | **GPT Image 2.5 Sunburst** | Most forceful diagonal pose and flash-led crop |
-| Complete garment and accessory framing | **GPT Image 2.5 Flare** | Full bag with a steadier campaign composition |
-| Accessory presence | **Nano Banana 2** | Largest, clearest treatment of the circular-detail bag |
-| A polished established GPT route | **GPT Image 2** | Strong art direction, identity, and garment handling |
-| A complete 2K fashion route | **Seedream 5 Pro** | Full look and bag, with slightly softer identity |
-| Reference separation despite canvas flexibility | **Muse** | Coherent person, dress, and bag; returned 3:2 instead of 16:9 |
-| Native-resolution MAI comparison | **MAI-Image-2.6** | Strong likeness and distinct references at 1365×768 |
-| Faster MAI exploration | **MAI-Image-2.6-Flash** | Useful composition with simplified surface detail at 1365×768 |
+| If the approval risk is… | Tested route (September 2026) | Evidence from this matched cell | On Astria, December 3, 2026 |
+| --- | --- | --- | --- |
+| Strong editorial energy | **GPT Image 2.5 Sunburst** | Most forceful diagonal pose and flash-led crop | Succeeded by GPT Image 2.6 Sunburst |
+| Complete garment and accessory framing | **GPT Image 2.5 Flare** | Full bag with a steadier campaign composition | Succeeded by GPT Image 2.6 Flare |
+| Accessory presence | **Nano Banana 2** | Largest, clearest treatment of the circular-detail bag | Available; catalog default, now routed to Nano Banana 2.1 |
+| A polished established GPT route | **GPT Image 2** | Strong art direction, identity, and garment handling | No longer listed |
+| A complete-look fashion route | **Seedream 5 Pro** | Full look and bag, with slightly softer identity | Succeeded by Seedream 5.5 |
+| Reference separation despite canvas flexibility | **Muse** | Coherent person, dress, and bag; returned 3:2 instead of 16:9 | Available |
+| Native-resolution MAI comparison | **MAI-Image-2.6** | Strong likeness and distinct references at 1365×768 | No longer listed |
+| Faster MAI exploration | **MAI-Image-2.6-Flash** | Useful composition with simplified surface detail at 1365×768 | No longer listed |
 
-These are starting points, not global rankings. The right default is the result that survives the actual identity, SKU, accessory, and delivery format.
+These are starting points, not global rankings. The successor models have not been run on this brief; qualify them on your own references before treating the evidence column as theirs. The right default is the result that survives the actual identity, SKU, accessory, and delivery format.
 
 ## The references behind the guidance
 
@@ -66,6 +68,10 @@ The Sloane source is below the preferred 1600px gate and is disclosed as such. T
 
 The [full comparison](./best-ai-image-models-fashion.md) also includes both MAI variants and the exact shared prompt.
 
+## Current Astria image models
+
+Checked December 3, 2026 against Astria's live model catalog and [model gallery](https://www.astria.ai/gallery/tunes). The gallery features **Nano Banana 2.1** (the gallery's name for the Nano Banana 2 default route above), **Muse Image**, **Seedream 5.5**, **GPT Image 2.6 Sunburst**, **GPT Image 2.6 Flare**, and **Vellum**. Other image models available in the composer include Nano Banana Pro, Nano Banana 2.0, Nano Banana 2 Lite, FLUX 3, Ideogram V4.6, Recraft V4.1, WAN 2.7 and WAN 2.7 Pro, Seedream 4.5, Grok Imagine Image 2.0, Krea 3, and Reve 2.1. The line-up changes often, so check the gallery before fixing a production route.
+
 ## A simple routing workflow
 
 1. Choose the model whose visible treatment best matches the job.
@@ -77,6 +83,6 @@ The [full comparison](./best-ai-image-models-fashion.md) also includes both MAI 
 
 ## Bottom line
 
-GPT Image 2.5 is the headline route in the current article family because both variants delivered strong, high-resolution, reference-led fashion frames. The other endpoints remain useful when their specific composition, accessory treatment, canvas behavior, or native resolution fits the production need.
+In September 2026, GPT Image 2.5 was the headline route because both variants delivered strong, high-resolution, reference-led fashion frames. On Astria today, start from the catalog default, Nano Banana 2, or test GPT Image 2.6 Sunburst and Flare where you would have used GPT Image 2.5, and Seedream 5.5 for the Seedream route. Choose by the composition, accessory treatment, canvas behavior, or native resolution your production needs, and approve on your actual references.
 
 Continue to the [side-by-side results](./best-ai-image-models-fashion.md), or inspect [how the test was designed](./how-we-benchmark-ai-image-models.md). For current rates, use [Astria pricing](https://www.astria.ai/pricing).

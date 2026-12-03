@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991307-X3xNNOWYuMtTCYOjC7JV",
+  "object": "chat.completion",
+  "created": 1791991307,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can create convincing **lifestyle skincare photos** without building a studio by combining a clean product shot, a real-world setting, and either simple DIY staging or AI-generated backgrounds. The most effective scenes are usually *bathroom counter*, *morning routine*, *vanity*, or *spa/self-care* contexts because they show how the product is actually used.[2][5][9]\n\nA practical workflow is:\n\n- **Start with a clean source image.** Photograph the product on a plain surface with soft daylight so the label, shape, and color are accurate.[3][8][12]\n- **Use window light instead of studio lights.** Indirect daylight from a window gives soft, flattering light; a sheer curtain or white paper can diffuse harsh sun.[3][6][12]\n- **Add just 1–2 props that explain use.** Examples include a towel, cotton pads, a mirror, a tray, a glass of water, or a jade roller. Props should support the product, not distract from it.[2][9]\n- **Place the product in a believable routine.** For skincare, that means a sink-side shot, bedside application, or a shelf next to other daily items.[2][9]\n- **Show hands in action if you want more realism.** Hands applying serum, opening a jar, or holding the bottle communicate function quickly and can replace the need for a full model shoot.[2][18]\n- **Use AI to build the scene.** Several tools now generate skincare lifestyle imagery from one product upload, letting you place the item into spa, bathroom, or vanity environments without a physical set.[1][4][5][7][14][16]\n- **Check product truth before publishing.** Make sure the logo, packaging, proportions, and color still match the real item after editing or generation.[5][8]\n\nIf you want the fastest low-cost approach, combine a phone photo in window light with an AI background or staging tool, then review the output carefully for realism and brand consistency.[5][8][10]\n\nIf you want, I can also give you a **3-shot template** for skincare lifestyle photos you can create in under an hour.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pebblely.com/categories/skincare/",
+              "title": "Skincare",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://acquireconvert.com/lifestyle-photography/lifestyle-photoshoot-ideas/",
+              "title": "Lifestyle Photoshoot Ideas for Product Brands (2026 Guide)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.monoshoot.com/blog/how-to-photograph-skincare-products-at-home",
+              "title": "How to Photograph Skincare Products at Home (No Studio Needed)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/tools/cosmetics-lifestyle",
+              "title": "AI Cosmetics Lifestyle Photography - Beauty Product in Context ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-create-lifestyle-product-photos-with-ai",
+              "title": "How to Create Lifestyle Product Photos With AI | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.blendnow.com/blog/skincare-cosmetics-product-photography-guide",
+              "title": "Beauty Product Photography Guide | Tips and Styling",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/product-photography-generator/lifestyle",
+              "title": "AI Lifestyle Product Photography Generator: Real Scenes, No Studios",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-take-professional-product-photos-without-studio",
+              "title": "How to Take Professional Product Photos Without a Studio",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/resources/lifestyle-product-photography",
+              "title": "Lifestyle Product Photography: How to Create In-Context Shots ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/lifestyle-product-photography",
+              "title": "Lifestyle product photography that converts at scale",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shutterstock.com/search/skincare-mockup-lifestyle?page=4",
+              "title": "Skincare Mockup Lifestyle royalty-free images - Shutterstock",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/create-lifestyle-product-images",
+              "title": "How to Create Lifestyle Product Images Without a Studio ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.blendnow.com/blog/guide-to-lifestyle-product-photography-for-beginners",
+              "title": "The Complete Guide to Lifestyle Product Photography for Beginners",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/product-photography-generator/skincare",
+              "title": "AI Skincare Product Photography Generator: Create in Seconds ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.caspa.ai/blog/skincare-product-photography/",
+              "title": "Skincare Product Photography (Creative Ideas, Equipment ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-backgrounds-for-makeup-cosmetics",
+              "title": "How to make professional cosmetics and skincare photos with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagestudio.com/editorial/post/lifestyle-product-photography/",
+              "title": "Lifestyle Product Photography: A Practical Guide For Small Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.creativelysquared.com/article/top-10-in-situ-lifestyle-shot-ideas-for-photographing-beauty-products",
+              "title": "Top 10 in-situ lifestyle shot ideas for photographing beauty ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mainstreammultimedia.com/blog/lifestyle-product-photography-skincare-brands",
+              "title": "Lifestyle Product Photography for Skincare Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wowcontly.com/skincare-product-photography",
+              "title": "Lifestyle Photography for Skincare & Beauty Products",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 475,
+    "total_tokens": 532,
+    "cost": 0.0133,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0133,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.013129
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

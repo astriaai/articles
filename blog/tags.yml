@@ -54,4 +54,4 @@ engineering:
 photoshop:
   label: Photoshop
   permalink: /photoshop
-  description: The Astria Nano Banana plugin for Photoshop, compared with Adobe's own Generative Fill and every other panel that puts current image models inside the document.
+  description: Reference-based AI editing workflows with the Astria Nano Banana Photoshop plugin, compared with Adobe's Generative Fill and other image-model panels.

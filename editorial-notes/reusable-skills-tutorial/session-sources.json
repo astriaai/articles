@@ -1,0 +1,39 @@
+{
+  "sessions": [
+    {
+      "title": "Match-cut video skill",
+      "session_id": "98de1356-9ad2-4930-87e4-03530bf016f9",
+      "private_local_source": "/Users/burg/.claude/projects/-Users-burg-git-skills-private/98de1356-9ad2-4930-87e4-03530bf016f9.jsonl",
+      "sha256_at_review": "1c934868687e86dd4a1d34252f11853e708b6cc555353152cca5778406f10d7c"
+    },
+    {
+      "title": "Song skill creation",
+      "session_id": "a38eee57-2fe6-481b-b3ba-1c3a6895bc1a",
+      "private_local_source": "/Users/burg/.claude/projects/-Users-burg-git-skills-private/a38eee57-2fe6-481b-b3ba-1c3a6895bc1a.jsonl",
+      "sha256_at_review": "70cca2692fe3100ec4159cd1457c3c5e990a345dc307aeb34eac0109fa9ec776"
+    },
+    {
+      "title": "UGC try-on video skill",
+      "session_id": "3b8727e9-d69d-4247-b274-545735e6000b",
+      "private_local_source": "/Users/burg/.claude/projects/-Users-burg-git-skills-private/3b8727e9-d69d-4247-b274-545735e6000b.jsonl",
+      "sha256_at_review": "f45753afdaf0b47f7ce39f14c52789a393ea874e6d2fbd794b04f14a5447d001"
+    }
+  ],
+  "source_files": [
+    {
+      "name": "match-cut",
+      "source_commit": "8b2d9e2b129269e8ca6cd5b6152876065f634d1e",
+      "sha256": "362f0fa9dc720987710b75108b885a383308c3b70892b8c82c3fc7edf7332a14"
+    },
+    {
+      "name": "song",
+      "source_commit": "98d32fbda1e267f31c1a64b1b6290d7c68bed799",
+      "sha256": "b742f1fde488eb875f4a45b57b3610f7573b1135e9da6cab7c6888fc02ae01f8"
+    },
+    {
+      "name": "ugc-try-on",
+      "source_commit": "64438cebdb933dee5ca2d0f58c77b9d98793aad4",
+      "sha256": "53ae86da2850971c01de94b3381c18a5d24f0f47a1c00c23b23b3df845daa144"
+    }
+  ]
+}

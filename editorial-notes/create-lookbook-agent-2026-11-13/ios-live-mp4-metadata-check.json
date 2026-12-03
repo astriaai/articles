@@ -1,0 +1,83 @@
+[
+  {
+    "video": "01-create-lookbook-compatible.mp4",
+    "matchesLocal": true,
+    "sha256": "745771daf6ef6dc4eb17d24903c74c29cc05dbe258633f930435a9fb07a2d1cd",
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 46609
+      },
+      {
+        "type": "free",
+        "offset": 46641,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 46649,
+        "size": 2646596
+      }
+    ]
+  },
+  {
+    "video": "02-add-one-look-compatible.mp4",
+    "matchesLocal": true,
+    "sha256": "7690e5a79cb50f39384901b967a1f702ebcb9e23d6cab902a673ca00a8fd7c8e",
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 36773
+      },
+      {
+        "type": "free",
+        "offset": 36805,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 36813,
+        "size": 1606664
+      }
+    ]
+  },
+  {
+    "video": "03-folder-feedback-compatible.mp4",
+    "matchesLocal": true,
+    "sha256": "66ed2ccd5fa76f99c4f2f811655aefb69c9b323c9c3e33fdca0ba69e2df6e6f5",
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 66549
+      },
+      {
+        "type": "free",
+        "offset": 66581,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 66589,
+        "size": 3313336
+      }
+    ]
+  }
+]

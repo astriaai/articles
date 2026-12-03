@@ -5,7 +5,7 @@ slug: nano-banana-photoshop-real-estate-editing
 date: 2026-10-15
 image: /img/photoshop-video-guides/property-evening-canvas.webp
 authors: [astria]
-tags: [photoshop]
+tags: [guides, photoshop]
 keywords:
   - "AI real estate photo editing Photoshop"
   - "Nano Banana real estate"
@@ -61,20 +61,9 @@ export const faqSchema = {
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, "\\u003c")}} />
 
-A property photograph needs clearer pool reflections, a tidier patio or a different lighting treatment. A staging designer wants to show how an outdoor seating area could feel with new cushions and planting.
-
-The **Astria Nano Banana Photoshop plugin** supports those editing and visualization tasks inside a layered document. Begin by deciding whether the image represents the property as it exists or illustrates a proposed presentation.
-
 <!-- truncate -->
 
 ## Watch pool and patio edits
-
-The property demonstration works on a pool courtyard and a house terrace. It refines lounge chairs and pool reflections, adds planting and decor, explores evening lighting, and changes the sky and cushions. These are useful examples of selecting a region and revising one part of a property image.
-
-<VideoEditComparison
-  before={{"src": "/articles/img/photoshop-video-guides/property-day-canvas.webp", "alt": "Before: daylight house terrace with grey seating and plain cushions", "caption": "00:54 — Daylight terrace before the lighting and staging changes.", "width": 1296, "height": 864}}
-  after={{"src": "/articles/img/photoshop-video-guides/property-evening-canvas.webp", "alt": "After: same terrace at dusk with lit facade, planting, yellow cushions and a dog", "caption": "01:41 — Cumulative concept edit with dusk lighting, planting, yellow cushions and a dog. The final video frame shows the result without the editing panel.", "width": 1620, "height": 1080}}
-/>
 
 <iframe
   src="https://www.youtube-nocookie.com/embed/dryzJgkg3Rw?rel=0"
@@ -86,6 +75,17 @@ The property demonstration works on a pool courtyard and a house terrace. It ref
 />
 
 Watch the [original Astria demonstration](https://www.youtube.com/watch?v=dryzJgkg3Rw). The recording shows an earlier plugin interface; use the current panel for the selection, reference-image and returned-layer workflow. Illustrations are stills from that recording.
+
+A property photograph needs clearer pool reflections, a tidier patio or a different lighting treatment. A staging designer wants to show how an outdoor seating area could feel with new cushions and planting.
+
+The **Astria Nano Banana Photoshop plugin** supports those editing and visualization tasks inside a layered document. Begin by deciding whether the image represents the property as it exists or illustrates a proposed presentation.
+
+The property demonstration works on a pool courtyard and a house terrace. It refines lounge chairs and pool reflections, adds planting and decor, explores evening lighting, and changes the sky and cushions. These are useful examples of selecting a region and revising one part of a property image.
+
+<VideoEditComparison
+  before={{"src": "/articles/img/photoshop-video-guides/property-day-canvas.webp", "alt": "Before: daylight house terrace with grey seating and plain cushions", "caption": "00:54 — Daylight terrace before the lighting and staging changes.", "width": 1296, "height": 864}}
+  after={{"src": "/articles/img/photoshop-video-guides/property-evening-canvas.webp", "alt": "After: same terrace at dusk with lit facade, planting, yellow cushions and a dog", "caption": "01:41 — Cumulative concept edit with dusk lighting, planting, yellow cushions and a dog. The final video frame shows the result without the editing panel.", "width": 1620, "height": 1080}}
+/>
 
 ## Choose between cleanup and proposed staging
 

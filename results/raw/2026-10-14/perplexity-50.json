@@ -1,0 +1,246 @@
+{
+  "id": "gen-1791991271-9vQnzIeKYd2CRE11WVmJ",
+  "object": "chat.completion",
+  "created": 1791991271,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Measure it as a **before-vs-after workflow audit**, not just a tool cost comparison. The cleanest test is: for a representative batch of products, compare **minutes from brief to publish**, **human touch time per image**, and **acceptance rate** with and without AI, then translate the saved hours into labor cost and launch speed impact.[10][14][22]\n\nUse these core metrics:\n\n- **Cycle time per image**: time from request to publish-ready asset. AI product photography often compresses production from days or weeks to minutes or hours, so this is the most visible time-saving signal.[2][5][16]\n- **Human review time per image**: how long a designer or marketer spends checking, fixing, or approving each asset. Some AI workflows cut editing from roughly 15–30 minutes per image to seconds or a few minutes.[8][15][18]\n- **Acceptance rate without rework**: percentage of AI-generated images that are usable with no human intervention. This matters because a fast tool that creates many unusable images may not save time overall.[10]\n- **Images per SKU per week**: whether the team can ship more variants, faster refreshes, or more marketplace-ready listings with the same staff.[14][15]\n- **Launch latency**: days from inventory arrival to live listing. Several sources note AI can enable same-day or same-week publishing instead of multi-day or multi-week workflows.[2][3][16]\n\nA practical measurement method:\n\n- Run a **pilot** on a representative product set.\n- Log time for each step in the old workflow and the AI workflow.\n- Track how many images are accepted on first pass.\n- Calculate **hours saved = manual time − AI workflow time**.\n- Multiply hours saved by loaded labor rate to estimate dollar savings.\n- Compare that against tool fees and any added QA time.[10][14][22]\n\nBe careful to include hidden costs: prompt iteration, QA for accuracy, and exception handling for difficult products. For some categories, review time can offset the apparent gain, so the key question is not “Does AI generate images fast?” but “Does AI reduce *total usable-image time*?”[10]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://frameandfocal.com/photography-glossary/ai-driven-product-photography",
+              "title": "AI-Driven Product Photography: Speed, Consistency, and Real ROI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.digitalapplied.com/blog/ai-product-photography-tools-ecommerce-2026-guide",
+              "title": "AI Product Photography Tools 2026: Best for eCommerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mindstudio.ai/blog/ai-product-photography-templates-ecommerce",
+              "title": "AI Product Photography Templates for E-Commerce Stores",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mindstudio.ai/blog/d2c-brand-cut-creative-costs-ai-image-generation",
+              "title": "How a D2C Brand Cut Creative Costs 80% with AI Image Generation",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.michaelkristof.com/ai-cost-saving-applications-business/",
+              "title": "AI Cost-Saving Applications for Business ROI - Michael Kristof",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://zsky.ai/ai-photography-industry-report",
+              "title": "AI Photography Industry Report: 2026 Market Data | ZSky AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoaistudio.com/blog/12-photos-artificial-intelligence-tools-for-small-business-roi-2026",
+              "title": "12 Photos Artificial Intelligence Tools for Small Business ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rewarx.com/blogs/ecommerce-sellers-real-roi-ai-product-photography",
+              "title": "Ecommerce Sellers Reveal Real ROI of AI Product Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rewarx.com/blogs/honest-truth-ai-product-photography-roi",
+              "title": "The Honest Truth About AI Product Photography ROI - Rewarx Studio",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/blog/ai-vs-traditional-product-photography-roi-comparison",
+              "title": "AI vs Traditional Product Photography: Cost, ROI and ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixelpanda.ai/blog/2026/01/31/ai-improves-product-image-ab-testing/",
+              "title": "How AI Improves Product Image A/B Testing",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://techbullion.com/how-i-increased-e-commerce-conversion-by-45-using-ai-generated-product-images-a-real-case-study/",
+              "title": "How I Increased E-commerce Conversion by 45% Using AI ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pmarketresearch.com/it/ai-for-product-photography-market/",
+              "title": "AI for Product Photography Market -",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://vinteo.ai/blog/article/from-photoshoot-to-ai-transitioning-your-image-production-workflow",
+              "title": "From Photoshoot to AI: Transitioning Your Image Production Workflow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/automating-image-creation",
+              "title": "Automated Image Creation for Product Photography | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/ai-product-photography/e-commerce",
+              "title": "AI Product Photography for E‑Commerce Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-product-photo-tools",
+              "title": "AI product photography: the best tools for ecommerce in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://imagen-ai.com/valuable-tips/photography-workflow-automation/",
+              "title": "The Ultimate Guide to Photography Workflow Automation in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://retail-insider.com/articles/2026/09/why-marketplace-sellers-are-turning-product-photos-into-3d-models-with-ai/",
+              "title": "Why Marketplace Sellers Are Turning Product Photos into 3D Models With AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/ai-tools-product-photography",
+              "title": "6 Best AI Tools for Product Photography in 2026 | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.forbes.com/sites/stephanrabimov/2026/09/28/raspberry-ai-is-changing-how-lifestyle-brands-go-from-concept-to-shelf/",
+              "title": "Raspberry AI Is Changing How Lifestyle Brands Go From Concept To Shelf",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://us.headtopics.com/news/how-to-measure-the-business-value-and-cost-effectiveness-of-88393829",
+              "title": "How to Measure the Business Value and Cost Effectiveness of Enterprise AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 469,
+    "total_tokens": 526,
+    "cost": 0.01321,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01321,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.013039
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

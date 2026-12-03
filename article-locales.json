@@ -1,0 +1,42 @@
+{
+  "create-lookbook-agent-local-folders": {
+    "he": {
+      "path": "he/create-lookbook-agent-local-folders/",
+      "countries": [
+        "IL"
+      ]
+    },
+    "es": {
+      "path": "es/create-lookbook-agent-local-folders/",
+      "countries": []
+    }
+  },
+  "create-reusable-astria-skill": {
+    "he": {
+      "path": "he/create-reusable-astria-skill/",
+      "countries": [
+        "IL"
+      ]
+    }
+  },
+  "schedule-instagram-week-astria": {
+    "he": {
+      "path": "he/schedule-instagram-week-astria/",
+      "countries": [
+        "IL"
+      ]
+    }
+  },
+  "ai-fashion-photography-cost": {
+    "he": {
+      "path": "he/ai-fashion-photography-cost/",
+      "countries": [
+        "IL"
+      ]
+    },
+    "es": {
+      "path": "es/ai-fashion-photography-cost/",
+      "countries": []
+    }
+  }
+}

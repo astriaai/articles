@@ -1,0 +1,157 @@
+{
+  "id": "resp_04e1b91b34f24012016acf9dbe727887d2a65b8bed9dd7af0a",
+  "object": "response",
+  "created_at": 1791991230,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991234,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_04e1b91b34f24012016acf9dbea7c487d2b629092ce8fb3cdd",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How do I organize product references so the wrong clothes don't end up in the wrong images?"
+        ],
+        "query": "How do I organize product references so the wrong clothes don't end up in the wrong images?"
+      }
+    },
+    {
+      "id": "msg_04e1b91b34f24012016acf9dc028f487d2a79f039161a438a0",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 799,
+              "start_index": 691,
+              "title": "Fashion Shoot Proof When Sample and SKU Names Differ",
+              "url": "https://www.gorgeautiful.com/fashion-campaign-sample-sku-name-proof/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1298,
+              "start_index": 1201,
+              "title": "Organize Fashion References by Silhouette, Fabric, and Detail",
+              "url": "https://www.refern.app/blog/fashion-designer-moodboard-workflow?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1629,
+              "start_index": 1570,
+              "title": "Cloth3D — Accurate garment product images from multiple photos",
+              "url": "https://www.cloth3d.app/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1990,
+              "start_index": 1901,
+              "title": "Clothing Product Photography for Ecommerce | Vitri",
+              "url": "https://www.tryvitri.com/clothing-product-photography?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2419,
+              "start_index": 2319,
+              "title": "Product information management",
+              "url": "https://en.wikipedia.org/wiki/Product_information_management?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s a practical and balanced guide to organizing product references effectively, so the wrong clothing items don't end up in incorrect images—about 300 words:\n\nTo minimize mix-ups between products and their images, it's vital to establish a clear system of documentation, metadata, and visual consistency:\n\n1. **Create a One-Line Product Map Before Shooting**  \n   Record in one place all names referring to the same garment—style number, SKU, product name, ad or campaign name—alongside the physical sample and the ecommerce listing. Photograph the garment, its tags, packing slip, and screenshots of listing pages. This ensures you can answer any questions later quickly and accurately ([gorgeautiful.com](https://www.gorgeautiful.com/fashion-campaign-sample-sku-name-proof/?utm_source=openai)).\n\n2. **Use Consistent Tagging and Metadata Across Assets**  \n   Organize your reference images (e.g., silhouettes, fabric, fit, detail shots) with standardized tags—silhouette, fabric, construction, etc. Include information like designer, photographer, collection or season, and source reference. Group related visual directions and technical evidence separately so each image's purpose remains clear ([refern.app](https://www.refern.app/blog/fashion-designer-moodboard-workflow?utm_source=openai)).\n\n3. **Capture Multiple Views for Precision**  \n   When possible, upload multiple views of the same garment—front, back, angled—to provide models or workflows reliable visual evidence. This reduces guesswork and helps maintain consistency across generated or shot assets ([cloth3d.app](https://www.cloth3d.app/?utm_source=openai)).\n\n4. **Define Each Image’s Role in Your Workflow**  \n   Classify each image by purpose—“real garment reference,” “on-model fit,” “detail close-up,” “lifestyle/campaign.” This clarifies what to approve, what to use for product pages, and what to use for creative contexts ([tryvitri.com](https://www.tryvitri.com/clothing-product-photography?utm_source=openai)).\n\n5. **Centralize Files and Metadata in Structured Storage**  \n   Keep images and their metadata together in a consistent folder or PIM (Product Information Management) system. Use clear names, timestamps, and structured data so you—and any collaborators—can retrieve files confidently without relying on memory or chat threads ([en.wikipedia.org](https://en.wikipedia.org/wiki/Product_information_management?utm_source=openai)).\n\nBy documenting all name variants, classifying each image by role, using consistent metadata and storage, and capturing multiple perspectives, you greatly reduce the chance of mislabeling garments or mixing up visuals.\n\nLet me know if you'd like templates for mapping sheets or naming conventions!"
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17232,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 528,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17760
+  },
+  "user": null,
+  "metadata": {}
+}

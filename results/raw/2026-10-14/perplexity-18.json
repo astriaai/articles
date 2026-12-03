@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991069-b597NWdwuzgUDQU5Um6z",
+  "object": "chat.completion",
+  "created": 1791991069,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can show the **size** of a handbag without booking a model by using either **AI on-body images** or a **scale reference shot** with everyday objects. The strongest practice is to pair a product photo with clear measurements, because a bag shown alone on a white background does not communicate scale well.[1][4][8]\n\nA practical approach is:\n\n- **Use AI “bag on model” tools** to generate a realistic worn shot from one clean product photo, then display the actual dimensions next to it. These tools are designed to show how the bag is carried without a photoshoot, but they are not a substitute for measurement data.[6][7][18][19]\n- **Show the bag beside familiar objects** such as a laptop, water bottle, phone, wallet, or notebook. Sources consistently note that recognizable objects help shoppers understand capacity and size.[1][5][11]\n- **Add exact dimensions** on the product page: width, height, depth, and strap drop. Several handbag guides recommend these measurements as the clearest numeric way to communicate size.[9][12][13]\n- **Use an adjustable silhouette or size visualizer** if you want shoppers to compare the bag against a human frame without hiring a model. Some brands offer interactive tools that let users change body size or height for comparison.[3][11][14]\n- **Include a hand-held or arm-carried shot** if you can create one with AI or a staff member, because that is one of the best ways to show true scale.[1][8][10]\n\nIf you want the simplest low-cost setup, use this combo:\n\n- one clean front photo\n- one AI-generated worn/on-body image\n- one flat lay with a laptop or bottle\n- exact measurements in the caption or description\n\nThat gives shoppers both **visual scale** and **hard dimensions**, which is the most reliable way to answer “how big is this bag?” without booking a model.[4][8][11]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.prodofoto.com/blog/ai-product-photography-bags-handbags-shopify",
+              "title": "www.prodofoto.com › blog › ai-product-photographyAI Product Photography for Bags, Handbags & Luggage on Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.linkedin.com/pulse/bags-handbags-why-scale-proportion-matter-more-than-any-other-85vre",
+              "title": "Bags and Handbags: Why Scale and Proportion Matter More Than ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.foleyandcorinna.com/handbag-size-visualizer/?bag=667",
+              "title": "Handbag Size Visualizer | Compare Bag Sizes - Foley & Corinna",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.usepixora.com/resource/handbag-product-photography-guide",
+              "title": "Handbag Product Photography Guide | Pixora",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/blog/best-ai-tools-for-handbag-photography",
+              "title": "7 Best AI Tools for Handbag Photography (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tryly.ai/ai-bag-photography",
+              "title": "AI Handbag Photography: Bags on a Model, No Photoshoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/tools/bag-on-model",
+              "title": "AI Bag on Model Photography - Handbag Worn Photos ... - Photta",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/blog/handbag-photography-for-ecommerce",
+              "title": "Handbag Photography for E-commerce: Shape, Scale ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.gionar.com/how-to-measure-a-handbag-dimensions_n163187.html",
+              "title": "www.gionar.com · how-to-measure-a-handbag-dimensions_n163187How to Measure a Handbag Dimensions? Custom Handbag Ultimate...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://modelia.ai/blog/handbag-photography",
+              "title": "Handbag photography Tips for Multi-SKU Bag Brands - Modelia.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tangiblee.com/blog/how-to-communicate-product-sizing-for-handbags",
+              "title": "How To Communicate Product Sizing for Handbags",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ferragamo.com/shop/gb/en/sf/handbags-size-guide",
+              "title": "Bag Sizes | Size Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.foleyandcorinna.com/handbag-size-guide/",
+              "title": "Handbag Size Guide: How to Choose the Right Size Bag",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://wearfits.com/blog/virtual-try-on-as-part-of-content-strategy",
+              "title": "Virtual Try-On as A Part of Content Strategy",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.reddit.com/r/handbags/comments/15mh9v4/why_do_so_many_brands_not_show_a_human_person/",
+              "title": "Why do so many brands NOT show a human person ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "http://hkcxfy.com/userfiles/file/1753406566.pdf",
+              "title": "How are bag dimensions measured",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apiway.ai/blog/ai-bags-photography-handbags-on-model",
+              "title": "AI bag photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://modelia.ai/handbags-generator",
+              "title": "Bag on Model - AI Handbags Image Generator",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.piccopilot.com/tools/tryon-accessories/bags",
+              "title": "AI Virtual Try-On for Bags - Realistic Bag Display Tool",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://apps.apple.com/us/app/bagsizer/id985633506",
+              "title": "BagSizer - App Store",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 428,
+    "total_tokens": 488,
+    "cost": 0.0126,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0126,
+      "upstream_inference_prompt_cost": 0.00018,
+      "upstream_inference_completions_cost": 0.01242
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source_repository": "astriaai/skills-private",
+  "source_path": "/Users/burg/git/skills-private/ugc-try-on/SKILL.md",
+  "source_commit": "64438cebdb933dee5ca2d0f58c77b9d98793aad4",
+  "source_sha256": "53ae86da2850971c01de94b3381c18a5d24f0f47a1c00c23b23b3df845daa144",
+  "published_path": "static/downloads/reusable-skills/ugc-try-on-skill.zip",
+  "published_sha256": "2b6c6336c26430b9438dea13a4b601729d06cda6cd1f48861c12b2a169672ae1",
+  "archive_member": "ugc-try-on/SKILL.md",
+  "edits": [],
+  "chat_title": "UGC try-on video skill",
+  "chat_session_id": "3b8727e9-d69d-4247-b274-545735e6000b",
+  "chat_date_range": "2026-11-04 to 2026-11-05",
+  "chat_source_path": "/Users/burg/.claude/projects/-Users-burg-git-skills-private/3b8727e9-d69d-4247-b274-545735e6000b.jsonl",
+  "authorization": "User requested reviewing this Claude Desktop session and adjusting the published article to its real flow."
+}

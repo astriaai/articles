@@ -16,13 +16,15 @@ keywords:
   - AI fashion photography
 ---
 
-**GPT Image 2.5 is now available in Astria in two variants: Sunburst and Flare.** Both accept image references and expose 1K, 2K, and 4K output settings plus low-to-max quality controls. In our first matched fashion test, both produced polished, reference-led campaign frames. Sunburst pushed the diagonal pose and direct-flash tension harder; Flare kept the complete bag more legible.
+**GPT Image 2.5 launched in Astria in September 2026 in two variants: Sunburst and Flare.** Both accepted image references and exposed 1K, 2K, and 4K output settings plus low-to-max quality controls. In our first matched fashion test, both produced polished, reference-led campaign frames. Sunburst pushed the diagonal pose and direct-flash tension harder; Flare kept the complete bag more legible.
 
 That is a first production read, not a universal ranking. We ran one controlled brief with one output per model so you can inspect the actual difference without a hand-picked winner.
 
 <!-- truncate -->
 
-<aside className="astria-article-cta" aria-label="Generate with GPT Image 2.5"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Two new reference-led models</p><h2 className="astria-article-cta__title">Run the same brief in Sunburst and Flare</h2><p className="astria-article-cta__copy">Keep your references and settings fixed, then choose the treatment that serves the product.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/best-ai-image-models-fashion/"><span>Compare models</span><span aria-hidden="true">→</span></a></div></aside>
+<aside className="astria-article-cta" aria-label="Generate with GPT Image 2.5"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Now GPT Image 2.6</p><h2 className="astria-article-cta__title">Run the same brief in Sunburst and Flare</h2><p className="astria-article-cta__copy">GPT Image 2.6 keeps the Sunburst and Flare variants. Keep your references and settings fixed, then choose the treatment that serves the product.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/gpt-image-2-6-product-details"><span>See GPT Image 2.6</span><span aria-hidden="true">→</span></a></div></aside>
+
+**Update, December 3, 2026:** GPT Image 2.5 Sunburst and Flare are no longer listed in Astria's live model catalog. They have been superseded by **GPT Image 2.6 Sunburst** and **GPT Image 2.6 Flare**, which OpenAI released in November 2026; see the [GPT Image 2.6 product-detail test](./gpt-image-2-6-product-details.md). The GPT Image 2.5 results below are dated September 2026 findings and were not re-run on 2.6.
 
 ## GPT Image 2.5 at a glance
 
@@ -31,7 +33,7 @@ That is a first production read, not a universal ranking. We ran one controlled 
 | **Sunburst** | The art direction depends on energetic posing, hard flash, and a stronger editorial crop | 4K request; 3792×2160 returned |
 | **Flare** | The product and accessory need a calmer, more complete campaign frame | 4K request; 3792×2160 returned |
 
-Both variants support references, 1K/2K/4K selection, and low, medium, high, xhigh, and max quality settings in the current Astria catalog. Browse the live [Sunburst gallery](https://www.astria.ai/gallery/tunes/5634510/prompts) and [Flare gallery](https://www.astria.ai/gallery/tunes/5634511/prompts).
+Both variants support references, 1K/2K/4K selection, and low, medium, high, xhigh, and max quality settings in the Astria catalog at test time (September 2026). Browse the archived [Sunburst gallery](https://www.astria.ai/gallery/tunes/5634510/prompts) and [Flare gallery](https://www.astria.ai/gallery/tunes/5634511/prompts).
 
 ## The fixed reference set
 
@@ -84,7 +86,7 @@ We also ran the identical Articles-workspace references, semantic prompt, 16:9 r
   <figure className="benchmark-card benchmark-card--landscape" data-source-reference="/articles/img/model-benchmarks/2026-09/gpt-image-2-5-source-sloane.webp /articles/img/model-benchmarks/2026-09/gpt-image-2-5-source-dress.webp /articles/img/model-benchmarks/2026-09/gpt-image-2-5-source-bag.webp"><img loading="lazy" src="/articles/img/model-benchmarks/2026-09/gpt-image-2-5-muse-sloane.webp" alt="Muse matched Sloane dress and bag comparison" /><figcaption><strong>Muse Image</strong>Prompt 46636363 · native request / 1920×1280 actual · complete styling, but returned 3:2 from the 16:9 request</figcaption></figure>
 </div>
 
-The wider context does not produce a new universal winner. Nano Banana 2 remains a strong general fashion default. Muse keeps the product relationships coherent but misses the requested canvas ratio. MAI Flash gives a usable campaign frame at lower output resolution. The new GPT Image 2.5 variants are immediately competitive when a polished, flash-led fashion treatment is the goal.
+The wider context does not produce a new universal winner. Nano Banana 2 remains a strong general fashion default. Muse keeps the product relationships coherent but misses the requested canvas ratio. MAI Flash gives a usable campaign frame at lower output resolution. In September 2026, the GPT Image 2.5 variants were immediately competitive when a polished, flash-led fashion treatment is the goal.
 
 ## Production checklist
 
@@ -96,6 +98,6 @@ The wider context does not produce a new universal winner. Nano Banana 2 remains
 
 ## Bottom line
 
-GPT Image 2.5 arrives as two useful reference-led routes rather than one vague upgrade. **Sunburst is our first test for energetic campaign direction; Flare is our first test for a steadier frame with clearer product visibility.** Both produced sharp, commercially credible 4K fashion outputs from the same modest identity source and the same dress-and-bag references.
+GPT Image 2.5 arrived as two useful reference-led routes rather than one vague upgrade. **Sunburst is our first test for energetic campaign direction; Flare is our first test for a steadier frame with clearer product visibility.** Both produced sharp, commercially credible 4K fashion outputs from the same modest identity source and the same dress-and-bag references.
 
-See the [full fashion model comparison](./best-ai-image-models-fashion.md), or start directly in the [Sunburst](https://www.astria.ai/gallery/tunes/5634510/prompts) and [Flare](https://www.astria.ai/gallery/tunes/5634511/prompts) galleries.
+See the [full fashion model comparison](./best-ai-image-models-fashion.md), read the [GPT Image 2.6 test](./gpt-image-2-6-product-details.md) for the current variants, or browse the archived GPT Image 2.5 [Sunburst](https://www.astria.ai/gallery/tunes/5634510/prompts) and [Flare](https://www.astria.ai/gallery/tunes/5634511/prompts) galleries.

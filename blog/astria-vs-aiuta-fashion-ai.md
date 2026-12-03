@@ -31,7 +31,7 @@ export const faqSchema = {
       name: "Should we buy catalog imagery from our try-on vendor?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Only if finished files are what you want. Aiuta Studio is delivered through SDK or API on a 24–48 hour cycle with QA. That is dependable and it is not the same as your creative team iterating on a look in real time.",
+        text: "Only if finished files are what you want. Aiuta Studio is a managed service: you send product images and a brief, and the vendor's team produces, QA-checks, and delivers the files. That is dependable and it is not the same as your creative team iterating on a look in real time.",
       },
     },
     {
@@ -99,27 +99,27 @@ We used six B2B buying questions: who controls the creative decision, how long a
 | --- | --- | --- | --- |
 | Primary product | Enterprise virtual try-on; Studio is a separate service | A fashion production workspace, end to end | **Astria** |
 | Who controls the creative decision | Submitted as a request; outputs return after vendor QA | The brand's team edits and approves the treatment directly | **Astria** |
-| Turnaround on a change | Another 24–48 hour delivery cycle | Edit the treatment and re-run immediately | **Astria** |
+| Turnaround on a change | Another submission and delivery cycle | Edit the treatment and re-run immediately | **Astria** |
 | Professional fashion production | Product photography with backgrounds, lighting, and flat-lay conversion | Brand-directed production across ecommerce, lookbook, campaign, and social | **Astria** |
 | Creative direction | Brand standards applied by the vendor's pipeline | Build and reuse casting, styling, scene, crop, lighting, and format as one approved treatment | **Astria** |
-| Casting and assets | Diverse AI models offered by the platform | Models across ages and body types, including children and extended-size casting, plus locations and poses | **Astria** |
+| Casting and assets | AI models selectable by age, body type, and appearance, plus licensed digital twins | Models across ages and body types, including children and extended-size casting, plus locations and poses | **Astria** |
 | Category coverage | Clothing, footwear, and similar product categories | Apparel, beauty, jewelry, footwear, sports, luxury, and editorial templates | **Astria** |
 | Campaign and editorial work | Not the studio's focus in the material reviewed | Campaign, editorial, and social treatments from the same approved setup | **Astria** |
 | Motion | Not publicly verified for Studio in the material reviewed | Multiple current video options animate approved stills in the same workflow | **Astria** |
-| Team production | Integration through SDK or API | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
+| Team production | Managed service for Studio; SDK or API integration for try-on | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
 | Collection scale | Delivery throughput bounded by the QA cycle | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
 | Commercial model for brands | Not published; enterprise engagement | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Shopper-facing try-on at retail scale | Deployed at major retailers, with SDK and API options | Not attempted | **Aiuta** |
 | Best fit | Enterprise retailers buying try-on, with catalog imagery as an add-on | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A strong try-on vendor with a service attached | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 9, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Aiuta: try-on infrastructure, with a studio attached
 
-Aiuta's core business is shopper-facing virtual try-on for enterprise retail. Shoppers upload a photo and see themselves in an item in seconds, building single looks or complete outfits. It deploys via SDK or API and is designed to slot into existing ecommerce infrastructure with minimal engineering lift. The customer list is the strongest part of the story: ASOS, About You, Alice + Olivia, adidas Originals, Namshi, HEMCO, Tanya Taylor, and Leset.
+Aiuta's core business is shopper-facing virtual try-on for enterprise retail. Shoppers upload a photo and see themselves in an item in seconds, building single looks or complete outfits. It deploys via SDK or API and is designed to slot into existing ecommerce infrastructure with minimal engineering lift. The customer list is the strongest part of the story: ASOS, About You, Alice + Olivia, adidas Originals, Desigual, HEMCO, Tanya Taylor, and Leset are among the logos it shows.
 
-Aiuta Studio is the second product and works differently from most tools in this comparison. A brand supplies basic product images; the platform returns studio-grade outputs with custom backgrounds and lighting, including flat-lay conversion from model shots. Two details define the experience: every output passes human QA before delivery, with a stated 95% first-pass acceptance rate, and turnaround is quoted at 24–48 hours.
+Aiuta Studio is the second product and works differently from most tools in this comparison. A brand supplies product images and a brief; Aiuta's team handles production and returns studio-grade outputs with backgrounds and lighting set for the brand, including flat-lay conversion from model shots. One detail defines the experience: every output passes human QA before delivery, with a stated 95% first-pass QA rate.
 
 That QA guarantee is a real differentiator against pure self-serve generators, and it is also the shape of a service. You submit, you wait, you receive. Neither Aiuta page we reviewed publishes pricing for Studio.
 
@@ -131,7 +131,7 @@ The immediate consequence is iteration speed. A creative director who wants a wa
 
 ## Public proof: retail deployment versus production adoption
 
-Aiuta's evidence is enterprise retail try-on, and it is genuinely impressive at that: recognizable global retailers running its shopper experience. We found no named customer references specifically for Aiuta Studio in the material reviewed, and no published performance metrics on the shopper-experience page beyond capability claims.
+Aiuta's evidence is enterprise retail try-on, and it is genuinely impressive at that: recognizable global retailers running its shopper experience. The Studio page repeats the same retailer logos without saying which of them use Studio specifically, and no published performance metrics on the shopper-experience page beyond capability claims.
 
 Astria's public materials show a production base among fashion brands and the professionals who create for them: Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work. Vendor-published in both cases. The relevant question is which body of evidence matches the job you are buying for.
 
@@ -139,7 +139,7 @@ Astria's public materials show a production base among fashion brands and the pr
 
 Consider a retailer already running Aiuta try-on across its apparel catalog. The ecommerce director likes the vendor, the integration is stable, and Studio promises catalog imagery from the same contract. Consolidating suppliers is a legitimately good instinct.
 
-Here is how the season plays out. Product images go in; polished outputs come back within 24–48 hours, QA-checked, and the acceptance rate is high. Then the creative director sees the first batch and wants the crop 15% wider and the light cooler. That is a new submission and another cycle. Two weeks later a campaign brief lands that needs editorial framing rather than catalog framing, and that is outside what the studio product is aimed at. The lookbook needs a different answer again. The consolidation saved a vendor relationship and did not save the production.
+Here is how the season plays out. Product images and a brief go in; polished outputs come back after the delivery cycle, QA-checked, and the acceptance rate is high. Then the creative director sees the first batch and wants the crop 15% wider and the light cooler. That is a new submission and another cycle. Two weeks later a campaign brief lands that needs editorial framing rather than catalog framing, and that is outside what the studio product is aimed at. The lookbook needs a different answer again. The consolidation saved a vendor relationship and did not save the production.
 
 With Astria, the crop change is an edit to the approved treatment, applied instantly across everything already produced and everything still to come. The campaign frames and lookbook come from the same treatment rather than a different supplier. And the try-on integration—if the retailer wants it—stays exactly where it is, doing the job it is genuinely good at.
 
@@ -155,7 +155,7 @@ A QA-checked delivery pipeline is dependable precisely because it is standardize
 
 ### Iteration speed — winner: Astria
 
-A 24–48 hour turnaround is excellent for a service and slow for a decision. Creative work converges through rapid, cheap iteration; a delivery cycle makes each iteration a scheduled event. This is the single biggest practical difference between buying finished images and running production.
+A managed delivery cycle is dependable for a service and slow for a decision. Creative work converges through rapid, cheap iteration; a delivery cycle makes each iteration a scheduled event. This is the single biggest practical difference between buying finished images and running production.
 
 ### Coverage of the season — winner: Astria
 
@@ -163,7 +163,7 @@ Aiuta Studio is aimed at product photography. A season also needs lookbook, camp
 
 ### Casting depth — winner: Astria
 
-Aiuta advertises diverse AI models intended to reflect a brand's customers, which is the right ambition. Astria's reusable library goes further into production requirements: ages and body types, including children and extended-size casting, alongside locations, poses, and brand references that persist across seasons.
+Aiuta lets brands select AI models by age, body type, and appearance, and offers licensed digital twins of consenting talent, which is the right ambition. Astria keeps casting as a reusable library the brand's own team directs: ages and body types, including children and extended-size casting, alongside locations, poses, and brand references that persist across seasons.
 
 ### Collaboration and review — winner: Astria
 
@@ -181,7 +181,7 @@ After a year with a delivery service, a brand has a large set of finished files.
 
 - Shopper-facing virtual try-on at enterprise retail scale is the primary purchase.
 - You want catalog imagery delivered as a QA-checked service rather than produced in-house.
-- A 24–48 hour turnaround fits your production calendar.
+- A submit-and-deliver cycle fits your production calendar.
 - SDK or API integration into an existing ecommerce stack is a requirement.
 
 ## Choose Astria if...
@@ -194,7 +194,7 @@ After a year with a delivery service, a brand has a large set of finished files.
 
 ## The bottom line
 
-For fashion brands producing their own imagery, Astria is the stronger choice: the creative decision stays with the people who own it, and iteration costs minutes rather than days. Aiuta is a serious enterprise try-on vendor, and its studio service is a reasonable convenience for retailers who want finished catalog files—just not a substitute for owning production.
+For fashion brands producing their own imagery, Astria is the stronger choice: the creative decision stays with the people who own it, and iteration costs minutes rather than a delivery cycle. Aiuta is a serious enterprise try-on vendor, and its studio service is a reasonable convenience for retailers who want finished catalog files—just not a substitute for owning production.
 
 Consolidating vendors is sound procurement. Consolidating your art direction into a delivery queue is not.
 
@@ -210,7 +210,7 @@ Partly. Aiuta is primarily enterprise virtual try-on infrastructure, with Aiuta 
 
 ### Should we buy catalog imagery from our try-on vendor?
 
-Only if finished files are what you want. Aiuta Studio is delivered through SDK or API on a 24–48 hour cycle with QA. That is dependable and it is not the same as your creative team iterating on a look in real time.
+Only if finished files are what you want. Aiuta Studio is a managed service: you send product images and a brief, and the vendor's team produces, QA-checks, and delivers the files. That is dependable and it is not the same as your creative team iterating on a look in real time.
 
 ### How fast can a creative director change direction?
 
@@ -230,7 +230,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 9, 2026. Key sources include Aiuta's [Studio page](https://www.aiuta.com/aiuta-studio) describing its workflow, human QA step, first-pass acceptance rate, and 24–48 hour turnaround, and its [shopper experience page](https://www.aiuta.com/shopper-experience) listing named retail customers and integration options, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for either Aiuta product in this review.
+This article compares public product information reviewed on December 3, 2026. Key sources include Aiuta's [Studio page](https://www.aiuta.com/aiuta-studio) describing its managed workflow, human QA step, first-pass QA rate, and casting options, and its [shopper experience page](https://www.aiuta.com/shopper-experience) listing named retail customers and integration options, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for either Aiuta product in this review.
 
 Product scope, turnaround commitments, integrations, and commercial terms can change. Confirm current terms and test representative garments before making a production decision.
 

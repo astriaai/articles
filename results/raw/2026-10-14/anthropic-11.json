@@ -1,0 +1,283 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011Cg2MKjxab7i6TbojXBS78",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "server_tool_use",
+      "id": "srvtoolu_019HPgMGW2sbn2ZUnBw5WYL3",
+      "name": "web_search",
+      "input": {
+        "query": "how to show flat lay clothes on a person AI tools 2025"
+      }
+    },
+    {
+      "type": "web_search_tool_result",
+      "tool_use_id": "srvtoolu_019HPgMGW2sbn2ZUnBw5WYL3",
+      "content": [
+        {
+          "type": "web_search_result",
+          "title": "Show clothing laid flat with Flat Lay (Web App)",
+          "url": "https://help.photoroom.com/en/articles/13169135-show-clothing-laid-flat-with-flat-lay-web-app",
+          "encrypted_content": "EtkICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDIK5dF8r5zAHOERDOhoMIMxDrmiU1hQyQBuJIjBRgVO1IIsssRGfXubo9Yx7tM6Fa3TTQ1AtqpyOiDAd//7ciue70Mg0t0RxSFucsx8q3Ae5kMOBdzT9CuI6YUZGX3KfunK4OFV94R92khMtoUbQpXuoqIUoIGVO7xxLV+wxIjJEzuXLrLt5Qdk0SM8egG7YQREGISTxQWxUr42+lR/wiH8UPLHVOE/LTBhkerDC5GQfqxPyvWP710DM61aiiUmel8wW4eHnOqhXiucXcCTfVkbYObiOwgSFFWbsRjo4wweHDqTDHgBHXKymys3kSlYvBknpCAmrIYqQWG/aPZn92IurjMDo3KtpX2pMQ44AAJmS0scTMxLnjJu+xl28ikdZismDn1t9iZh/C+svbOGN0VEzKv9WXpOyXBzXSmYGK+a1wkup+d9kmoKb2D3pjI5tazHDDcEYdvTJUaDD7vBYeQ/0XTimGdrgMtsj4dYiKG7+KUiUjiTEbaW0U4+dxRnyx4uQQusTsMTLvRNu19VkQZmYdOgrdRJxM8ZPow8Po7w4ubjalkJteqmZW44VWex9dxN/vMW2tnOu9f+byJaEhedUyzgVgfdHe9+cirLr4LmhEPZeURozTKaAHurB1sJ5GVKRaHTa3F8Yjl+IDy7g7CBLhRHAcGPDohC5bCnPBQWSiiOyHJiZu6SgV/rG8k/CjrtTTSe5YSAxB3jzVnRAqdHpQJzIfXKFA5uKhiMUTRT2RCxya8Jy3Qd13X3wYPvqrYdPb7FV88NvZwUOtglCjk+gZIU0+IKljMdzQwiQjLPCCII0/dUtJrxCEnHbatET0/R7xRM61/hmu4kuFP5oIboF+BK/H8rJwqe5NMs7OZM3VbMOkZEo2Ty4TO/CcQO+e8e9n1MND8Osk8SrHihAFoHhlUvTUpAxzasxr91QVQDwUlhxMPQmaEN9R0DUykihKCLbnWGU3rKXLjh7jk0NhB8ssrF4lAVZvm3htgsx0qV19UgnHc2cWWiv5+G75BFSi6LuDdh4IsHpCgWVqUsd2vKw1mr4bATTpNi89YrVHY794sdDCKDpR1B5GXJmx2GEVxVyWnjyPlbmmQ5Uvsvu7aBSpE7LuE1aWOEWURXXGIazeIrFwF0VsdIUJmrTdDhTAqkV335bDrMl8zY16ZKCvHXAe1QgmqheKLMHmdhunHHBFPSBKhgemvx6aLyvgTMTbd/VvW3bGpkAgtMWIxRze3j+POZ7iVsWUxm2sLKtwm8dtLyekqWB6ojZt8JtIF7fhcGm1Ifzpc6PpLVaj9usdFftCJMbwxSDvGrfq7ft017T15GSCj8J+ony12qOh4ISQJ8FFYGUcP/tHFsi6QQVX39rz2KMi+k1SKtGxOw7+qYPUtnBdAXDpAKJfhOmRFduAqkmR67+OiAVuqqzGAM=",
+          "page_age": "48 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Show clothing laid flat with Flat Lay (iOS)",
+          "url": "https://help.photoroom.com/en/articles/13168353-show-clothing-laid-flat-with-flat-lay-ios",
+          "encrypted_content": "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",
+          "page_age": "296 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Flatlay-to-model AI: 9 best tools to put clothes on models (in 2026)",
+          "url": "https://claid.ai/blog/article/flatlay-to-model-ai-tools",
+          "encrypted_content": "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",
+          "page_age": "16 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Best AI Tools to Put Clothes on a Model (2026)",
+          "url": "https://nightjar.so/blog/best-ai-tools-to-put-clothes-on-a-model",
+          "encrypted_content": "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",
+          "page_age": "17 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Can I Put a Flat-Lay Clothing Photo on an AI Model?",
+          "url": "https://nightjar.so/help-desk/can-i-put-a-flat-lay-clothing-photo-on-an-ai-model",
+          "encrypted_content": "Es0PCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDEjQJuygcP6g4jelYBoMN6X9WGKo2kWPQq9UIjD1zmaNax0YoN33viuTC/KBCYQ7fiEwldsYjIfQ0JibkHKKg5R/8rZqfZcjNcAECxkq0A51kQkMJ5IBzQ+naEx+r/Jfi7CLDzKd8EGw0SEyhzX7+YGb74OnFgoP+Q3NGK5fvgYLwsCbVuEEDKT66PI4cV6p3UbNCPFKZfcjiDSDsNsHc6kzXWR2ImAdylaarXuUwrtUtN66TfAfnkyTU23HLsFfpp3r+w0GBZf/P0x9kS0LuIBlGoLziOq1iGkkyNhG5dfQ8Q9YaZrT0UULzv6j/zLJO0lBdoeRc8z7eY4PbTcXTVRh1DmkEfJTVemM+0T0290c5Y/z80C3MUXteGdB/zj+gLFMc+nlzAu6l0bwaod25BcKvBRKPnvrfA+ngJhDV37ecPioXo0ISyFtTOVLy6ZIthFvARg1SY6vdgvlJkFpnSTq163kWuQe0NoSU3rmOrrP7w+JsbvVHjvtT6T3hSudQ9kZgURXFPyT3n9hi7T+4eX+Drpl13DgpCgrx7GeOkRdu+hAsqOFtqyf2LXE9lV6JJ67gv4Yj/RzFlBNCvsV9C1p4ci3tE/qcrVTxX2Y2yEa8Jf2C3SqFq4IRIdS9pbwkDPXz2pp3Fj2zT4a2SX1omN2MZuA+yAqWrliSYtz6/Ck3zMsYZ3KyErWU2uEvJoFdrlCssxFKqKYm25xWlPRSPap8LBsDcfccvOqDfbDEuUyfaYYxAdsbM9MNjDfHmRCciPYUlGpnQ850azDCZDR1taiHaEYvUwonwy+WjeqPAQSrC5AsMKlO/lem1QTJkVzNFkbWTyqTxd33LLrrQnTx1y3LJIi1pBCsgmQt35LOJ1TQ7GQwfGOBJKNHpW1kfZa7BDyM+/0htzA9WEGVXe/g1JpbY8lmcelyTn1HBqRk03+lMWqFFLUdyzzWjVyMYWBJaeDZksHnnxb1nWh3juuKHt48h6VXWgzId+J7xyLkG/wIiwW4mUaLSU9aPVofG+pUnqm2cFU7/aR16L+8D8RzDJYkzWgFNZtmZIyEdcvt6F6NObLKp9bTcascxuCeO+qop01gkUCy/xc8K9wWNS76VZmcBxij4QvVeFOWaSWgKJSVQv/S2D4J0LK67/Pmh+fbRiP6sqAa9OJ+btqj16YzCDFhGmj067JUk9qGGPEUZ7vgXxbemgygJ+3QOmLjkYtH23YFHtQ1b9JvsXZjc+iZ5obgKLyVCXb8GDjvQRh03QtKvPYowaAQue6ex/3HLgEzgLdKgu8npCyqe7AdsXJwWCu31UXXfmdHrvOPl0/wh9nzyqkGxo72ZbYihbW36wbUKOwRCSKp2cLCzZZW6FBwAqeninNpbzpQPvYTWCbkN6afQVzFtVhf3TFXsuj6NtiU4bfv9L+7ne3DdEVo8x/M98DSdrbA7KmFpBV/P/NHz1Pf0DxgzJ1puOw7TE5RkRm1swQPTOdNbCkcCeZ4DUtmFzWAu4UDmwL4oDGCAt5irWlwXNdEHKBAmM9jjhSdMPhku6RuzsRCxrtsskURiUBKBn7XqWECKiivT+iop9IK4imafsiCrBtCAb2zDsEcaI4vJAosxN1NfjIfIW0AK+RhblTVs/yDnvxSyYW9R7JrdHMW5dg0bvllcXySjA57XlZgLS5CI/YadyPal+KxO3+UBMDhaCqqJlfYA7wx0Yu6bgAuVsLEgoqwWQ2Mr6lbpo2M94ShXPn7dnI+0oRfycMkh+lrVUPXRanIr7C3NaZXz8OWnnf4K1e7DuWLHtaQ1cLHEFY+4GHvvGjlti0522hxUaB6o81dVulpnvBHyXCWe/7MZxzNdr5T0c3EEB3XUqC5TVuwvCFiiTYDqy43GO8MQRjbW2QgFvODnoz6djm3gC84JH3PhEf9k3CEdf0qjfXXgJAoECtreu6XJxmULdYFkinUTZ1Fy8mb6KTZq2zKlXQN2NMJszkGnY67di5qUcW16Rc1IiWGtCsBTqcaxKpQeOKcJBINFwG8DpqvTs2OTyt1sw52+rWDO0DXGH2m9nwI0gBkmePdd2seDBhBbq0gYLvlkQyjuWuZkkk+Pnl+fgW4fUNbsvzagZkFc1wlLep4LpjuwU/Cp9r2nHoZ6s63haM/hM2prW5Ie7Tjlc8WdehSatEuGtjqaw4OMwSECfNQ5AwaoqTYKm2UZn0cGhjxF3sQsIlYT85OivB5Yt5yab6WQCToPEQ85BqNldZkfevDqh7mc+zNgIZ85bg182xiP+QJah1Y2ojTGTqaFZiO/B/c0vFtV8YqXDfE4oNkBco7ViXw4/PWfa4qkA8yMMF1JFD+TpFRjOviCU5Kgi4NLy5V1o6fx1X2C2kaBvu0OPHn5nXD4MbDYnwyT3H3InQgJy7IVeLycL8uIBca+5NKHhGDO1iZ7xHLzyus/36R2bUKssMHuTtPLHm2sTgUF47M5ylVyUsqu2J2pjsOBH1tgAqUuDvMP166jZp1JuETB1ukkBK1f5gwTSE5slAiyrQ33Sy4cjX8LiZLw4nuDkGYPDr0UxCbWM1fx066lc0XptH1OaB7AC+k+IcTByVsgbXZ5/vXJSda7/52sWMmf1wr+oYAw==",
+          "page_age": "12 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Turn Flat-Lay Clothing into Virtual Try On Models in 2026",
+          "url": "https://camclo3d.com/blog/virtual-try-on-turn-flat-lay-into-ai-models",
+          "encrypted_content": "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",
+          "page_age": "201 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Flat Lay to Model AI: Turn Flat Lay Clothing Photos into On-Model Images",
+          "url": "https://koozee.ai/blog/flat-lay-to-model-ai",
+          "encrypted_content": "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",
+          "page_age": "98 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "How to Put Clothing on AI Models from a Flat Lay or Mannequin Photo",
+          "url": "https://www.photta.app/blog/how-to-put-clothing-on-ai-models",
+          "encrypted_content": "EusICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDJWP/m/9qMCI1Gp5mBoM3xXrydV+uWbIIBk/IjCZdcL5FtItFi6ocNrZGpasTdDVKs2G/SVFXh837VXY6lwNVvUksZkTZA06Qq8/nwYq7gfQaxeEbTE/BbfZKvn7UdeDzIx4bI9mu3Bxd5N9gNMDPxn8dUgVt/cjRIXdgULLoAvbahsqXlrHpMuZ8tojjPy3t+lrlZZB0JvNOxDuHOK2mpnl0pSr/p6V/IY60dym2ZdC8gfrSwF3J2EshfFlZqeY9wTO+f8D4DaYWBWPrP5GSIYjo3YMHWl3Mv2h9kdTQ83LlfPd1IeMeKi+XqG4RgJ42KHUbxZtBln3nJsKgd4Hol3IiQU5Fa2G/iDt/EB5SiXoRBdF0CqXV8bRpTuSmFfbuJyWbJnkLDI5lm0nOGYaNVF3uQJqsr0fQ1qukMlZuyZRNmshblN5UeFozqIM9BV3H9LvbxHkbxYoXFLedBLhTnSzBmNTmO0NWWhSRifX1g8xQ8Gcz6e3oKrbecJR8dq4PD0vbHHtU2f0Zr2Hpt37R1l5K81zADr4P2n+ZkfyRTadB1EZqT0smLp0exjxVPitRum8ktJ3LgEOnx7MicEBQWvV3/BbbMkG99LntFXmWJ5miGpjnTJQa32Nme6yF7etIy2yfgwxgfqNspekX7mGqtWQGhqSRRYN6emsxjZTirtnXkZKmyyHWcqJvFJs1NJzN8D1JLqs6Wo3GBHpyr8cR8EjlzeKwjdERl4J7HYPb/dx+6kQa2zUnV912jGBrb+XpaVO0bDMw1dHYxUYctQL/V95soErPZtsj/D99ZLw1mvKIdy/iQZeZqBRL85RSWdzyyxbUUHPppzkIg+2YlSkSpYKKwZDiOhOvOzu3BcjpPx5Pjp4pziNGl1gSjk3dnan9LrVdM0WufZ9rv19VJtE7/y8rpyydtFfEg9DXUQSwe+ACFx5V2DiDR7vRKi3JyG9JDW/r6NQieYLJ+oKsijRC2kUzWPtXNkcePvJV1tiVp1zw9kcZejScqU1dUfO7EWGVjQ9tGFHddUhCIYnpdoGroE3GLdRy9vwA7cISFOpOBqBrKIDmW8r4765k+EotaAyZWxqweEkFGeVDeDZqhQkhn435QAmvy+p4+jflYlbi3dGZ92l2hyGK5mp3s9cgUJQfYLI3h32V4Mvr902nPOS7054LI6psuM1xnMrfV65L3GBcHOvBjq/o6r+e24enen3NP/+vkxDL1LPfmhhHDQ8q4NfzrORneMa8JT3gBVi8R1kqedoJE4Ds/AZKZV2j25WeUkLRG044ZYYn5b2SAjeoph0M4ZX+bPMyDum/1mQfYpbgoZmYbnojuKJr0yO+F/PcmDbnTu2fVtvkROasYu49QO2UHqzIvsHU+H3hJBj/WEnHLZUZyTbvfAEBa1dykhtABas2+CudSXD6RKqbXjqgiIADKhsEV3j0I4f0igsGAM=",
+          "page_age": "37 days ago"
+        },
+        {
+          "type": "web_search_result",
+          "title": "Flatlay to Model AI: Flat Lays to On-Model Shots",
+          "url": "https://www.wearview.co/flatlay-to-model-ai",
+          "encrypted_content": "EukICioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDG6N2BrV221YmyL/NRoMoXxqa5799jfMn9RBIjCjjGzhqR/DYO3oQqHdx2nfhu9VQ/nrD6O0Z3Kdndzso8Dz06qddfEmFZmD7gdFfGgq7Acx+4WyqACHFqaYw7oQa+d/tOdjcb8u0saiei2E5DWeta4HgcNeAfXG2xX/da7583KKs8dgH0+znPDQPdzhUCOsGF6FRaK8jdnRPehtq2aDO+8+zy3ue9VjRkAV4IoA47/WBUWbSg8+fKy0wFGcbeZD0bfcHwt5tvrGwmkw83jNFk1x2pP8dVwOIiQElO0U91H4AHTjJIPGVQBHtRMqbdsvkIc3i1LX3K1zavt1SxZo00n8e+mk6tzkDiac3ufNfBJ8daTFgN00nG2+zY8Xp/1DP/9e+T8UPMhyqo2AaT1VFmwhzS6McTPBOeb3XIbZyV0WDL9fOrGNnOzr1a0ry0ssUvnwb6wTYFc/GtMW4KHjsngUfhWXPYSRd5U2OSLrP1S1f1apfFrjvpXQwGxQndpyFtBao4QcgIpwd9+BPzuPPBloKHHZlo9AUkw0ZD7xWDcBYFBJU/frKHv80f1LVbKe2H12RGCLsjIx31u9E0FzmYxvjj51hrm+G+5y+7+DgiaUDxbK+sZxuG54Dl6FKT0AW1cbVEhte5Ef/5eeXX/TNhKnY1TV+GEeyM8b3d4bNl/t+MLQN8cmDO6ij0quq7/KuvEt6tnqom2w8Z/tzz9SVztdP/sVc+rQ9kFLUKC3ATIkdBqelX/Vt4BTohNfT/UzV1nHmLURryYpXJS3XT2hbQ7HH44smE4ODgCmUOsiksIDSB+xI7BgPPU9q2j4O+iLoi3jR9XH+MYFVHQ1PWRwIBG4C4LAyObtO+PBzLlk/BwolqlB0CuBwjkdoN2VUY84XGfwYqmwACAqvNzpxNIBqSzLUz3KYGTPFGvj95iWdjnmYO+v92nAV9RFTLyqDKIyt7kN5wAVZhSDhDT6GBxJWuF081+Kd5NUC3RwChq+gKsv80CYmC7py7inxzo+fP6ypZnh1v2EKJbdUfYERSkOnid4SwIty/2qMwNJipBj5IapSPQHBmlAkznAaX+P5CR2cOeinldw3uqGGOAmsOJjCs+/Iw4WZ4R1TjHdvk89JS598UoldkvOrzKocn6Rc00i3FxPQIWcnKpaC8QWMTjTc0tjtZ6wCm/gJmVyrelKVo66XG3JV1YwG09nBq0X0XKT+Iqiz39wbvs4CeruOPGZAKC4T+5hV+Cvbw62KN6xndJ+sLVD3cefVzKmhKOpiwntECpo01UU+4OvzdHoPfyEnsqsuTS9UfFUPGjuHlwrou2jtGKqbUBU1tzMv+0q7TqMoFQMiXvAcp2Fs8Me62egrt/9iPaun/OvGxp+ge1GyVv542nIIohK8So1FDhNEpX6dIDIR8rE66l00GhUIsdVdKFTPMPrqybCoe6RJBgD",
+          "page_age": "136 days ago"
+        }
+      ],
+      "caller": {
+        "type": "direct"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Great news — this is a very solvable problem! AI \"flat-lay-to-model\" tools have become excellent in 2025–2026. Here's a practical breakdown:\n\n---\n\n## How It Works\n\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Flatlay-to-model AI turns a garment photo into an image of a model wearing the product. ",
+          "url": "https://claid.ai/blog/article/flatlay-to-model-ai-tools",
+          "title": "Flatlay-to-model AI: 9 best tools to put clothes on models (in 2026)",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDFzwhE4zg3hYz7kG4hoMsT3Jpj8DPqvlyzd2IjCjMeAjHcstlfT/7T7vNAzfv11D7F5c5H7DhAjuOB6jX9K1gubNk4o9+EZfL8InKRUqE7f4keCrhSsCEsCjMc+vv4PNlhIYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Flat-lay-to-model AI turns a garment photo into an image of a model wearing the product."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "A flat lay gives an AI model generator the garment's color, print and front construction, and the AI generates the person, the pose and the way the ga...",
+          "url": "https://nightjar.so/help-desk/can-i-put-a-flat-lay-clothing-photo-on-an-ai-model",
+          "title": "Can I Put a Flat-Lay Clothing Photo on an AI Model?",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDDqFKHpiWBSy8JLG0BoMpACaHbIHDZmRL48hIjDO6y/+i5OYA1s12Hj6EfAfKOV39DIpJ9B2t05xJX4F2yJHUSqTevoVRMxKPlMLWcIqE1GVpXJmpo5CkrkW3cNxBxaOTKMYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "A flat lay gives the AI the garment's color, print, and front construction, and the AI generates the person, the pose, and the way the garment falls on the body."
+    },
+    {
+      "type": "text",
+      "text": " However, "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "What a flat lay can't show is drape, volume, length on the body, fit and, unless you photograph it, the back. ",
+          "url": "https://nightjar.so/help-desk/can-i-put-a-flat-lay-clothing-photo-on-an-ai-model",
+          "title": "Can I Put a Flat-Lay Clothing Photo on an AI Model?",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDKlk0m27+AoAXkXvOBoMVfTCLIPCyqZH31cAIjCmDa1ozPqkgGT7SBRIU9rVkoS7Pu8C+N43xFAqZmKj2gz1s6e+yzqPQaMYAgevuCsqE3cs6ilQtxRVgiQ3aqGhJo/8WCgYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "what a flat lay can't show is drape, volume, length on the body, fit, and — unless you photograph it — the back,"
+    },
+    {
+      "type": "text",
+      "text": " so results depend on how well you photograph your item.\n\n---\n\n## Tips for Better Source Photos\n\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "You photograph the garment flat or on a mannequin, front and ideally back, on a plain background at the camera's full resolution, and upload it to an ...",
+          "url": "https://www.photta.app/blog/how-to-put-clothing-on-ai-models",
+          "title": "How to Put Clothing on AI Models from a Flat Lay or Mannequin Photo",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDKhdtjxsM7QWIFu+aBoMkdW2BUNgjjUGR08UIjCUp1xRkrUEGyaKAaLjwDrLFdIyQA7ajc4U0v7Zg0kHsrRvBvE2YcVwkj9g3IuKMkwqE+dYpf8GyG2OukcctmMFTuyyKG4YBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Photograph the garment flat or on a mannequin, front and ideally back, on a plain background at the camera's full resolution."
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "## What the source photograph has to show\n- **The whole garment, in frame, at full resolution.** A cropped hem or a sleeve out of frame is a part the ...",
+          "url": "https://www.photta.app/blog/how-to-put-clothing-on-ai-models",
+          "title": "How to Put Clothing on AI Models from a Flat Lay or Mannequin Photo",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDJIMSqGq4jwcBd746xoM6ltjE0cXUXJn1FMSIjCygnw0vp6PtP5TkSYtxTIIaHRvwplvwJ3Bey5yyVJNqfZmSIoXxg9Rcw2ofhy0P9gqFSLT9ck3+tOoVCpI21QwAoZOsHxUcxgE"
+        }
+      ],
+      "type": "text",
+      "text": "Make sure the whole garment is in frame at full resolution — a cropped hem or a sleeve out of frame is a part the model has to invent."
+    },
+    {
+      "type": "text",
+      "text": "\n\n---\n\n## Tools to Try\n\nThe process is typically just three steps: upload your flat lay, pick a model, and generate. "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Most tools return results in under a minute. ",
+          "url": "https://koozee.ai/blog/flat-lay-to-model-ai",
+          "title": "Flat Lay to Model AI: Turn Flat Lay Clothing Photos into On-Model Images",
+          "encrypted_index": "EpABCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDDDbXRNccj0ZBYAqGhoM9eI5oExJCGITricOIjAyEpQpHi5IkQHuK7b+icnzFcgJOvVpvDKj79ODutLfmhnGz7vBCB9T788O4friDkgqFPr9Zap6swubqgvvwrptGGjR3cVWGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Most tools return results in under a minute."
+    },
+    {
+      "type": "text",
+      "text": " Here are some solid options:\n\n- **Claid.ai** — "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "You can upload a flatlay or ghost-mannequin image, select an AI model or provide an authorized model reference, and create studio or lifestyle outputs...",
+          "url": "https://claid.ai/blog/article/flatlay-to-model-ai-tools",
+          "title": "Flatlay-to-model AI: 9 best tools to put clothes on models (in 2026)",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDGr0FeuDL0ivEDJd6BoM3Fv+DNRtmQdDUairIjCR4dLldWNNNWsBdCwJ8IoUquWyTU+ZA+PU2/5NKMSPASOGsXfyOcDf8YoP5XtoIhwqEzs+bOev/R/VeI/27qvqd0pfXGUYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "You can upload a flat lay, select an AI model or provide an authorized model reference, and create studio or lifestyle outputs with control over poses, backgrounds, framing, and styling."
+    },
+    {
+      "type": "text",
+      "text": "\n\n- **FASHN AI** — A popular choice for developers and self-serve teams, offering model creation, model swaps, and a pay-per-use API starting at $0.075/credit.\n\n- **WearView** — "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "WearView turns the flat lays you already shoot into on-model imagery that helps shoppers picture the fit and buy with confidence, the same day, with n...",
+          "url": "https://www.wearview.co/flatlay-to-model-ai",
+          "title": "Flatlay to Model AI: Flat Lays to On-Model Shots",
+          "encrypted_index": "Eo8BCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDI2tm2w2RTH7rFhAexoMHlDL7DzsRC0/ZcaCIjDyiK15G/74srR2bXbnIpHwEhB16nCRoHYQs29eh/i9+VAwGHyqL1zra+AVdkUswfUqE61xFcBFlPMko+2Uw6QTcGfIUawYBA=="
+        }
+      ],
+      "type": "text",
+      "text": "Turns the flat lays you already shoot into on-model imagery that helps shoppers picture the fit and buy with confidence, the same day, with no studio and no photoshoot."
+    },
+    {
+      "type": "text",
+      "text": " Plans start at $29/month.\n\n- **MODA AI (Shopify)** — "
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "MODA AI, pay-as-you-go model photography for Shopify\nMODA AI is a Shopify app that turns one garment input into a set of model photos from different a...",
+          "url": "https://claid.ai/blog/article/flatlay-to-model-ai-tools",
+          "title": "Flatlay-to-model AI: 9 best tools to put clothes on models (in 2026)",
+          "encrypted_index": "EpEBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDPxcUkAI+JZy3v0yCBoMw/RHX5ADwSwrWDe4IjCojhVb1XEmwyOv7R95kYpIU8LsEaDIRV21WTb7z/UIDwB/fXm5MjxCS96BobB90RQqFWIjXQ9Q7PrmpsjpCYHeK3mdp9HeWRgE"
+        }
+      ],
+      "type": "text",
+      "text": "A Shopify app that turns one garment input into a set of model photos from different angles, accepting flat lays and supporting womenswear, menswear, childrenswear, and plus-size fashion."
+    },
+    {
+      "type": "text",
+      "text": "\n\n- **Photoroom** — A lighter-weight option good for quick edits, with a freemium plan and a Shopify integration.\n\n---\n\n## Diversity & Representation\n\n"
+    },
+    {
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "cited_text": "Our library includes **all genders, age groups, and models from all regions** of the world. You can filter by garment type and choose poses optimized ...",
+          "url": "https://camclo3d.com/blog/virtual-try-on-turn-flat-lay-into-ai-models",
+          "title": "How to Turn Flat-Lay Clothing into Virtual Try On Models in 2026",
+          "encrypted_index": "EpMBCioIFBgCIiQ1YWI2OWVjYS1kZTZiLTRkM2YtOTA4My0xMzU4MDA5ODM4NjUSDAUR/b5xXJFAMxOolhoMj2w25ZEbACqFEzDvIjARkMR0oEtz8QyyuRMFJ7smhWC7lvqOeODOBbjtrSHCniYx8NrqaB3LRVXYGr5ScgwqF3B1j2GOI06V0PSYwFCeMakiLE+sb2FCGAQ="
+        }
+      ],
+      "type": "text",
+      "text": "Many tools include models of all genders, age groups, and regions. You can filter by garment type, choose poses optimized for dresses, activewear, or casual wear, and even generate images of the same shirt on multiple models to show buyers how it fits different body types."
+    },
+    {
+      "type": "text",
+      "text": "\n\n**Bottom line:** Start with a free trial on **Claid**, **FASHN AI**, or **WearView** to compare output quality for your specific garments before committing to a paid plan."
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 11683,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 872,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "server_tool_use": {
+      "web_search_requests": 1,
+      "web_fetch_requests": 0
+    }
+  },
+  "diagnostics": null
+}

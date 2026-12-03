@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-01",
+  "article": "blog/lynx-product-details.md",
+  "review": {
+    "articleStatus": "Local draft. The sofa and skate examples were selected for their distinct, visible corrections. No external publication or gallery visibility change.",
+    "method": "Matched each finished image to the original debug image on the same Astria prompt. Full-frame WebP copies were resized to 2400 pixels on the long edge. Article details were cropped directly from the original files using the same fractional bounds, never upscaled or retouched.",
+    "sourceImageSha256": {
+      "g0.img": "840529c07a4fe21a6bc447e6b31debdd23a3eb7e0da97f63fb30ba4f26638b4d",
+      "g1.img": "a172b74fa141b8c75bfd21f974cc5876e13a8add7eac8fe02c320138a207af90",
+      "g2.img": "15cdfc7eca49f7d4d23fff7feb1d08c1e60fa7b47ae5eaf2fb6a22085f2db458",
+      "g3.img": "904975a7c223280ff102cbcc5361be43e9e857578d325c65db10d163f41add3a",
+      "g4.img": "6eb8733e496bd7e9c02a45231cf9800641dde4a957cd431b5f00bd3203e72875",
+      "g5v2.img": "3d849ef6bc38b75ca788aa9595c1a39157f2fdf5e824cb97a0716c1840860f9a",
+      "tidal-source.png": "3b2aa66bf6bdf8d41f1a6c503588c246085be237003464227fa46f85e60bacf8"
+    },
+    "scenes": [
+      {
+        "slug": "rail",
+        "promptId": 47894074,
+        "selectedForArticle": false,
+        "before": {
+          "url": "https://mp.astria.ai/nnqq48y7ksu6fhh2uia9fokvkogm",
+          "dimensions": [
+            3712,
+            4608
+          ],
+          "sha256": "6fc59d737c59d02d9bf3306d8d680a2998de71d342528d8ff1c6c2aa7ffa0fd9"
+        },
+        "after": {
+          "url": "https://mp.astria.ai/iolumxh2flwlgv6b6avjagp83v7e",
+          "dimensions": [
+            4488,
+            5571
+          ],
+          "sha256": "970b44e4b1cb085b08d41366aea1472a1d80b9c12c056ec470407c271dfbebf3"
+        },
+        "cropGrid": [
+          1000,
+          1241
+        ],
+        "crops": [
+          {
+            "file": "rail-cargo",
+            "bounds": [
+              373,
+              930,
+              120,
+              120
+            ],
+            "finding": "The garbled three-line cargo label becomes COAST UNIT / STUDY 027 with the wave mark beneath. Chest lettering is already readable before the pass."
+          }
+        ],
+        "selection": "Delivered as an alternate result. The sofa scene demonstrates the same cargo-label repair in a frame with three models and two additional corrections."
+      },
+      {
+        "slug": "sofa",
+        "promptId": 47894075,
+        "selectedForArticle": true,
+        "before": {
+          "url": "https://mp.astria.ai/gq4uwkxuuy7itm8p3v1fh4nsqzcu",
+          "dimensions": [
+            4800,
+            3584
+          ],
+          "sha256": "6726feddd4137d33b88498ff0ce0dc7e8285b2c92bf80037e4982bb03121b831"
+        },
+        "after": {
+          "url": "https://mp.astria.ai/btk2xkstvb9v014oyy1cfd15vv8x",
+          "dimensions": [
+            5787,
+            4321
+          ],
+          "sha256": "718e02f8d34ca1c15afc0f286747f26b04f3811b880107b0c6e3186b4d7e0f3a"
+        },
+        "cropGrid": [
+          1200,
+          896
+        ],
+        "crops": [
+          {
+            "file": "sofa-cargo",
+            "bounds": [
+              300,
+              443,
+              66,
+              77
+            ],
+            "finding": "Garbled lettering becomes COAST UNIT / STUDY 027 with the wave mark. The label follows the angled pocket flap."
+          },
+          {
+            "file": "sofa-tern",
+            "bounds": [
+              575,
+              402,
+              145,
+              145
+            ],
+            "finding": "CURRENT STUDIES / NORTH JETTY is visible above the waist fold. The whole print is re-rendered, including placement and sun saturation."
+          },
+          {
+            "file": "sofa-lighthouse",
+            "bounds": [
+              886,
+              275,
+              139,
+              139
+            ],
+            "finding": "The lower caption FIELD RECORD 08 and rust double wave are restored. Grid linework is re-rendered."
+          }
+        ],
+        "caveat": "The jeans tab is not the featured evidence in this pose. The hoodie wording was already readable in the original."
+      },
+      {
+        "slug": "skate",
+        "promptId": 47894076,
+        "selectedForArticle": true,
+        "before": {
+          "url": "https://mp.astria.ai/edl4chmzt58rept5z0tchqrqp6li",
+          "dimensions": [
+            4800,
+            3584
+          ],
+          "sha256": "5d2e20091b1f5f8e3ad5673c25251f21d2fff57d72ecac46d75880ad6a57af80"
+        },
+        "after": {
+          "url": "https://mp.astria.ai/kh9xgl8x3sg1xu8lkd5f1n44u7rb",
+          "dimensions": [
+            5787,
+            4321
+          ],
+          "sha256": "5513125887ec3103341345e269d8d2997eba79bc9dcc457f6bbace99a0d8bb24"
+        },
+        "cropGrid": [
+          1200,
+          896
+        ],
+        "crops": [
+          {
+            "file": "skate-tab",
+            "bounds": [
+              506,
+              510,
+              127,
+              55
+            ],
+            "finding": "The small cream tab and paired rust waves are distinguishable beside the rivet at the correct coin-pocket seam. The cargo text also improves, but the sofa example already demonstrates that detail."
+          }
+        ],
+        "caveat": "Fine elements of both chest prints were redrawn. The track-trouser repeat is visible in both frames. It was not automatically tagged and is not claimed as a repair."
+      }
+    ]
+  },
+  "workspace": {
+    "id": 896,
+    "title": "Articles"
+  },
+  "sceneReferences": {
+    "workspace": {
+      "id": 386,
+      "title": "Children-Place"
+    },
+    "filter": {
+      "text": "--lynx",
+      "limit": 120
+    },
+    "matchingActivePrompts": 93,
+    "byDistinctModelReferences": {
+      "noModelReference": 2,
+      "one": 3,
+      "two": 50,
+      "three": 33,
+      "four": 3,
+      "five": 2
+    },
+    "framePairsReviewed": [
+      47864479,
+      47864810,
+      47839429,
+      47838926,
+      47830110,
+      47891252
+    ],
+    "sceneMotifs": {
+      "railing": 47839429,
+      "skateStudio": 47864479,
+      "sofa": 47864810
+    },
+    "notes": "The workspace was reviewed read-only. Its prompt structure and compositions informed the adult scenes. Its photographs, people, logos and wardrobe were excluded from the new assets."
+  },
+  "cast": {
+    "workspace": {
+      "id": 674,
+      "title": "Astria Models"
+    },
+    "publicGalleryVerified": [
+      {
+        "id": 5249731,
+        "name": "Yuto",
+        "look": "Signal hoodie and cargo trousers"
+      },
+      {
+        "id": 5226458,
+        "name": "Noor",
+        "look": "Current sweatshirt and track trousers"
+      },
+      {
+        "id": 5226364,
+        "name": "Camille",
+        "look": "Breakwater tee and jeans"
+      }
+    ]
+  },
+  "setup": {
+    "model": "Nano Banana 2 Pro (Gemini 3.1)",
+    "modelId": 4180298,
+    "resolution": "4K",
+    "artwork": {
+      "id": 6062498,
+      "title": "Tidal Index — original wordmark and wave seal",
+      "url": "https://mp.astria.ai/5g1y8oq3vyjm01sg8xv8cx58wjp5",
+      "provenance": "Original fictional artwork in the Articles workspace, used as the reference for every garment source render."
+    },
+    "processing": "Lynx used automatic reference detections only. Saved reference images were tagged with the MCP detect tool. Face inpainting was disabled."
+  },
+  "garments": [
+    {
+      "name": "signal-hoodie",
+      "sourcePromptId": 47894022,
+      "sourceImage": "https://mp.astria.ai/odinudxp0ovcemjgwbb8v9xypts0",
+      "file": "static/img/lynx/tidal-index/signal-hoodie.webp",
+      "dimensions": [
+        3584,
+        4800
+      ],
+      "referenceId": 6062585,
+      "referenceBlobId": 231373338,
+      "automaticLynxRegions": [
+        {
+          "kind": "plaque_emblem",
+          "coarse": [
+            233,
+            331,
+            3347,
+            4272
+          ],
+          "fine": [
+            1120,
+            1764,
+            2475,
+            2772
+          ],
+          "prompt": "TIDAL INDEX\nSIGNAL 27\nFlat print on the fabric: no stitching."
+        }
+      ],
+      "sourcePrompt": "Create the original fictional Tidal Index adult streetwear capsule's signal hoodie as an accurate standalone product reference. Use <faceid:6062498:1> logo as the visual source for the wave design, using only the elements specified here. Deep ink-navy heavyweight pullover hoodie, relaxed straight fit, double-layer hood and kangaroo pocket. Create an ivory rectangular stitched applique centered on the upper chest, about half the chest width. On it reproduce the complete supplied wave seal with its navy ring and two rust waves above exactly two navy lines: TIDAL INDEX then SIGNAL 27. The tiny lower line has good letter spacing. Keep the sleeves, pocket and hem plain. Photograph a single complete garment laid flat straight on, all edges and hems fully visible, large in frame on a smooth warm light-gray paper backdrop, even soft e-commerce studio light, authentic fabric and construction, precise readable artwork and lettering, no person or hanger, no layout or text outside the garment."
+    },
+    {
+      "name": "signal-cargo",
+      "sourcePromptId": 47894020,
+      "sourceImage": "https://mp.astria.ai/vvdakg70gtv0il04de9ogepxsio5",
+      "file": "static/img/lynx/tidal-index/signal-cargo.webp",
+      "dimensions": [
+        3584,
+        4800
+      ],
+      "referenceId": 6062580,
+      "referenceBlobId": 231373269,
+      "automaticLynxRegions": [
+        {
+          "kind": "plaque_emblem",
+          "coarse": [
+            749,
+            408,
+            2835,
+            4411
+          ],
+          "fine": [
+            2348,
+            1586,
+            2652,
+            1788
+          ],
+          "prompt": "COAST UNIT\nSTUDY 027\nFlat print on the fabric: no stitching."
+        }
+      ],
+      "sourcePrompt": "Create the original fictional Tidal Index adult streetwear capsule's signal cargo as an accurate standalone product reference. Use <faceid:6062498:1> logo as the visual source for the wave design, using only the elements specified here. Stone-beige straight-leg ripstop cargo trousers. One large flap pocket on each outer thigh; on the wearer's left pocket only, stitch a rust-red rectangular patch with two lines in cream uppercase, exactly COAST UNIT and STUDY 027, plus a tiny pair of wave lines below based on the reference. About one-third of the cargo-pocket width. Sparse contrast bar tacks along the pocket seams; no other lettering. Photograph a single complete garment laid flat straight on, all edges and hems fully visible, large in frame on a smooth warm light-gray paper backdrop, even soft e-commerce studio light, authentic fabric and construction, precise readable artwork and lettering, no person or hanger, no layout or text outside the garment."
+    },
+    {
+      "name": "current-sweatshirt",
+      "sourcePromptId": 47894021,
+      "sourceImage": "https://mp.astria.ai/gd826rd5c5r4oifx197uhe880wit",
+      "file": "static/img/lynx/tidal-index/current-sweatshirt.webp",
+      "dimensions": [
+        3584,
+        4800
+      ],
+      "referenceId": 6062579,
+      "referenceBlobId": 231373264,
+      "automaticLynxRegions": [
+        {
+          "kind": "complex_print",
+          "coarse": [
+            219,
+            802,
+            3383,
+            3955
+          ],
+          "fine": [
+            1064,
+            1305,
+            2530,
+            2698
+          ],
+          "prompt": "Flat print on the fabric: no stitching."
+        }
+      ],
+      "sourcePrompt": "Create the original fictional Tidal Index adult streetwear capsule's current sweatshirt as an accurate standalone product reference. Use <faceid:6062498:1> logo as the visual source for the wave design, using only the elements specified here. Faded muted sea-glass teal crewneck sweatshirt with a boxy fit and plain ribbed cuffs. A single large ivory screen print on the front: one side-profile flying tern with angular wings, an orange circular sun behind it, and three thin ivory contour lines below. Two exact lines under the artwork: CURRENT STUDIES and NORTH JETTY. Tiny double rust wave borrowed from the supplied mark above the artwork. Preserve garment texture and sharp fine ink lines. Photograph a single complete garment laid flat straight on, all edges and hems fully visible, large in frame on a smooth warm light-gray paper backdrop, even soft e-commerce studio light, authentic fabric and construction, precise readable artwork and lettering, no person or hanger, no layout or text outside the garment."
+    },
+    {
+      "name": "current-trousers",
+      "sourcePromptId": 47894025,
+      "sourceImage": "https://mp.astria.ai/333ywjckb1tahke52y29s2jdt3x0",
+      "file": "static/img/lynx/tidal-index/current-trousers.webp",
+      "dimensions": [
+        3584,
+        4800
+      ],
+      "referenceId": 6062583,
+      "referenceBlobId": 231373285,
+      "automaticLynxRegions": [],
+      "sourcePrompt": "Create the original fictional Tidal Index adult streetwear capsule's current trousers as an accurate standalone product reference. Use <faceid:6062498:1> logo as the visual source for the wave design, using only the elements specified here. Rust-clay cotton track trousers with an elastic waist and a straight relaxed leg. Across both legs repeat a small off-white motif of two slanted parallel waves based on the reference, alternating with tiny navy diamonds in neat diagonal rows. Use the same balanced motif size throughout; approximately six repeats across a thigh. Add one narrow plain navy piping down each outside seam. No words. Photograph a single complete garment laid flat straight on, all edges and hems fully visible, large in frame on a smooth warm light-gray paper backdrop, even soft e-commerce studio light, authentic fabric and construction, precise readable artwork and lettering, no person or hanger, no layout or text outside the garment."
+    },
+    {
+      "name": "breakwater-tee",
+      "sourcePromptId": 47894023,
+      "sourceImage": "https://mp.astria.ai/r6wlghi2dz8c04rbdvkf7zps513u",
+      "file": "static/img/lynx/tidal-index/breakwater-tee.webp",
+      "dimensions": [
+        3584,
+        4800
+      ],
+      "referenceId": 6062581,
+      "referenceBlobId": 231373243,
+      "automaticLynxRegions": [
+        {
+          "kind": "complex_print",
+          "coarse": [
+            75,
+            720,
+            3498,
+            4061
+          ],
+          "fine": [
+            960,
+            1275,
+            2727,
+            3482
+          ],
+          "prompt": "FIELD RECORD 08\nFlat print on the fabric: no stitching."
+        }
+      ],
+      "sourcePrompt": "Create the original fictional Tidal Index adult streetwear capsule's breakwater tee as an accurate standalone product reference. Use <faceid:6062498:1> logo as the visual source for the wave design, using only the elements specified here. Heavyweight ecru short-sleeved crewneck T-shirt. Large centered multicolor screen print across the chest: a graphic blue-white lighthouse behind three slate-blue breaking waves, single rust-red diamond above the tower, thin navy diagram grid behind the waves, and the paired rust wave from the reference just outside the bottom-right corner. Above the illustration the exact headline BREAKWATER, below it the smaller line FIELD RECORD 08. Limit palette to navy, muted slate blue and oxidized rust. Clean graphic linework, not a photograph. Photograph a single complete garment laid flat straight on, all edges and hems fully visible, large in frame on a smooth warm light-gray paper backdrop, even soft e-commerce studio light, authentic fabric and construction, precise readable artwork and lettering, no person or hanger, no layout or text outside the garment."
+    },
+    {
+      "name": "breakwater-jeans",
+      "sourcePromptId": 47894036,
+      "sourceImage": "https://mp.astria.ai/77tgx5atjhmjgm14wp1drm5p57dd",
+      "file": "static/img/lynx/tidal-index/breakwater-jeans.webp",
+      "dimensions": [
+        3584,
+        4800
+      ],
+      "referenceId": 6062587,
+      "referenceBlobId": 231373367,
+      "automaticLynxRegions": [
+        {
+          "kind": "logo",
+          "coarse": [
+            871,
+            518,
+            2695,
+            4296
+          ],
+          "fine": [
+            1024,
+            836,
+            1105,
+            940
+          ],
+          "prompt": "Flat print on the fabric: no stitching."
+        }
+      ],
+      "sourcePrompt": "Create the original fictional Tidal Index capsule's Breakwater jeans as one accurate standalone e-commerce product reference. Use <faceid:6062498:1> logo only as the source for the two little rust wave lines. One pair of charcoal washed straight-leg jeans laid flat from the front, with honest dark denim texture, five-pocket construction and subtle tobacco topstitching. Keep both thighs plain denim. Sew one tiny cream woven flag directly into the upper side seam of the coin pocket at viewer left. It is a fabric seam tab about 2 cm wide, barely protruding over the adjoining denim, similar in scale to a small denim brand flag. On the little folded flag are just two thin rust-orange wave bars and no words. No badges, no applique, no patch, no giant logo, nothing anywhere on either thigh. Show the complete jeans with margins on light warm-gray paper, diffuse soft neutral studio lighting, commercial product photography."
+    }
+  ],
+  "excludedRuns": {
+    "oversizedJeansPatch": {
+      "promptId": 47894024,
+      "referenceId": 6062584,
+      "reason": "Replaced after user feedback with a small cream woven tab at the coin-pocket seam."
+    },
+    "initialPublicGalleryCast": {
+      "promptIds": [
+        47894039,
+        47894071,
+        47894072
+      ],
+      "reason": "Superseded by cast from the explicitly requested Astria Models workspace."
+    }
+  },
+  "scenes": [
+    {
+      "slug": "rail",
+      "promptId": 47894074,
+      "aspectRatio": "4:5",
+      "text": "One spontaneous adult streetwear campaign photograph at a rooftop railing under an open pale slate-blue overcast winter sky. Exactly two adults, in their late twenties, in close but visibly separate poses, with distinct public-model identities and distinct outfits. Frame left: <faceid:5249731:1> man wears the ink navy <faceid:6062585:1> hoodie and stone <faceid:6062580:1> pants. He leans forward with one hand on a dark rail, chest turned toward the lens and separated from the rail, right arm relaxed; the front applique and the left-leg rust cargo-pocket label are both visible with authentic drape. Frame right: <faceid:5226458:1> woman wears the sea-glass teal <faceid:6062579:1> sweatshirt and rust <faceid:6062583:1> pants with the repeating paired cream wave and navy diamond print down both legs. She leans back lightly with one elbow to the rail and turns her shoulders towards the man, chest still at a three-quarter view, one knee relaxed. They look in opposite directions just past the photographer. Shoot at a low angle with the top railing behind their garment fronts and a graphic diagonal railing visible through the gap. Show both faces, the tops and both knees, and crops end below mid-shin. Neutral soft cloudy light, slight editorial grain, clean sky, defined detail and folds. Preserve the design on each specified garment from its own product reference, including the original text scale, mark placement and motif geometry. No outfit substitutions or other visible branding. --lynx"
+    },
+    {
+      "slug": "skate",
+      "promptId": 47894076,
+      "aspectRatio": "4:3",
+      "text": "A refined studio skate campaign, full-body horizontal editorial photograph, exactly three adult fashion models. Use a relaxed triangle: Yuto at left and Noor at right stand at opposing angles at roughly the same depth, shoulders gently tilted inwards with a small gap. Camille sits low in the middle foreground on a plain concrete block next to a skateboard. Frame left: <faceid:5249731:1> man wears the navy <faceid:6062585:1> hoodie and stone <faceid:6062580:1> pants; he holds a skateboard vertically on his far side, out of the way of the chest applique and cargo label. Turn his left thigh gently towards the camera so the label is visible. Frame right: <faceid:5226458:1> woman wears the teal <faceid:6062579:1> sweatshirt and rust <faceid:6062583:1> pants with cream paired waves and small navy diamonds. She turns her face towards the seated woman with her hands relaxed behind her, chest and front of both legs visible. Center foreground: <faceid:5226364:1> woman wears the ecru <faceid:6062581:1> shirt and charcoal <faceid:6062587:1> pants. She sits on the edge of a low concrete block, hands on her knees, torso slightly twisted, with the lighthouse print fully visible and the right coin-pocket seam visible naturally just beneath the hem. The jeans are plain on both legs. Natural posture and folds, simple off-white low-top sneakers, one skateboard besides the one being held. Seamless warm-gray studio backdrop and grounded shadows. Crisp diffused directional light. Minimal headroom and a little floor beneath the shoes, eye-level camera, strong graphic composition. Keep references assigned to the correct people, leave their designs at source size with exact text, and preserve the contrast between ink, cloth and woven marks. --lynx"
+    },
+    {
+      "slug": "sofa",
+      "promptId": 47894075,
+      "aspectRatio": "4:3",
+      "text": "One wide adult streetwear campaign photo in a minimal studio. Exactly three adult fashion models sharing a natural laugh as if between takes on a low, wide cognac leather sofa. A neutral gray concrete floor and warm off-white wall, soft afternoon sidelight from the left and no background decor. Frame LEFT <faceid:5249731:1> man wears the ink navy <faceid:6062585:1> hoodie with a cream signal badge and stone <faceid:6062580:1> pants. He sits forward on the left armrest, both feet on the floor, left thigh slightly turned towards camera with the rust cargo-pocket mark clearly exposed; he laughs towards center, hands relaxed on the outer armrest. Frame CENTER <faceid:5226458:1> woman wears the sea-glass <faceid:6062579:1> sweatshirt and rust <faceid:6062583:1> pants. She sits on the front third of the center cushion with both feet planted at different distances, a natural bend in the knees, chest and both trouser fronts visible. The repeat follows the wrinkled fabric. Frame RIGHT <faceid:5226364:1> woman wears the ivory <faceid:6062581:1> shirt and charcoal <faceid:6062587:1> pants. She perches on the right armrest with torso angled towards the others, knees pointing gently towards frame right. Her hands do not cover the lighthouse chest graphic or the tiny right coin-pocket tab; the jeans thighs remain plain charcoal denim. All three have simple unbranded off-white sneakers. Capture distinct open expressions rather than posed smiles; preserve natural seated folds, original garment detail placement and scale, each person's exact separate top and bottom. Full outfits and feet with generous but controlled horizontal framing, pale studio tone, no clutter. --lynx"
+    }
+  ]
+}

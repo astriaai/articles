@@ -5,7 +5,7 @@ slug: nano-banana-photoshop-packaging-mockups
 date: 2026-10-15
 image: /img/photoshop-video-guides/packaging-design-canvas.webp
 authors: [astria]
-tags: [photoshop]
+tags: [guides, photoshop]
 keywords:
   - "AI packaging mockup Photoshop"
   - "Nano Banana packaging design"
@@ -61,20 +61,9 @@ export const faqSchema = {
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, "\\u003c")}} />
 
-A packaging designer needs to show a label wrapped around a jar. A brand manager wants to compare box colors and patterns. An ecommerce team needs a product scene that helps explain a launch concept.
-
-The **Astria Nano Banana Photoshop plugin** lets these teams use a package photograph and reference artwork to prepare visual mockups. Keep the approved artwork and package specification available throughout the review, then finish exact copy and print files in the normal design workflow.
-
 <!-- truncate -->
 
 ## Watch a plain box become a packaging concept
-
-The demonstration applies patterns and logos to jars, pouches and boxes, changes a lid and container appearance, and explores package colors and a product setting. The box sequence begins with a plain white package and develops a patterned blue concept.
-
-<VideoEditComparison
-  before={{"src": "/articles/img/photoshop-video-guides/packaging-source-canvas.webp", "alt": "Before: plain white rectangular packaging box on a pale blue surface", "caption": "00:40 — Plain package before applying the graphics and color treatment.", "width": 1476, "height": 984}}
-  after={{"src": "/articles/img/photoshop-video-guides/packaging-design-canvas.webp", "alt": "After: same box with a blue lid, white logo and patterned sides", "caption": "01:28 — Blue lid, white logo and patterned side panels on the same package view.", "width": 1476, "height": 984}}
-/>
 
 <iframe
   src="https://www.youtube-nocookie.com/embed/OYnSAHvFQKs?rel=0"
@@ -86,6 +75,17 @@ The demonstration applies patterns and logos to jars, pouches and boxes, changes
 />
 
 Watch the [original Astria demonstration](https://www.youtube.com/watch?v=OYnSAHvFQKs). The recording shows an earlier plugin interface; use the current panel for the selection, reference-image and returned-layer workflow. Illustrations are stills from that recording.
+
+A packaging designer needs to show a label wrapped around a jar. A brand manager wants to compare box colors and patterns. An ecommerce team needs a product scene that helps explain a launch concept.
+
+The **Astria Nano Banana Photoshop plugin** lets these teams use a package photograph and reference artwork to prepare visual mockups. Keep the approved artwork and package specification available throughout the review, then finish exact copy and print files in the normal design workflow.
+
+The demonstration applies patterns and logos to jars, pouches and boxes, changes a lid and container appearance, and explores package colors and a product setting. The box sequence begins with a plain white package and develops a patterned blue concept.
+
+<VideoEditComparison
+  before={{"src": "/articles/img/photoshop-video-guides/packaging-source-canvas.webp", "alt": "Before: plain white rectangular packaging box on a pale blue surface", "caption": "00:40 — Plain package before applying the graphics and color treatment.", "width": 1476, "height": 984}}
+  after={{"src": "/articles/img/photoshop-video-guides/packaging-design-canvas.webp", "alt": "After: same box with a blue lid, white logo and patterned sides", "caption": "01:28 — Blue lid, white logo and patterned side panels on the same package view.", "width": 1476, "height": 984}}
+/>
 
 ## Prepare the package and artwork as separate references
 

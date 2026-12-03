@@ -1,0 +1,6 @@
+{
+  "pages_checked": 1649,
+  "question_windows_checked": 1914,
+  "usable_source_pages_with_verified_openings": 1616,
+  "window_rule": "First 50 visible whitespace-delimited words from a source-verified main-content anchor; markup/link targets/title/byline excluded. Direct HTML/PDF fallback used when needed; known drop-cap extraction spaces normalized."
+}

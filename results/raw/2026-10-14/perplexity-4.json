@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791990970-GkMKFVjH7sb32AnOY9n2",
+  "object": "chat.completion",
+  "created": 1791990970,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "If your **new collection is arriving next week** and you **don’t have a shoot booked**, your main options are to **move fast on a streamlined ecommerce shoot**, **split the production into phases**, or **use a managed/turnkey photography service** that can handle models, styling, and scheduling for you.[1][2]\n\nThe most practical route is usually to prioritize **hero SKUs first** and get the essential product coverage live quickly, then shoot the rest later. Fashion and product-coverage guides recommend separating repeatable ecommerce shots from campaign work, building one tight shot list, and prioritizing essential collection coverage before optional creative variations.[4][5]\n\nYour options are:\n\n- **Book a studio shoot immediately** for clean product images, especially if your store needs launch-ready assets fast.[1][5]\n- **Use an on-model or fully managed service** if you need models, makeup, styling, call sheets, and logistics handled for you.[2]\n- **Run a phased launch**: photograph in-progress samples now, then reshoot hero looks or additional angles later.[5]\n- **Use a scheduling request to hold a date fast** while you finalize details, which can help get an open enquiry into the calendar quickly.[3]\n- **If the schedule is too tight, simplify the production** by reducing looks, minimizing location changes, and shooting similar garments together to save time.[4][8]\n\nWhat to do this week:\n- Confirm which styles must be live first.\n- Freeze a short shot list and image count per SKU.\n- Lock studio, talent, and any retouching pipeline as soon as possible.\n- Build buffer time for steaming, wardrobe changes, and approvals.[4][8][10]\n\nIf you want, I can turn this into a **48-hour action plan** or a **vendor briefing checklist** you can send out today.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/how-to-plan-a-photo-shoot-for-your-clothing-brand",
+              "title": "www.squareshot.com › post › how-to-plan-a-photoHow to Plan a Photo Shoot for Your Clothing Brand - Squareshot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://shootify.us/services/on-model-product-photography/",
+              "title": "On-Model Product Photography Services",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.lightbluesoftware.com/blog/2023/04/nine-ways-to-use-scheduling-calendars-amp-scheduling-requests/",
+              "title": "Nine ways to use Scheduling Calendars & Scheduling Requests",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://gspmedia.ae/how-to-plan-photography-and-video-for-a-new-fashion-collection",
+              "title": "How to Plan Photo and Video for a Fashion Collection",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://retouchable.ai/blog/seasonal-product-photography-planning-guide/",
+              "title": "retouchable.ai · blog · seasonal-product-photographyManaging Product Photography for Seasonal Collections",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.schedulingkit.com/scheduling-software/photographers",
+              "title": "Photography Scheduling Software, Session & Mini (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixofix.com/blog/lookbook-photoshoot-a-step-by-step-workflow-for-brands",
+              "title": "Lookbook Photoshoot Workflow: Planning, Shooting, and Post ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.silkwoodstudio.co.uk/category/leeds-photography-studio-blog/",
+              "title": "Leeds Photography Studio Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://philhalfmann.com/fashion-campaign-timeline-how-to-plan-every-stage-from-strategy-to-launch/",
+              "title": "philhalfmann.com · fashion-campaign-timeline-how-to-planFashion Campaign Timeline: 12-Week Launch Plan",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.backstage.com/magazine/article/brand-photo-shoot-guide-74876/",
+              "title": "How to Pull Off Your Brand’s Photo Shoot | Backstage",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://trafft.com/photography-studio-management-software/",
+              "title": "Photography Studio Management Software: Solo vs Team",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.cirkus.com/blog/how-to-create-a-shooting-schedule/",
+              "title": "How to create a shooting schedule: step-by-step guide - Cirkus",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.format.com/magazine/resources/photography/fashion-photography-how-to-set-up-a-shoot",
+              "title": "Everything You Need to Know for a Successful Fashion Shoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://milanote.com/templates/photography/photoshoot-plan",
+              "title": "milanote.com · templates · photographyPhotoshoot Plan - Template & Example - Milanote",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://milanote.com/guide/photoshoot-call-sheet",
+              "title": "How To Create a Photoshoot Call Sheet: Step-By-Step Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.onassemble.com/blog/how-to-produce-a-photoshoot-a-comprehensive-guide",
+              "title": "How to Produce a Photoshoot: A Comprehensive Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.ep.com/movie-magic-scheduling/",
+              "title": "Movie Magic Scheduling: Industry Standard Film and TV ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.onassemble.com/template-library/photoshoot-schedule-template",
+              "title": "www.onassemble.com · template-library · photoshoot-schedulePhotoshoot Schedule Template - onassemble.com",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://milanote.com/guide/photoshoot",
+              "title": "milanote.com › guide › photoshootHow to Plan a Photoshoot: Step-By-Step Guide - Milanote",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.dpreview.com/articles/3342953009/shooting-fashion-week-for-beginners/",
+              "title": "Dream of shooting fashion shows? Here's how to start your ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 394,
+    "total_tokens": 454,
+    "cost": 0.01209,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01209,
+      "upstream_inference_prompt_cost": 0.00018,
+      "upstream_inference_completions_cost": 0.01191
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

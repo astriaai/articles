@@ -5,7 +5,7 @@ slug: nano-banana-photoshop-fashion-references
 date: 2026-10-15
 image: /img/photoshop-video-guides/fashion-reference-sweater-canvas.webp
 authors: [astria]
-tags: [photoshop]
+tags: [guides, photoshop]
 keywords:
   - "replace clothing in Photoshop with reference image"
   - "Nano Banana fashion editing"
@@ -61,21 +61,9 @@ export const faqSchema = {
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, "\\u003c")}} />
 
-A stylist wants to see a different sweater on the same model. A retoucher needs to replace a shoe without rebuilding the whole photograph. A merchandising team wants to review how accessories work together before approving a look.
-
-The **Astria Nano Banana Photoshop plugin** brings the source photograph, product references and generated edits into one document. The useful unit of work is a selected garment or accessory, with the rest of the photograph available for comparison.
-
 <!-- truncate -->
 
 ## Watch the reference editing workflow
-
-The demonstration uses a seated model and separate references for shoes, a striped sweater and pearl earrings. It also shows why a sweater swap and a jacket removal are different edits: the jacket can continue covering the intended garment unless the brief addresses both.
-
-<VideoEditComparison
-  before={{"src": "/articles/img/photoshop-video-guides/fashion-reference-source-canvas.webp", "alt": "Before: seated model wearing a dark jacket and light trousers", "caption": "00:00 — Original photograph with the dark jacket and light trousers.", "width": 850, "height": 1055}}
-  after={{"src": "/articles/img/photoshop-video-guides/fashion-reference-sweater-canvas.webp", "alt": "After: same seated model with a striped sweater and reference shoes", "caption": "01:05 — The reference sweater replaces the dark jacket while the seated composition remains available for comparison.", "width": 850, "height": 1055}}
-  layers={{"src": "/articles/img/photoshop-video-guides/fashion-reference-layers.webp", "alt": "Photoshop Layers panel showing separate masked sweater and shoe edits above the background", "caption": "01:05 — Separate masked layers hold the jacket removal, sweater replacement and shoe edit. The original photograph remains on Background.", "width": 634, "height": 410}}
-/>
 
 <iframe
   src="https://www.youtube-nocookie.com/embed/EVdifaMROfk?rel=0"
@@ -87,6 +75,18 @@ The demonstration uses a seated model and separate references for shoes, a strip
 />
 
 Watch the [original Astria demonstration](https://www.youtube.com/watch?v=EVdifaMROfk). The recording shows an earlier plugin interface; use the current panel for the selection, reference-image and returned-layer workflow. Illustrations are stills from that recording.
+
+A stylist wants to see a different sweater on the same model. A retoucher needs to replace a shoe without rebuilding the whole photograph. A merchandising team wants to review how accessories work together before approving a look.
+
+The **Astria Nano Banana Photoshop plugin** brings the source photograph, product references and generated edits into one document. The useful unit of work is a selected garment or accessory, with the rest of the photograph available for comparison.
+
+The demonstration uses a seated model and separate references for shoes, a striped sweater and pearl earrings. It also shows why a sweater swap and a jacket removal are different edits: the jacket can continue covering the intended garment unless the brief addresses both.
+
+<VideoEditComparison
+  before={{"src": "/articles/img/photoshop-video-guides/fashion-reference-source-canvas.webp", "alt": "Before: seated model wearing a dark jacket and light trousers", "caption": "00:00 — Original photograph with the dark jacket and light trousers.", "width": 850, "height": 1055}}
+  after={{"src": "/articles/img/photoshop-video-guides/fashion-reference-sweater-canvas.webp", "alt": "After: same seated model with a striped sweater and reference shoes", "caption": "01:05 — The reference sweater replaces the dark jacket while the seated composition remains available for comparison.", "width": 850, "height": 1055}}
+  layers={{"src": "/articles/img/photoshop-video-guides/fashion-reference-layers.webp", "alt": "Photoshop Layers panel showing separate masked sweater and shoe edits above the background", "caption": "01:05 — Separate masked layers hold the jacket removal, sweater replacement and shoe edit. The original photograph remains on Background.", "width": 634, "height": 410}}
+/>
 
 ## Choose the reference for the item being changed
 

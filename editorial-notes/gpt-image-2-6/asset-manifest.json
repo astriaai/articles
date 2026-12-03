@@ -1,0 +1,195 @@
+{
+  "status": "complete",
+  "reviewed_date": "2026-11-05",
+  "workspace_id": 896,
+  "workspace_title": "Articles",
+  "model": "GPT Image 2.6 Sunburst",
+  "model_tune_id": 6012599,
+  "model_verification": "Astria live list_models catalog and completed prompt tune metadata, 2026-11-05; Flare 6012600 also listed but not tested",
+  "requested_resolution": "4K",
+  "actual_output_dimensions": [
+    2528,
+    3248
+  ],
+  "requested_aspect_ratio": "3:4",
+  "actual_aspect_ratio": "158:203 (approximately 0.7783; not exact 3:4)",
+  "lynx": false,
+  "inpaint_faces": false,
+  "source_provenance": "All three references are original fictional product-design illustrations authored locally as SVG for this task, rendered natively at 2400\u00d73200 and uploaded to Astria. No third-party photos, customer assets or excluded sample pixels incorporated.",
+  "excluded_prompt": {
+    "id": 47587648,
+    "use": "inspected only for small-text use case; never submitted as a generation input, copied into project assets, or used in article"
+  },
+  "article_draft_path": "/Users/burg/git/articles/blog/gpt-image-2-6-product-details.md",
+  "assets": [
+    {
+      "category": "shirt",
+      "selected": true,
+      "local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/shirt-sunburst.png",
+      "public_url": "https://mp.astria.ai/50u1g0avznvbjebcmyzwgaa3q6zy",
+      "output_prompt_id": 47588766,
+      "prompt_url": "https://www.astria.ai/prompts/47588766",
+      "source_reference_prompt_id": null,
+      "source_reference_id": null,
+      "source_reference_id_note": "Original local illustration uploaded directly through input_image; no generation prompt or saved tune required.",
+      "source_reference_url": "https://mp.astria.ai/hiakjte7hppkojvzilkkz70k7iz4",
+      "source_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/shirt-source.png",
+      "source_svg_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/shirt-source.svg",
+      "source_dimensions": [
+        2400,
+        3200
+      ],
+      "output_dimensions": [
+        2528,
+        3248
+      ],
+      "detail_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/shirt-output-detail.png",
+      "email_caption": "GPT Image 2.6 Sunburst turns an original shirt design into a studio still-life while keeping all three small printed sentences readable.",
+      "limitations": "Illustration-to-photo demonstration, not a test on a manufactured garment. Cloth silhouette, folds, graphic proportions and spacing are interpreted. Product-only still-life, not on-model.",
+      "selection_rationale": "First and only submitted result in this category; visually inspected full frame and native detail crop. Attractive finished scene, readable specified text and recognizable reference design.",
+      "source_detail_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/shirt-source-detail.png",
+      "comparison_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/shirt-reference-and-output.jpg",
+      "article_asset_path": "/Users/burg/git/articles/static/img/gpt-image-2-6/shirt-sunburst.webp",
+      "detail_crop_pixels": {
+        "source": [
+          700,
+          1860,
+          1000,
+          490
+        ],
+        "output": [
+          760,
+          1850,
+          1000,
+          550
+        ]
+      },
+      "sha256": {
+        "local_path": "aaa01f0dfc5ff0181ce5584ad878f5b1815231fd37e31e67e46fae1853c11080",
+        "source_local_path": "23280eb50c6814ca97f91517d36b321c74a0141664aaec89d3dda4555855ab71",
+        "detail_local_path": "b32eb2feae71c5071851289274c75f9abbd48eccdf14de6dc3b5cf54e4b54636"
+      },
+      "email_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/shirt-email.jpg",
+      "email_public_url": "https://mp.astria.ai/bkbq9c0t14edomd4m1dwwqfr5lci",
+      "email_dimensions": [
+        1868,
+        2400
+      ]
+    },
+    {
+      "category": "perfume",
+      "selected": true,
+      "local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/perfume-sunburst.png",
+      "public_url": "https://mp.astria.ai/dgh4zwzxfyri9e75a603nndypb7w",
+      "output_prompt_id": 47588767,
+      "prompt_url": "https://www.astria.ai/prompts/47588767",
+      "source_reference_prompt_id": null,
+      "source_reference_id": null,
+      "source_reference_id_note": "Original local illustration uploaded directly through input_image; no generation prompt or saved tune required.",
+      "source_reference_url": "https://mp.astria.ai/jwculsojh4mtx73ft0dtkgwji5o7",
+      "source_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/perfume-source.png",
+      "source_svg_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/perfume-source.svg",
+      "source_dimensions": [
+        2400,
+        3200
+      ],
+      "output_dimensions": [
+        2528,
+        3248
+      ],
+      "detail_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/perfume-output-detail.png",
+      "email_caption": "GPT Image 2.6 Sunburst carries the original NEROLI / 026 label into a sunlit perfume scene, including the small volume line.",
+      "limitations": "Illustration-to-photo demonstration. Realistic glass thickness, reflections and bottle depth are invented; label spacing and bottle-to-cap proportions vary slightly.",
+      "selection_rationale": "First and only submitted result in this category; visually inspected full frame and native detail crop. Attractive finished scene, readable specified text and recognizable reference design.",
+      "source_detail_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/perfume-source-detail.png",
+      "comparison_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/perfume-reference-and-output.jpg",
+      "article_asset_path": "/Users/burg/git/articles/static/img/gpt-image-2-6/perfume-sunburst.webp",
+      "detail_crop_pixels": {
+        "source": [
+          790,
+          1570,
+          820,
+          710
+        ],
+        "output": [
+          800,
+          1500,
+          900,
+          800
+        ]
+      },
+      "sha256": {
+        "local_path": "02a91228a025bff580162208d2d9ee102dfb3bb6b4255321d513c0a3ccf923e4",
+        "source_local_path": "1bbfdbbdb6a95de448650178f0f7616acd19b9fd31b8b7a168a5254bf01ba3b6",
+        "detail_local_path": "59b82fe6782ead6644c615cddaa9ff786da04a6ecebc0fdfbc7e3d72dfe3e4b4"
+      },
+      "email_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/perfume-email.jpg",
+      "email_public_url": "https://mp.astria.ai/9e55v28ztth0xawbpgb1mlrpvl52",
+      "email_dimensions": [
+        1868,
+        2400
+      ]
+    },
+    {
+      "category": "watch",
+      "selected": true,
+      "local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/watch-sunburst.png",
+      "public_url": "https://mp.astria.ai/xiiegqh5ieaf2s8v86nd4osb2q9d",
+      "output_prompt_id": 47588768,
+      "prompt_url": "https://www.astria.ai/prompts/47588768",
+      "source_reference_prompt_id": null,
+      "source_reference_id": null,
+      "source_reference_id_note": "Original local illustration uploaded directly through input_image; no generation prompt or saved tune required.",
+      "source_reference_url": "https://mp.astria.ai/vlulo68bbe4hr26mgcds0xue01bu",
+      "source_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/watch-source.png",
+      "source_svg_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/watch-source.svg",
+      "source_dimensions": [
+        2400,
+        3200
+      ],
+      "output_dimensions": [
+        2528,
+        3248
+      ],
+      "detail_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/watch-output-detail.png",
+      "email_caption": "GPT Image 2.6 Sunburst renders an original watch design with readable dial lettering and all twelve numerals in order.",
+      "limitations": "Illustration-to-photo demonstration. Steel finishing, leather grain, strap holes, lug construction and case depth are invented. Letter spacing/weight and hand geometry are not pixel-identical.",
+      "selection_rationale": "First and only submitted result in this category; visually inspected full frame and native detail crop. Attractive finished scene, readable specified text and recognizable reference design.",
+      "source_detail_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/watch-source-detail.png",
+      "comparison_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/watch-reference-and-output.jpg",
+      "article_asset_path": "/Users/burg/git/articles/static/img/gpt-image-2-6/watch-sunburst.webp",
+      "detail_crop_pixels": {
+        "source": [
+          570,
+          1030,
+          1260,
+          1140
+        ],
+        "output": [
+          520,
+          770,
+          1450,
+          1300
+        ]
+      },
+      "sha256": {
+        "local_path": "0db49aef9e7143e9c6e05e00904a9d4ab16fde993fa0fc7ebc430314972aa5b2",
+        "source_local_path": "cbc21d3297a90d59b9f415e6b155a33268f9719a141bbddae6a18e5f29fd2007",
+        "detail_local_path": "9afc6db90d5ae73564c59895b95b653704e56de847e238f4b805de03731a9581"
+      },
+      "email_local_path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/watch-email.jpg",
+      "email_public_url": "https://mp.astria.ai/zxpldzyeeb416jw52e2kfnfpxs7q",
+      "email_dimensions": [
+        1868,
+        2400
+      ]
+    }
+  ],
+  "validation": {
+    "repository_tests": "48 passed",
+    "mdx": "compiled after standard Docusaurus excerpt-marker removal",
+    "all_local_image_references": "exist",
+    "site_published": false,
+    "email_campaign_modified": false
+  }
+}

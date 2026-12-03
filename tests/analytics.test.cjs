@@ -5,8 +5,54 @@ const {execFileSync} = require('node:child_process');
 const {
   articlePath, pageLocation, referrerLocation, destination, createTracker,
 } = require('../src/analytics/tracker');
+const {createAttribution} = require('../src/analytics/attribution');
 
 const IDS = ['G-PR5YMLZ2Y1', 'G-TESTMAIN01'];
+
+function attributionFixture(href, destination = 'https://www.astria.ai/prompts') {
+  const anchor = {href: destination, dataset: {sidebarUtmCampaign: 'first-guide'}, hasAttribute: () => false};
+  const listeners = new Map();
+  const win = {
+    location: new URL(href),
+    document: {
+      querySelectorAll: () => [anchor],
+      addEventListener: (name, listener) => listeners.set(name, listener),
+    },
+    fetch: async () => ({ok: false}),
+  };
+  return {anchor, win, listeners, attribution: createAttribution(win)};
+}
+
+test('Start creating preserves encoded landing UTMs and the Agent destination across article navigation', async () => {
+  const tags = 'utm_term=summer%20sale&utm_id=s-42&utm_source=NewsLetter&utm_term=linen%2fdenim';
+  const f = attributionFixture(
+    `https://www.astria.ai/articles/first-guide/?${tags}&token=private&twclid=ad-click`,
+    'https://www.astria.ai/?agent=open#chat',
+  );
+  await f.attribution.capture();
+  assert.equal(f.anchor.href, `https://www.astria.ai/?agent=open&${tags}&twclid=ad-click#chat`);
+  f.win.location = new URL('https://www.astria.ai/articles/other-guide/');
+  f.anchor.dataset.sidebarUtmCampaign = 'other-guide';
+  f.anchor.href = 'https://www.astria.ai/prompts';
+  await f.attribution.capture();
+  assert.equal(f.anchor.href, `https://www.astria.ai/prompts?${tags}&twclid=ad-click`);
+  f.win.location.search = '?utm_id=another';
+  f.listeners.get('focusin')({target: {closest: () => f.anchor}});
+  assert.equal(f.anchor.href, 'https://www.astria.ai/prompts?utm_id=another');
+});
+
+test('Start creating tags an untagged visit with the current article and honors ad click IDs', async () => {
+  const f = attributionFixture('https://www.astria.ai/articles/first-guide/?token=private');
+  await f.attribution.capture();
+  assert.equal(f.anchor.href,
+    'https://www.astria.ai/prompts?utm_source=astria_articles&utm_medium=internal&utm_campaign=first-guide&utm_content=sidebar_cta');
+  f.anchor.dataset.sidebarUtmCampaign = 'second-guide';
+  await f.attribution.capture();
+  assert.equal(new URL(f.anchor.href).searchParams.get('utm_campaign'), 'second-guide');
+  f.win.location.search = '?gclid=from-ad';
+  await f.attribution.capture();
+  assert.equal(f.anchor.href, 'https://www.astria.ai/prompts?gclid=from-ad');
+});
 
 function fixture(href = 'https://www.astria.ai/articles/ai-lookbook-guide?email=private#heading') {
   const calls = [];

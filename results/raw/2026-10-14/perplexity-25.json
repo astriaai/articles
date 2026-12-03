@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991114-Aq9BLTsTzbgkvilca3xD",
+  "object": "chat.completion",
+  "created": 1791991114,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes—**AI can handle lace and embroidery well enough for wedding dress product photos**, especially for *marketing visuals, concept images, and mood boards*. Several tools now claim photorealistic rendering of lace texture, embroidery depth, satin reflections, and tulle layers, and some explicitly say they preserve fine detail for bridal imagery[2][3][4][6].\n\nThat said, the quality is **not fully reliable for production-critical accuracy**. Style3D notes that lace overlays and embroidery simulation can work, but AI may over-smooth lace edges, misread pleats, or fail to show each bead’s sparkle realistically[7][17]. Another bridal source warns that AI can generate beautiful lace patterns that may not correspond to a real, manufacturable textile, so the image can be visually convincing while still being structurally unrealistic[9]. In other words, AI is strong at the **look** of lace, but weaker at guaranteeing exact construction, repeatable pattern scale, or physically correct drape[7][12][17].\n\nFor **product photos**, the practical answer depends on your goal:\n\n- **Good fit:** ecommerce hero images, campaign mockups, quick design exploration, and pre-production approvals[2][4][6].\n- **Use with caution:** close-up detail shots where buyers expect exact stitch definition, correct lace repeat, or accurate bead placement[7][15][17].\n- **Not a replacement for:** final catalog photography of the actual garment, especially if lace scale, transparency, or embroidery placement is a selling point[9][12].\n\nBest practice is to use AI for **visualization**, then verify with real samples or a designer before publishing product claims. If you want, I can also give you a **checklist for testing whether a specific AI tool is good enough for bridal product images**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://supermaker.ai/image/ai-wedding-dress-generator/",
+              "title": "AI Wedding Dress Generator: Customize Your Gown",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://bylo.ai/features/wedding-dress",
+              "title": "Free AI Wedding Dress Generator – Design & Try On Your ... - Bylo AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://kaze.ai/ai-wedding-photos",
+              "title": "Create Wedding-Style Couple Photos - Kaze AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://aiaigenerator.ai/templates/bridal-white-lace-portrait",
+              "title": "AI Bridal Portrait Generator - Wedding Photo Creator | AI Generator",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.media.io/ai-prompts/gemini-ai-lace-dress-prompt.html",
+              "title": "Gemini AI Lace Dress Prompt | 25+ Lace Looks to Try",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.myaiart.io/features/ai-wedding-dress-generator/",
+              "title": "Free AI Wedding Dress Generator",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/how-to-design-your-dream-wedding-dress-online-for-free/",
+              "title": "How to Design Your Dream Wedding Dress Online for Free?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pippit.ai/create/wedding-dress-image",
+              "title": "Create Wedding Dress Images Online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://theweddingveilshop.co.uk/article/ai-wedding-inspiration/",
+              "title": "AI Wedding Inspiration | What Brides Should Know",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.lightxeditor.com/photo-editing/ai-wedding-dress-generator/",
+              "title": "AI Wedding Dress Generator - Design Your Own Dress - LightX",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pokecut.com/ai-image-generator/wedding-dress-generator",
+              "title": "AI Wedding Dress Generator Online Free | Pokecut",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://bridesandtailor.com/brides-tailor-can-turn-your-ai-generated-wedding-dress-design-into-a-real-dress/",
+              "title": "Brides & Tailor Can Turn Your AI Generated Wedding ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://creator.nightcafe.studio/gallery/pictures-of-wedding-dresses",
+              "title": "Pictures Of Wedding Dresses - Find Your Dream Gown With AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.laceandliberty.com/",
+              "title": "Lace & Liberty: Create Your Own Wedding Dress, Custom-Made",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://aitwo.co/ai-tools/virtual-try-on/wedding-dress",
+              "title": "AI Wedding Dress Virtual Try-On from Your Photo",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://reelmind.ai/blog/classic-hollywood-wedding-dresses-ai-generated-fashion-history",
+              "title": "Classic Hollywood Wedding Dresses: AI-Generated ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/how-does-designing-a-wedding-dress-online-actually-work/",
+              "title": "How does designing a wedding dress online actually work? - Style3D Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.aiweddingdress.com/",
+              "title": "AI Wedding Dress Generator | Create Stunning Model Photos ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.aiweddingdress.com/ai-wedding-dress-designer",
+              "title": "AI Wedding Dress Designer",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.media.io/ai/text-to-image/wedding-dress-generator",
+              "title": "Wedding Dress Generator: Create Bridal Gown Ideas from Text",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 384,
+    "total_tokens": 440,
+    "cost": 0.01193,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01193,
+      "upstream_inference_prompt_cost": 0.000168,
+      "upstream_inference_completions_cost": 0.011762
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

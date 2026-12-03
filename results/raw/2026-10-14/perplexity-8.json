@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991001-8wVeFiuJDgrto428UeQn",
+  "object": "chat.completion",
+  "created": 1791991001,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can refresh old product photos *without a full reshoot* by using AI tools that clean up the existing image, improve lighting and color, remove compression artifacts, and upscale resolution so the photo looks newer and more consistent in your catalog.[1][13][19]\n\nA practical workflow is:\n\n- **Start with the best original you have.** Use the highest-resolution file available, even if it is old, because AI enhancers work best when there is enough source detail to recover.[1][13]\n- **Run a restoration/enhancement pass.** Tools like AI image restoration or product enhancers can reduce noise, soften compression artifacts, sharpen details, and improve color and lighting.[1][3][13][19]\n- **Use batch editing for consistency.** If you have many SKUs, batch tools can apply the same cleanup, background, and lighting adjustments across multiple product images at once.[7][11][20]\n- **Make targeted edits instead of recreating the product.** AI editors can change backgrounds, remove unwanted objects, adjust colors, or update visual styling while keeping the product itself intact.[8][10][11]\n- **Review for accuracy.** Product images need to remain true to the actual item, so compare the edited version against the original to catch color shifts, shape distortions, or over-sharpening.[5][7]\n\nIf your catalog photos are mostly suffering from *age* rather than a bad composition, restoration tools are usually enough. If the issue is *inconsistent branding* across many listings, a batch editor like Photoroom or a catalog-focused tool like Claid.ai can be more efficient because they combine enhancement with bulk processing and layout consistency.[19][20][13]\n\nFor severe problems—very blurry, damaged, or heavily compressed photos—restoration can help, but it may not fully recover missing detail. In those cases, AI can improve the image substantially, but a selective reshoot may still be needed for hero images or top-selling products.[1][18]\n\nIf you want, I can turn this into a **step-by-step workflow for Shopify, Amazon, or a full SKU catalog**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://kraflayer.com/tools/ai-image-restoration",
+              "title": "AI Image Restoration for Product and Catalog Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://enhancephoto.ai/",
+              "title": "Enhance Photo & Enhance Image Online Free ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/product-beautifier",
+              "title": "www.photoroom.com · tools · product-beautifierAI Product Beautifier: Polish Your Product Photos Quickly ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.perfectcorp.com/consumer/blog/online-photo-editing/photo-restoration-app",
+              "title": "I Tested 12 AI Photo Restoration Apps — Here Are the Results",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://design.minimax.io/tools/photo-enhancer",
+              "title": "AI Photo Enhancer – Improve Photo Quality",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://flair.ai/editing-tool-features/regenerate-product",
+              "title": "Regenerate Product - AI Photo Editing Tool",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/ai-product-retouching",
+              "title": "Free Online AI Product Photo Retouching for High-Quality ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/edit-with-ai",
+              "title": "Edit Product Photos with AI Using Text Instructions | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://repairit.wondershare.com/ai-photo/recolor-image-ai.html",
+              "title": "Transform Every Shade: Discover the Wonders of Recolor Image AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/products/firefly/features/ai-photo-restoration.html",
+              "title": "Free AI Photo Restoration: Fix damaged photos with Firefly",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.fotor.com/ai-photo-editor/",
+              "title": "Face Swap for Photos Online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://letsenhance.io/blog/all/best-4-photo-restoration-tools/",
+              "title": "Best 4 AI old photo restoration tools: 2026 comparison",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/photo-enhancer",
+              "title": "Image Enhancer: Enhance and Upscale Product Photos | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/",
+              "title": "Remove Background and Create Product Pictures | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://jpghd.com/",
+              "title": "jpgHD: AI Old Photo Restoration & Image Enhancement",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools",
+              "title": "AI photo editing tools",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://culibraries.creighton.edu/c.php?g=1334271&p=10212392",
+              "title": "AI Recommendations for Photo Restoration - A Guide to ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixelbin.io/blog/how-to-enhance-photo-clarity-with-ai",
+              "title": "8. Adobe Lightroom (enhance...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-product-photo-tools",
+              "title": "6 best AI product photography tools for ecommerce in 2026 - Claid.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/batch",
+              "title": "Batch Photo Editor: Edit Your Product Photos in Bulk - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 460,
+    "total_tokens": 516,
+    "cost": 0.01307,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01307,
+      "upstream_inference_prompt_cost": 0.000168,
+      "upstream_inference_completions_cost": 0.012902
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

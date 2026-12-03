@@ -1,0 +1,41 @@
+{
+  "openai": {
+    "questions": 60,
+    "successful_answers": 60,
+    "failed_or_unverified": 0,
+    "competitor_extraction_needs_review": 0,
+    "cited_urls": 301,
+    "astria_cited_urls": 1,
+    "citation_share": 0.0033222591362126247,
+    "astria_mentions": 1,
+    "mention_rate": 0.016666666666666666,
+    "answers_citing_astria": 1,
+    "answer_citation_rate": 0.016666666666666666
+  },
+  "anthropic": {
+    "questions": 60,
+    "successful_answers": 60,
+    "failed_or_unverified": 0,
+    "competitor_extraction_needs_review": 0,
+    "cited_urls": 482,
+    "astria_cited_urls": 0,
+    "citation_share": 0.0,
+    "astria_mentions": 0,
+    "mention_rate": 0.0,
+    "answers_citing_astria": 0,
+    "answer_citation_rate": 0.0
+  },
+  "perplexity": {
+    "questions": 60,
+    "successful_answers": 60,
+    "failed_or_unverified": 0,
+    "competitor_extraction_needs_review": 0,
+    "cited_urls": 1206,
+    "astria_cited_urls": 0,
+    "citation_share": 0.0,
+    "astria_mentions": 0,
+    "mention_rate": 0.0,
+    "answers_citing_astria": 0,
+    "answer_citation_rate": 0.0
+  }
+}

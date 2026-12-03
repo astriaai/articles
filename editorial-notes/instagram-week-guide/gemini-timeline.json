@@ -1,0 +1,351 @@
+{
+  "duration": 210.34500000000003,
+  "chapters": [
+    {
+      "id": "plan",
+      "start": 0,
+      "duration": 22.653,
+      "prompt_id": 47710098,
+      "audio_duration": 22.002514
+    },
+    {
+      "id": "create",
+      "start": 22.653,
+      "duration": 22.838,
+      "prompt_id": 47710099,
+      "audio_duration": 22.18842
+    },
+    {
+      "id": "connect",
+      "start": 45.491,
+      "duration": 15.604,
+      "prompt_id": 47710100,
+      "audio_duration": 14.954348
+    },
+    {
+      "id": "authorize",
+      "start": 61.095,
+      "duration": 17.138,
+      "prompt_id": 47710103,
+      "audio_duration": 16.487831
+    },
+    {
+      "id": "connected",
+      "start": 78.233,
+      "duration": 14.967,
+      "prompt_id": 47710104,
+      "audio_duration": 14.317121
+    },
+    {
+      "id": "select",
+      "start": 93.2,
+      "duration": 19.245,
+      "prompt_id": 47710106,
+      "audio_duration": 18.595223
+    },
+    {
+      "id": "type",
+      "start": 112.445,
+      "duration": 11.82,
+      "prompt_id": 47710107,
+      "audio_duration": 11.170081
+    },
+    {
+      "id": "caption",
+      "start": 124.265,
+      "duration": 14.019,
+      "prompt_id": 47710108,
+      "audio_duration": 13.369476
+    },
+    {
+      "id": "schedule",
+      "start": 138.284,
+      "duration": 18.475,
+      "prompt_id": 47710109,
+      "audio_duration": 17.824762
+    },
+    {
+      "id": "submit",
+      "start": 156.759,
+      "duration": 19.359,
+      "prompt_id": 47710110,
+      "audio_duration": 18.708999
+    },
+    {
+      "id": "check",
+      "start": 176.118,
+      "duration": 17.624,
+      "prompt_id": 47710113,
+      "audio_duration": 16.974397
+    },
+    {
+      "id": "finish",
+      "start": 193.742,
+      "duration": 16.603,
+      "prompt_id": 47710118,
+      "audio_duration": 15.952845
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.542,
+      "text": "Let's plan your Instagram week with the Astria agent."
+    },
+    {
+      "start": 3.542,
+      "end": 9.682,
+      "text": "Ask for a set of seven ideas, with a different look each day and one consistent mood."
+    },
+    {
+      "start": 9.682,
+      "end": 20.038,
+      "text": "You can explore a storyboard, which is a video plan written shot by shot, or a Match Cut, where the same pose connects different outfits."
+    },
+    {
+      "start": 20.038,
+      "end": 22.003,
+      "text": "Start with text planning only."
+    },
+    {
+      "start": 22.653,
+      "end": 24.358,
+      "text": "Refine the plan together."
+    },
+    {
+      "start": 24.358,
+      "end": 30.678,
+      "text": "For an easy first week, ask for seven single-photo posts and save the video ideas for later."
+    },
+    {
+      "start": 30.678,
+      "end": 35.019,
+      "text": "Keep your colors, setting and lighting consistent."
+    },
+    {
+      "start": 35.019,
+      "end": 40.543,
+      "text": "Then choose seven finished images from your workspace and check each one against its product photos."
+    },
+    {
+      "start": 40.543,
+      "end": 44.841,
+      "text": "A plan in chat does not schedule anything."
+    },
+    {
+      "start": 45.491,
+      "end": 47.184,
+      "text": "Now connect Instagram."
+    },
+    {
+      "start": 47.184,
+      "end": 48.663,
+      "text": "Open your brand workspace."
+    },
+    {
+      "start": 48.663,
+      "end": 54.941,
+      "text": "In the image feed, open Download and export, then choose Connect Instagram."
+    },
+    {
+      "start": 54.941,
+      "end": 56.82,
+      "text": "This walkthrough uses a demo connection."
+    },
+    {
+      "start": 56.82,
+      "end": 60.445,
+      "text": "It will not send any posts to Instagram."
+    },
+    {
+      "start": 61.095,
+      "end": 67.303,
+      "text": "On Instagram, sign in to the brand's Business or Creator account and allow Astria to publish."
+    },
+    {
+      "start": 67.303,
+      "end": 68.832,
+      "text": "Then return to Astria."
+    },
+    {
+      "start": 68.832,
+      "end": 73.531,
+      "text": "We are describing this step, rather than recording a real account sign-in."
+    },
+    {
+      "start": 73.531,
+      "end": 77.583,
+      "text": "If access is refused, ask Astria support to check connector availability."
+    },
+    {
+      "start": 78.233,
+      "end": 80.536,
+      "text": "Open Connectors, then Manage connectors."
+    },
+    {
+      "start": 80.536,
+      "end": 82.051,
+      "text": "Check the Instagram username."
+    },
+    {
+      "start": 82.051,
+      "end": 86.814,
+      "text": "Make sure it is the brand you want to post to."
+    },
+    {
+      "start": 86.814,
+      "end": 92.55,
+      "text": "The workspace owner connects the account once; members can then schedule posts."
+    },
+    {
+      "start": 93.2,
+      "end": 97.169,
+      "text": "Back in your image feed, select seven approved pictures."
+    },
+    {
+      "start": 97.169,
+      "end": 101.658,
+      "text": "Click Monday's first, then Tuesday's, and continue through Sunday."
+    },
+    {
+      "start": 101.658,
+      "end": 105.727,
+      "text": "The selection order becomes the posting order."
+    },
+    {
+      "start": 105.727,
+      "end": 111.795,
+      "text": "Open More download and upload options, then choose Post to Instagram."
+    },
+    {
+      "start": 112.445,
+      "end": 114.194,
+      "text": "Choose Separate posts."
+    },
+    {
+      "start": 114.194,
+      "end": 119.89,
+      "text": "Several images initially open as a carousel, which puts them together in one post."
+    },
+    {
+      "start": 119.89,
+      "end": 123.615,
+      "text": "Separate posts gives each picture its own place in the schedule."
+    },
+    {
+      "start": 124.265,
+      "end": 126.784,
+      "text": "Add a caption that works for every image."
+    },
+    {
+      "start": 126.784,
+      "end": 130.57,
+      "text": "This batch uses the same caption on all seven posts."
+    },
+    {
+      "start": 130.57,
+      "end": 134.258,
+      "text": "If you want different captions, schedule each image on its own instead."
+    },
+    {
+      "start": 134.258,
+      "end": 137.634,
+      "text": "The written guide walks you through that option too."
+    },
+    {
+      "start": 138.284,
+      "end": 139.838,
+      "text": "Choose Schedule."
+    },
+    {
+      "start": 139.838,
+      "end": 144.26,
+      "text": "Set First post at to the Monday and time you want."
+    },
+    {
+      "start": 144.26,
+      "end": 147.641,
+      "text": "Astria uses your computer's time zone, so check that first."
+    },
+    {
+      "start": 147.641,
+      "end": 153.138,
+      "text": "Set Time between posts to one day, then check the last date is Sunday."
+    },
+    {
+      "start": 153.138,
+      "end": 156.109,
+      "text": "The dates shown here are examples."
+    },
+    {
+      "start": 156.759,
+      "end": 160.148,
+      "text": "Check your images, shared caption and dates."
+    },
+    {
+      "start": 160.148,
+      "end": 164.307,
+      "text": "The late-post setting skips a post if it is too far behind schedule."
+    },
+    {
+      "start": 164.307,
+      "end": 168.48,
+      "text": "When everything looks right, click Schedule seven posts."
+    },
+    {
+      "start": 168.48,
+      "end": 175.468,
+      "text": "This tutorial uses an isolated demo: its confirmation is simulated, and nothing is sent to Instagram."
+    },
+    {
+      "start": 176.118,
+      "end": 178.695,
+      "text": "Open View Instagram posts."
+    },
+    {
+      "start": 178.695,
+      "end": 182.952,
+      "text": "Look for seven Scheduled entries, with the correct images and dates."
+    },
+    {
+      "start": 182.952,
+      "end": 185.381,
+      "text": "The latest date appears first."
+    },
+    {
+      "start": 185.381,
+      "end": 189.668,
+      "text": "Scheduled means queued; Published means it has gone out."
+    },
+    {
+      "start": 189.668,
+      "end": 193.092,
+      "text": "You can close the browser after saving."
+    },
+    {
+      "start": 193.742,
+      "end": 194.823,
+      "text": "Need a change?"
+    },
+    {
+      "start": 194.823,
+      "end": 199.235,
+      "text": "Cancel a post that is still scheduled, then create its replacement."
+    },
+    {
+      "start": 199.235,
+      "end": 202.952,
+      "text": "Cancel series stops the remaining scheduled posts in that group."
+    },
+    {
+      "start": 202.952,
+      "end": 204.459,
+      "text": "Your week is ready."
+    },
+    {
+      "start": 204.459,
+      "end": 209.695,
+      "text": "Check back after the first posting time to see that it was published."
+    }
+  ]
+}

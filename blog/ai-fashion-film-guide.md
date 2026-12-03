@@ -66,11 +66,13 @@ export const faqSchema = {
   dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}
 />
 
+<!-- truncate -->
+
+<ArticleEvidence profile="video" />
+
 Motion is the part of AI fashion production that has moved fastest and is still the least reliable. It is also where the compounding argument is most obvious: if a campaign's casting, garments, and world already exist as approved references, the film is a derivation rather than a second production.
 
 **The short version:** short shots cut together work now. Long takes, complex fabric motion, and walking still fight you.
-
-<!-- truncate -->
 
 <aside className="astria-article-cta" aria-label="Start creating with Astria">
   <div className="astria-article-cta__mark">
@@ -88,8 +90,6 @@ Motion is the part of AI fashion production that has moved fastest and is still 
     </a>
   </div>
 </aside>
-
-<ArticleEvidence profile="video" />
 
 ## Start from stills, not from a prompt
 

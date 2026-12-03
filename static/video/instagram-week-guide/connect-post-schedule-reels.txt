@@ -1,0 +1,29 @@
+Connect Instagram, post one Reel, and schedule seven daily Reels
+
+Start in your brand workspace with your finished videos. Open Download and export, then Connect Instagram. The workspace owner does this once.
+
+Sign in to the brand's Instagram Business or Creator account. Review the permissions, then return to Astria. This demo uses a simulated connection.
+
+Open Connectors, then Manage connectors. Check the Instagram username before posting.
+
+To share one video, select it. Open More download and upload options, then Post to Instagram.
+
+Leave Reel selected. Write your caption and choose Post now.
+
+Press the Post now button, then open View Instagram posts. Publishing means it's still being sent. Wait until the status changes to Published.
+
+For a whole week, select seven finished videos. Start with Monday's video, then Tuesday's, and continue through Sunday. Open the same menu and choose Post to Instagram.
+
+Choose Separate posts. Each video becomes its own Reel. Carousel would group the videos in one post.
+
+Write one caption that fits all seven videos. For different captions, schedule each video separately.
+
+Choose Schedule. Set First post at to your Monday date and time. Astria uses your computer's time zone.
+
+Set Time between posts to one day. Check that the last date is Sunday. These dates are examples. Choose your own week.
+
+Review the videos, caption, and dates. Press Schedule seven posts. The confirmation is simulated. Nothing is sent to Instagram.
+
+Open View Instagram posts. Look for seven Scheduled Reels, one a day. You can close the browser after saving.
+
+Return through Download and export, then Instagram posts. Cancel stops one scheduled post. Cancel series stops the remaining posts in the group. Check back after the first posting time.

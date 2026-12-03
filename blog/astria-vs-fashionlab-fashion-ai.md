@@ -110,12 +110,12 @@ We used six B2B buying questions: how the brand gets to a repeatable result, whe
 | Collaboration | Collaborator access depends on plan | Multiplayer canvas with named cursors and live voice over the actual looks | **Astria** |
 | Collection scale | Batch generation metered in tokens per generation | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
 | Commercial model for brands | Base plan plus per-seat, per-project, and per-token charges | Brand pricing scoped to usage — pay for what you create | **Astria** |
-| Public proof | One named testimonial; "top Scandinavian brands" | Named fashion brands plus studios and photographers running client work | **Astria** |
+| Public proof | Logo strip and a "top Scandinavian brands" claim; no case study found | Named fashion brands plus studios and photographers running client work | **Astria** |
 | Access to AI creative talent | Marketplace for creative directors, prompt engineers, retouchers, and 3D artists | Not offered | **FashionLab** |
 | Best fit | Brands wanting tooling plus hired creative talent in one place | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A generator with a talent layer attached | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 13, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## FashionLab: generation plus a talent layer
 
@@ -125,7 +125,7 @@ Its casting options are broader than most small competitors: a free library of d
 
 The genuinely novel part is the Creative Marketplace. Brands can hire specialized talent for creative direction, prompting, retouching, and project management; creators can find paid projects from brands. A separate in-built professional retouching service handles polished finishing at scale. No other product in this comparison bundles a labour market with the software.
 
-Check the vendor’s current pricing page for brand, project, seat, and token terms. Published proof is early: one named testimonial from a brand and marketing manager at Bruun Steengade, plus a reference to top Scandinavian brands.
+Check the vendor’s current pricing page for brand, project, seat, and token terms. Published proof is early: a logo strip and a reference to top Scandinavian brands, with no named testimonial or case study found in the material reviewed.
 
 ## Astria: a professional fashion-production environment
 
@@ -135,7 +135,7 @@ That extends across categories and channels. Templates cover beauty, jewelry, fo
 
 ## Public proof: an early reference base versus named brands
 
-FashionLab's public evidence is a single named testimonial and a regional claim. That is honest for a young product and it gives a buyer little to verify. Its marketplace, if it reaches liquidity, may become its strongest proof—brands returning to hire talent is a hard signal to fake.
+FashionLab's public evidence is a logo strip and a regional claim. That is honest for a young product and it gives a buyer little to verify. Its marketplace, if it reaches liquidity, may become its strongest proof—brands returning to hire talent is a hard signal to fake.
 
 Astria's public materials name fashion brands including Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work. Vendor-published, and broader across brand size and contributor type.
 
@@ -234,7 +234,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 13, 2026. Key sources include FashionLab's homepage describing its five-step batch flow, model library and digital-twin options, published use cases, creative marketplace, and retouching service, and its pricing page covering the Basic plan's brand, project, and seat limits, add-on costs, and token package rates, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information first reviewed on August 13, 2026 and re-checked on December 3, 2026. Key sources include FashionLab's homepage describing its five-step batch flow, model library and digital-twin options, published use cases, creative marketplace, and retouching service, and its pricing page covering the Basic and Enterprise plans' brand, project, and seat structure, add-ons, and token packages, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, token rates, plan limits, marketplace scope, and product features can change. Confirm current terms and test representative garments before making a production decision.
 

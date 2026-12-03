@@ -102,26 +102,26 @@ We used six B2B buying questions: how much of the product is about fashion speci
 | --- | --- | --- | --- |
 | Category focus | Fashion is one of 20+ industries, alongside hand tools, pet supplies, and beverages | Built for fashion, end to end | **Astria** |
 | Professional fashion production | Studio renders, ghost mannequin, on-model shots, listing sets | Brand-directed production across ecommerce, lookbook, campaign, and social | **Astria** |
-| Creative direction | Style and scene selections made per generation; custom style training is an Agency-tier entitlement | Approved treatment — casting, styling, scene, crop, lighting, format — stored and reused | **Astria** |
+| Creative direction | Style and scene selections, plus smart style templates that reuse a style and lighting setup across a product line | Approved treatment — casting, styling, scene, crop, lighting, format — stored and reused | **Astria** |
 | Casting | Model archetypes plus a Lookalike reference that holds one face across a production | Reusable casting library across ages and body types, including children and extended sizes | **Astria** |
-| Reusable brand assets | Cloud asset storage, unlimited only on the top tier | Products, casting, locations, poses, and references accumulate without plan entitlements | **Astria** |
+| Reusable brand assets | Style templates and stored assets; current plan terms not publicly listed | Products, casting, locations, poses, and references accumulate without plan entitlements | **Astria** |
 | What "lookbook" means | Standardizing one lighting setup across a catalog | An editorial set expressing the collection's direction | **Astria** |
 | Campaign and editorial work | Commercial ad posters with typography over a product focal point | Campaign, editorial, and social treatments from the same approved setup | **Astria** |
 | Motion | Cinematic video clips from a static shot | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Catalog import | Marketplace and store integrations: Shopify, Amazon, Etsy, eBay | SKU import from Shopify or Google Drive into a brand workspace | **Astria** |
-| Team production | Multi-user account access listed on the Agency tier | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
+| Team production | No shared review canvas found in the material reviewed | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
 | Collection scale | [See current Rewarx pricing](https://www.rewarx.com/#pricing) | The full SKU set runs against one approved setup | **Astria** |
-| Commercial model for brands | Monthly credit tiers with entitlements attached to each level | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Commercial model for brands | Credit-metered plans with a free starting tier | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Public customer proof | Aggregate figures and first-name testimonials; no named brands found | Named fashion brands plus studios and photographers running client work | **Astria** |
 | Ready-made ecommerce output types | Ghost mannequin, group shot, mockup, product page sets, ad poster, marketplace formatting | Fashion production outputs, without marketplace listing templates | **Rewarx Studio** |
 | Best fit | Marketplace sellers producing listing images across a mixed catalog | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A broad, capable ecommerce product-photography suite | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 23, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Rewarx Studio: breadth across the catalog
 
-Rewarx Limited, based in San Francisco, positions Rewarx Studio as an AI production suite for commerce content. The promise is compact: upload a product photo, choose a scene or model, export a 4K asset. Eight tools anchor the workspace — AI Photography Studio, Lookalike Creator, Model Studio, Ghost Mannequin, Mockup Generator, Group Shot Studio, Product Page Builder, and Commercial Ad Poster — plus a Virtual Model Try-on tool and a REST API.
+Rewarx Limited positions Rewarx Studio as an AI production suite for commerce content. The promise is compact: upload a product photo, choose a scene or model, export a 4K asset. Eight tools anchor the workspace — AI Photography Studio, Lookalike Creator, Model Studio, Ghost Mannequin, Mockup Generator, Group Shot Studio, Product Page Builder, and Commercial Ad Poster — plus a Virtual Model Try-on tool, smart style templates, cinematic video from a still, and a REST API.
 
 The apparel-specific work is real. Ghost Mannequin fills a neckline and removes the mannequin. The company describes a Geometry-Lock approach it says preserves a product's dimensions and logo placement, and a texture engine intended to hold stitching and material grain. Model Studio offers archetypes across ethnicities, ages, and body types, and its Lookalike technology can carry one face and body across a production — a meaningful capability, and one a fashion buyer should test rather than assume.
 
@@ -137,7 +137,7 @@ Casting is a library rather than an entitlement, covering ages and body types in
 
 ## Public proof: aggregate figures versus named brands
 
-Rewarx publishes headline statistics — an 85% reduction against studio and retouching fees, a 34% average conversion increase, and a 10x time-to-market improvement — alongside a 5.0 G2 rating. Its testimonials carry first names and a last initial with generic role labels, and we found no named customer brand or case study in the material reviewed. The reach figures are also inconsistent between pages: the homepage invites you to join "5M+ Sellers and Creators" while the about page says "10,000+ brands." Both are vendor-published; a buyer has nothing specific to verify.
+Rewarx publishes headline statistics — an 85% reduction against studio and retouching fees, a 34% average conversion increase, and a 10x time-to-market improvement — alongside a 5.0 G2 rating. Its testimonials carry first names and a last initial with role labels, and we found no named customer brand with a published case study in the material reviewed. The homepage also invites you to join "5M+ Sellers and Creators," a reach figure without stated methodology. All of it is vendor-published; a buyer has little specific to verify.
 
 Astria's public materials name fashion and retail brands including Gant, Nine West, Lee Cooper, Nununu, Renuar, Fox, and Terminal X, alongside studios and photographers running client work. Vendor-published too, and at least checkable by looking.
 
@@ -145,13 +145,13 @@ Astria's public materials name fashion and retail brands including Gant, Nine We
 
 Consider a contemporary womenswear label with 60 styles going live: four images per style at 4K, a campaign set, social crops, and a handful of short clips for Reels. The team evaluates Rewarx’s batch tools against that complete brief.
 
-The first week goes well. Ghost mannequin on the knitwear is fast and clean, background removal saves the offshore clipping-path budget, and the Shopify export is genuinely convenient. Then three ceilings arrive at once.
+The first week goes well. Ghost mannequin on the knitwear is fast and clean, background removal saves the offshore clipping-path budget, and the Shopify export is genuinely convenient. Then three questions arrive at once.
 
 Budget for all required images, clips, and rejected attempts using [current Rewarx pricing](https://www.rewarx.com/#pricing). Check capacity for the complete drop before choosing a plan.
 
-Collaboration: the stylist wants to review with the ecommerce lead and the freelance photographer. Multi-user account access is an Agency-tier entitlement, so a workflow question becomes a billing question.
+Collaboration: the stylist wants to review with the ecommerce lead and the freelance photographer. Rewarx's public pages describe no shared review canvas, so the team should confirm which plan includes multi-user access and how review happens outside the account.
 
-Direction: the brand wants its own recurring look held across the season. Custom style training also sits on the Agency tier. Until then, direction is re-selected per generation by whoever is at the keyboard.
+Direction: the brand wants its own recurring look held across the season. Smart style templates can carry a style and lighting setup across the line; casting, crop, and format conventions still need to be held by whoever is at the keyboard.
 
 Then the campaign brief lands. An ad poster puts typography over a product focal point, which is a listing asset rather than a campaign. A real lookbook is not one lighting setup applied consistently. Include the social calendar alongside the catalog when checking [current Rewarx pricing](https://www.rewarx.com/#pricing).
 
@@ -169,7 +169,7 @@ A product serving hand tools, beverages, eyewear, and apparel optimizes for what
 
 ### Direction that survives the session — winner: Astria
 
-Style and scene are chosen per generation in Rewarx, and custom style training is an entitlement on the top tier. Astria stores the approved treatment itself, so the tenth SKU is produced the same way as the first by someone who was not there for the decision. That is the difference between a tool that repeats an operation and a system that repeats a decision.
+Rewarx's smart style templates reuse a style and lighting setup across a product line, which is a real step toward consistency. Astria stores the whole approved treatment — casting, styling, scene, crop, lighting, and format — so the tenth SKU is produced the same way as the first by someone who was not there for the decision. That is the difference between a tool that repeats an operation and a system that repeats a decision.
 
 ### Casting that scales with the collection — winner: Astria
 
@@ -177,11 +177,11 @@ Rewarx's Lookalike reference holding one face across a production is a real capa
 
 ### Coverage of the season — winner: Astria
 
-One lighting setup across 500 SKUs is not a lookbook, and typography over a product shot is not a campaign. Editorial framing, social-native crops, and motion are separate disciplines. Astria produces them as expressions of one approved direction rather than as separate tools applied to a product image, and motion is not metered twenty times heavier than a still.
+One lighting setup across 500 SKUs is not a lookbook, and typography over a product shot is not a campaign. Editorial framing, social-native crops, and motion are separate disciplines. Astria produces them as expressions of one approved direction rather than as separate tools applied to a product image.
 
 ### Collaboration — winner: Astria
 
-Rewarx's plan structure places multi-user account access, API access, and a white-label delivery portal on the Agency tier, which reads as an agency-reseller shape rather than a brand-team shape. Astria's brand workspaces and multiplayer Board — named cursors, live voice over the production canvas — exist because fashion work passes between a stylist, an ecommerce lead, a photographer, and often an agency, at every plan level.
+Rewarx's public pages describe tools an operator runs, and we found no shared review canvas or brand workspace for external partners in the material reviewed. Astria's brand workspaces and multiplayer Board — named cursors, live voice over the production canvas — exist because fashion work passes between a stylist, an ecommerce lead, a photographer, and often an agency, at every plan level.
 
 ### Collection scale and commercial fit — winner: Astria
 
@@ -189,7 +189,7 @@ Check [Rewarx pricing](https://www.rewarx.com/#pricing) and [Astria pricing](htt
 
 ### Compounding production value — winner: Astria
 
-In Astria, products, casting, templates, approvals, and outputs accumulate in a workspace shared by the whole production, and next season starts from them. A photographer, the in-house studio, and a social agency work from the same references and approvals instead of re-uploading assets and rebuilding briefs. In Rewarx, what accumulates is a stored asset library — uncapped only at the top tier, and without the casting and direction that produced it.
+In Astria, products, casting, templates, approvals, and outputs accumulate in a workspace shared by the whole production, and next season starts from them. A photographer, the in-house studio, and a social agency work from the same references and approvals instead of re-uploading assets and rebuilding briefs. In Rewarx, what accumulates is a stored asset library and style templates — without the full casting and direction that produced them.
 
 ## Choose Rewarx Studio if...
 
@@ -241,7 +241,7 @@ For adjacent decisions, see how Astria compares with [Emilia AI Studio](./astria
 
 ## Sources and methodology
 
-This article compares public product information available on August 23, 2026. Key sources include the [Rewarx Studio homepage](https://www.rewarx.com/) describing its eight production tools, twenty-plus industry profiles, marketplace integrations, and published statistics; its [plans and pricing](https://www.rewarx.com/#pricing) covering the Starter, Growth, Scale, and Agency tiers, the credits included at each level, the per-output credit costs, and the entitlements attached to each tier; its [fashion and apparel use case](https://www.rewarx.com/use-cases/fashion-apparel-photography.html) covering ghost mannequin, catalog standardization, resolution, and commercial rights; its [AI Model Studio](https://www.rewarx.com/tools/model-studio.html) and [Virtual Model Try-on](https://www.rewarx.com/tools/virtual-model-try-on.html) pages covering archetypes, Lookalike consistency, and batching; and its [developer API](https://www.rewarx.com/tools/rewarx-api.html) page — plus Astria's [fashion and ecommerce offering](https://www.astria.ai/ecommerce), template gallery, and workspace documentation.
+This article compares public product information first reviewed on August 23, 2026 and re-checked on December 3, 2026. Key sources include the [Rewarx Studio homepage](https://www.rewarx.com/) describing its eight production tools, twenty-plus industry profiles, marketplace integrations, and published statistics; its [plans and pricing](https://www.rewarx.com/#pricing) (tier details were not publicly displayed at the December re-check, so tier-specific entitlements are not asserted here); its [fashion and apparel use case](https://www.rewarx.com/use-cases/fashion-apparel-photography.html) covering ghost mannequin, catalog standardization, resolution, and commercial rights; its [AI Model Studio](https://www.rewarx.com/tools/model-studio.html) and [Virtual Model Try-on](https://www.rewarx.com/tools/virtual-model-try-on.html) pages covering archetypes, Lookalike consistency, and batching; and its [developer API](https://www.rewarx.com/tools/rewarx-api.html) page — plus Astria's [fashion and ecommerce offering](https://www.astria.ai/ecommerce), template gallery, and workspace documentation.
 
 Pricing, credit costs, plan entitlements, and product scope can change. Confirm current terms and test representative garments before making a production decision.
 

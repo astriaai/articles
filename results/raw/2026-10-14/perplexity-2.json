@@ -1,0 +1,210 @@
+{
+  "id": "gen-1791990964-Zn72RwzPDksI7yqaj8zq",
+  "object": "chat.completion",
+  "created": 1791990964,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "For your first online clothing store, you *do not* need an elaborate photo setup to start. You need a **small, consistent set of images per item** that shows fit, color, texture, and any important details so shoppers can judge the product without touching it.[1][2][8]\n\nA practical minimum is **5–7 photos per product**.[2][4][15]\n\n- **Front view** of the garment, straight on.[1][6]\n- **Back view** to show the full shape and closure details.[1][6]\n- **Side view** or angled view to show drape and fit.[2][4]\n- **Close-up of fabric/detail** such as stitching, texture, embroidery, buttons, zippers, or logos.[1][2][14]\n- **Tag shot** showing size and material composition.[1][13]\n- **On-model, flat-lay, or mannequin shot** to help customers understand fit and how the item wears in real life.[5][8][15]\n- **Flaw/imperfection photo** if there is any defect; this builds trust and reduces returns.[1]\n\nIf you want a lean launch version, prioritize these four first: **front, back, detail close-up, and fit shot**.[1][2][8] If a product has unique features, add extra shots for those specific details.[4][13]\n\nA few basics matter more than fancy gear: use **natural light**, a **neutral background**, and a **stable camera or tripod** so the photos are sharp and colors look accurate.[1][4][11][14] Consistency across all products also helps your store look professional.[4][8][15]\n\nIf your budget is tight, start with:\n- one clean background setup\n- one consistent lighting setup\n- one photo style for every product\n- one fit representation method, either **flat lay** or **on-model**[8][10][15]\n\nIf you want, I can turn this into a **shoot checklist** for your first 10 products.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.hostinger.com/tutorials/how-to-sell-clothes-online/",
+              "title": "How to sell clothes online and make money",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://sizebay.com/en/blog/ecommerce-product-photography/",
+              "title": "E-Commerce Product Photography Guide for Fashion ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://webwave.me/blog/how-to-make-clothing-website",
+              "title": "How to Start an Online Clothing Store in 2023",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.joor.com/insights/product-photography-tips-for-every-fashion-category",
+              "title": "Essential Product Photography Tips for Every Fashion Category",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://shopidevs.com/shopify-product-photography/",
+              "title": "Expert Tips for Shopify Product Photography - Shopidevs",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/clothing-photography",
+              "title": "Clothing Photography: How To Photograph Clothes (2025)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://centra.com/news/fashion-product-photography-for-ecommerce",
+              "title": "The ultimate guide to fashion photography for ecommerce - Centra",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/how-to-open-a-clothing-store",
+              "title": "How to Start a Clothing Store in 14 Steps (2026) - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://bright-river.com/clothing-photography-best-practices-for-e-commerce-success/",
+              "title": "Clothing photography: best practices for e-commerce ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.siteground.com/academy/clothing-website-builder",
+              "title": "Clothing website builder: What to look for before you pick one",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/blog/how-to-take-photos-of-clothes-to-sell",
+              "title": "How to Take Photos of Clothes to Sell Like a Pro",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.prophotostudio.net/marketing/online-business-marketing/instant-guide-to-photographing-clothes-for-your-online-store-in-2022/",
+              "title": "Instant Guide To Photographing Clothes For Your Online ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://store.bandccamera.com/blogs/how-to/how-to-photograph-clothes-to-sell-online",
+              "title": "How to Photograph Clothes to Sell Online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixc.com/blog/how-to-photograph-clothing-for-your-ecommerce-store/",
+              "title": "How to Photograph Clothing for Your Ecommerce Store - Pixc",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/how-to-photograph-clothing-for-your-online-store",
+              "title": "How To Photograph Clothing For Your Online Store",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://starryai.com/en/blog/how-to-take-pictures-of-clothes-to-sell",
+              "title": "starryai.com › en › blogHow to Take Pictures of Clothes to Sell Online (Beginner’s Guide)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.thinkpro.net/5-steps-to-take-the-best-photo-for-your-online-clothing-shop/",
+              "title": "5 Steps to Take the Best Photo for Your Online Clothing Shop",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/in/blog/online-clothing-store",
+              "title": "How to set up an online clothing store (even if you're not a designer)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 461,
+    "total_tokens": 518,
+    "cost": 0.01309,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01309,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012919
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

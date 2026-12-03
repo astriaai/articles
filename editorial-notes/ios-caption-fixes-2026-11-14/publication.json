@@ -1,0 +1,14 @@
+{
+  "base": "lookbook-ios-native-captions-20261114",
+  "release": "articles-related-ios-captions-20261114",
+  "routes": [
+    "darkroom-color-match",
+    "lynx-product-details"
+  ],
+  "preserved": [
+    "index.html",
+    "404.html",
+    "sitemap.xml"
+  ],
+  "scope": "Two existing article routes, native caption data and required build assets"
+}

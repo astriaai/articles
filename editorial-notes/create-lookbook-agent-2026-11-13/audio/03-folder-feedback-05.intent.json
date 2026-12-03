@@ -1,0 +1,6 @@
+{
+  "text": "When the images are ready, give specific feedback. For example: crop the red-shirt front view closer, so we can see the embroidery. Keep everything else the same.",
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Kore",
+  "hash": "88e9be152f7eb43813c3602fc0427a217b681f5a6c3cb8aedbe5938624c5fa82"
+}

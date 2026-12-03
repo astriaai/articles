@@ -1,0 +1,171 @@
+{
+  "id": "resp_075c0196d6e818f9016acf9d7650c887d287e72f63c3806ca2",
+  "object": "response",
+  "created_at": 1791991158,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991162,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_075c0196d6e818f9016acf9d76861087d29e140d3cc3a26471",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How do I keep the same face when I generate different outfits and poses?"
+        ],
+        "query": "How do I keep the same face when I generate different outfits and poses?"
+      }
+    },
+    {
+      "id": "msg_075c0196d6e818f9016acf9d77ad6087d2b361463a72f1a1f7",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 541,
+              "start_index": 428,
+              "title": "Keeping the same face across every frame | Fashion AI School",
+              "url": "https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 874,
+              "start_index": 761,
+              "title": "Keeping the same face across every frame | Fashion AI School",
+              "url": "https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1249,
+              "start_index": 1136,
+              "title": "Keeping the same face across every frame | Fashion AI School",
+              "url": "https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1584,
+              "start_index": 1471,
+              "title": "Keeping the same face across every frame | Fashion AI School",
+              "url": "https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1956,
+              "start_index": 1843,
+              "title": "Keeping the same face across every frame | Fashion AI School",
+              "url": "https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2257,
+              "start_index": 2144,
+              "title": "Keeping the same face across every frame | Fashion AI School",
+              "url": "https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2522,
+              "start_index": 2432,
+              "title": "Consistent AI Character Generator in Ximagine",
+              "url": "https://ximagine.app/consistent-ai-character-generator?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s a practical, balanced guide (about 300 words) for keeping the same face when generating different outfits and poses with AI tools:\n\nThe key to maintaining a consistent face—or character identity—across multiple AI-generated images is to anchor each generation to a strong reference image and a stable description. Relying only on text prompts often leads to drift, especially when changing outfits, poses, or backgrounds.([lab.fashionaischool.com](https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai))\n\nHere are proven steps you can follow:\n\n• **Choose a “hero” reference image.** Select a high-quality, well-lit, front-facing portrait that clearly shows the face. This becomes your anchor for all subsequent generations.([lab.fashionaischool.com](https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai))  \n• **Use image-based identity anchoring.** Wherever possible, attach or upload your reference image using the platform’s “character reference,” “face reference,” or “identity” feature. This yields much stronger fidelity than relying solely on descriptive text.([lab.fashionaischool.com](https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai))  \n• **Write a fixed identity prompt.** Create a single, concise sentence describing the character’s defining facial features—such as hair, face shape, distinguishing marks—and reuse it exactly the same way in each prompt.([lab.fashionaischool.com](https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai))  \n• **Change only one element per generation.** For each new image, vary only one thing—say, the outfit or pose—while keeping the identity lock and other variables (lighting, framing, expression) consistent. This significantly reduces the risk of face drift.([lab.fashionaischool.com](https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai))  \n• **Generate multiple shots and choose the best.** Face consistency is rarely perfect, so generate several versions and select the outputs that stay most faithful to the reference face.([lab.fashionaischool.com](https://lab.fashionaischool.com/resources/ai-character-consistency?utm_source=openai))\n\nSpecific platforms like Midjourney, Lucidpic, Ximagine, or Melies offer built-in support for consistent characters through reference features or dedicated consistency tools.([ximagine.app](https://ximagine.app/consistent-ai-character-generator?utm_source=openai))\n\nIn short: pick one reference, anchor identity with both image and text, tweak only one variable per image, and curate your batch. While no tool delivers pixel‑perfect sameness, this workflow keeps the face consistently recognizable across outfits and poses."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17333,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 583,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17916
+  },
+  "user": null,
+  "metadata": {}
+}

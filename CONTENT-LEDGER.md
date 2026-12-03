@@ -44,32 +44,45 @@ competitor pricing and feature scope move fastest.
 
 | Article | Primary query | Published | Last fact check | Volatile | Next review | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
+| astria-vs-raspberry-ai-fashion-lookbooks | Astria vs Raspberry AI for fashion lookbooks | 2026-11-30 | 2026-12-03 | F M S | 2027-01-02 | comparisons |
+| astria-vs-the-new-black-fashion-ai | Astria vs The New Black | 2026-12-01 | 2026-12-03 | F M S | 2027-01-02 | comparisons |
+| astria-vs-figma-weave-lookbook-launch | Astria vs Figma Weave for a lookbook launch | 2026-12-02 | 2026-12-03 | F M S | 2027-01-02 | comparisons |
+| create-lookbooks-with-codex | create lookbook with Codex | 2026-10-12 | 2026-12-03 | F S | 2027-01-02 | guides |
+| create-lookbooks-with-claude-code | Claude Code lookbook | 2026-10-13 | 2026-12-03 | F S | 2027-01-02 | guides |
+| ai-citation-audit-buyer-questions | AI citation audit | 2026-10-14 | 2026-12-03 | M F S | 2027-01-02 | guides |
+| iterate-fashion-campaigns-with-chatgpt | fashion campaign ChatGPT | 2026-10-16 | 2026-12-03 | F S L | 2027-01-02 | guides |
+| ai-fashion-ecommerce-tools-2027 | AI fashion tools 2027 | 2026-11-11 | 2026-11-11 | F S | 2026-12-11 | comparisons |
+| gpt-image-2-6-product-details | GPT Image 2.6 small product text | 2026-11-05 | 2026-11-05 | M F | 2026-12-05 | models |
+| ai-watch-photography | AI watch photography | 2026-11-01 | 2026-12-03 | F M | 2027-01-02 | guides |
+| lynx-product-details | Astria Lynx small product text | 2026-10-21 | 2026-12-03 | F | 2027-01-02 | features |
+| astria-vs-weon-fashion-ai | astria vs weon | 2026-10-29 | 2026-12-03 | F P | 2027-01-02 | comparisons |
+| astria-vs-artiso-fashion-ai | astria vs artiso | 2026-10-29 | 2026-12-03 | F | 2027-01-02 | comparisons |
 | mockup-lab-ecommerce-product-mockups | ecommerce product mockups | 2026-10-22 | 2026-10-22 | F M | 2027-01-22 | features |
 | ai-headshots-without-model-training | AI headshots without training | 2024-04-04 | 2026-08-22 | F M | 2027-02-20 | guides |
-| fine-tuning-flux | fine tune flux api | 2024-09-18 | 2026-08-22 | M F | 2026-11-21 | engineering |
-| astria-vs-ayna-fashion-ai | astria vs ayna | 2026-08-01 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-botika-fashion-ai | astria vs botika | 2026-08-01 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-caimera-fashion-ai | astria vs caimera | 2026-08-02 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-rawshot-fashion-ai | astria vs rawshot | 2026-08-02 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-fashn-fashion-ai | astria vs fashn | 2026-08-03 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-looklet-fashion-ai | astria vs looklet | 2026-08-04 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-tellos-fashion-ai | astria vs tellos | 2026-08-04 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-graswald-fashion-ai | astria vs graswald | 2026-08-05 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-pixelz-fashion-ai | astria vs pixelz | 2026-08-05 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-browzwear-fashion-ai | astria vs browzwear | 2026-08-06 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-dressx-fashion-ai | astria vs dressx | 2026-08-07 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-tolstoy-fashion-ai | astria vs tolstoy | 2026-08-07 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-figma-weave-fashion-ai | astria vs figma weave | 2026-08-08 | 2026-08-22 | P F M | 2026-11-21 | comparisons |
-| astria-vs-flora-fashion-ai | astria vs flora | 2026-08-08 | 2026-08-22 | P F M | 2026-11-21 | comparisons |
-| astria-vs-aiuta-fashion-ai | astria vs aiuta | 2026-08-09 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-pletor-fashion-ai | astria vs pletor | 2026-08-10 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-stoodio-fashion-ai | astria vs stoodio | 2026-08-10 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-lookgen-fashion-ai | astria vs lookgen | 2026-08-11 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
-| astria-vs-stylic-fashion-ai | astria vs stylic | 2026-08-11 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
+| fine-tuning-flux | fine tune flux api | 2024-09-18 | 2026-12-03 | M F | 2027-01-02 | engineering |
+| astria-vs-ayna-fashion-ai | astria vs ayna | 2026-08-01 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-botika-fashion-ai | astria vs botika | 2026-08-01 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-caimera-fashion-ai | astria vs caimera | 2026-08-02 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-rawshot-fashion-ai | astria vs rawshot | 2026-08-02 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-fashn-fashion-ai | astria vs fashn | 2026-08-03 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-looklet-fashion-ai | astria vs looklet | 2026-08-04 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-tellos-fashion-ai | astria vs tellos | 2026-08-04 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-graswald-fashion-ai | astria vs graswald | 2026-08-05 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-pixelz-fashion-ai | astria vs pixelz | 2026-08-05 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-browzwear-fashion-ai | astria vs browzwear | 2026-08-06 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-dressx-fashion-ai | astria vs dressx | 2026-08-07 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-tolstoy-fashion-ai | astria vs tolstoy | 2026-08-07 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-figma-weave-fashion-ai | astria vs figma weave | 2026-08-08 | 2026-12-03 | P F M | 2027-01-02 | comparisons |
+| astria-vs-flora-fashion-ai | astria vs flora | 2026-08-08 | 2026-12-03 | P F M | 2027-01-02 | comparisons |
+| astria-vs-aiuta-fashion-ai | astria vs aiuta | 2026-08-09 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-pletor-fashion-ai | astria vs pletor | 2026-08-10 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-stoodio-fashion-ai | astria vs stoodio | 2026-08-10 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-lookgen-fashion-ai | astria vs lookgen | 2026-08-11 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-stylic-fashion-ai | astria vs stylic | 2026-08-11 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | astria-vs-fermat-fashion-ai | astria vs fermat | 2026-08-12 | 2026-09-05 | P F S | 2026-12-05 | comparisons |
-| astria-vs-fashionlab-fashion-ai | astria vs fashionlab | 2026-08-13 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
+| astria-vs-fashionlab-fashion-ai | astria vs fashionlab | 2026-08-13 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | astria-vs-lumoo-fashion-ai | astria vs lumoo | 2026-08-13 | 2026-09-05 | P F S | 2026-12-05 | comparisons |
-| astria-vs-emilia-fashion-ai | astria vs emilia ai studio | 2026-08-14 | 2026-08-22 | P F S | 2026-11-21 | comparisons |
+| astria-vs-emilia-fashion-ai | astria vs emilia ai studio | 2026-08-14 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | ai-headshots-for-teams | ai headshots for teams | 2026-08-14 | 2026-08-22 | F L | 2027-02-20 | guides |
 | virtual-try-on-for-fashion-brands | virtual try on for brands | 2026-08-14 | 2026-08-22 | F L | 2027-02-20 | guides |
 | consistent-ai-fashion-models | consistent ai models across images | 2026-08-15 | 2026-08-22 | F M | 2027-02-20 | guides |
@@ -81,27 +94,27 @@ competitor pricing and feature scope move fastest.
 | ai-footwear-photography | ai shoe photography | 2026-08-19 | 2026-08-22 | F | 2027-02-20 | guides |
 | ai-jewelry-photography | ai jewelry photography | 2026-08-19 | 2026-08-22 | F L | 2027-02-20 | guides |
 | ai-fashion-film-guide | ai fashion film | 2026-08-20 | 2026-08-22 | F M | 2027-02-20 | guides |
-| botika-alternatives | botika alternatives | 2026-08-21 | 2026-08-22 | P F | 2026-11-21 | comparisons |
-| nano-banana-photoshop-guide | nano banana photoshop plugin | 2026-08-21 | 2026-09-13 | P M F | 2026-10-13 | engineering |
+| botika-alternatives | botika alternatives | 2026-08-21 | 2026-12-03 | P F | 2027-01-02 | comparisons |
+| nano-banana-photoshop-guide | nano banana photoshop plugin | 2026-08-21 | 2026-12-03 | P M F | 2027-01-02 | engineering |
 | ai-lookbook-guide | ai lookbook | 2026-08-22 | 2026-08-22 | F | 2027-02-20 | guides |
 | best-ai-fashion-photography-platforms | best ai fashion photography platforms | 2026-08-22 | 2026-09-05 | P F S | 2026-12-05 | comparisons |
 | ai-fashion-photoshoot-guide | ai fashion photoshoot | 2026-08-23 | 2026-08-22 | F | 2027-02-21 | guides |
-| astria-vs-rewarx-fashion-ai | astria vs rewarx | 2026-08-23 | 2026-08-23 | P F S | 2026-11-21 | comparisons |
+| astria-vs-rewarx-fashion-ai | astria vs rewarx | 2026-08-23 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | astria-vs-wearview-fashion-ai | astria vs wearview | 2026-08-23 | 2026-09-05 | P F S | 2026-12-05 | comparisons |
 | astria-vs-stytrix-fashion-ai | astria vs stytrix | 2026-08-23 | 2026-09-05 | P F S | 2026-12-05 | comparisons |
-| 3d-packshots-ecommerce | 3d packshots | 2026-08-29 | 2026-08-31 | F S | 2026-11-30 | guides |
+| 3d-packshots-ecommerce | 3d packshots | 2026-08-29 | 2026-12-03 | F S | 2027-01-02 | guides |
 | ghost-mannequin-photography-ecommerce | ghost mannequin photography | 2026-08-30 | 2026-08-31 | F | 2027-02-28 | guides |
-| shopify-product-media-guide | shopify product media | 2026-08-31 | 2026-08-31 | F | 2026-11-30 | guides |
-| amazon-product-images-apparel | amazon product images apparel | 2026-09-01 | 2026-08-31 | F | 2026-11-30 | guides |
-| best-3d-packshot-services-ecommerce | best 3D packshot services | 2026-09-02 | 2026-09-02 | P F S | 2026-12-02 | comparisons |
-| ai-product-photography-vs-studio | AI product photography vs studio | 2026-09-03 | 2026-09-01 | P F S | 2026-12-01 | comparisons |
+| shopify-product-media-guide | shopify product media | 2026-08-31 | 2026-12-03 | F | 2027-01-02 | guides |
+| amazon-product-images-apparel | amazon product images apparel | 2026-09-01 | 2026-12-03 | F | 2027-01-02 | guides |
+| best-3d-packshot-services-ecommerce | best 3D packshot services | 2026-09-02 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| ai-product-photography-vs-studio | AI product photography vs studio | 2026-09-03 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | astria-vs-higgsfield-fashion-ai | astria vs higgsfield | 2026-09-05 | 2026-09-05 | P F S M | 2026-12-05 | comparisons |
 | ai-fashion-models | AI fashion models | 2026-09-04 | 2026-09-05 | F S L | 2026-12-05 | guides |
 | ghost-mannequin-alternative | ghost mannequin alternative | 2026-09-03 | 2026-09-05 | F | 2026-12-05 | comparisons |
 | apparel-product-video-guide | apparel product video | 2026-09-01 | 2026-09-05 | F | 2026-12-05 | guides |
 | fashion-video-ads-guide | fashion video ads | 2026-09-02 | 2026-09-05 | F | 2026-12-05 | guides |
-| stytrix-alternatives | stytrix alternatives | 2026-08-31 | 2026-09-05 | P F | 2026-10-05 | comparisons |
-| lumoo-alternatives | lumoo alternatives | 2026-08-30 | 2026-09-05 | P F | 2026-10-05 | comparisons |
+| stytrix-alternatives | stytrix alternatives | 2026-08-31 | 2026-12-03 | P F | 2027-01-02 | comparisons |
+| lumoo-alternatives | lumoo alternatives | 2026-08-30 | 2026-12-03 | P F | 2027-01-02 | comparisons |
 | ai-fashion-photography-prompts | AI fashion photography prompts | 2026-09-06 | 2026-09-06 | F | 2026-12-06 | guides |
 | ecommerce-product-photography-prompts | ecommerce product photography prompts | 2026-09-05 | 2026-09-06 | F | 2026-12-06 | guides |
 | ai-lookbook-prompts | AI lookbook prompts | 2026-09-04 | 2026-09-07 | F | 2026-12-07 | guides |
@@ -110,25 +123,32 @@ competitor pricing and feature scope move fastest.
 | wedding-dress-photography-prompts | wedding dress photography prompts | 2026-09-01 | 2026-09-07 | F | 2026-12-07 | guides |
 | vitamin-supplement-photography-prompts | vitamin and supplement photography prompts | 2026-08-31 | 2026-09-07 | F | 2026-12-07 | guides |
 | ai-product-photography | AI product photography | 2026-09-07 | 2026-09-07 | F L | 2026-12-07 | guides |
-| nano-banana-2-1-fashion-ecommerce-marketing | Nano Banana 2.1 fashion ecommerce comparison | 2026-10-07 | 2026-10-07 | M F P | 2026-11-07 | models |
-| flux-3-image-review | FLUX 3 Image comparison | 2026-10-04 | 2026-10-04 | M F P | 2026-11-04 | models |
-| astria-plugin-vs-photoshop-generative-fill | photoshop generative fill vs nano banana plugin | 2026-09-15 | 2026-09-13 | P F M | 2026-10-13 | photoshop |
-| astria-vs-pablo-photoshop-plugin | pablo photoshop plugin | 2026-09-16 | 2026-09-13 | P F M S | 2026-10-13 | photoshop |
-| astria-vs-medicraft-nano-banana-generative-fill | nano banana generative fill plugin | 2026-09-17 | 2026-09-13 | P F M | 2026-10-13 | photoshop |
-| astria-vs-eti-image-photoshop-plugin | eti image photoshop plugin | 2026-09-18 | 2026-09-13 | P F M S | 2026-10-13 | photoshop |
-| astria-vs-creator-max-photoshop-plugin | creator max photoshop plugin | 2026-09-19 | 2026-09-13 | P F M | 2026-10-13 | photoshop |
-| best-nano-banana-photoshop-plugins | best nano banana photoshop plugin | 2026-09-20 | 2026-09-13 | P F M S | 2026-10-13 | photoshop |
-| layer-separation-photoshop | AI layer separation | 2026-10-15 | 2026-10-15 | M F | 2026-11-16 | photoshop |
-| astria-image-models | Astria image models | 2026-09-07 | 2026-09-08 | M F | 2026-11-15 | models |
-| how-we-benchmark-ai-image-models | AI image model benchmark methodology | 2026-09-05 | 2026-09-08 | M F | 2026-11-15 | models |
-| best-ai-image-models-fashion | best AI image models for fashion | 2026-09-06 | 2026-09-08 | M F S | 2026-11-15 | models |
-| video-model-comparison-calibration | AI video model comparison | 2026-09-08 | 2026-09-08 | M F | 2026-11-15 | models |
-| nano-banana-2-for-fashion | Nano Banana 2 fashion | 2026-09-09 | 2026-09-08 | M F | 2026-11-15 | models |
-| gpt-image-2-for-product-photography | GPT Image 2 product photography | 2026-09-10 | 2026-09-08 | M F | 2026-11-15 | models |
-| seedream-5-for-fashion | Seedream 5 fashion | 2026-09-11 | 2026-09-08 | M F | 2026-11-15 | models |
-| muse-image-model-review | Muse Image model review | 2026-09-12 | 2026-09-08 | M F | 2026-11-15 | models |
-| mai-image-2-6-review | MAI Image 2.6 review | 2026-09-13 | 2026-09-08 | M F | 2026-11-15 | models |
-| gpt-image-2-5-review | GPT Image 2.5 review | 2026-09-14 | 2026-09-14 | M F | 2026-11-15 | models |
+| nano-banana-2-1-fashion-ecommerce-marketing | Nano Banana 2.1 fashion ecommerce comparison | 2026-10-07 | 2026-12-03 | M F P | 2027-01-02 | models |
+| flux-3-image-review | FLUX 3 Image comparison | 2026-10-04 | 2026-12-03 | M F P | 2027-01-02 | models |
+| astria-vs-photoroom-fashion-ai | astria vs photoroom | 2026-10-24 (scheduled) | 2026-12-03 | F P | 2027-01-02 | comparisons |
+| astria-vs-claid-fashion-ai | astria vs claid | 2026-10-25 (scheduled) | 2026-12-03 | F P | 2027-01-02 | comparisons |
+| astria-vs-uwear-fashion-ai | astria vs uwear | 2026-10-26 (scheduled) | 2026-12-03 | F P | 2027-01-02 | comparisons |
+| astria-vs-modelia-fashion-ai | astria vs modelia | 2026-10-26 | 2026-12-03 | F P | 2027-01-02 | comparisons |
+| astria-vs-picjam-fashion-ai | astria vs picjam | 2026-10-28 (scheduled) | 2026-12-03 | F P | 2027-01-02 | comparisons |
+| astria-vs-weshop-fashion-ai | astria vs weshop ai | 2026-10-29 (scheduled) | 2026-12-03 | F P | 2027-01-02 | comparisons |
+| astria-plugin-vs-photoshop-generative-fill | photoshop generative fill vs nano banana plugin | 2026-09-15 | 2026-12-03 | P F M | 2027-01-02 | photoshop |
+| astria-vs-pablo-photoshop-plugin | pablo photoshop plugin | 2026-09-16 | 2026-12-03 | P F M S | 2027-01-02 | photoshop |
+| astria-vs-medicraft-nano-banana-generative-fill | nano banana generative fill plugin | 2026-09-17 | 2026-12-03 | P F M | 2027-01-02 | photoshop |
+| astria-vs-eti-image-photoshop-plugin | eti image photoshop plugin | 2026-09-18 | 2026-12-03 | P F M S | 2027-01-02 | photoshop |
+| astria-vs-creator-max-photoshop-plugin | creator max photoshop plugin | 2026-09-19 | 2026-12-03 | P F M | 2027-01-02 | photoshop |
+| best-nano-banana-photoshop-plugins | best nano banana photoshop plugin | 2026-09-20 | 2026-12-03 | P F M S | 2027-01-02 | photoshop |
+| layer-separation-photoshop | AI layer separation | 2026-10-15 | 2026-12-03 | M F | 2027-01-02 | photoshop |
+| astria-image-models | Astria image models | 2026-09-07 | 2026-12-03 | M F | 2027-01-02 | models |
+| how-we-benchmark-ai-image-models | AI image model benchmark methodology | 2026-09-05 | 2026-12-03 | M F | 2027-01-02 | models |
+| best-ai-image-models-fashion | best AI image models for fashion | 2026-09-06 | 2026-12-03 | M F S | 2027-01-02 | models |
+| video-model-comparison-calibration | AI video model comparison | 2026-09-08 | 2026-12-03 | M F | 2027-01-02 | models |
+| nano-banana-2-for-fashion | Nano Banana 2 fashion | 2026-09-09 | 2026-12-03 | M F | 2027-01-02 | models |
+| gpt-image-2-for-product-photography | GPT Image 2 product photography | 2026-09-10 | 2026-12-03 | M F | 2027-01-02 | models |
+| seedream-5-for-fashion | Seedream 5 fashion | 2026-09-11 | 2026-12-03 | M F | 2027-01-02 | models |
+| muse-image-model-review | Muse Image model review | 2026-09-12 | 2026-12-03 | M F | 2027-01-02 | models |
+| mai-image-2-6-review | MAI Image 2.6 review | 2026-09-13 | 2026-12-03 | M F | 2027-01-02 | models |
+| gpt-image-2-5-review | GPT Image 2.5 review | 2026-09-14 | 2026-12-03 | M F | 2027-01-02 | models |
+
 
 ## Unlisted (deliberately noindexed)
 
@@ -333,3 +353,11 @@ no clicks because client-redirects emits redirects as 200-status stubs with no `
   authorized follow-ons. Review all three on October 5 for query overlap with their existing
   Astria-vs pages before writing any further competitor alternatives.
 - **Astria vs FLAM.** Deliberately not written. Founder history makes it a leadership call.
+
+## AI production workflow batch October 11 2026
+
+The user explicitly requested implementation of the October 6 fashion, ecommerce, and lookbook plan. Twelve new guides are staged as unlisted review routes, with distinct editorial dates October 12–23. Four existing guides receive contained workflow and internal-link updates; their original publication dates remain unchanged. Eight downloadable production templates and a sample synthetic lookbook with offline assets support the tutorials.
+
+The staged articles are excluded from the blog index and sitemap and carry noindex metadata. Future dates alone do not schedule publication. No deployment or automation was created. See [implementation and evidence notes](editorial-notes/ai-production-workflows-implementation.md) and [article inventory](editorial-notes/ai-production-workflows-articles.json) before releasing one article per day. A generated supplement demonstration remains gated because its two candidates failed label review; failed outputs are internal only.
+
+Review discovery and engagement for the first six guides after useful data accumulates, with special attention to overlap between the existing lookbook guides and the Codex/Claude tutorials, and between bulk PDP coverage and agent orchestration. The operational guides own distinct jobs; consolidate if actual query evidence does not support that split.

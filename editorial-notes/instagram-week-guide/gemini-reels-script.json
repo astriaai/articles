@@ -1,0 +1,72 @@
+[
+  {
+    "id": "connect",
+    "en": "Start in your brand workspace with your finished videos. Open Download and export, then Connect Instagram. The workspace owner does this once.",
+    "he": "פותחים את סביבת העבודה של המותג, שבה נמצאים הסרטונים המוכנים. לוחצים על Download and export ואז על Connect Instagram. בעל סביבת העבודה מבצע את החיבור פעם אחת."
+  },
+  {
+    "id": "authorize",
+    "en": "Sign in to the brand's Instagram Business or Creator account. Review the permissions, then return to Astria. This demo uses a simulated connection.",
+    "he": "נכנסים לחשבון העסקי או לחשבון היוצר של המותג באינסטגרם. בודקים את ההרשאות, מאשרים וחוזרים לאסטריה. בהדגמה החיבור מדומה."
+  },
+  {
+    "id": "connected",
+    "en": "Open Connectors, then Manage connectors. Check the Instagram username before posting.",
+    "he": "פותחים את Connectors ואז את Manage connectors. לפני הפרסום, בודקים ששם המשתמש באינסטגרם נכון."
+  },
+  {
+    "id": "single",
+    "en": "To share one video, select it. Open More download and upload options, then Post to Instagram.",
+    "he": "כדי לשתף סרטון אחד, מסמנים אותו. פותחים את More download and upload options ובוחרים Post to Instagram."
+  },
+  {
+    "id": "caption",
+    "en": "Leave Reel selected. Write your caption and choose Post now.",
+    "he": "משאירים את Reel מסומן, כותבים כיתוב ובוחרים Post now."
+  },
+  {
+    "id": "post",
+    "en": "Press the Post now button, then open View Instagram posts. Publishing means it's still being sent. Wait until the status changes to Published.",
+    "he": "לוחצים על הכפתור Post now ופותחים את View Instagram posts. כשמופיע Publishing, הפרסום עדיין בתהליך. מחכים לסטטוס Published."
+  },
+  {
+    "id": "seven",
+    "en": "For a whole week, select seven finished videos. Start with Monday's video, then Tuesday's, and continue through Sunday. Open the same menu and choose Post to Instagram.",
+    "he": "כדי לתזמן שבוע שלם, מסמנים שבעה סרטונים לפי הסדר, מיום שני ועד יום ראשון. פותחים שוב את אותו תפריט ובוחרים Post to Instagram."
+  },
+  {
+    "id": "separate",
+    "en": "Choose Separate posts. Each video becomes its own Reel. Carousel would group the videos in one post.",
+    "he": "בוחרים Separate posts. כל סרטון יתפרסם כריל נפרד. האפשרות Carousel מאגדת את הסרטונים בפוסט אחד."
+  },
+  {
+    "id": "shared",
+    "en": "Write one caption that fits all seven videos. For different captions, schedule each video separately.",
+    "he": "כותבים כיתוב אחד שמתאים לכל שבעת הסרטונים. אם רוצים כיתובים שונים, מתזמנים כל סרטון בנפרד."
+  },
+  {
+    "id": "date",
+    "en": "Choose Schedule. Set First post at to your Monday date and time. Astria uses your computer's time zone.",
+    "he": "בוחרים Schedule. בשדה First post at קובעים תאריך ושעה ליום שני. אסטריה משתמשת באזור הזמן של המחשב."
+  },
+  {
+    "id": "interval",
+    "en": "Set Time between posts to one day. Check that the last date is Sunday. These dates are examples. Choose your own week.",
+    "he": "בשדה Time between posts בוחרים יום אחד. בודקים שהתאריך האחרון חל ביום ראשון. התאריכים כאן להמחשה. בוחרים את השבוע שמתאים לכם."
+  },
+  {
+    "id": "submit",
+    "en": "Review the videos, caption, and dates. Press Schedule seven posts. The confirmation is simulated. Nothing is sent to Instagram.",
+    "he": "בודקים את הסרטונים, הכיתוב והתאריכים, ולוחצים על Schedule seven posts. האישור בהדגמה מדומה, ושום סרטון לא נשלח לאינסטגרם."
+  },
+  {
+    "id": "check",
+    "en": "Open View Instagram posts. Look for seven Scheduled Reels, one a day. You can close the browser after saving.",
+    "he": "פותחים את View Instagram posts ובודקים שיש שבעה רילס בסטטוס Scheduled, אחד בכל יום. אחרי השמירה אפשר לסגור את הדפדפן."
+  },
+  {
+    "id": "finish",
+    "en": "Return through Download and export, then Instagram posts. Cancel stops one scheduled post. Cancel series stops the remaining posts in the group. Check back after the first posting time.",
+    "he": "חוזרים דרך Download and export ואז Instagram posts. הכפתור Cancel מבטל פוסט אחד. הכפתור Cancel series מבטל את יתר הפוסטים בסדרה. חוזרים לבדוק אחרי מועד הפרסום הראשון."
+  }
+]

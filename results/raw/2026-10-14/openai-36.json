@@ -1,0 +1,157 @@
+{
+  "id": "resp_0456a90883fd2c70016acf9d8aaeac87d2b76f05452365ec3e",
+  "object": "response",
+  "created_at": 1791991178,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991182,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0456a90883fd2c70016acf9d8ae9e487d2914895eef42a9768",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How do I reuse a visual style from one collection for the next collection?"
+        ],
+        "query": "How do I reuse a visual style from one collection for the next collection?"
+      }
+    },
+    {
+      "id": "msg_0456a90883fd2c70016acf9d8c044887d2927789f1eab9f5cb",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 564,
+              "start_index": 449,
+              "title": "Manage and share styles – Figma Learn - Help Center",
+              "url": "https://help.figma.com/hc/en-us/articles/360039820134-Manage-and-share-styles?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 935,
+              "start_index": 804,
+              "title": "Question about Figma Text and Color Styles | Figma Forum",
+              "url": "https://forum.figma.com/ask-the-community-7/question-about-figma-text-and-color-styles-55977?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1276,
+              "start_index": 1161,
+              "title": "Manage and share styles – Figma Learn - Help Center",
+              "url": "https://help.figma.com/hc/en-us/articles/360039820134-Manage-and-share-styles?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1748,
+              "start_index": 1633,
+              "title": "Manage and share styles – Figma Learn - Help Center",
+              "url": "https://help.figma.com/hc/en-us/articles/360039820134-Manage-and-share-styles?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2009,
+              "start_index": 1900,
+              "title": "Components, styles, and shared library best practices",
+              "url": "https://www.figma.com/best-practices/components-styles-and-shared-libraries/?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "If you're looking to **reuse visual styles from one collection in the next**, here’s how you can do it in Figma, with practical steps whether you're on a free or paid plan:\n\n**1. Use a shared library (best long-term solution)**  \nPublish your styles—like color, text, grid, and effects—as a **team library**. Then you can enable that library in any new files and apply those styles directly, ensuring consistency and easy updates across collections.([help.figma.com](https://help.figma.com/hc/en-us/articles/360039820134-Manage-and-share-styles?utm_source=openai))\n\n**2. Copy and paste layers with styles**  \nIf you aren't on a paid Figma plan or just need a quick transfer, right-click a styled layer, copy it, then paste it into your destination file. Figma will offer to bring the applied style along.([forum.figma.com](https://forum.figma.com/ask-the-community-7/question-about-figma-text-and-color-styles-55977?utm_source=openai))\n\n**3. Copy and paste standalone styles**  \nYou can also copy a style itself—like a color or text style—from one file, then paste it into another. The style will appear at the bottom of the styles list in the destination file.([help.figma.com](https://help.figma.com/hc/en-us/articles/360039820134-Manage-and-share-styles?utm_source=openai))\n\n**4. Duplicate or move styles (advanced)**  \nIf you want to move or reorganize styles between files, you can select style folders or individual styles in the source file, cut (`Ctrl/Cmd + X`), and paste (`Ctrl/Cmd + V`) into the target file. If the styles are part of a published library, you'll need to publish again to propagate updates to linked files.([help.figma.com](https://help.figma.com/hc/en-us/articles/360039820134-Manage-and-share-styles?utm_source=openai))\n\n**Tips to keep in mind**  \n- Style names are important—using structured naming (like \"Brand / Primary / Blue\") helps group and identify styles easily.([figma.com](https://www.figma.com/best-practices/components-styles-and-shared-libraries/?utm_source=openai))  \n- If you're only moving a few styles for a one-off project, copy-pasting might be faster. But if you're working on an ongoing design system meant to scale across collections, investing in a shared library structure is well worth it.\n\nTo summarize: for quick reuse, copy styled layers or styles; for scalable and maintainable systems, use Figma’s library features. Let me know what tool or platform you're using if you'd like guidance tailored to that!"
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17460,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 529,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17989
+  },
+  "user": null,
+  "metadata": {}
+}

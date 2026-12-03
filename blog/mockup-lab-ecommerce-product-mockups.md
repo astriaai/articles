@@ -20,11 +20,19 @@ keywords:
   - Nano Banana text correction
 ---
 
+<!-- truncate -->
+
+<figure className="benchmark-card--source" style={{margin: '1.5rem 0'}}>
+  <video controls playsInline preload="metadata" aria-label="Mockup Lab explainer: shirt and bedding mockups for ecommerce" style={{display: 'block', width: '100%', height: 'auto', borderRadius: '12px', background: '#10171d'}}>
+    <source src="https://www.astria.ai/academy/videos/mockup-lab-explainer/_full-draft.0557850c.mp4" type="video/mp4" />
+    <a href="https://www.astria.ai/academy/watch/mockup-lab-explainer/">Watch the Mockup Lab explainer in Astria Academy</a>.
+  </video>
+  <figcaption>2 minutes · English captions included. <a href="https://www.astria.ai/academy/watch/mockup-lab-explainer/">Watch in Astria Academy</a>.</figcaption>
+</figure>
+
 **Astria’s Mockup Lab applies an artwork file to a surface in an image.** Generate the photograph with a plain product surface, open the finished image in the lightbox, then select **Mockup**. Upload your print, select the object, and adjust its scale, position, wrapping and finish before saving or downloading.
 
 For an apparel brand, that can mean placing a shirt graphic and its small caption on an on-model photograph. For a home-textile brand, it can mean applying the approved fabric repeat to a duvet cover and matching pillowcase while keeping the sheet plain. Those are the two lead examples below; packaging, a cup and a throw follow as secondary applications.
-
-<!-- truncate -->
 
 ## Start with a shirt print and a bedding collection
 

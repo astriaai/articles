@@ -12,12 +12,20 @@
 - Never date an article in the future. `plugins/publish-schedule` drops future-dated posts, so the article is not built and every link to it breaks the build. Run `yarn clear` before rebuilding after changing a post's date; the Docusaurus cache keeps reporting the stale broken link otherwise.
 - Articles that assert facts about a third party (competitor comparisons, model coverage) need a row in `CONTENT-LEDGER.md`. `yarn test` fails without one. Workflow guides about our own product are deliberately not tracked there.
 - `node scripts/content-review.cjs` reports which tracked articles are due for a fact check and which claim types to re-verify.
+- Put embedded article videos at the top, below the title and any language switcher and before the introduction, screenshots, and written steps. Group multiple clips there in viewing order.
+
+# Article narration
+
+- Generate every published article voice-over with Astria’s `generate_music` tool in workspace `896` (Articles). Select the current Gemini Flash TTS model from `list_models(type="music")`, pass the final spoken script in `text`, and set `voice` and `voice_style` separately. Use the same voice across chapters.
+- Never publish Apple `say`, another operating-system voice, or a temporary narration track. If Gemini generation fails, resolve it before publishing.
+- Time screen actions and captions in every language to the finished Astria audio. Check the exported video against that audio and script before publishing, and record the workspace, model, voice and Astria prompt ID for each clip in the editorial notes.
 
 # Article pricing
 
 - Do not publish prices, rate tables, per-operation credit charges, plan allowances, promotional credit amounts, or benchmark billing amounts in articles, metadata, FAQs, or article components. Keep benchmark costs in internal records.
 - Direct Astria pricing questions and pricing calls to action to https://www.astria.ai/pricing. Link to the relevant vendor pricing page for competitor rates instead of copying figures.
 - Keep budgeting guidance qualitative or formula-based, using current pricing-page rates as inputs rather than fixed monetary examples.
+- These rules cover Astria's own prices. A market survey of what third-party studios or agencies charge for creative work may cite typical ranges, without naming the studio or its clients; allowlist it in `marketPriceSurveys` in `tests/article-policy.test.cjs`.
 
 # Article image generation
 

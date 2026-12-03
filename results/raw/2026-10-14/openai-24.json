@@ -1,0 +1,157 @@
+{
+  "id": "resp_01700c9a3076721a016acf9d3e3fdc87d2ab3a99ed56c80dc6",
+  "object": "response",
+  "created_at": 1791991102,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991106,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_01700c9a3076721a016acf9d3e6b5087d28cd18d15c33d2e33",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "What reference photos should I take so AI gets my products right?"
+        ],
+        "query": "What reference photos should I take so AI gets my products right?"
+      }
+    },
+    {
+      "id": "msg_01700c9a3076721a016acf9d4048bc87d2821c23605420d147",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 547,
+              "start_index": 442,
+              "title": "How to photograph your product so AI gets it right — Overs",
+              "url": "https://www.overs.studio/guides/how-to-photograph-your-product-for-ai?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 821,
+              "start_index": 716,
+              "title": "How to photograph your product so AI gets it right — Overs",
+              "url": "https://www.overs.studio/guides/how-to-photograph-your-product-for-ai?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1121,
+              "start_index": 1022,
+              "title": "Reference media guidelines | Runway Dev",
+              "url": "https://docs.dev.runwayml.com/recipes/reference-media/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1417,
+              "start_index": 1312,
+              "title": "How to photograph your product so AI gets it right — Overs",
+              "url": "https://www.overs.studio/guides/how-to-photograph-your-product-for-ai?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1767,
+              "start_index": 1662,
+              "title": "How to photograph your product so AI gets it right — Overs",
+              "url": "https://www.overs.studio/guides/how-to-photograph-your-product-for-ai?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s what modern guides and workflows recommend you photograph so AI models reliably recognize and accurately recreate your products:\n\n• Capture a full set of angles: front, back, left and right sides, top, and close‑ups of labels, textures, small parts (e.g., zippers or buttons), packaging, and a size reference (e.g. in hand or next to a common object). These help the AI preserve shape, proportion, material, and scale without guessing ([overs.studio](https://www.overs.studio/guides/how-to-photograph-your-product-for-ai?utm_source=openai)).\n\n• Use soft, natural lighting—ideally window light diffused with a white sheet—and turn off mixed indoor lights to avoid color casts or shadows that mislead the model ([overs.studio](https://www.overs.studio/guides/how-to-photograph-your-product-for-ai?utm_source=openai)).\n\n• Shoot on a plain, neutral background (white or light grey), and ensure the product is centered, unobstructed, and fully visible with uniform lighting. Clutter or mixed lighting can confuse the AI ([docs.dev.runwayml.com](https://docs.dev.runwayml.com/recipes/reference-media/?utm_source=openai)).\n\n• Keep the camera straight on with the product square to the lens. Avoid wide-angle distortion by moving farther back and using a 2× or longer zoom (on phones) so proportions stay correct ([overs.studio](https://www.overs.studio/guides/how-to-photograph-your-product-for-ai?utm_source=openai)).\n\n• Make sure each photo is sharp, well‑focused, and exposure‑locked. Review at 100% to catch blurriness or reflections. Name files clearly by view (e.g. “front.jpg”, “texture-closeup.jpg”) and color or SKU to streamline your AI workflow later ([overs.studio](https://www.overs.studio/guides/how-to-photograph-your-product-for-ai?utm_source=openai)).\n\nPutting it all together, plan a photo set for each product variant: consistent lighting and setup, plain background, full-coverage angles plus detail shots, no clutter or reflections, zoomed to avoid distortion, and clear filenames. This structured, clean approach yields far more accurate and trustworthy AI outputs.\n\nWith just a modern phone, window light, and this checklist, you dramatically boost the quality and reliability of AI-generated product images."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17452,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2304
+    },
+    "output_tokens": 489,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17941
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -103,21 +103,21 @@ We used six B2B buying questions: product fidelity on difficult garments, fashio
 | Creative direction | Templates, a campaign ideas moodboard, and reference-inspired generation | Build and reuse casting, styling, scene, crop, lighting, and format direction | **Astria** |
 | Casting and assets | A pool of AI fashion models; exclusive models and digital twins on Enterprise | Models across ages and body types, locations, poses, and reusable references | **Astria** |
 | Template breadth | A large general template library for product and campaign visuals | Fashion-specific categories including apparel, beauty, jewelry, footwear, sports, luxury, and editorial | **Astria** |
-| Product fidelity tools | Click swaps preserve garments from on-model bases; Fluid handles flat-lay transformations | Face-inpainting and refinement layer plus reusable references inside the production workflow | **Astria** |
-| Motion | VooDoo video agent generates short fashion videos | Multiple current video options animate approved stills in the same workflow | **Astria** |
-| Team production | Team collaboration from the Starter plan; Photoshop requests on higher tiers | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
+| Product fidelity tools | Model Swap and Change Background editors work from existing photos; Fluid generates editorials from one product shot | Face-inpainting and refinement layer plus reusable references inside the production workflow | **Astria** |
+| Motion | Image-to-video and AI product videos built from front, side, and back shots | Multiple current video options animate approved stills in the same workflow | **Astria** |
+| Team production | Shared team workspace with comments on generated creatives; Photoshop retouching and full-service production on Enterprise | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
 | Collection scale | Bulk flows generate images at volume, one independent generation at a time | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | Free tier and per-user credit plans; per-image credits accumulate across a collection | Brand pricing scoped to usage and the production engagement | **Astria** |
+| Commercial model for brands | Free tier, per-user credit plans, and custom Enterprise; per-image credits accumulate across a collection | Brand pricing scoped to usage and the production engagement | **Astria** |
 | Best fit | Ecommerce and growth teams producing fast self-serve product and ad imagery | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | The strongest self-serve option for fast product and ad imagery | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 2, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Caimera: fast self-serve fashion imagery
 
-Caimera positions itself as an AI photo studio for ecommerce brands. Its Fluid tool transforms a single product shot into editorial-style imagery, while its Click tool swaps models and backgrounds on existing on-model or mannequin photos. A bulk catalog flow converts flat lays to on-model shots at volume, and the company advertises upscale quality suitable for billboard use.
+Caimera positions itself as an AI photo studio for ecommerce brands. Its Fluid tool transforms a single product shot into editorial-style imagery, while separate Model Swap and Change Background editors work on existing photos. A bulk catalog flow turns flat lays into sets of on-model shots, the company advertises upscaling suitable for billboard use, and the product line now reaches into design work—sketch-to-image, print design, and tech-pack generation. Finished images can flow to DAMs such as Bynder and Globaledit or to Google Drive and Dropbox, and Caimera offers an MCP connection; a direct Shopify integration is described as in development.
 
-The workflow is deliberately prompt-light: upload a product, pick a template or describe a scene, generate, and refine with editing tools. A campaign ideas tool can read a brand's website or Pinterest board and propose moodboards. Caimera's own help documentation notes that Fluid works best when garment accuracy is not the top priority and recommends Click for delicate fabrics, textures, and sheer materials—an honest boundary that matters for demanding fashion work.
+The workflow is deliberately prompt-light: upload a product, pick a template or describe a scene, generate, and refine with editing tools. Campaign ideas and a very large art-directed template library seed the creative. Caimera's product pages note that results depend on the source photo and advise reviewing final images—an honest boundary that matters for demanding fashion work, especially sheer, delicate, or heavily textured garments.
 
 ## Astria: a professional fashion-production environment
 
@@ -127,7 +127,7 @@ Templates cover fashion-specific categories beyond standard apparel PDPs, and br
 
 ## Public proof: two credible adoption stories
 
-Caimera's case-study library is genuinely useful evidence: [Adore Me](https://www.caimera.ai/case-study/adoreme), [BlissClub](https://www.caimera.ai/case-study/blissclub), [Floafers](https://www.caimera.ai/case-study/floafers), [Ioni Swim](https://www.caimera.ai/case-study/ioniswim), and Maggie the Label describe measurable outcomes—higher click-through rates, lower CPAs, and large production-cost reductions. These are vendor-written accounts rather than independent benchmarks, but they show real commercial adoption, particularly for advertising imagery.
+Caimera's case-study library is genuinely useful evidence: [Adore Me](https://www.caimera.ai/case-study/adoreme), [BlissClub](https://www.caimera.ai/case-study/blissclub), [Floafers](https://www.caimera.ai/case-study/floafers), [Ioni Swim](https://www.caimera.ai/case-study/ioniswim), [Maggie the Label](https://www.caimera.ai/case-study/maggie-the-label), and [Agora](https://www.caimera.ai/case-study/agora) describe measurable outcomes—higher click-through rates, lower CPAs, and large production-cost reductions. These are vendor-written accounts rather than independent benchmarks, but they show real commercial adoption, particularly for advertising imagery.
 
 Astria's public materials show a broader professional base: recognizable brands including Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work on the platform. This is also vendor-published evidence, but the signal points toward professional production use rather than purely self-serve image generation.
 
@@ -135,7 +135,7 @@ Astria's public materials show a broader professional base: recognizable brands 
 
 Imagine a brand launching 60 garments needing four PDP images per SKU, a small lookbook, paid-social variations, and a late colorway addition.
 
-With Caimera, the team uploads products, runs the bulk catalog flow, uses templates and the campaign ideas tool for social variants, and generates VooDoo videos for ads. Credit consumption is predictable and the queue moves fast. Each image, however, is largely an independent generation: changing the colorway or extending the campaign means re-entering prompts and re-checking consistency manually.
+With Caimera, the team uploads products, runs the bulk catalog flow, uses templates and the campaign ideas tool for social variants, and generates product videos for PDPs and ads. Credit consumption is predictable and the queue moves fast. Each image, however, is largely an independent generation: changing the colorway or extending the campaign means re-entering prompts and re-checking consistency manually.
 
 With Astria, the team defines casting, styling, lighting, and format once, approves the treatment, and runs the collection against it. The late colorway inherits the approved setup automatically. Campaign crops and video extend the same direction instead of restarting it, and reviewers work on the same board rather than trading screenshots.
 
@@ -147,19 +147,19 @@ Caimera's templates and moodboard tool accelerate ideation, but the unit of work
 
 ### Product fidelity and realism — winner: Astria
 
-Both platforms take garment accuracy seriously, and Caimera's Click tool preserves garments well when starting from fitted product photography. But Caimera's documentation concedes Fluid's limits on intricate and sheer garments, and realism depends on which tool fits the input. Astria adds a dedicated face-inpainting and refinement pass that improves facial detail, skin, hair, and texture inside the workflow—a finishing layer rather than a manual correction request.
+Both platforms take garment accuracy seriously, and Caimera's swap editors start from existing photography, which helps preserve the garment. But Caimera itself ties results to the source photo and asks users to review outputs, and realism depends on which tool fits the input. Astria adds a dedicated face-inpainting and refinement pass that improves facial detail, skin, hair, and texture inside the workflow—a finishing layer rather than a manual correction request.
 
 ### Stills, motion, and formats — winner: Astria
 
-Caimera's VooDoo agent produces short fashion videos, which covers many ad needs. Astria offers a choice of current video-generation options so an approved still can be animated without leaving the workspace, alongside campaign, editorial, and social formats drawn from the same source assets.
+Caimera's image-to-video and AI product video tools produce short fashion and PDP videos, which covers many ad needs. Astria offers a choice of current video-generation options so an approved still can be animated without leaving the workspace, alongside campaign, editorial, and social formats drawn from the same source assets.
 
 ### Collaborative production — winner: Astria
 
-Caimera supports team collaboration from its Starter plan and human Photoshop requests on higher tiers. Astria combines private brand workspaces with a multiplayer Board: teammates see named cursors, talk over the actual canvas, and resolve looks together—closer to a studio review than a ticketing queue.
+Caimera supports a shared team workspace where colleagues and agencies can comment on generated creatives, and its Enterprise tier adds Photoshop retouching and full-service production. Astria combines private brand workspaces with a multiplayer Board: teammates see named cursors, talk over the actual canvas with live voice, and resolve looks together—closer to a studio review than a comment thread.
 
 ### Self-serve onboarding — winner: Caimera
 
-This is Caimera's genuine edge, and the one concession that matters: self-serve onboarding mean a team can start the same day, without a sales conversation. It is an onboarding advantage, not a production-cost verdict—those plans meter per-image credits, so at collection scale the bill tracks how many generations, and regenerations, the work actually takes.
+This is Caimera's genuine edge, and the one concession that matters: self-serve onboarding means a team can start the same day, without a sales conversation. It is an onboarding advantage, not a production-cost verdict—those plans meter per-image credits, so at collection scale the bill tracks how many generations, and regenerations, the work actually takes.
 
 ### Collection scale and commercial fit — winner: Astria
 
@@ -174,7 +174,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate: the 
 - You need product or ad imagery quickly, without a sales cycle.
 - Published per-seat pricing and credit rollover matter for budgeting.
 - Your inputs are already well-shot product photos suited to swap or bulk flows.
-- You want API access, DAM integrations, or bulk packshots.
+- You want DAM delivery, an MCP connection, or bulk packshots.
 - Ad-creative velocity matters more than owning a repeatable brand production system.
 
 ## Choose Astria if...
@@ -223,7 +223,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 2, 2026. Key sources include Caimera's product pages for its editorial and swap tools, its pricing and credit documentation, its help center articles on tool selection and campaign ideas, and its case-study library, plus Astria's fashion offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include Caimera's homepage, its Fluid and AI product video pages, its [pricing page](https://www.caimera.ai/pricing), and its case-study library, plus Astria's fashion offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model libraries, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

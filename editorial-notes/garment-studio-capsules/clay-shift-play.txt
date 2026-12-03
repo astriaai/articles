@@ -1,0 +1,10 @@
+Create an on-model photo of this outfit with the default image model. Each garment is a flat sketch; use every one as a reference image of that garment: - Work Shirt:"
+  - link "mp.astria.ai/bvhc73qdnloz2oy1sjm7eg01t3…":
+    - /url: https://mp.astria.ai/bvhc73qdnloz2oy1sjm7eg01t3sp
+  - text: "(Style number: CS-01; Fabric: Washed poplin; Colourway: Ochre; Trims & hardware: Ivory contrast stitching; Construction: Ivory contrast topstitch; angled chest pocket; Wash / finish: Washed; Pocket slope matches the dress tool pocket) - Wide-Leg Work Trouser:"
+  - link "mp.astria.ai/yyaqxqpkki1k34m7w9s42mwrrr…":
+    - /url: https://mp.astria.ai/yyaqxqpkki1k34m7w9s42mwrrrg2
+  - text: "(Style number: CS-02; Fabric: Washed canvas; Colourway: Chalk; Trims & hardware: Ivory contrast stitching; Construction: Ivory contrast topstitch; wide leg; Wash / finish: Washed; Wide leg for kneeling at the wheel) - Apron Dress:"
+  - link "mp.astria.ai/24o82mishkppnfw05qzpzrfyml…":
+    - /url: https://mp.astria.ai/24o82mishkppnfw05qzpzrfymlht
+  - text: "(Style number: CS-03; Fabric: Washed canvas; Colourway: Dark umber; Trims & hardware: Ivory contrast stitching; Construction: Apron-style bodice; angled three-slot tool pocket; Wash / finish: Washed; Tool pocket bar-tacked at top corners) If we have not already settled in this chat which avatar (model) wears it, ask me which avatar to use before generating. End the image prompt with: realistic fashion rendering

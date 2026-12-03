@@ -23,6 +23,8 @@ The public evidence now uses the same approved input set as every other model ar
 
 <aside className="astria-article-cta" aria-label="Generate with Nano Banana 2"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Matched 4K reference test</p><h2 className="astria-article-cta__title">Start from the complete look</h2><p className="astria-article-cta__copy">Keep identity, garment, accessory, prompt, ratio, and output count fixed before comparing models.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/best-ai-image-models-fashion"><span>Compare models</span><span aria-hidden="true">→</span></a></div></aside>
 
+**Reviewed December 3, 2026.** The test ran on Astria model `4180298` in September 2026, and that model is still in Astria's live catalog as the default image model. The result below is a dated one-output finding, not a re-run.
+
 ## The complete input reference set
 
 The fixed inputs are the approved Maison Urban sources from prompt `46557199`, copied into Astria workspace `896` (Articles).

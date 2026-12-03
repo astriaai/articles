@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991199-4NP5oibYDrnlIW2sKyey",
+  "object": "chat.completion",
+  "created": 1791991199,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To keep a **consistent studio background** across hundreds of product photos, the most reliable approach is to standardize both the *capture setup* and the *editing workflow*. Use the same seamless backdrop, lighting, camera position, and crop for every shot, then batch-apply the same background preset or template to the entire catalog.[2][12][16]\n\nA practical system looks like this:\n\n- Use a **seamless backdrop** such as white paper, poster board, or seamless paper, and keep it taut and wrinkle-free so you avoid visible horizon lines and texture differences.[1][2][8][9]\n- Fix your **shooting geometry**: same distance, same angle, same product placement, and the same amount of negative space around each item.[12][19]\n- Lock in **lighting** so shadows and brightness stay uniform. Soft, even light from multiple sources helps keep the background clean and consistent across shoots.[8][11]\n- Use the same **camera settings** and exposure strategy for the whole set so whites stay neutral and do not drift gray or tinted.[11][12]\n- Build a **repeatable editing preset** for crop, shadow treatment, background color, and export size, then apply it to every image.[1][12]\n- If products come from different teams or sources, use a **batch background tool** or API to apply the same studio background across hundreds or thousands of SKUs.[4][13][14][15]\n\nIf your goal is speed rather than physical consistency, AI background tools can help. Photoroom, PicWish, and Claid all support batch workflows or repeatable background generation so you can standardize studio-like scenes at scale.[4][5][6][13][14][15][20]\n\nThe key rule is to create a **single visual spec** for your catalog and never deviate from it: one backdrop, one lighting recipe, one crop, one shadow style, one export format.[1][3][12]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/budget-home-product-photography-setup",
+              "title": "How to Create a Budget Home Product Photography Setup with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/12206313-the-ultimate-diy-guide-to-beautiful-product-photography",
+              "title": "Product Photography: A DIY Guide for Beginners (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/product-background-hd",
+              "title": "Product Background HD: AI Studio Quality Images Online - Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/batch/ai-backgrounds",
+              "title": "Add AI Backgrounds in Bulk To Product Photos | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/product-background-clone",
+              "title": "AI Scene Generator: Clone Backgrounds Instantly",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/ai-studio-background",
+              "title": "PicWish AI Product Studio Background",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/pp/background-generator",
+              "title": "AI Background Generator - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/white-background-studio-guide-for-product-photography",
+              "title": "White Background Studio Guide for Product Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/learn/product-photography-guide/",
+              "title": "A beginner's guide to product photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/ai-image-generator",
+              "title": "Best AI Image-Generator Tools for Ecommerce (2026) - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/white-background-product-photography",
+              "title": "www.designkit.com · blog · white-background-productWhite Background Product Photography Guide & Tips 2026 ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.alanranger.com/blog-on-photography/product-photography-setup",
+              "title": "PRODUCT PHOTOGRAPHY Setup: A Simple Guide for ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/instant-backgrounds",
+              "title": "AI Backgrounds Generator: Realistic & Unique Backgrounds",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/api-products/generate-background",
+              "title": "API to generate pro-quality AI backgrounds for product ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/ai-product-photography",
+              "title": "AI Product Photography to Boost Online Sales",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/product-photography-backgrounds",
+              "title": "www.photoroom.com · blog · product-photographyProduct Photography Background Tips: Full Guide | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/africa/products/firefly/discover/ai-generated-backgrounds-for-product-photography.html",
+              "title": "How to use AI Generated Backgrounds for Product ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-background-changers",
+              "title": "7. Fotor, Best For...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adorama.com/lists/professional-photography-backgrounds",
+              "title": "Professional Photography Backgrounds (Updated Daily)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/edit-with-ai",
+              "title": "Describe a change and let AI edit your product photos - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 438,
+    "total_tokens": 494,
+    "cost": 0.01274,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01274,
+      "upstream_inference_prompt_cost": 0.000168,
+      "upstream_inference_completions_cost": 0.012572
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

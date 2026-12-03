@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991107-wcSOtKboyXkPTtEjQX4t",
+  "object": "chat.completion",
+  "created": 1791991107,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To help AI get your product **accurate**, take a small set of **clean reference photos** that show the product from multiple angles, in good lighting, with the edges and label clearly visible.[2][7][14][16] One photo is usually not enough, because a single view only gives the model one angle and it has to invent the rest.[5][7]\n\nBest reference shots to capture:\n\n- **Front view** with the product centered and fully visible.[14][16]\n- **Back view** if branding, ingredients, connectors, or packaging details matter.[7][13]\n- **Left and right side views** to capture shape, thickness, handles, seams, or asymmetry.[5][7]\n- **Three-quarter angle** to give depth cues and help AI reconstruct volume more reliably.[20]\n- **Close-up detail shots** of logo, label, texture, stitching, cap, material finish, or any feature that must stay exact.[13][16]\n- **Context-free “clean” shots** on a plain background, because clutter and harsh shadows reduce accuracy.[2][8][16]\n- **Scale reference shot** with a common object or ruler if size matters and the product is hard to judge visually.[5][18]\n\nA practical rule from the guides is to use **3 credible reference images** as a minimum for style anchoring, while some workflows recommend **8–14 images** for consistent series or mood boards.[9][12] For a single product, a good starting set is usually **front, back, 3/4, side, and a detail close-up**.[7][20]\n\nFor the best results, make sure the photos are:\n- **Bright and evenly lit** with no harsh shadows.[8][16]\n- **Sharp and high resolution** rather than blurry.[2]\n- Shot with the product **centered and steady**.[8][16]\n- Free of props unless the prop is part of the product’s real presentation.[13][14]\n\nIf you want AI to preserve the **exact label or packaging geometry**, use isolated product photos on a plain background and ask the model to keep the existing shape and branding intact.[13]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://dreamina.capcut.com/ai-image/ai-product-image-tools-reference-campaigns-2026",
+              "title": "9 AI Product Image Tools: From Product Photos to Campaign ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://openart.ai/features/ai-product-image-generator/",
+              "title": "openart.ai › features › ai-product-image-generatorAI Product Image Generator – Create Studio Shots in Seconds",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://astorie.ai/prompts/image/product-photography-prompts",
+              "title": "AI Product Photography Prompts (2026) - Astorie",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://zsky.ai/blog/ai-product-photography",
+              "title": "AI Product Photography: Create Studio-Quality Images in Seconds",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://customuse.com/learn/image-to-3d-model",
+              "title": "Image to 3D Model: From Reference to Usable Asset",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/in/products/firefly/discover/ai-product-photography.html",
+              "title": "Try Firefly to create AI product photography.",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://nightjar.so/blog/ai-product-photography-best-tools",
+              "title": "How to Choose an AI Product Photography Tool in 2026 - Nightjar.so",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.crop.photo/blog/ai-product-photography-a-complete-guide-for-2026",
+              "title": "www.crop.photo › blog › ai-product-photography-aAI Product Photography Trends & Transformations 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/create-realistic-ai-product-photos",
+              "title": "How to Create Realistic AI Product Photos: Step-by-Step Pro Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ai.byteplus.com/lumina/en/resource/gpt-image-2-5-prompts",
+              "title": "ai.byteplus.com · resource · gpt-image-2-5-promptsGPT Image 2.5 prompts: 10+ examples & formula (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://starryai.com/en/blog/ai-product-image-generator",
+              "title": "AI Product Image Generator: Workflow for Stunning Product - Starry AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://acecloud.ai/blog/best-nano-banana-pro-prompts/",
+              "title": "How to Write Nano Banana...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide",
+              "title": "developers.openai.com › cookbook › examplesGPT Image Generation Models Prompting Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/ai-product-photography",
+              "title": "Shopify Sidekick",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/ai-image-generator/",
+              "title": "Free AI Image Generator: Online Text to Image App - Canva",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ltx.io/blog/ai-product-photography",
+              "title": "How To Do AI Product Photography: Make AI Product Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.promptspace.in/blog/ai-product-photography-guide",
+              "title": "AI Product Photography: Professional Photos Free",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rapiddirect.com/blog/best-ai-product-rendering-tools/",
+              "title": "From Ai Rendering To Real...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/products/firefly/ai-generated-examples/image-prompts.html",
+              "title": "www.adobe.com · products · fireflyAI image prompt examples - Adobe Firefly",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.meshy.ai/tutorials/image-to-3d-model-complete-guide",
+              "title": "www.meshy.ai › tutorials › image-to-3d-modelImage to 3D Model Complete Guide 2026 (Step-by-Step) - Meshy",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 479,
+    "total_tokens": 534,
+    "cost": 0.01335,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01335,
+      "upstream_inference_prompt_cost": 0.000165,
+      "upstream_inference_completions_cost": 0.013185
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

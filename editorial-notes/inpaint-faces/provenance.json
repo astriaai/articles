@@ -1,0 +1,58 @@
+{
+  "article": "inpaint-faces",
+  "reviewed": "2026-10-26",
+  "campaign": {
+    "date": "2026-10-21",
+    "name": "whats_new_2026_10_21",
+    "gmail_message_id": "1a15ff7f5ccfce7f",
+    "sample": "Gray-suit portrait, reference / before Identity / after Identity"
+  },
+  "workspace": {
+    "id": 1102,
+    "title": "Headshots",
+    "reuse": "Existing campaign assets requested by user; no new generations. Workspace 896 is required for any new article generations."
+  },
+  "reference": {
+    "id": 5385722,
+    "title": "ELENA-face",
+    "original_url": "https://mp.astria.ai/tgnecxjspkehsq7xfd4q6gljr2sw",
+    "provenance": "Saved ELENA-face reference used by Astria's existing product-update campaign; not presented as a customer testimonial or identified real person."
+  },
+  "generation": {
+    "id": 47377520,
+    "source_prompt_id": 47376846,
+    "model": "Seedream 5.0 Pro",
+    "tune_id": 5236038,
+    "resolution_setting": "2K",
+    "aspect_ratio": "3:4",
+    "output_count": 1,
+    "text": "Professional corporate portrait of <faceid:5385722:1> woman. Preserve her facial identity, age, eye color, hair color, and natural skin details from the reference. She stands against a clean, soft-gray seamless studio backdrop with smooth tonal gradients. She wears a sharp minimalist gray suit over a high-neckline black shirt and small hoop earrings. Her arms rest naturally at her sides. Direct eye contact, upright relaxed posture, and a poised, composed expression convey confidence and authority. Naturally styled hair and subtle professional makeup. Eye-level portrait from the hips up. Soft, flattering studio light creates a modern editorial atmosphere and natural shadows. Photorealistic photography, sharp eyes, natural skin texture, realistic anatomy and fabric detail, restrained retouching, neutral color grading, 85mm portrait lens. --inpaint_preset identity",
+    "inpaint_faces": true,
+    "film_grain": false,
+    "before_url": "https://mp.astria.ai/sp7q9wid4vs1254sm73gw9fqyyzd",
+    "after_url": "https://mp.astria.ai/8z15sxbvemmkauf0ufcjsdapocs3",
+    "verification": "Before URL matches the archived corporate-headshots-prompts.json record for 47376846 and debug image on 47377520."
+  },
+  "selection": {
+    "reason": "Exact campaign comparison, reference-led, original files exceed 1600 px long edge. Full frame and matched face crops show an observable change without substituting another generation.",
+    "visual_review": "Source and original outputs reviewed; reference appearance, suit, pose, background and surrounding geometry checked. Output follows reference facial structure and lip/skin details more closely. No exact-likeness or quantitative claim. Final WebP crops reviewed.",
+    "limitations": "Selected illustrative Identity pair, not an all-mode benchmark. Before 1776x2368; after 2495x3327. Larger final canvas is not proof of additional base-generation detail."
+  },
+  "ui": {
+    "source_url": "https://mp.astria.ai/gfuc8gbtb81553go89qnmz6ailh5",
+    "processing": "Final frame of existing campaign GIF, 420x278, used only as UI illustration."
+  },
+  "implementation_sources": [
+    "/Users/burg/git/sdbooth/app/javascript/shared/inpaintFaces.ts",
+    "/Users/burg/git/sdbooth/app/javascript/shared/PromptComposerPanel.tsx",
+    "/Users/burg/git/sdbooth/app/javascript/prompts/components/ImageToolbar.tsx",
+    "/Users/burg/git/sdbooth/app/javascript/prompts/lib/actions.ts",
+    "/Users/burg/git/sdbooth/app/models/concerns/face_enhance_post_processor.rb",
+    "/Users/burg/git/sdbooth/app/models/prompt.rb"
+  ],
+  "documentation": {
+    "url": "https://docs.astria.ai/docs/features/face-inpainting/",
+    "note": "Legacy Flux-specific UI and API guidance. Current mode labels and workflow verified in campaign and current implementation instead. No legacy super_resolution requirement copied."
+  },
+  "ledger": "Own-product workflow guide; no competitor comparisons or third-party model availability claims. Model name retained in internal provenance only."
+}

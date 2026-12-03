@@ -30,6 +30,8 @@ const initialView: View = {zoom: 1, pan: {x: 0, y: 0}};
 export default function ImageLightbox() {
   const [mounted, setMounted] = useState(false);
   const [gallery, setGallery] = useState<Gallery | null>(null);
+  const [imageStatus, setImageStatus] = useState<'loading' | 'loaded' | 'error'>('loading');
+  const gallerySize = gallery?.images.length ?? 0;
   const [view, setView] = useState<View>(initialView);
   const viewRef = useRef(view);
   const viewportRef = useRef<HTMLDivElement | null>(null);
@@ -62,6 +64,8 @@ export default function ImageLightbox() {
   }, [resetView]);
 
   const navigate = useCallback((direction: -1 | 1) => {
+    if (gallerySize < 2) return;
+    setImageStatus('loading');
     setGallery((current) => {
       if (!current || current.images.length < 2) return current;
       return {
@@ -70,7 +74,7 @@ export default function ImageLightbox() {
       };
     });
     resetView();
-  }, [resetView]);
+  }, [gallerySize, resetView]);
 
   const clampPan = useCallback((pan: {x: number; y: number}, zoom: number) => {
     const viewport = viewportRef.current;
@@ -85,6 +89,7 @@ export default function ImageLightbox() {
   }, []);
 
   const zoomAt = useCallback((requestedZoom: number, clientX?: number, clientY?: number) => {
+    if (!imageRef.current?.complete || !imageRef.current.naturalWidth) return;
     const viewport = viewportRef.current;
     const current = viewRef.current;
     const nextZoom = Math.min(MAX_ZOOM, Math.max(1, requestedZoom));
@@ -117,6 +122,7 @@ export default function ImageLightbox() {
       event.preventDefault();
       event.stopPropagation();
       previousFocus.current = target;
+      setImageStatus('loading');
       const article = target.closest('.markdown');
       const elements = article
         ? Array.from(article.querySelectorAll<HTMLImageElement>(ARTICLE_IMAGE_ITEM_SELECTOR))
@@ -137,6 +143,14 @@ export default function ImageLightbox() {
     document.addEventListener('click', handleDocumentClick, true);
     return () => document.removeEventListener('click', handleDocumentClick, true);
   }, [updateView]);
+
+  useEffect(() => {
+    // Cached images can finish before React attaches the load handler.
+    const image = imageRef.current;
+    if (gallery && image?.complete) {
+      setImageStatus(image.naturalWidth > 0 ? 'loaded' : 'error');
+    }
+  }, [gallery]);
 
   useEffect(() => {
     if (!gallery) return;
@@ -192,6 +206,7 @@ export default function ImageLightbox() {
   };
 
   const handlePointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (imageStatus !== 'loaded') return;
     if (event.pointerType !== 'mouse') {
       pointers.current.set(event.pointerId, {x: event.clientX, y: event.clientY});
       event.currentTarget.setPointerCapture(event.pointerId);
@@ -316,21 +331,41 @@ export default function ImageLightbox() {
 
       <div
         ref={viewportRef}
-        className={`${styles.viewport} ${view.zoom > 1 ? styles.isZoomed : ''}`}
+        className={`${styles.viewport} ${view.zoom > 1 ? styles.isZoomed : ''} ${imageStatus !== 'loaded' ? styles.isWaiting : ''}`}
+        aria-busy={imageStatus === 'loading'}
         onWheel={handleWheel}
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}
         onPointerUp={finishPointer}
         onPointerCancel={finishPointer}>
         <img
+          key={openImage.src}
           ref={imageRef}
           src={openImage.src}
           alt={openImage.alt}
           draggable={false}
+          onLoad={() => setImageStatus('loaded')}
+          onError={() => setImageStatus('error')}
           onClick={handleImageClick}
-          style={{transform: `translate3d(${view.pan.x}px, ${view.pan.y}px, 0) scale(${view.zoom})`}}
+          style={{
+            visibility: imageStatus === 'loaded' ? 'visible' : 'hidden',
+            transform: `translate3d(${view.pan.x}px, ${view.pan.y}px, 0) scale(${view.zoom})`,
+          }}
         />
       </div>
+
+      {imageStatus !== 'loaded' && (
+        <div className={styles.imageStatus} role="status" aria-live="polite">
+          {imageStatus === 'loading' ? (
+            <>
+              <span className={styles.spinner} aria-hidden="true" />
+              <span>Loading image…</span>
+            </>
+          ) : (
+            <span>Unable to load this image. Please close the viewer and try again.</span>
+          )}
+        </div>
+      )}
 
       <div className={styles.controls} aria-label="Zoom controls">
         {openImage.sourceHref || openImage.href ? (
@@ -338,13 +373,13 @@ export default function ImageLightbox() {
             {openImage.sourceHref ? 'View source references' : 'Open source'}
           </a>
         ) : null}
-        <button type="button" onClick={() => zoomAt(viewRef.current.zoom / 1.35)} disabled={view.zoom <= 1} aria-label="Zoom out">
+        <button type="button" onClick={() => zoomAt(viewRef.current.zoom / 1.35)} disabled={imageStatus !== 'loaded' || view.zoom <= 1} aria-label="Zoom out">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
         </button>
-        <button type="button" className={styles.zoomValue} onClick={resetView} aria-label="Reset zoom">
+        <button type="button" className={styles.zoomValue} onClick={resetView} disabled={imageStatus !== 'loaded'} aria-label="Reset zoom">
           {Math.round(view.zoom * 100)}%
         </button>
-        <button type="button" onClick={() => zoomAt(viewRef.current.zoom * 1.35)} disabled={view.zoom >= MAX_ZOOM} aria-label="Zoom in">
+        <button type="button" onClick={() => zoomAt(viewRef.current.zoom * 1.35)} disabled={imageStatus !== 'loaded' || view.zoom >= MAX_ZOOM} aria-label="Zoom in">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
         </button>
       </div>

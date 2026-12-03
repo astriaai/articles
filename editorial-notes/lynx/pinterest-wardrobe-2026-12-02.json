@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-02",
+  "article": "blog/lynx-product-details.md",
+  "review": {
+    "streetTrio": {
+      "id": 47897823,
+      "before": {
+        "url": "https://mp.astria.ai/8fd1xgk2vixeqjpso62ykdjjpwco",
+        "dimensions": [
+          4800,
+          3584
+        ],
+        "sha256": "ab33afc4fbbb37fcd74b7ee4ae0cf433796d1391709b51f69a97c5c0b636dfdb"
+      },
+      "after": {
+        "url": "https://mp.astria.ai/3qdn4bwrwmy4i63gug3grx2ktrtt",
+        "dimensions": [
+          5787,
+          4321
+        ],
+        "sha256": "dbfe3bffd6b851018d41dc43008f4b782d774bf1e3627b1ad3e5f11c66ee7d93"
+      },
+      "cropGrid": [
+        1300,
+        971
+      ],
+      "details": {
+        "bound-print": [
+          162,
+          397,
+          282,
+          214
+        ],
+        "bound-waist": [
+          246,
+          708,
+          98,
+          74
+        ],
+        "bound-cuff": [
+          466,
+          696,
+          83,
+          90
+        ],
+        "archive-crest": [
+          612,
+          355,
+          176,
+          185
+        ],
+        "kodak-front": [
+          895,
+          389,
+          377,
+          232
+        ]
+      },
+      "review": "The Bound oval cuff patch and waistband tab both resolve to the script Bound wordmark. The chest line reads The Nautical Division after refinement. The N Archive crest recovers NAVY and CLASSIC and the correct center N. Fine Kodak front letters are clearer; the lower K mark remains partly obscured by the hip pose. The wide editorial crop cuts off the footwear and the lowest portion of two garments."
+    },
+    "duo": {
+      "id": 47897825,
+      "before": {
+        "url": "https://mp.astria.ai/55ss609xv8l2p4ihvv0rp3bly1z0",
+        "dimensions": [
+          3712,
+          4608
+        ],
+        "sha256": "c7582356b4401b74ec05d20e3678550301f6691bf33eb338f46d8dd6d0e13faf"
+      },
+      "after": {
+        "url": "https://mp.astria.ai/p2ge9v8fvi1xmsv1qvbokahnpksm",
+        "dimensions": [
+          4488,
+          5571
+        ],
+        "sha256": "aec594e3f89adb1daf5ce2a89d2bf831d1eb15a6725e522a8cc4b5bb956149e4"
+      },
+      "cropGrid": [
+        840,
+        1043
+      ],
+      "details": {
+        "kodak-back": [
+          558,
+          252,
+          201,
+          217
+        ],
+        "archive-crest": [
+          240,
+          329,
+          126,
+          108
+        ]
+      },
+      "review": "The established Red Sox pose inspired the turned shoulder and baseball bat; the actual worn jacket is the exact Kodak item from the original brand packshots. The N Archive crest recovers NAVY and CLASSIC and several lines of heraldic geometry. The small Kodak bottom line is closer to the reference; its knitted characters still have uneven edges and the cuff patch remains partly turned away. The shoppers' catalog photos were used as reference inputs."
+    },
+    "observedAutomaticTranscripts": {
+      "bound": "The front detector transcribed the stylized script as ROUND on the Bound sweatshirt. Visual review confirmed the final cuff, chest and waistband matched the original Bound wordmark.",
+      "kodak": "The back detector proposed BOLD MOMENTS and an unrelated small line. The actual shop reference reads GOLD MOMENTS. Choose by visual inspection of the exact paired assets."
+    }
+  },
+  "workspace": {
+    "id": 896,
+    "name": "Articles"
+  },
+  "castingWorkspace": {
+    "id": 674,
+    "name": "Astria Models",
+    "people": [
+      {
+        "name": "Mateo",
+        "id": 5249737
+      },
+      {
+        "name": "Yuto",
+        "id": 5249731
+      },
+      {
+        "name": "Camille",
+        "id": 5226364
+      }
+    ]
+  },
+  "pins": [
+    {
+      "id": "736971926568449662",
+      "reference": "Bound Freddie navy set",
+      "read": "Three-quarter profile, gaze past the cup, lips occupied mid-sip and chin slightly raised. One elbow is out, the other shoulder is dropped toward the hand in the pocket. Amber acetate glasses, silver hoops, tiny colorful cup. Loose hair, soft outdoor sidelight, gray shutter texture.",
+      "use": "Pose and exact set. Shop gallery photographs are on model. Garment-focused crops were taken from the retailer's own front and detail photos.",
+      "url": "https://www.pinterest.com/pin/736971926568449662/"
+    },
+    {
+      "id": "473581717088915542",
+      "reference": "Beyond Closet N Archive navy sweatshirt",
+      "read": "Direct gaze with relaxed upper lids and slightly parted lips. Near-square shoulders, one arm long and the other hand in a pocket. Oxblood neckerchief, off-white underlayer, black wide leather shorts. Directional low-key light and paper posters.",
+      "use": "Pose and exact clothing. The black boxer shorts were matched by the two colored drawstring tips and related collection listing.",
+      "url": "https://www.pinterest.com/pin/473581717088915542/"
+    },
+    {
+      "id": "903464375267191418",
+      "reference": "The Wild Collective x Anthro Phillies cardigan",
+      "read": "Both forearms frame the forehead, one wrist held loosely by the other hand. Weight shifted, face turns away with a genuine toothy smile. The raised arms reveal the checkerboard sleeves and split front badges.",
+      "use": "Exact archived seller garment views recorded. Supports an arms-up or front/back example.",
+      "url": "https://www.pinterest.com/pin/903464375267191418/"
+    },
+    {
+      "id": "924926842242755172",
+      "reference": "The Wild Collective x Anthro Red Sox cardigan",
+      "read": "Back faces camera, hips loaded onto one leg, opposite knee relaxed. The model carries a baseball bat diagonally across her shoulders by one hand. Red cap, gray socks and red low tops. The large back intarsia reads as the hero.",
+      "use": "Pose reference. The pin leads to a reseller. An exact first-party packshot was not verified.",
+      "url": "https://www.pinterest.com/pin/924926842242755172/"
+    },
+    {
+      "id": "626633735695479143",
+      "reference": "Kodak Gold Moment Archiving Knit Zip-Up Jacket, ivory",
+      "read": "Product photo. Asymmetric front graphics, small sleeve patches, and raised knit texture provide detailed placement checks.",
+      "use": "Exact front and back sourced from the matching retail collection. The pink Kodak denim is an additional styling selection from the brand's own catalog.",
+      "url": "https://www.pinterest.com/pin/626633735695479143/"
+    },
+    {
+      "id": "371969250498751508",
+      "reference": "Lefties City Frequency campaign",
+      "read": "Chin dipped, shoulders relaxed, one hand presses into the hip while the other hangs low with a white paper cup. Black low-profile oval sunglasses, blue stripe collar, cuffs and shirttail showing, black bottoms. Flat light and a dry expression.",
+      "use": "Pose and accessories reference. Brand campaign image says Los Angeles 1997 and Melrose Campus. The pin leads to a brand homepage and an exact shop SKU was not verified.",
+      "url": "https://www.pinterest.com/pin/371969250498751508/"
+    }
+  ],
+  "wardrobe": [
+    {
+      "slug": "archive-top",
+      "name": "sweatshirt",
+      "title": "Beyond Closet N Archive Vintage Garment Cotton Sweatshirt — Navy",
+      "sources": [
+        "https://image.msscdn.net/thumbnails/images/prd_img/20250515/5115050/detail_5115050_17476497577056_big.jpg?w=1200",
+        "https://image.msscdn.net/thumbnails/images/prd_img/20250515/5115050/detail_5115050_17476497633927_big.jpg?w=1200"
+      ],
+      "captions": [
+        "front",
+        "back"
+      ],
+      "page": "https://www.musinsa.com/products/5115050",
+      "id": 6063277
+    },
+    {
+      "slug": "archive-boxers",
+      "name": "shorts",
+      "title": "Beyond Closet Handmade Detail Leather Half Boxer Pants — Black",
+      "sources": [
+        "https://image.msscdn.net/thumbnails/images/prd_img/20250515/5115078/detail_5115078_17478844232996_big.jpg?w=1200",
+        "https://image.msscdn.net/thumbnails/images/prd_img/20250515/5115078/detail_5115078_17478844287449_big.jpg?w=1200",
+        "https://image.msscdn.net/thumbnails/images/prd_img/20250515/5115078/detail_5115078_17478844465231_big.jpg?w=1200"
+      ],
+      "captions": [
+        "front",
+        "back",
+        "front detail"
+      ],
+      "page": "https://www.musinsa.com/products/5115078",
+      "id": 6063278
+    },
+    {
+      "slug": "kodak-knit",
+      "name": "jacket",
+      "title": "Kodak Gold Moment Archiving Knit Zip-Up Jacket — Ivory",
+      "sources": [
+        "https://image.msscdn.net/thumbnails/images/prd_img/20260128/5948203/detail_5948203_17697398296684_big.jpg?w=1200",
+        "https://image.msscdn.net/thumbnails/images/prd_img/20260128/5948203/detail_5948203_17697398298814_big.jpg?w=1200"
+      ],
+      "captions": [
+        "front",
+        "back"
+      ],
+      "page": "https://hilightbrands-kodak.co.kr/product/detail.html?product_no=9513",
+      "id": 6063279
+    },
+    {
+      "slug": "phillies-cardigan",
+      "name": "cardigan",
+      "title": "The Wild Collective x Anthro Philadelphia Phillies Cotton Cardigan",
+      "sources": [
+        "https://images.urbndata.com/is/image/Anthropologie/4277958300003_060_c3?$a15-pdp-detail-shot$&fit=constrain&fmt=webp&qlt=80&wid=1080",
+        "https://images.urbndata.com/is/image/Anthropologie/4277958300003_060_c2?$a15-pdp-detail-shot$&fit=constrain&fmt=webp&qlt=80&wid=1080"
+      ],
+      "captions": [
+        "front",
+        "back"
+      ],
+      "page": "https://www.anthropologie.com/shop/the-wild-collective-x-anthro-philadelphia-phillies-mlb-cotton-cardigan-sweater",
+      "id": 6063276
+    },
+    {
+      "slug": "bound-top",
+      "name": "sweatshirt",
+      "title": "Bound Freddie Grandad Collar Marine Sweatshirt — Navy",
+      "page": "https://wearebound.com/products/grandad-marine-sweatshirt-navy",
+      "captions": [
+        "front",
+        "front detail"
+      ],
+      "id": 6063281,
+      "sources": [
+        "https://wearebound.com/cdn/shop/files/BOUND_FREDDIE__1006.jpg?v=1781777693&width=1946",
+        "https://wearebound.com/cdn/shop/files/BOUND_FREDDIE__1002.jpg?v=1781777697&width=1946"
+      ],
+      "nativeCropBoxes": [
+        [
+          0,
+          267,
+          1946,
+          1960
+        ],
+        [
+          360,
+          310,
+          1280,
+          1150
+        ]
+      ]
+    },
+    {
+      "slug": "bound-shorts",
+      "name": "shorts",
+      "title": "Bound Freddie Sweat Shorts — Navy",
+      "page": "https://wearebound.com/products/freddie-sweat-shorts-navy",
+      "captions": [
+        "front",
+        "front detail"
+      ],
+      "id": 6063282,
+      "sources": [
+        "https://wearebound.com/cdn/shop/files/BOUND_FREDDIE__1030.jpg?v=1781777887&width=1946",
+        "https://wearebound.com/cdn/shop/files/BOUND_FREDDIE__1036.jpg?v=1781777882&width=1946"
+      ],
+      "nativeCropBoxes": [
+        [
+          215,
+          343,
+          1170,
+          1090
+        ],
+        [
+          210,
+          655,
+          1530,
+          1080
+        ]
+      ]
+    },
+    {
+      "slug": "kodak-pink",
+      "id": 6063280,
+      "title": "Kodak RGB Straight Denim Pants Women — Pink",
+      "name": "pants",
+      "page": "https://hilightbrands-kodak.co.kr/product/detail.html?product_no=11187&cate_no=492&display_group=1",
+      "sources": [
+        "https://hilightbrands-kodak.co.kr/web/product/extra/small/20260828/5fde622a1ea51a4a3190f4fc4c081e45.jpg",
+        "https://hilightbrands-kodak.co.kr/web/product/extra/small/20260828/af5b9b0ad6c34f637efabf7070716afe.jpg"
+      ],
+      "captions": [
+        "front",
+        "back"
+      ]
+    }
+  ],
+  "imageDirection": "Light 35mm-style grain is the intended photographic treatment. The pins establish pose, expression, the visible grain/softness, props, and layering. The original retailer product images establish wardrobe fidelity.",
+  "backViewScene": {
+    "id": 47897825,
+    "model": "Nano Banana 2 Pro",
+    "modelId": 4180298,
+    "resolution": "4K",
+    "aspectRatio": "4:5",
+    "text": "A single full-length fashion photograph of exactly two adults on the worn edge of a neighborhood baseball diamond. A low chain-link fence and pale gray-blue November sky, dull brick clubhouse at the far edge, no stadium crowd, quiet candid pause between actions. Modest off-axis front flash balanced with late cloudy daylight, slight falloff, fine 35mm-style grain, believable skin, restrained colors and enough shutter speed to resolve the knit and garment lettering. Camera waist height, portrait 4:5 with both pairs of shoes entirely shown. Subjects offset diagonally at different distances so shoulders and garments do not overlap.\n\nForeground right, the <faceid:5226364:1> woman wears the ivory <faceid:6063279:1> jacket and exact dusty-pink <faceid:6063280:1> pants. The camera sees a clear three-quarter back view. Weight on right leg, other knee loose, left hand holds a worn wooden baseball bat diagonally across the tops of her shoulders like an athlete off the field. The handle points down just outside her left silhouette; the bat stays above the jacket's large back print. Right arm relaxed low beside thigh. Chin turns toward her companion just enough for a slim line of profile, one mouth corner just lifting with a private almost-smile. Hair tucked into a worn dark red cap and pulled clear of the jacket back. Ivory ribbed hem and collar, soft loose pink denim, off-white crew socks and red low-profile retro trainers. The back-knit typography, the three outlined loops beneath, sleeve badges and graphic proportions match the actual back reference. The front graphics stay on the front of the garment.\n\nMidground left, the <faceid:5249731:1> man wears the exact washed navy N Archive <faceid:6063277:1> sweatshirt over a plain white short sleeve tee showing at the arms, and the exact wide black <faceid:6063278:1> shorts with the two tiny colored waist accents. A small oxblood bandanna at his neck and black crew socks with derby shoes. He faces the lens almost square with one arm loose alongside his thigh and the other hand just hooked inside the shorts pocket, feet at different angles. Reserved expression, lips very slightly parted, jaw loose, direct but heavy-lidded gaze. Golden chest crest and uneven wash intact. Editorial texture, a little wind, no matching smiles, no scripted interaction, no additional logos, no baseball graphics placed on the Kodak garment. --lynx"
+  },
+  "scene": {
+    "id": 47897823,
+    "model": "Nano Banana 2 Pro",
+    "modelId": 4180298,
+    "resolution": "4K",
+    "aspectRatio": "4:3",
+    "text": "One 4:3 adult street-fashion campaign photograph from an off-duty moment outside a small corner record shop, late-afternoon open shade. Use exactly three distinct featured adult models from the supplied references. Treat their gaze, tiny facial movements and weight distribution as individually directed. They're close enough to share a moment but separated at the shoulders and hips so each exact garment can be read. Slightly staggered distances, a modest low camera at about their lower chest height, full lower silhouettes visible with almost no headroom. Do not give all three the same gaze, expression, pose or hand placement.\n\nFrame left, slightly closer: the <faceid:5249737:1> man wears the exact navy <faceid:6063281:1> sweatshirt and matching exact <faceid:6063282:1> shorts. His torso faces almost front, chest open, but his head turns left in three-quarter profile, chin a touch up, eyes looking past the rim through translucent warm-amber square acetate sunglasses. He is taking a small sip. Right elbow flares outward to his right, right wrist bent gently, pinching the rim of a tiny bright yellow, teal and coral takeaway cup with just fingertips; cup touches lips, covering the lower middle of the face only. Left hand deep in the left shorts pocket, left shoulder lower, weight settled into left hip, other knee soft. Slight brow contraction on the far brow, relaxed jaw, two small silver hoops, unstyled curls. Keep the exact arched MARINE SPORTS CLUB, script Bound, fine lines under it, oval red cuff patch on the proper sleeve, and red-and-cream shorts waistband tab. Cup and forearm remain above and off to the side of the chest lettering. The waistband tab peeks under the sweatshirt at center. No check shirt layer on this outfit.\n\nCenter, half a step behind: the <faceid:5249731:1> man wears the exact washed navy short-sleeve <faceid:6063277:1> sweatshirt layered over a plain white short-sleeve T-shirt with the white sleeves visible, plus the exact black <faceid:6063278:1> shorts. A small oxblood silk bandanna wraps twice around his neck with a low tucked knot. He meets the camera through calm unsmiling eyes with heavy upper lids, lips quietly parted a few millimeters, chin level, right hand long and low along his thigh and left hand slipping just into his pocket, level shoulders and one foot a fraction forward. Tuck a little of the sweatshirt center hem so the black shorts waistband and two tiny contrasting drawstring-end details show. Preserve the golden arched N ARCHIVE print with its detailed yellow crest, authentic raglan seam and exact faded blue jersey. The shorts hang broad and straight with clear specular highlights from the real leather-like fabric. No sunglasses on him.\n\nFrame right: the <faceid:5226364:1> woman wears the exact ivory <faceid:6063279:1> jacket and the exact dusty-pink <faceid:6063280:1> pants. Closed zip to collarbone. Narrow black oval sunglasses with dark lenses, modest silver ring, hair naturally parted with a few strands lifted by wind, swept behind shoulders so it does not hide any knit graphics. She puts her left hand on her hip with wrist outside the garment, tilts chin down perhaps three degrees, lips loose and slightly parted, looks straight across the camera, one hip dropped, right leg extending diagonally as if a step just ended. Her right hand loosely holds wired headphones by the cord low outside her silhouette. The left and right jacket panels show their own distinct front artwork at original positions: blue KODAK with red Stadium, black 1996, tiny triangular badge, multicolor lower K, and the original sleeve patches. Maintain exact ribbed collar, ribbed cuffs, front pocket and ivory yarn texture. No added labels or text.\n\nTextured gray rolled steel and a dirty cream painted side wall, a cut-off orange poster and small streak of warm pavement highlight, ordinary urban location. Quiet negative space around faces. Soft daylight with direction from camera left, shadows under the brow and nose, no glamour light. Natural pores and hair flyaways. Subtle fine 35mm-style grain, restrained muted red and true navy, slightly warm highlights with detail, cool-gray shadows, record-shop street editorial with gentle background falloff. Crisply focused clothes and believable folds. No duplicated logos, typography gibberish, stylized border, fake light leaks, crowd, or overly symmetrical spacing. Crop just below the shoes. --lynx"
+  },
+  "publication": {
+    "release": "lynx-fashion-editorials-20261202-e7b165e775ae",
+    "previousRelease": "lynx-video-walkthroughs-20261201-7a7c4adbbfd6",
+    "url": "https://www.astria.ai/articles/lynx-product-details/",
+    "articleSha256": "e7b165e775aef4bfe0f730a3499f88b615510c3adf6d42de89758b69ccae07fa",
+    "imageSelection": "Selected the Bound cuff embroidery and N Archive crest for inspection against their retail source details. Retained the original full-frame pairs and the unresolved Kodak lettering as context.",
+    "media": [
+      "img/lynx/fashion-editorials/archive-crest-reference.webp",
+      "img/lynx/fashion-editorials/ball-field-after.webp",
+      "img/lynx/fashion-editorials/ball-field-before.webp",
+      "img/lynx/fashion-editorials/ball-field-detail-after.webp",
+      "img/lynx/fashion-editorials/ball-field-detail-before.webp",
+      "img/lynx/fashion-editorials/ball-field-poster.webp",
+      "img/lynx/fashion-editorials/bound-cuff-reference.webp",
+      "img/lynx/fashion-editorials/street-after.webp",
+      "img/lynx/fashion-editorials/street-before.webp",
+      "img/lynx/fashion-editorials/street-detail-after.webp",
+      "img/lynx/fashion-editorials/street-detail-before.webp",
+      "img/lynx/fashion-editorials/street-poster.webp",
+      "video/lynx/fashion-editorials/ball-field.mp4",
+      "video/lynx/fashion-editorials/street.mp4"
+    ],
+    "soundtrack": {
+      "workspace": 896,
+      "model": "MiniMax Music 3.0",
+      "promptId": 47900012,
+      "kind": "Original instrumental without voice-over"
+    },
+    "layoutFix": {
+      "release": "lynx-fashion-image-layout-20261202-4726300929bb",
+      "articleSha256": "4726300929bbf881e98d6cbbc04a1f35e96a0b6cc07d979bc8d756b529eca4f1",
+      "verifiedWidths": {
+        "desktopImageWidth": 648,
+        "mobileViewportWidth": 390,
+        "mobileImageWidth": 276.5
+      }
+    }
+  }
+}

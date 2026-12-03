@@ -72,7 +72,7 @@ A physical packshot establishes what the customer will receive. An AI production
 
 **Upfront disclosure:** this article is published by Astria and recommends Astria for controlled derivative production. It does not recommend replacing every physical capture with generated imagery.
 
-**Reviewed September 1, 2026.** GoPackshot is used as the representative managed studio because its public service description spans logistics, physical fashion capture, retouching, QA, and asset delivery. Its operational claims are vendor-reported.
+**Reviewed December 3, 2026.** GoPackshot is used as the representative managed studio because its public service description spans logistics, physical fashion capture, retouching, QA, and asset delivery. Its services page now also lists AI-assisted content production, including packshot-to-model try-on, so some studios offer both halves of the hybrid. Its operational claims are vendor-reported.
 
 <!-- truncate -->
 
@@ -120,7 +120,7 @@ That breadth matters. The difficult parts of ecommerce capture often happen befo
 - filenames, crops, aspect ratios, backgrounds, and channel rules must survive export;
 - rejected images need an owner and a correction path.
 
-GoPackshot publishes figures for color tolerances, peak capacity, studio setups, logistics, and integrations. Those are **vendor-reported claims**. A buyer should verify the exact service level for its category and region rather than treating the website as a contract.
+The same page now lists AI-powered content production and a packshot-to-model service alongside physical capture. If a studio offers both, apply the hybrid rules below inside that one contract: ask which deliverables are captured and which are generated. GoPackshot publishes figures for color tolerances, peak capacity, studio setups, logistics, and integrations. Those are **vendor-reported claims**. A buyer should verify the exact service level for its category and region rather than treating the website as a contract.
 
 The core advantage is accountability for physical truth. The weakness is the cost and delay of creating every possible derivative with people, samples, sets, and repeated post-production.
 

@@ -31,7 +31,7 @@ export const faqSchema = {
       name: "Which is better for AI fashion video?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Tellos is built video-first and publishes straight to Shopify, TikTok, and Meta. Astria carries an already-approved still into motion using a choice of current video options, so the campaign's casting and styling survive into the clip.",
+        text: "Tellos is built video-first, integrates with Shopify, and aims its clips at product pages, ads, and campaigns. Astria carries an already-approved still into motion using a choice of current video options, so the campaign's casting and styling survive into the clip.",
       },
     },
     {
@@ -66,7 +66,7 @@ export const faqSchema = {
   dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}
 />
 
-Tellos comes at AI fashion content from the storefront: product video that publishes to Shopify, TikTok, and Meta, photo generation alongside it, and a shoppable video layer with real conversion evidence behind it. Astria comes at it from the studio: a workspace where a brand's casting, styling, and art direction become a reusable system that produces the collection and everything downstream of it.
+Tellos comes at AI fashion content from the storefront: product video for Shopify product pages, ads, and campaigns, photo generation alongside it, and a shoppable video layer with real conversion evidence behind it. Astria comes at it from the studio: a workspace where a brand's casting, styling, and art direction become a reusable system that produces the collection and everything downstream of it.
 
 **The short answer:** Astria is the clear overall winner for fashion brands building a durable visual production capability. Choose Tellos when the priority is getting shoppable video onto a Shopify storefront and social feeds quickly.
 
@@ -104,18 +104,18 @@ We used six B2B buying questions: how creative direction is specified and reused
 | Casting and assets | Model swap across AI models supplied by the platform | Models across ages and body types, locations, poses, and reusable brand references | **Astria** |
 | Category coverage | Ecommerce apparel and product content, with beauty examples | Fashion-specific templates for apparel, beauty, jewelry, footwear, sports, luxury, and editorial | **Astria** |
 | Natural-looking people | Fabric movement and fit emphasized in generated output | Face-inpainting and refinement layer inside the production workflow | **Astria** |
-| Motion | Video-first: clips optimized for PDP, Reels, TikTok, and Meta Ads | Multiple current video options animate stills the brand already approved | **Astria** |
+| Motion | Video-first: clips for product pages, ads, and campaigns | Multiple current video options animate stills the brand already approved | **Astria** |
 | Team production | Not publicly detailed in the material reviewed | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
 | Collection scale | Bulk runs turn a catalog into clips, asset by asset | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
 | Commercial model for brands | Monthly generation balance for studio; storefront video priced by traffic tier | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Best fit | Ecommerce teams adding product video to a Shopify storefront and social feeds | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | The fastest route to storefront and social video | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 4, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Tellos: video-first content for the storefront
 
-Tellos positions itself as an AI fashion video and photo studio for ecommerce brands, with a blunt promise: no studios, no models, no production chaos. Upload flat-lay or mannequin shots, generate on-model images and video, and publish. Output is optimized for Shopify product pages, Instagram Reels, TikTok, and Meta Ads, and the Shopify integration is a few clicks rather than an engineering task.
+Tellos positions itself as an AI fashion video and photo studio for ecommerce brands, with a blunt promise: no studios, no models, no production chaos. Upload flat-lay or mannequin shots, generate on-model images and video, and publish. Output is aimed at product pages, ads, and campaigns, and the Shopify integration is a few clicks rather than an engineering task.
 
 Two capabilities stand out. Tellos advertises private AI models trained on a brand's style, fits, and visual language, which is a serious answer to consistency rather than a menu of presets. And its heritage in shoppable video shows: the company sells a storefront video layer priced by monthly traffic, separate from its generation studio.
 
@@ -137,7 +137,7 @@ Astria's public materials show a production base among brands and the profession
 
 Consider a footwear brand launching 40 styles. Each needs PDP stills, a detail shot, a short clip for the product page, paid-social cutdowns, and a campaign image for the seasonal landing page. Two colorways arrive late.
 
-With Tellos, the team uploads product shots and generates on-model stills and clips, then publishes them to Shopify and social with formats already sized per channel. For the video job specifically this is efficient, and the storefront layer means the clips are not just assets but merchandising. What the workflow does not carry is the creative decision. The campaign image, the lookbook treatment, and the late colorways each start again from generation choices, and the brand's visual language lives in a trained model plus whatever the operator remembers.
+With Tellos, the team uploads product shots and generates on-model stills and clips, then pushes them to the Shopify storefront and into ads. For the video job specifically this is efficient, and the storefront layer means the clips are not just assets but merchandising. What the workflow does not carry is the creative decision. The campaign image, the lookbook treatment, and the late colorways each start again from generation choices, and the brand's visual language lives in a trained model plus whatever the operator remembers.
 
 With Astria, the team establishes casting, styling, lighting, crop, and format once and approves it. The 40 styles run against that treatment; the late colorways inherit it; the campaign image and the social crops are extensions of the same direction rather than separate jobs. When the clip is generated, it animates a still the brand already signed off, which is why the motion looks like the campaign instead of adjacent to it.
 
@@ -170,8 +170,8 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate acros
 ## Choose Tellos if...
 
 - Shoppable video on a Shopify storefront is the outcome you are buying.
-- Product video for TikTok, Reels, and Meta Ads is the bulk of your content need.
-- You want channel-sized outputs published without a separate editing step.
+- Product video for ads and social is the bulk of your content need.
+- You want product video on your Shopify storefront without a separate editing step.
 - A conversion metric on the product page matters more than a campaign that reads as one shoot.
 
 ## Choose Astria if...
@@ -200,7 +200,7 @@ Yes, for AI fashion photo and video generation. They diverge on what happens aro
 
 ### Which is better for AI fashion video?
 
-Tellos is built video-first and publishes straight to Shopify, TikTok, and Meta. Astria carries an already-approved still into motion using a choice of current video options, so the campaign's casting and styling survive into the clip.
+Tellos is built video-first, integrates with Shopify, and aims its clips at product pages, ads, and campaigns. Astria carries an already-approved still into motion using a choice of current video options, so the campaign's casting and styling survive into the clip.
 
 ### Do brand-trained AI models solve consistency?
 
@@ -220,7 +220,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 4, 2026. Key sources include Tellos's homepage, its AI video studio page, its [pricing page](https://www.jointellos.com/pricing) covering studio balances and traffic-tiered storefront plans, and its [Inglot brand story](https://www.jointellos.com/brand-stories/inglot), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include Tellos's homepage and product pages, its [pricing page](https://www.jointellos.com/pricing) covering studio balances and traffic-tiered storefront plans, and its [Inglot brand story](https://www.jointellos.com/brand-stories/inglot), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model libraries, and workflow support can change. Confirm current terms and test representative products before making a production decision.
 

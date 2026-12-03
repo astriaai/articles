@@ -189,6 +189,12 @@ Head-to-head assessments of the main platforms are collected under [comparisons]
 - **Jewelry** and **footwear**, which have their own conventions — [AI jewelry photography](./ai-jewelry-photography.md), [AI footwear photography](./ai-footwear-photography.md)
 - **Motion** — [AI fashion film](./ai-fashion-film-guide.md)
 
+## Carry an approved direction into a collection
+
+**Workflow update October 11, 2026.** Store the selected casting, light, setting, styling, and shot rules as a treatment. New products should bring their own references into that direction. A late-arriving SKU still needs a pilot and comparison against the selected collection images.
+
+Use fashion collection production to branch the treatment into lookbook, PDP, and campaign work. Use campaign iteration with ChatGPT and Astria to develop and refine the direction, and the collaborative AI studio guide to assign product review, creative approval, and delivery ownership.
+
 ## Frequently asked questions
 
 ### What is an AI fashion photoshoot?

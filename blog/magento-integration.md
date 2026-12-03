@@ -14,6 +14,15 @@ keywords:
   - upload AI images to Magento
 ---
 
+<!-- truncate -->
+
+<figure className="benchmark-card--source" style={{margin: '1.5rem 0'}}>
+  <video controls muted playsInline preload="metadata" poster="/articles/video/magento-integration/connect-poster.webp" aria-label="Screencast: connecting a Magento store to Astria" style={{display: 'block', width: '100%', height: 'auto', borderRadius: '12px'}}>
+    <source src="/articles/video/magento-integration/connect-magento.mp4" type="video/mp4" />
+  </video>
+  <figcaption>About a minute · silent screencast with numbered steps.</figcaption>
+</figure>
+
 Connect your Magento store to Astria to:
 
 1. **Import products** as references, with their colors and variants.
@@ -22,8 +31,6 @@ Connect your Magento store to Astria to:
 
 Works with Magento Open Source 2.4, Adobe Commerce 2.4 and Mage-OS.
 
-<!-- truncate -->
-
 **Before you start**
 
 - You need a Magento admin user that can add integrations (**System › Extensions › Integrations**).
@@ -31,13 +38,6 @@ Works with Magento Open Source 2.4, Adobe Commerce 2.4 and Mage-OS.
 - In Astria, you need to be the owner of the workspace you connect the store to.
 
 ## Connect your store
-
-<figure className="benchmark-card--source" style={{margin: '1.5rem 0'}}>
-  <video controls muted playsInline preload="metadata" poster="/articles/video/magento-integration/connect-poster.webp" aria-label="Screencast: connecting a Magento store to Astria" style={{display: 'block', width: '100%', height: 'auto', borderRadius: '12px'}}>
-    <source src="/articles/video/magento-integration/connect-magento.mp4" type="video/mp4" />
-  </video>
-  <figcaption>About a minute · silent screencast with numbered steps.</figcaption>
-</figure>
 
 The connection takes five steps, half in Astria and half in the Magento admin.
 

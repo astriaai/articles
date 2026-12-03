@@ -14,7 +14,7 @@ keywords:
   - custom image model API
 ---
 
-*Originally published September 2024 by Jayesh Gulani. Reviewed August 2026 — see [What changed since 2024](#what-changed-since-2024) at the end for the current model line-up.*
+*Originally published September 2024 by Jayesh Gulani. Reviewed December 3, 2026 — see [What changed since 2024](#what-changed-since-2024) at the end for the current model line-up.*
 
 ## Introduction to FLUX.1
 
@@ -264,7 +264,7 @@ FLUX.1, especially when fine-tuned, provides a powerful tool for creators and de
 
 This guide still describes the fine-tuning flow accurately — you upload images, POST a tune, and generate against it — but the model landscape moved on considerably. Read it for the API mechanics, not the model recommendations.
 
-- **The FLUX line advanced.** FLUX.1 [Pro], [Dev], and [Schnell] have been joined by newer releases, including FLUX.2 Pro. The `branch` and `model` parameters shown below still work; check the current list before hardcoding one.
+- **The FLUX line advanced.** FLUX.1 [Pro], [Dev], and [Schnell] have been joined by newer releases, including FLUX.2 Pro and, on October 1, 2026, Black Forest Labs' FLUX 3 Image, which is available in the Astria composer for generation and editing. The `flux1` training branch shown in the code above is still documented in the API reference, and Flux.1 dev is still listed in Astria's model gallery. Astria now treats Flux.1 as a legacy route, so check the current list before hardcoding one.
 - **Gemini-branch references removed the training wait.** For many use cases you no longer need to train a LoRA at all — a reference can be created instantly from a handful of images and used the same way in prompts.
 - **Editing models joined the line-up.** Nano Banana and Seedream handle instruction-based edits (background swap, object removal, colour change) that previously required inpainting or a second pass.
 - **Check current terms.** Use [current pricing](https://www.astria.ai/pricing) for API rates and any available offers.

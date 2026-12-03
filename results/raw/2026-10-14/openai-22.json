@@ -1,0 +1,164 @@
+{
+  "id": "resp_086596ae69cb75fa016acf9d2ed55487d2987aedde43d84b2e",
+  "object": "response",
+  "created_at": 1791991086,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991090,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_086596ae69cb75fa016acf9d2f04cc87d29bb606f67bb91240",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Why do my AI product photos look good but show a slightly different product?"
+        ],
+        "query": "Why do my AI product photos look good but show a slightly different product?"
+      }
+    },
+    {
+      "id": "msg_086596ae69cb75fa016acf9d30449887d2a17bcc5fad2aa002",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 672,
+              "start_index": 567,
+              "title": "Why AI Product Photos Don't Match the Real Product",
+              "url": "https://nightjar.so/blog/why-ai-product-photos-dont-match-real-product?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 970,
+              "start_index": 879,
+              "title": "ORALAB | Why Do AI Product Photos Look Fake? Causes & Fixes",
+              "url": "https://www.oralab.ai/blog/why-ai-product-photos-look-fake?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1405,
+              "start_index": 1278,
+              "title": "Why AI Product Photography Still Doesn't Feel Like Real Photography | HackerNoon",
+              "url": "https://hackernoon.com/why-ai-product-photography-still-doesnt-feel-like-real-photography?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1668,
+              "start_index": 1571,
+              "title": "Why Your AI Product Photos Look Fake (and How to Fix It)",
+              "url": "https://www.slashlink.io/blog/why-ai-product-photos-look-fake?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1928,
+              "start_index": 1823,
+              "title": "Why AI Product Photos Don't Match the Real Product",
+              "url": "https://nightjar.so/blog/why-ai-product-photos-dont-match-real-product?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2157,
+              "start_index": 2060,
+              "title": "Why Your AI Product Photos Look Fake (and How to Fix It)",
+              "url": "https://www.slashlink.io/blog/why-ai-product-photos-look-fake?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "When your AI-generated product photos look visually appealing but depict a slightly different product, it’s usually due to mismatches in *product fidelity*—and understanding this can help you fix the problem efficiently.\n\nKey reasons behind the mismatch:\n\n• **Product fidelity drift**: AI models often generate a plausible version of a product rather than an exact replica. Logos, labels, stitching, or shapes may shift subtly—perhaps a watch has extra numerals or a bottle's silhouette changes—because the model is guessing rather than copying your specific product ([nightjar.so](https://nightjar.so/blog/why-ai-product-photos-dont-match-real-product?utm_source=openai)).\n\n• **Texture, reflections, and lighting inconsistencies**: The model may produce smooth textures, incorrect reflections, or inconsistent lighting, making the product appear unrealistic or slightly altered ([oralab.ai](https://www.oralab.ai/blog/why-ai-product-photos-look-fake?utm_source=openai)).\n\n• **Visual-but-not-physical coherence**: AI models aim to generate images that *look* like photos, not to recreate the physics of lighting, shadow, and material. This can result in a photo that looks good at a glance but fails on close inspection—edges, contact shadows, and reflections may be subtly off ([hackernoon.com](https://hackernoon.com/why-ai-product-photography-still-doesnt-feel-like-real-photography?utm_source=openai)).\n\nTo improve accuracy:\n\n1. **Start from a real photo** of your product (not a textual prompt alone). Use AI to adjust background or scene, not to redraw the product ([slashlink.io](https://www.slashlink.io/blog/why-ai-product-photos-look-fake?utm_source=openai)).\n2. **Use multiple clear reference shots** and specify exact details—colors, logos, proportions—in your prompt or input so the model has a factual anchor ([nightjar.so](https://nightjar.so/blog/why-ai-product-photos-dont-match-real-product?utm_source=openai)).\n3. **Review outputs carefully**, zooming in on logos, textures, and edges. Discard any generation where the product details drift ([slashlink.io](https://www.slashlink.io/blog/why-ai-product-photos-look-fake?utm_source=openai)).\n\nBy tightly controlling the input and reviewing output detail by detail, you can maintain the polished look of AI while ensuring the product shown matches exactly what you’re selling.\n\nLet me know if you'd like workflow tools or services suited for maintaining product fidelity in AI-generated catalog imagery!"
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17517,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 490,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 18007
+  },
+  "user": null,
+  "metadata": {}
+}

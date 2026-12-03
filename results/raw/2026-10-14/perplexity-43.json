@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991228-5U5oJgqXdbM08MdauDJM",
+  "object": "chat.completion",
+  "created": 1791991228,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "A good workflow is to make product photos **template-driven and batch-based** so each new collection follows the same steps from intake to publish. The core pattern is: **identify what changed, define the new visual rule, apply it in bulk, review exceptions, and republish**.[6]\n\nA practical setup looks like this:\n\n- **Standardize inputs first:** keep original packshots in a DAM or product library, organized by SKU, variant, category, and campaign, so new collections can be imported without rebuilding everything manually.[1][8]\n- **Create reusable style rules:** document approved specs for background, framing, padding, shadows, crop ratio, and output sizes once, then reuse those settings across the catalog.[5][10]\n- **Process in batches:** apply the same edits to groups of images with similar needs, such as background cleanup, resizing, shadowing, or color-variant creation, instead of editing each photo one by one.[4][7][9]\n- **Use a review gate:** inspect a sample batch and then the full set for color accuracy, logos, materials, cropping, and variant matching before anything goes live.[7][10]\n- **Publish through sync, not re-uploading:** connect your ecommerce platform or PIM/DAM so updated images can be pushed directly to listings and synced when a collection changes.[2][11][19]\n\nIf you want this to run smoothly every drop, build it around a simple checklist:\n\n- ingest source images\n- assign SKU/variant mapping\n- apply the approved template\n- generate channel-specific exports\n- QA the results\n- publish and log exceptions for the next collection\n\nFor teams on Shopify, tools that support batch editing and direct sync can reduce the manual export-resize-reupload cycle substantially.[2] For larger catalogs, a catalog-wide standardization workflow is especially useful because it lets you update only the new or noncompliant assets while keeping the rest consistent.[5][15]\n\nIf you want, I can turn this into a one-page SOP for your team or a workflow specifically for Shopify, WooCommerce, or a PIM/DAM setup.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/ai-product-photography/furniture",
+              "title": "www.photoroom.com · ai-product-photography · furnitureAI Product Photography for Furniture Brands | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/use-cases/sell-on-shopify",
+              "title": "Publish high-converting listings on Shopify with Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://wordpress.org/plugins/fotogenic-ai/",
+              "title": "Fotogenic AI – Product Image Generator for WooCommerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/batch",
+              "title": "Batch Photo Editor: Edit Your Product Photos in Bulk - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/product-catalog-image-standardization",
+              "title": "Tips for e‑commerce product catalog image standardization",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-bulk-edit-product-images-e-commerce",
+              "title": "How to Bulk Edit Product Images for E‑commerce - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/edit-product-images",
+              "title": "www.photoroom.com · blog · edit-product-imagesHow to edit product photos faster without losing quality",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/product-catalog",
+              "title": "Create, Manage, and Publish Product Catalogs with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/use-cases/catalog-images",
+              "title": "Bulk product photo editing for high-volume catalogs - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-create-consistent-product-images-across-categories",
+              "title": "How to create consistent product images across catalog ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/integrations/shopify",
+              "title": "Photoroom for Shopify App and Integration for Product Images ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://community.shopify.com/t/how-long-does-processing-new-product-photos-actually-take-you/622024",
+              "title": "How long does processing new product photos actually ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/create-bulk-product-image-workflow.html",
+              "title": "How to Create a Bulk Product Image Workflow for Ecommerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixelbin.io/blog/bulk-editing-workflow-for-seller",
+              "title": "Bulk edit product images faster: workflow for sellers",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-create-repeatable-product-image-workflow",
+              "title": "How to Create a Repeatable Product Image Workflow - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://nightjar.so/blog/ai-product-photography-workflow-one-shot-to-full-catalog",
+              "title": "AI Product Photography Workflow for a Full Catalog - Nightjar.so",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/115603781-how-to-color-correct-product-images-in-adobe-lightroom-and-minimize-returns",
+              "title": "How to batch edit in Lightroom...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://novabrand.ai/blog/how-to-create-product-photos-with-ai",
+              "title": "How to Create Product Photos With AI (Full 2026 Workflow)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.acquia.com/blog/pim-workflow",
+              "title": "How Creating a PIM Workflow Improves Efficiency - Acquia",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/essential-guide-to-product-photography-workflow",
+              "title": "Essential Guide to Product Photography Workflow in 2025",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 447,
+    "total_tokens": 506,
+    "cost": 0.01288,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01288,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.012703
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "start": 0,
+    "end": 29,
+    "label": "Open the photo with the pale trousers. Click Darkroom.",
+    "point": [
+      1174,
+      542
+    ],
+    "at": 1.8
+  },
+  {
+    "start": 29,
+    "end": 50,
+    "label": "Scroll down the editing panel to Color match.",
+    "point": null,
+    "at": 0.45
+  },
+  {
+    "start": 50,
+    "end": 70,
+    "label": "Expand Color match.",
+    "point": [
+      1021,
+      298
+    ],
+    "at": 0.9
+  },
+  {
+    "start": 70,
+    "end": 96,
+    "label": "Click Add area to open the photo and its product references.",
+    "point": [
+      1130,
+      341
+    ],
+    "at": 0.95
+  },
+  {
+    "start": 96,
+    "end": 126,
+    "label": "In Photo, click the pale denim on the left thigh.",
+    "point": [
+      219,
+      481
+    ],
+    "at": 1.25
+  },
+  {
+    "start": 126,
+    "end": 158,
+    "label": "In Reference, click the indigo denim to set the target color.",
+    "point": [
+      678,
+      335
+    ],
+    "at": 1.35
+  },
+  {
+    "start": 158,
+    "end": 186,
+    "label": "Check the blue across both legs, then click Done.",
+    "point": [
+      551,
+      42
+    ],
+    "at": 2.15
+  },
+  {
+    "start": 186,
+    "end": 210,
+    "label": "Try Amount 50 for a softer correction.",
+    "point": [
+      1096,
+      385
+    ],
+    "at": 1
+  },
+  {
+    "start": 210,
+    "end": 232,
+    "label": "Return Amount to 100 for the full correction.",
+    "point": [
+      1096,
+      359
+    ],
+    "at": 0.8
+  },
+  {
+    "start": 232,
+    "end": 258,
+    "label": "Set Tone to 0 to keep the lightness of the original trousers.",
+    "point": [
+      1231,
+      359
+    ],
+    "at": 0.95
+  },
+  {
+    "start": 258,
+    "end": 282,
+    "label": "Return Tone to 100 to match the darker indigo reference.",
+    "point": [
+      1231,
+      359
+    ],
+    "at": 0.9
+  },
+  {
+    "start": 282,
+    "end": 300,
+    "label": "Scroll down to compare the result.",
+    "point": null,
+    "at": 0.55
+  },
+  {
+    "start": 300,
+    "end": 344,
+    "label": "Hold Before to see the pale denim. Release to see the indigo.",
+    "point": [
+      1025,
+      689
+    ],
+    "at": 1
+  },
+  {
+    "start": 344,
+    "end": 373,
+    "label": "Click PNG to download the corrected photo.",
+    "point": [
+      1020,
+      650
+    ],
+    "at": 1.25
+  }
+]

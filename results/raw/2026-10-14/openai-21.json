@@ -1,0 +1,164 @@
+{
+  "id": "resp_02f6ab553276cb45016acf9d29b2b087d29ec87bfe66f02b1a",
+  "object": "response",
+  "created_at": 1791991081,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991085,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_02f6ab553276cb45016acf9d29e34087d28129aeb8df4fbd6d",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How do I stop AI from changing the print or buttons on the clothes in my photos?"
+        ],
+        "query": "How do I stop AI from changing the print or buttons on the clothes in my photos?"
+      }
+    },
+    {
+      "id": "msg_02f6ab553276cb45016acf9d2b3f4087d2898cd894cda91c58",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 588,
+              "start_index": 478,
+              "title": "Stop AI Changing Clothing Details: Buttons, Hems, Stitching | Photta",
+              "url": "https://www.photta.app/blog/how-to-prevent-ai-from-changing-clothing-details?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 990,
+              "start_index": 880,
+              "title": "Stop AI Changing Clothing Details: Buttons, Hems, Stitching | Photta",
+              "url": "https://www.photta.app/blog/how-to-prevent-ai-from-changing-clothing-details?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1394,
+              "start_index": 1278,
+              "title": "Why AI Changes Clothing Logos and Prints—and How to Review the Result",
+              "url": "https://fashionvisualkit.com/guides/preserve-logos-and-prints-ai-fashion?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1722,
+              "start_index": 1625,
+              "title": "How to Preserve Logos and Labels in AI Product Photos",
+              "url": "https://www.rasgo.ai/blog/preserve-logos-labels-ai-product-photos?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2096,
+              "start_index": 1980,
+              "title": "Why AI Changes Clothing Logos and Prints—and How to Review the Result",
+              "url": "https://fashionvisualkit.com/guides/preserve-logos-and-prints-ai-fashion?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2462,
+              "start_index": 2380,
+              "title": "AI Product Fixer: Fix Product Inaccuracies Automatically | Photoroom",
+              "url": "https://www.photoroom.com/tools/product-fixer?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s a practical and balanced guide (~300 words) to help you prevent AI from altering prints, buttons, or other details on clothes in your photos—based on the latest insights as of October 2026:\n\n•  Begin with high-quality, detailed source images:  \n  - Capture the garment flat, square, in focus, with even lighting to clearly show buttons, prints, labels, and trims. Include both front and back views, plus close‑ups of small details. This gives the AI minimal “guesswork.” ([photta.app](https://www.photta.app/blog/how-to-prevent-ai-from-changing-clothing-details?utm_source=openai))  \n\n•  Proceed with controlled, incremental edits:  \n  - Change only one variable per image—first the model placement, then the pose, then the background—so you can trace which change might distort the clothing details. Compare each result to your reference image to catch alterations early. ([photta.app](https://www.photta.app/blog/how-to-prevent-ai-from-changing-clothing-details?utm_source=openai))  \n\n•  Supply exact references and protect important areas:  \n  - Provide a sharp close‑up of the logo or print and clearly label which region must remain unchanged. Use masking or region-based editing tools to restrict AI updates to background or context, not the garment or its prints. ([fashionvisualkit.com](https://fashionvisualkit.com/guides/preserve-logos-and-prints-ai-fashion?utm_source=openai))  \n\n•  Avoid vague or broad prompts:  \n  - Don’t ask the AI to “improve” or “make premium”—it may recreate, alter, or invent details. Instead, write targeted instructions like “preserve the logo exactly; edit only the background.” ([rasgo.ai](https://www.rasgo.ai/blog/preserve-logos-labels-ai-product-photos?utm_source=openai))  \n\n•  Use post-generation corrections when needed:  \n  - If a print or logo is distorted, instead of regenerating the whole image, repair that area using compositing—overlaying the correct artwork or masking in the original detail—so the rest stays intact. ([fashionvisualkit.com](https://fashionvisualkit.com/guides/preserve-logos-and-prints-ai-fashion?utm_source=openai))  \n\nAdditionally, for e‑commerce workflows, tools like Photoroom’s AI Product Fixer can detect misrendered logos or text and allow fast, targeted corrections. In tests, logo/text errors occurred in around 20% of generations, but Product Fixer enables fixes without full regeneration. ([photoroom.com](https://www.photoroom.com/tools/product-fixer?utm_source=openai))  \n\nBy combining clean source images, incremental edits, precise prompting, and selective post-edit repair, you’ll dramatically reduce AI-driven distortion of clothing details in your photos."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17476,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 559,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 18035
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -1,0 +1,201 @@
+{
+  "id": "gen-1791991060-8393uTw86RTT9JTuf00u",
+  "object": "chat.completion",
+  "created": 1791991060,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The **easiest way** is to use an **AI packshot-to-on-model tool** that turns your existing shoe packshots into worn images without a new photoshoot.[2][7] These tools are built to place the shoe on a model or create an on-foot look from a clean source image, which is the fastest path if you only have packshots.[2][4]\n\nIf you want the simplest practical workflow, use this approach:\n\n- Start with a **clean packshot** that shows the full shoe clearly, ideally from the side or three-quarter angle, with the toe, heel, sole, and closure visible.[1][6]\n- Upload it to an **AI footwear on-model / virtual try-on** service, then choose a model pose, skin tone, and scene that matches your brand.[2][7]\n- Export at least one **on-foot image** for lifestyle context, but keep the original packshot in the gallery so shoppers can verify the actual product.[4][5]\n- If the shoe has important details like laces, straps, logos, or heel shape, keep a few **detail shots** too, because AI worn images should not replace evidence images for exact construction.[5][11]\n\nWhy this is the best option: footwear sellers and image guides consistently recommend showing shoes worn for scale and styling, but also keeping accurate product views so customers can confirm shape, material, and fit-related details.[5][9][13] Zalando’s guide also notes that a proper shoe image should fully show the shoe, and styling should reflect how it looks when worn.[1]\n\nIf you do not want AI, the next easiest fallback is a **composite mockup**: cut out the packshot, place it over a foot or model silhouette in editing software, and use shadows to make it feel worn. That is faster than a full shoot, but it usually looks less realistic than AI on-model generation.[12][14]\n\nIf you want, I can also suggest the **best workflow for Shopify**, or compare **AI on-model vs manual Photoshop mockups**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://partner.zalando.com/university/article/shoes-image-guide",
+              "title": "Shoes image guide - Zalando Partner",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/blog/best-ai-footwear-product-photography-tools",
+              "title": "7 best AI footwear product photography tools (2026 guide)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://packshot-chaussure.fr/blog/packshot-chaussure-guide-complet",
+              "title": "Guide Complet Photo Produit 2026 - Packshot Chaussure",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://snappyit.ai/blog/virtual-shoe-try-on-shopify-alternative",
+              "title": "How to Add Virtual Shoe Try-On to Your Shopify Store Without Paying for AR | Snappyit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://snappyit.ai/blog/best-virtual-try-on-apps-for-shoes",
+              "title": "Best Virtual Shoe Try-On Apps for Sellers in 2026: AR Widgets ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fotogenic.ai/footwear-product-photography/",
+              "title": "Footwear Product Photography | Fotogenic AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.kaptured.ai/p/footwear-flat-lay-to-model/",
+              "title": "AI Footwear Packshot to On-Model Photos | Kaptured.AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://rendery3d.com/industry/footwear-packaging-shots",
+              "title": "Packaging Photography for Footwear That Builds Buyer Trust",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.kaptured.ai/guides/footwear-photography/",
+              "title": "Footwear Photography Guide — Sole, Stitching & AI Workflows ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fibbl.com/shoe-photography-ideas-for-footwear-brands/",
+              "title": "21 Scalable Shoe Photography Ideas for Modern Footwear Brands",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://acquireconvert.com/fashion-photography/shoe-product-photography/",
+              "title": "Shoe Product Photography Tips for Ecommerce (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fixthephoto.com/shoe-photography.html",
+              "title": "Footwear Photography: Ideas, Props & Setup Examples",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixpix.com/blog/footwear-ecommerce-product-image-guide",
+              "title": "How to create product images for footwear e‑commerce? A ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/how-photograph-shoes",
+              "title": "A guide to shoes product photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.alfreya.com/en/industries/footwear-accessories",
+              "title": "Footwear & Accessories · Industries",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://partner.zalando.com/university/article/premium-designer-image-guide",
+              "title": "Premium/Designer image guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/au/blog/shoe-photography",
+              "title": "How to Take Pictures of Shoes: 10 Steps",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 443,
+    "total_tokens": 502,
+    "cost": 0.01282,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01282,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.012643
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

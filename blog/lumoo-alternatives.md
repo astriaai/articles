@@ -58,7 +58,7 @@ If Lumoo Air is on your shortlist, compare **WearView for focused on-model work,
 
 This guide is for buyers considering several alternatives. The [Astria vs Lumoo comparison](./astria-vs-lumoo-fashion-ai.md) covers the two-product decision in more depth.
 
-**Disclosure:** this guide is published by Astria. Reviewed September 5, 2026 against public vendor material; no controlled image-quality or cost benchmark was run. Workflow recommendations are our interpretation, not measured vendor rankings.
+**Disclosure:** this guide is published by Astria. Reviewed December 3, 2026 against public vendor material; no controlled image-quality or cost benchmark was run. Workflow recommendations are our interpretation, not measured vendor rankings.
 
 <!-- truncate -->
 
@@ -83,7 +83,7 @@ This is deliberately a short list. Adding ten nearly identical generators makes 
 
 ## WearView: compare the on-model workflow
 
-WearView's [plan page](https://www.wearview.co/pricing) lists product-to-model, consistent model generation, and pose control on Lite. Pro adds model swap, ghost mannequin, video, and five team members; Advanced lists fifteen team members. API access is presented under Enterprise. These make WearView a relevant candidate for a team concentrating on garment presentation.
+WearView's [plan page](https://www.wearview.co/pricing) lists on-model photos, a pose changer, model swap, and ghost mannequin on every plan. Building your own consistent AI model, short videos, and teammates start on Pro, with team size rising on higher tiers; API access is offered on request, and Enterprise adds a dedicated contact and custom volumes. These make WearView a relevant candidate for a team concentrating on garment presentation.
 
 **The evaluation:** choose one recurring face and a fixed pose brief. Produce several garments, then add a new colorway. Compare face continuity, garment silhouette, and how much manual correction the operator needs. Test your own inputs; product-page examples do not establish performance on sheer fabric, unusual sleeves, or small prints.
 
@@ -91,11 +91,11 @@ WearView's [plan page](https://www.wearview.co/pricing) lists product-to-model, 
 
 ## FASHN: evaluate try-on and integration separately
 
-FASHN offers a web app and a developer API. Its [API documentation](https://docs.fashn.ai/) covers try-on, product-to-model, model creation, editing, and image-to-video endpoints. This is useful when the job includes integrating generation into a service, rather than operating only a visual editor.
+FASHN offers a web app and a developer API. Its [API documentation](https://docs.fashn.ai/) covers try-on, product-to-model, model creation, model swap, editing, reframing, background removal, and image-to-video endpoints, plus an agent endpoint that accepts plain-language requests. This is useful when the job includes integrating generation into a service, rather than operating only a visual editor.
 
 **The evaluation:** give the developer and creative reviewer the same test set. Require a successful garment transfer, a useful response to an invalid input, retrieval of the output, and a repeat run without losing the product identifier. An attractive manual result alone does not prove the automated workflow is ready.
 
-**The tradeoff:** API integration requires someone to own input preparation, error handling, output storage, and review. If no one will maintain those parts, evaluate the app first. Its [pricing page](https://fashn.ai/pricing) distinguishes app and developer pricing, and notes that tool costs rise with settings. Daily credits expire within their daily window, so they should not be treated as a single allowance available on launch day.
+**The tradeoff:** API integration requires someone to own input preparation, error handling, output storage, and review. If no one will maintain those parts, evaluate the app first. Its [pricing page](https://fashn.ai/pricing) distinguishes app subscriptions from pay-per-credit developer usage. Higher app plans add daily bonus credits on top of the monthly allowance; check how those roll over before treating them as a single allowance available on launch day.
 
 If “try-on” means a shopper-facing experience rather than images prepared by your team, read [virtual try-on for fashion brands](./virtual-try-on-for-fashion-brands.md) before comparing plans. The [FASHN comparison](./astria-vs-fashn-fashion-ai.md) covers its overlap with Astria.
 
@@ -149,7 +149,7 @@ A plausible generated view is not evidence of the product's real construction. S
 
 ## Sources and methodology
 
-Sources linked beside the claims are first-party product pages, published plan terms, and API documentation checked on September 5, 2026. Lumoo Air's rendered product page was also inspected directly because the page's content was not fully available in the text fetch. Use the linked pricing page for current Lumoo plans and confirm checkout terms before purchase.
+Sources linked beside the claims are first-party product pages, published plan terms, and API documentation checked on December 3, 2026. Lumoo Air's rendered product page was also inspected directly because the page's content was not fully available in the text fetch. Use the linked pricing page for current Lumoo plans and confirm checkout terms before purchase.
 
 We did not run paid-account trials or independently verify vendor quality claims. The test brief and cost calculation are evaluation tools, not evidence of a vendor's results. Cover imagery is an editorial illustration, not a sample from any compared platform.
 

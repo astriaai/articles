@@ -21,7 +21,9 @@ The earlier weak-source evidence has been removed. This article now makes its mo
 
 <!-- truncate -->
 
-<aside className="astria-article-cta" aria-label="Generate with Seedream 5"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Matched 2K reference test</p><h2 className="astria-article-cta__title">Test the complete look in Seedream</h2><p className="astria-article-cta__copy">Keep the identity, garment, accessory, brief, ratio, and output count fixed.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/best-ai-image-models-fashion"><span>Compare models</span><span aria-hidden="true">→</span></a></div></aside>
+<aside className="astria-article-cta" aria-label="Generate with Seedream"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Matched 2K reference test</p><h2 className="astria-article-cta__title">Test the complete look in Seedream</h2><p className="astria-article-cta__copy">Keep the identity, garment, accessory, brief, ratio, and output count fixed.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/best-ai-image-models-fashion"><span>Compare models</span><span aria-hidden="true">→</span></a></div></aside>
+
+**Update, December 3, 2026:** Seedream 5.0 Pro (Astria model `5236038`), the model tested here, is no longer listed in Astria's live model catalog. The current ByteDance options in Astria's catalog are **Seedream 5.5** and Seedream 4.5. The result below is a dated September 2026 finding; we have not re-run this brief on Seedream 5.5, so its result should not be read as a Seedream 5.5 benchmark.
 
 ## The complete input reference set
 
@@ -61,6 +63,6 @@ It is not a product-exact reconstruction. The garment's folds and belt wrap chan
 
 ## Bottom line
 
-Seedream 5 Pro delivered a strong, complete reference-led fashion frame in this controlled one-output test. It is a credible production candidate, but the softened identity and interpreted product details still need normal approval. See the [full matched comparison](./best-ai-image-models-fashion.md).
+Seedream 5 Pro delivered a strong, complete reference-led fashion frame in this controlled one-output test. It was a credible production candidate at test time, but the softened identity and interpreted product details still need normal approval. See the [full matched comparison](./best-ai-image-models-fashion.md).
 
 For current Astria rates and billing terms, see [Astria pricing](https://www.astria.ai/pricing).

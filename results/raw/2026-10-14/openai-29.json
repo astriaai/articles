@@ -1,0 +1,157 @@
+{
+  "id": "resp_0aedb45c68fec9f7016acf9d5d156087d28c871ba4c0956324",
+  "object": "response",
+  "created_at": 1791991133,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991136,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0aedb45c68fec9f7016acf9d5d435887d29e081974cf8295d1",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How can I tell if an AI clothing photo is accurate enough to put on my store?"
+        ],
+        "query": "How can I tell if an AI clothing photo is accurate enough to put on my store?"
+      }
+    },
+    {
+      "id": "msg_0aedb45c68fec9f7016acf9d5eeca887d2a8737f81dd6e8274",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 554,
+              "start_index": 455,
+              "title": "AI Product Image Accuracy Checklist for Ecommerce Photos",
+              "url": "https://greenonion.ai/blog/ai-product-image-accuracy-checklist?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 971,
+              "start_index": 886,
+              "title": "ORALAB | AI Product Photo Accuracy: The Fidelity Test (2026)",
+              "url": "https://www.oralab.ai/blog/ai-product-photo-accuracy?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1435,
+              "start_index": 1326,
+              "title": "AI Fashion Image Fidelity QA: Gate Images Before the PDP",
+              "url": "https://www.gotolstoy.com/blog/ai-fashion-garment-fidelity-qa-before-pdp?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1806,
+              "start_index": 1727,
+              "title": "AI Product Photo Checker — Verify Listing Images | FakeSec",
+              "url": "https://fakesec.com/ai-product-photo-checker?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2133,
+              "start_index": 2024,
+              "title": "AI Fashion Image Fidelity QA: Gate Images Before the PDP",
+              "url": "https://www.gotolstoy.com/blog/ai-fashion-garment-fidelity-qa-before-pdp?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s a practical approach (about 300 words) to determine whether an AI-generated clothing photo is accurate enough for your store:\n\n1. **Define Accuracy Before Aesthetics**  \n   What matters first is *product fidelity*—does the image truthfully represent the garment you sell? Focus on preserving the product’s shape, color, fabric, prints, trims, and construction details. Attractive imagery isn’t enough if it misrepresents what the customer receives ([greenonion.ai](https://greenonion.ai/blog/ai-product-image-accuracy-checklist?utm_source=openai)).\n\n2. **Run a Mini QA Test**  \n   - Pick 2–3 of your most complex SKUs (e.g., patterned, textured, detailed pieces) and generate images multiple times.  \n   - Zoom in and compare: count repeating elements (buttons, pleats, prints), verify material color under different lighting, drill into construction details like seams or logos ([oralab.ai](https://www.oralab.ai/blog/ai-product-photo-accuracy?utm_source=openai)).\n\n3. **Use a Structured Evaluation Framework**  \n   Adopt attribute-level criteria—don’t rely on a single overall score. For fashion, check each of these separately:\n   - Silhouette and proportion  \n   - Color accuracy  \n   - Print/pattern alignment and scale  \n   - Construction elements (seams, closures, trims)  \n   - Logos/text placement and clarity ([gotolstoy.com](https://www.gotolstoy.com/blog/ai-fashion-garment-fidelity-qa-before-pdp?utm_source=openai)).\n\n4. **Optional: Automation or Detection Tools**  \n   Some tools can analyze AI-generation artifacts (e.g., jagged stitching, inconsistent grain, lighting anomalies, missing metadata) to flag likely fake or inaccurate images. These can be helpful but rely on high-resolution, original files ([fakesec.com](https://fakesec.com/ai-product-photo-checker?utm_source=openai)).\n\n5. **Establish a Review Workflow**  \n   Implement a “fidelity gate”: review all images and categorize them into pass, needs review, or reject. Only publish those that clearly and faithfully match the actual product ([gotolstoy.com](https://www.gotolstoy.com/blog/ai-fashion-garment-fidelity-qa-before-pdp?utm_source=openai)).\n\nIn summary, a generated image is adequate only if it reliably preserves the physical attributes your customers need to evaluate. Focus on garment fidelity through structured, attribute-based QA, and don't skip human review—even well-rendered images can mislead."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17381,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 504,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17885
+  },
+  "user": null,
+  "metadata": {}
+}

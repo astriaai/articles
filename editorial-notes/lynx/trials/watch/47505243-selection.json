@@ -1,0 +1,83 @@
+{
+  "prompt_id": 47505243,
+  "reference_id": 6000014,
+  "workspace_id": 896,
+  "model": "nano-banana-2",
+  "model_tune_id": 4180298,
+  "resolution": "4K",
+  "aspect_ratio": "4:3",
+  "output_count": 1,
+  "source_page": "https://www.tudorwatch.com/en/watches/black-bay-58/m7939a1a0nu-0001",
+  "reference_url": "https://media.tudorwatch.com/image/upload/v1/catalogue/0yi5ee8b69yh3/upright-cb-centred-with-drop-shadow/tudor-m7939a1a0nu-0001",
+  "reference_sha256": "1d1e437dcd6e4d1ae07873f0db6e38b8f4ecd20c960a3483ed8c16e2dd133f28",
+  "reference_dimensions": [
+    1800,
+    2400
+  ],
+  "processing": "Identical normalized crops, WebP encoding and downsampling only. No retouching or upscaling.",
+  "frames": [
+    {
+      "role": "before",
+      "source_sha256": "79ea99f6f0eaa6d4d4d9454ebe2139c7e0a4f0b2cd38b4e050812b425b51fdf5",
+      "native_dimensions": [
+        4800,
+        3584
+      ],
+      "normalized_crop": [
+        0.375,
+        0.295,
+        0.63,
+        0.625
+      ],
+      "pixel_crop": [
+        1800,
+        1057,
+        3024,
+        2240
+      ],
+      "full_asset": "static/img/lynx/47505243-before.webp",
+      "full_dimensions": [
+        2400,
+        1792
+      ],
+      "detail_asset": "static/img/lynx/47505243-before-detail.webp",
+      "detail_dimensions": [
+        1200,
+        1160
+      ],
+      "url": "https://mp.astria.ai/xw5n2c1okjhgpo1z144z4wk1tkds"
+    },
+    {
+      "role": "after",
+      "source_sha256": "104298ff66b925ac6d74398dd8c4fea2e60783aa23cedce0f233a5291ef9374b",
+      "native_dimensions": [
+        6944,
+        5185
+      ],
+      "normalized_crop": [
+        0.375,
+        0.295,
+        0.63,
+        0.625
+      ],
+      "pixel_crop": [
+        2604,
+        1530,
+        4375,
+        3241
+      ],
+      "full_asset": "static/img/lynx/47505243-after.webp",
+      "full_dimensions": [
+        2400,
+        1792
+      ],
+      "detail_asset": "static/img/lynx/47505243-after-detail.webp",
+      "detail_dimensions": [
+        1200,
+        1159
+      ],
+      "url": "https://mp.astria.ai/xxiaq5hqxtr7ovfy7whkfuibljc9"
+    }
+  ],
+  "selection_rationale": "Selected after visual review: dark slate still life with faithful black/gilt dial, steel bracelet, red bezel triangle and readable small inscriptions. Wording was already readable before Lynx; finished frame refines letter edges and shield and reduces the doubled reflection below SWISS MADE. Local dark patches and shading changes around the two text areas remain visible at detail scale and are disclosed in the caption; no exact-fidelity claim."
+}

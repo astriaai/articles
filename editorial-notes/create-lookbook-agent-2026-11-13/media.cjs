@@ -1,0 +1,5 @@
+const fs=require('fs'),path=require('path'),sharp=require('/Users/burg/git/astria-course/webinar-builder/node_modules/sharp'),{spawnSync}=require('child_process');
+const sceneRoot='/private/tmp/lookbook-scenes';
+(async()=>{for(const name of ['source-start','review-lock','manual-upload','manual-approve','folder-connect','collection-request']){const dir=path.join(sceneRoot,name),f=JSON.parse(fs.readFileSync(path.join(dir,'frames.json')));if(!f.length)continue;let rows=[];for(const sec of [0,3,6,10,14,18]){let a=f.reduce((best,v)=>Math.abs(v.time-f[0].time-sec)<Math.abs(best.time-f[0].time-sec)?v:best);rows.push({input:await sharp(path.join(dir,a.file)).resize(480,333).toBuffer(),left:(rows.length%3)*480,top:Math.floor(rows.length/3)*333})};await sharp({create:{width:1440,height:666,channels:3,background:'#fff'}}).composite(rows).jpeg().toFile('/private/tmp/'+name+'-contact.jpg');
+let concat='ffconcat version 1.0\n';for(let i=0;i<f.length;i++){concat+=`file '${path.join(dir,f[i].file)}'\nduration ${Math.max(.001,(f[i+1]?.time||f[i].time+.04)-f[i].time)}\n`}fs.writeFileSync(path.join(dir,'input.ffconcat'),concat);}
+})();

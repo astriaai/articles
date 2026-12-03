@@ -1,0 +1,676 @@
+{
+  "date": "2026-10-31",
+  "workspace": 896,
+  "account_id": 2,
+  "scope": "Eight images: two distinct prompts for each of four selected German boutique watches. Each watch has its own visual style.",
+  "status": "blocked_insufficient_balance",
+  "completed_images": 0,
+  "references": [
+    {
+      "key": "dornblueth",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":6001616,\"title\":\"D. Dornblüth & Sohn 99.1 — silver dial cognac strap — Articles\",\"name\":\"watch\",\"creation_source\":\"mcp\",\"token\":null,\"eta\":\"2026-10-31T13:50:56.269Z\",\"callback\":null,\"trained_at\":\"2026-10-31T13:48:30.409Z\",\"started_training_at\":\"2026-10-31T13:48:30.409Z\",\"expires_at\":null,\"created_at\":\"2026-10-31T13:48:30.483Z\",\"model_type\":\"faceid\",\"updated_at\":\"2026-10-31T13:48:30.499Z\",\"cost_mc\":0,\"ref_with_trigger\":\"<faceid:6001616:1.0> watch\",\"characteristics\":{},\"music\":false,\"base_tune_id\":4180298,\"branch\":\"gemini-2\",\"args\":null,\"steps\":null,\"face_crop\":false,\"ckpt_url\":null,\"ckpt_urls\":[],\"url\":\"https://api.astria.ai/tunes/6001616.json?ws=896\",\"editable\":true,\"can_manage_visibility\":true,\"public_at\":false,\"liked\":false,\"likes_count\":0,\"orig_images\":[\"https://mp.astria.ai/ombeesnq6qjkcvz1s0ff6ijtb3dh\"],\"orig_image_blob_ids\":[230280016],\"lynx\":[null],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 6001616,
+            "title": "D. Dornblüth & Sohn 99.1 — silver dial cognac strap — Articles",
+            "name": "watch",
+            "creation_source": "mcp",
+            "token": null,
+            "eta": "2026-10-31T13:50:56.269Z",
+            "callback": null,
+            "trained_at": "2026-10-31T13:48:30.409Z",
+            "started_training_at": "2026-10-31T13:48:30.409Z",
+            "expires_at": null,
+            "created_at": "2026-10-31T13:48:30.483Z",
+            "model_type": "faceid",
+            "updated_at": "2026-10-31T13:48:30.499Z",
+            "cost_mc": 0,
+            "ref_with_trigger": "<faceid:6001616:1.0> watch",
+            "characteristics": {},
+            "music": false,
+            "base_tune_id": 4180298,
+            "branch": "gemini-2",
+            "args": null,
+            "steps": null,
+            "face_crop": false,
+            "ckpt_url": null,
+            "ckpt_urls": [],
+            "url": "https://api.astria.ai/tunes/6001616.json?ws=896",
+            "editable": true,
+            "can_manage_visibility": true,
+            "public_at": false,
+            "liked": false,
+            "likes_count": 0,
+            "orig_images": [
+              "https://mp.astria.ai/ombeesnq6qjkcvz1s0ff6ijtb3dh"
+            ],
+            "orig_image_blob_ids": [
+              230280016
+            ],
+            "lynx": [
+              null
+            ],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "key": "hentschel",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":6001605,\"title\":\"Hentschel H1 Chronometer — silver dial steel — Articles\",\"name\":\"watch\",\"creation_source\":\"mcp\",\"token\":null,\"eta\":\"2026-10-31T13:48:22.863Z\",\"callback\":null,\"trained_at\":\"2026-10-31T13:45:56.264Z\",\"started_training_at\":\"2026-10-31T13:45:56.264Z\",\"expires_at\":null,\"created_at\":\"2026-10-31T13:45:57.077Z\",\"model_type\":\"faceid\",\"updated_at\":\"2026-10-31T13:45:57.093Z\",\"cost_mc\":0,\"ref_with_trigger\":\"<faceid:6001605:1.0> watch\",\"characteristics\":{},\"music\":false,\"base_tune_id\":4180298,\"branch\":\"gemini-2\",\"args\":null,\"steps\":null,\"face_crop\":false,\"ckpt_url\":null,\"ckpt_urls\":[],\"url\":\"https://api.astria.ai/tunes/6001605.json?ws=896\",\"editable\":true,\"can_manage_visibility\":true,\"public_at\":false,\"liked\":false,\"likes_count\":0,\"orig_images\":[\"https://mp.astria.ai/mxpb5hiexab0c4iripmhrax33tqb\"],\"orig_image_blob_ids\":[230279910],\"lynx\":[null],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 6001605,
+            "title": "Hentschel H1 Chronometer — silver dial steel — Articles",
+            "name": "watch",
+            "creation_source": "mcp",
+            "token": null,
+            "eta": "2026-10-31T13:48:22.863Z",
+            "callback": null,
+            "trained_at": "2026-10-31T13:45:56.264Z",
+            "started_training_at": "2026-10-31T13:45:56.264Z",
+            "expires_at": null,
+            "created_at": "2026-10-31T13:45:57.077Z",
+            "model_type": "faceid",
+            "updated_at": "2026-10-31T13:45:57.093Z",
+            "cost_mc": 0,
+            "ref_with_trigger": "<faceid:6001605:1.0> watch",
+            "characteristics": {},
+            "music": false,
+            "base_tune_id": 4180298,
+            "branch": "gemini-2",
+            "args": null,
+            "steps": null,
+            "face_crop": false,
+            "ckpt_url": null,
+            "ckpt_urls": [],
+            "url": "https://api.astria.ai/tunes/6001605.json?ws=896",
+            "editable": true,
+            "can_manage_visibility": true,
+            "public_at": false,
+            "liked": false,
+            "likes_count": 0,
+            "orig_images": [
+              "https://mp.astria.ai/mxpb5hiexab0c4iripmhrax33tqb"
+            ],
+            "orig_image_blob_ids": [
+              230279910
+            ],
+            "lynx": [
+              null
+            ],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "key": "kudoke",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":6001604,\"title\":\"KUDOKE 1 Anthracite — German boutique watches — Articles\",\"name\":\"watch\",\"creation_source\":\"mcp\",\"token\":null,\"eta\":\"2026-10-31T13:48:18.782Z\",\"callback\":null,\"trained_at\":\"2026-10-31T13:45:51.554Z\",\"started_training_at\":\"2026-10-31T13:45:51.554Z\",\"expires_at\":null,\"created_at\":\"2026-10-31T13:45:52.997Z\",\"model_type\":\"faceid\",\"updated_at\":\"2026-10-31T13:45:53.016Z\",\"cost_mc\":0,\"ref_with_trigger\":\"<faceid:6001604:1.0> watch\",\"characteristics\":{},\"music\":false,\"base_tune_id\":4180298,\"branch\":\"gemini-2\",\"args\":null,\"steps\":null,\"face_crop\":false,\"ckpt_url\":null,\"ckpt_urls\":[],\"url\":\"https://api.astria.ai/tunes/6001604.json?ws=896\",\"editable\":true,\"can_manage_visibility\":true,\"public_at\":false,\"liked\":false,\"likes_count\":0,\"orig_images\":[\"https://mp.astria.ai/xs26x9axple99tct1znt01wndcgl\"],\"orig_image_blob_ids\":[230279909],\"lynx\":[null],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 6001604,
+            "title": "KUDOKE 1 Anthracite — German boutique watches — Articles",
+            "name": "watch",
+            "creation_source": "mcp",
+            "token": null,
+            "eta": "2026-10-31T13:48:18.782Z",
+            "callback": null,
+            "trained_at": "2026-10-31T13:45:51.554Z",
+            "started_training_at": "2026-10-31T13:45:51.554Z",
+            "expires_at": null,
+            "created_at": "2026-10-31T13:45:52.997Z",
+            "model_type": "faceid",
+            "updated_at": "2026-10-31T13:45:53.016Z",
+            "cost_mc": 0,
+            "ref_with_trigger": "<faceid:6001604:1.0> watch",
+            "characteristics": {},
+            "music": false,
+            "base_tune_id": 4180298,
+            "branch": "gemini-2",
+            "args": null,
+            "steps": null,
+            "face_crop": false,
+            "ckpt_url": null,
+            "ckpt_urls": [],
+            "url": "https://api.astria.ai/tunes/6001604.json?ws=896",
+            "editable": true,
+            "can_manage_visibility": true,
+            "public_at": false,
+            "liked": false,
+            "likes_count": 0,
+            "orig_images": [
+              "https://mp.astria.ai/xs26x9axple99tct1znt01wndcgl"
+            ],
+            "orig_image_blob_ids": [
+              230279909
+            ],
+            "lynx": [
+              null
+            ],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "key": "lang",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":6001607,\"title\":\"Lang & Heyne Friedrich III Manufaktur Edition — Articles\",\"name\":\"watch\",\"creation_source\":\"mcp\",\"token\":null,\"eta\":\"2026-10-31T13:48:26.477Z\",\"callback\":null,\"trained_at\":\"2026-10-31T13:45:59.882Z\",\"started_training_at\":\"2026-10-31T13:45:59.882Z\",\"expires_at\":null,\"created_at\":\"2026-10-31T13:46:00.691Z\",\"model_type\":\"faceid\",\"updated_at\":\"2026-10-31T13:46:00.707Z\",\"cost_mc\":0,\"ref_with_trigger\":\"<faceid:6001607:1.0> watch\",\"characteristics\":{},\"music\":false,\"base_tune_id\":4180298,\"branch\":\"gemini-2\",\"args\":null,\"steps\":null,\"face_crop\":false,\"ckpt_url\":null,\"ckpt_urls\":[],\"url\":\"https://api.astria.ai/tunes/6001607.json?ws=896\",\"editable\":true,\"can_manage_visibility\":true,\"public_at\":false,\"liked\":false,\"likes_count\":0,\"orig_images\":[\"https://mp.astria.ai/zal2z07kfdvuetbga6p63ormdnat\"],\"orig_image_blob_ids\":[230279912],\"lynx\":[null],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 6001607,
+            "title": "Lang & Heyne Friedrich III Manufaktur Edition — Articles",
+            "name": "watch",
+            "creation_source": "mcp",
+            "token": null,
+            "eta": "2026-10-31T13:48:26.477Z",
+            "callback": null,
+            "trained_at": "2026-10-31T13:45:59.882Z",
+            "started_training_at": "2026-10-31T13:45:59.882Z",
+            "expires_at": null,
+            "created_at": "2026-10-31T13:46:00.691Z",
+            "model_type": "faceid",
+            "updated_at": "2026-10-31T13:46:00.707Z",
+            "cost_mc": 0,
+            "ref_with_trigger": "<faceid:6001607:1.0> watch",
+            "characteristics": {},
+            "music": false,
+            "base_tune_id": 4180298,
+            "branch": "gemini-2",
+            "args": null,
+            "steps": null,
+            "face_crop": false,
+            "ckpt_url": null,
+            "ckpt_urls": [],
+            "url": "https://api.astria.ai/tunes/6001607.json?ws=896",
+            "editable": true,
+            "can_manage_visibility": true,
+            "public_at": false,
+            "liked": false,
+            "likes_count": 0,
+            "orig_images": [
+              "https://mp.astria.ai/zal2z07kfdvuetbga6p63ormdnat"
+            ],
+            "orig_image_blob_ids": [
+              230279912
+            ],
+            "lynx": [
+              null
+            ],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    }
+  ],
+  "requests": [
+    {
+      "key": "dornblueth-1",
+      "reference": "dornblueth",
+      "status": "submitted",
+      "args": {
+        "text": "Warm artisan workshop editorial photograph of <faceid:6001616:1> watch, the silver-dial D. Dornblueth & Sohn 99.1 with cognac crocodile-pattern leather strap. On an adult wrist emerging from an oatmeal wool cuff, the hand rests naturally on a worn walnut workbench near a blurred watchmaker's loupe and a folded linen cloth. Soft morning window light, warm honey and cream palette, gentle shadows, intimate tactile documentary luxury. Watch about one third of frame width, dial nearly parallel to image plane, lettering visible and naturally small. Preserve the black Arabic numerals and railroad minutes, blue hour and minute hands, small seconds at six, and D. DORNBLUTH & SOHN / Kalbe i/S.A. inscriptions exactly as drawn in the source, including the umlaut and punctuation. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep tiny lettering at its original size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, real commercial photography, no graphic overlay or watermark.",
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "lynx": true,
+        "inpaint_preset": "strong",
+        "idempotency_key": "german-watch-20261031-dornblueth-1-v1"
+      },
+      "response": null,
+      "retry_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":47528026,\"creation_source\":\"mcp\",\"callback\":null,\"trained_at\":null,\"started_training_at\":null,\"failed_at\":null,\"created_at\":\"2026-11-01T21:13:06.832Z\",\"updated_at\":\"2026-11-01T21:13:06.832Z\",\"tune_id\":4180298,\"prompt_likes_count\":0,\"base_pack_id\":null,\"order_id\":null,\"user_id\":2,\"workspace_id\":896,\"is_video\":false,\"user_error\":null,\"cost_mc\":66000,\"num_images\":1,\"input_image\":null,\"input_video\":null,\"mask_image\":null,\"video_first_frame\":null,\"video_last_frame\":null,\"audio_reference\":null,\"image_references\":[],\"video_prompt\":null,\"video_model\":null,\"video_duration\":null,\"skill_name\":null,\"text\":\"Warm artisan workshop editorial photograph of <faceid:6001616:1> watch, the silver-dial D. Dornblueth & Sohn 99.1 with cognac crocodile-pattern leather strap. On an adult wrist emerging from an oatmeal wool cuff, the hand rests naturally on a worn walnut workbench near a blurred watchmaker's loupe and a folded linen cloth. Soft morning window light, warm honey and cream palette, gentle shadows, intimate tactile documentary luxury. Watch about one third of frame width, dial nearly parallel to image plane, lettering visible and naturally small. Preserve the black Arabic numerals and railroad minutes, blue hour and minute hands, small seconds at six, and D. DORNBLUTH & SOHN / Kalbe i/S.A. inscriptions exactly as drawn in the source, including the umlaut and punctuation. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep tiny lettering at its original size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, real commercial photography, no graphic overlay or watermark. --inpaint_preset strong --lynx\",\"negative_prompt\":\"\",\"cfg_scale\":null,\"steps\":null,\"super_resolution\":false,\"resolution\":\"4K\",\"ar\":\"1:1\",\"seed\":null,\"controlnet\":null,\"controlnet_conditioning_scale\":null,\"controlnet_txt2img\":false,\"denoising_strength\":null,\"style\":null,\"color_grading\":null,\"film_grain\":false,\"hires_fix\":false,\"inpaint_faces\":true,\"face_correct\":false,\"face_swap\":false,\"backend_version\":null,\"scheduler\":\"euler_a\",\"use_lpw\":false,\"w\":null,\"h\":null,\"aspect_ratio\":\"4:3\",\"progress_timing_seconds\":304,\"progress_elapsed_seconds\":0,\"url\":\"https://api.astria.ai/tunes/4180298/prompts/47528026.json?ws=896\",\"images\":[],\"filenames\":[],\"content_types\":[],\"blob_ids\":[],\"liked\":false,\"tune\":{\"id\":4180298,\"title\":\"Nano Banana 2.1\",\"model_type\":null,\"name\":\"\"},\"tunes\":[{\"id\":6001616,\"title\":\"D. Dornblüth & Sohn 99.1 — silver dial cognac strap — Articles\",\"model_type\":\"faceid\",\"name\":\"watch\",\"branch\":\"gemini-2\"}],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          },
+          {
+            "type": "text",
+            "text": "Astria generation #47528026: queued\n\n[Open result in Astria](https://www.astria.ai/prompts/47528026)\n\nGeneration is queued. Call get_prompt with {\"id\":\"47528026\"} to retrieve its status and completed media. Do not claim the results are ready until get_prompt reports completion."
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 47528026,
+            "creation_source": "mcp",
+            "callback": null,
+            "trained_at": null,
+            "started_training_at": null,
+            "failed_at": null,
+            "created_at": "2026-11-01T21:13:06.832Z",
+            "updated_at": "2026-11-01T21:13:06.832Z",
+            "tune_id": 4180298,
+            "prompt_likes_count": 0,
+            "base_pack_id": null,
+            "order_id": null,
+            "user_id": 2,
+            "workspace_id": 896,
+            "is_video": false,
+            "user_error": null,
+            "cost_mc": 66000,
+            "num_images": 1,
+            "input_image": null,
+            "input_video": null,
+            "mask_image": null,
+            "video_first_frame": null,
+            "video_last_frame": null,
+            "audio_reference": null,
+            "image_references": [],
+            "video_prompt": null,
+            "video_model": null,
+            "video_duration": null,
+            "skill_name": null,
+            "text": "Warm artisan workshop editorial photograph of <faceid:6001616:1> watch, the silver-dial D. Dornblueth & Sohn 99.1 with cognac crocodile-pattern leather strap. On an adult wrist emerging from an oatmeal wool cuff, the hand rests naturally on a worn walnut workbench near a blurred watchmaker's loupe and a folded linen cloth. Soft morning window light, warm honey and cream palette, gentle shadows, intimate tactile documentary luxury. Watch about one third of frame width, dial nearly parallel to image plane, lettering visible and naturally small. Preserve the black Arabic numerals and railroad minutes, blue hour and minute hands, small seconds at six, and D. DORNBLUTH & SOHN / Kalbe i/S.A. inscriptions exactly as drawn in the source, including the umlaut and punctuation. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep tiny lettering at its original size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, real commercial photography, no graphic overlay or watermark. --inpaint_preset strong --lynx",
+            "negative_prompt": "",
+            "cfg_scale": null,
+            "steps": null,
+            "super_resolution": false,
+            "resolution": "4K",
+            "ar": "1:1",
+            "seed": null,
+            "controlnet": null,
+            "controlnet_conditioning_scale": null,
+            "controlnet_txt2img": false,
+            "denoising_strength": null,
+            "style": null,
+            "color_grading": null,
+            "film_grain": false,
+            "hires_fix": false,
+            "inpaint_faces": true,
+            "face_correct": false,
+            "face_swap": false,
+            "backend_version": null,
+            "scheduler": "euler_a",
+            "use_lpw": false,
+            "w": null,
+            "h": null,
+            "aspect_ratio": "4:3",
+            "progress_timing_seconds": 304,
+            "progress_elapsed_seconds": 0,
+            "url": "https://api.astria.ai/tunes/4180298/prompts/47528026.json?ws=896",
+            "images": [],
+            "filenames": [],
+            "content_types": [],
+            "blob_ids": [],
+            "liked": false,
+            "tune": {
+              "id": 4180298,
+              "title": "Nano Banana 2.1",
+              "model_type": null,
+              "name": ""
+            },
+            "tunes": [
+              {
+                "id": 6001616,
+                "title": "D. Dornblüth & Sohn 99.1 — silver dial cognac strap — Articles",
+                "model_type": "faceid",
+                "name": "watch",
+                "branch": "gemini-2"
+              }
+            ],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "key": "dornblueth-2",
+      "reference": "dornblueth",
+      "status": "submitted",
+      "args": {
+        "text": "Quiet warm still-life photograph of <faceid:6001616:1> watch, silver-dial D. Dornblueth & Sohn 99.1 with cognac crocodile-pattern leather strap. Watch laid diagonally on a folded natural linen cloth on a honey-coloured oak desk, loosely curved strap fully visible, an antique brass loupe softly out of focus at the far edge. Low afternoon window light skims the wood grain, gentle shadows, warm ivory and amber tones, understated hand-crafted atmosphere. High three-quarter camera angle close to dial normal, watch occupies the middle third of a horizontal composition, all dial details sharp. Preserve black Arabic numbers and railroad minute track, blue hour and minute hands, small seconds at six and tiny maker and Kalbe inscriptions in their original positions. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep tiny lettering at its original size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, real commercial photography, no graphic overlay or watermark.",
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "lynx": true,
+        "inpaint_preset": "strong",
+        "idempotency_key": "german-watch-20261031-dornblueth-2-v1"
+      },
+      "response": null,
+      "retry_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":47528027,\"creation_source\":\"mcp\",\"callback\":null,\"trained_at\":null,\"started_training_at\":null,\"failed_at\":null,\"created_at\":\"2026-11-01T21:13:09.113Z\",\"updated_at\":\"2026-11-01T21:13:09.113Z\",\"tune_id\":4180298,\"prompt_likes_count\":0,\"base_pack_id\":null,\"order_id\":null,\"user_id\":2,\"workspace_id\":896,\"is_video\":false,\"user_error\":null,\"cost_mc\":66000,\"num_images\":1,\"input_image\":null,\"input_video\":null,\"mask_image\":null,\"video_first_frame\":null,\"video_last_frame\":null,\"audio_reference\":null,\"image_references\":[],\"video_prompt\":null,\"video_model\":null,\"video_duration\":null,\"skill_name\":null,\"text\":\"Quiet warm still-life photograph of <faceid:6001616:1> watch, silver-dial D. Dornblueth & Sohn 99.1 with cognac crocodile-pattern leather strap. Watch laid diagonally on a folded natural linen cloth on a honey-coloured oak desk, loosely curved strap fully visible, an antique brass loupe softly out of focus at the far edge. Low afternoon window light skims the wood grain, gentle shadows, warm ivory and amber tones, understated hand-crafted atmosphere. High three-quarter camera angle close to dial normal, watch occupies the middle third of a horizontal composition, all dial details sharp. Preserve black Arabic numbers and railroad minute track, blue hour and minute hands, small seconds at six and tiny maker and Kalbe inscriptions in their original positions. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep tiny lettering at its original size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, real commercial photography, no graphic overlay or watermark. --inpaint_preset strong --lynx\",\"negative_prompt\":\"\",\"cfg_scale\":null,\"steps\":null,\"super_resolution\":false,\"resolution\":\"4K\",\"ar\":\"1:1\",\"seed\":null,\"controlnet\":null,\"controlnet_conditioning_scale\":null,\"controlnet_txt2img\":false,\"denoising_strength\":null,\"style\":null,\"color_grading\":null,\"film_grain\":false,\"hires_fix\":false,\"inpaint_faces\":true,\"face_correct\":false,\"face_swap\":false,\"backend_version\":null,\"scheduler\":\"euler_a\",\"use_lpw\":false,\"w\":null,\"h\":null,\"aspect_ratio\":\"4:3\",\"progress_timing_seconds\":304,\"progress_elapsed_seconds\":0,\"url\":\"https://api.astria.ai/tunes/4180298/prompts/47528027.json?ws=896\",\"images\":[],\"filenames\":[],\"content_types\":[],\"blob_ids\":[],\"liked\":false,\"tune\":{\"id\":4180298,\"title\":\"Nano Banana 2.1\",\"model_type\":null,\"name\":\"\"},\"tunes\":[{\"id\":6001616,\"title\":\"D. Dornblüth & Sohn 99.1 — silver dial cognac strap — Articles\",\"model_type\":\"faceid\",\"name\":\"watch\",\"branch\":\"gemini-2\"}],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          },
+          {
+            "type": "text",
+            "text": "Astria generation #47528027: queued\n\n[Open result in Astria](https://www.astria.ai/prompts/47528027)\n\nGeneration is queued. Call get_prompt with {\"id\":\"47528027\"} to retrieve its status and completed media. Do not claim the results are ready until get_prompt reports completion."
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 47528027,
+            "creation_source": "mcp",
+            "callback": null,
+            "trained_at": null,
+            "started_training_at": null,
+            "failed_at": null,
+            "created_at": "2026-11-01T21:13:09.113Z",
+            "updated_at": "2026-11-01T21:13:09.113Z",
+            "tune_id": 4180298,
+            "prompt_likes_count": 0,
+            "base_pack_id": null,
+            "order_id": null,
+            "user_id": 2,
+            "workspace_id": 896,
+            "is_video": false,
+            "user_error": null,
+            "cost_mc": 66000,
+            "num_images": 1,
+            "input_image": null,
+            "input_video": null,
+            "mask_image": null,
+            "video_first_frame": null,
+            "video_last_frame": null,
+            "audio_reference": null,
+            "image_references": [],
+            "video_prompt": null,
+            "video_model": null,
+            "video_duration": null,
+            "skill_name": null,
+            "text": "Quiet warm still-life photograph of <faceid:6001616:1> watch, silver-dial D. Dornblueth & Sohn 99.1 with cognac crocodile-pattern leather strap. Watch laid diagonally on a folded natural linen cloth on a honey-coloured oak desk, loosely curved strap fully visible, an antique brass loupe softly out of focus at the far edge. Low afternoon window light skims the wood grain, gentle shadows, warm ivory and amber tones, understated hand-crafted atmosphere. High three-quarter camera angle close to dial normal, watch occupies the middle third of a horizontal composition, all dial details sharp. Preserve black Arabic numbers and railroad minute track, blue hour and minute hands, small seconds at six and tiny maker and Kalbe inscriptions in their original positions. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep tiny lettering at its original size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, real commercial photography, no graphic overlay or watermark. --inpaint_preset strong --lynx",
+            "negative_prompt": "",
+            "cfg_scale": null,
+            "steps": null,
+            "super_resolution": false,
+            "resolution": "4K",
+            "ar": "1:1",
+            "seed": null,
+            "controlnet": null,
+            "controlnet_conditioning_scale": null,
+            "controlnet_txt2img": false,
+            "denoising_strength": null,
+            "style": null,
+            "color_grading": null,
+            "film_grain": false,
+            "hires_fix": false,
+            "inpaint_faces": true,
+            "face_correct": false,
+            "face_swap": false,
+            "backend_version": null,
+            "scheduler": "euler_a",
+            "use_lpw": false,
+            "w": null,
+            "h": null,
+            "aspect_ratio": "4:3",
+            "progress_timing_seconds": 304,
+            "progress_elapsed_seconds": 0,
+            "url": "https://api.astria.ai/tunes/4180298/prompts/47528027.json?ws=896",
+            "images": [],
+            "filenames": [],
+            "content_types": [],
+            "blob_ids": [],
+            "liked": false,
+            "tune": {
+              "id": 4180298,
+              "title": "Nano Banana 2.1",
+              "model_type": null,
+              "name": ""
+            },
+            "tunes": [
+              {
+                "id": 6001616,
+                "title": "D. Dornblüth & Sohn 99.1 — silver dial cognac strap — Articles",
+                "model_type": "faceid",
+                "name": "watch",
+                "branch": "gemini-2"
+              }
+            ],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "key": "kudoke-1",
+      "reference": "kudoke",
+      "status": "submission_error",
+      "args": {
+        "text": "Graphic contemporary product photograph of <faceid:6001604:1> watch. The KUDOKE 1 Anthracite sits upright with its black strap gently curved on a pale concrete cylinder beside a single cobalt-blue acrylic plane. Crisp diagonal afternoon shadows against a warm off-white seamless backdrop, minimal geometric composition, cool silver highlights and tactile charcoal dial. Camera almost perpendicular to dial, product occupies one third of the landscape frame, deliberate negative space. Preserve the small rectangular KUDOKE plaque at three and tiny GERMANY above six, small seconds at nine and the sculptural infinity hour hand. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep the tiny lettering at its original relative size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, a real commercial photograph, no added graphic text or watermark.",
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "lynx": true,
+        "inpaint_preset": "strong",
+        "idempotency_key": "german-watch-20261031-kudoke-1-v1"
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Not enough balance in account (cost: $0.66). Add balance at https://www.astria.ai/tunes/buy, then try again."
+          }
+        ],
+        "isError": true
+      },
+      "retry_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "tool call error: tool call failed for `astria/generate_images`\n\nCaused by:\n    Mcp error: -32000: Submission is pending or its outcome is unknown. Check existing generations before submitting again.({})"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "key": "kudoke-2",
+      "reference": "kudoke",
+      "status": "rejected_insufficient_balance",
+      "args": {
+        "text": "Architectural still-life photograph of <faceid:6001604:1> watch. The KUDOKE 1 Anthracite lies diagonally across a brushed aluminium folded sheet with a muted cobalt paper arc behind it, viewed from a high three-quarter angle close to the dial normal. Hard clean studio sunlight makes precise geometric shadows on off-white plaster; sophisticated modern design magazine aesthetic, restrained silver, charcoal and cobalt palette. Entire watch visible, dial occupies one quarter of frame width, foreground clean and sharp, props secondary. Preserve the small KUDOKE plaque at three, tiny GERMANY above six, small seconds at nine and infinity hour hand. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep the tiny lettering at its original relative size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, a real commercial photograph, no added graphic text or watermark.",
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "lynx": true,
+        "inpaint_preset": "strong",
+        "idempotency_key": "german-watch-20261031-kudoke-2-v1"
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Not enough balance in account (cost: $0.66). Add balance at https://www.astria.ai/tunes/buy, then try again."
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "key": "hentschel-1",
+      "reference": "hentschel",
+      "status": "rejected_insufficient_balance",
+      "args": {
+        "text": "Cool maritime editorial product photograph of <faceid:6001605:1> watch. The silver-dial Hentschel H1 Chronometer is worn on an adult wrist with a navy cotton overshirt cuff, the hand resting naturally on dry weathered teak beside a harbour window. Defocused misty Hamburg harbour and pale water behind, soft overcast northern daylight, blue-grey and weathered teak palette, understated authentic maritime elegance. Tight framing includes hand and cuff, watch about one third of image width, dial nearly facing camera. Preserve silver dial, slender Arabic numerals, leaf hands, black leather strap, HENTSCHEL over tiny HAMBURG below twelve and small CHRONOMETER below the seconds dial at six. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep the tiny lettering at its original relative size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, a real commercial photograph, no added graphic text or watermark.",
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "lynx": true,
+        "inpaint_preset": "strong",
+        "idempotency_key": "german-watch-20261031-hentschel-1-v1"
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Not enough balance in account (cost: $0.66). Add balance at https://www.astria.ai/tunes/buy, then try again."
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "key": "hentschel-2",
+      "reference": "hentschel",
+      "status": "rejected_insufficient_balance",
+      "args": {
+        "text": "Maritime still-life campaign photograph of <faceid:6001605:1> watch. The silver Hentschel H1 Chronometer rests with black leather strap loosely curved on a dry pale teak chart table inside a sailing cabin, an out-of-focus brass divider and folded navy canvas set well behind it. Cool diffused skylight from the left, subtle water-reflected light on the wall, quiet blue-grey palette with natural wood, realistic fine surface texture. Camera high three-quarter view close to perpendicular to the dial, dial one third of image width. Keep HENTSCHEL / HAMBURG lettering and curved CHRONOMETER inscription small and exact, small seconds at six. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep the tiny lettering at its original relative size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, a real commercial photograph, no added graphic text or watermark.",
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "lynx": true,
+        "inpaint_preset": "strong",
+        "idempotency_key": "german-watch-20261031-hentschel-2-v1"
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Not enough balance in account (cost: $0.66). Add balance at https://www.astria.ai/tunes/buy, then try again."
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "key": "lang-1",
+      "reference": "lang",
+      "status": "rejected_insufficient_balance",
+      "args": {
+        "text": "Dramatic evening luxury still-life photograph of <faceid:6001607:1> watch, the exact Lang & Heyne Friedrich III Manufaktur Edition with black enamel dial. Watch lies on a deep oxblood velvet cushion on a dark polished walnut console. A narrow warm key light outlines the steel case and intricate silver Louis XV hands; soft cool fill keeps black enamel and tiny white inscriptions legible. Chiaroscuro, rich burgundy and black palette, quiet old-world Dresden salon mood, background falling into shadow. Camera almost face-on to the dial, full watch visible, dial one third of frame width. Preserve LANG & HEYNE / DRESDEN beneath XII and curved tiny MADE IN SAXONY above small seconds. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep the tiny lettering at its original relative size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, a real commercial photograph, no added graphic text or watermark.",
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "lynx": true,
+        "inpaint_preset": "strong",
+        "idempotency_key": "german-watch-20261031-lang-1-v1"
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Not enough balance in account (cost: $0.66). Add balance at https://www.astria.ai/tunes/buy, then try again."
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "key": "lang-2",
+      "reference": "lang",
+      "status": "rejected_insufficient_balance",
+      "args": {
+        "text": "Elegant evening editorial wrist photograph of <faceid:6001607:1> watch, exact black-enamel Lang & Heyne Friedrich III Manufaktur Edition. Adult hand rests on the oxblood velvet armrest of a theatre seat, ivory shirt cuff beneath a black dinner jacket, distant amber theatre lights softly blurred. Intimate cinematic close-up, deep burgundy, ivory and black, directional warm light on the steel case with gentle fill across the dial, natural skin. Watch occupies one third of the frame, dial turned towards camera and entirely sharp. Preserve ornate silver Louis XV hands, Roman numerals, black strap and small LANG & HEYNE / DRESDEN and curved MADE IN SAXONY text. Faithfully reproduce the referenced watch: exact case proportions, dial layout, hands, indices, crown and strap. Match the source hand positions. Keep the tiny lettering at its original relative size and position, never enlarged or duplicated. Entire dial sharply resolved, crystal glare controlled so no inscription is obscured. One watch, physically credible materials, a real commercial photograph, no added graphic text or watermark.",
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "lynx": true,
+        "inpaint_preset": "strong",
+        "idempotency_key": "german-watch-20261031-lang-2-v1"
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Not enough balance in account (cost: $0.66). Add balance at https://www.astria.ai/tunes/buy, then try again."
+          }
+        ],
+        "isError": true
+      }
+    }
+  ],
+  "provenance": {
+    "dornblueth": {
+      "page": "https://definewatches.com.au/shop/dornbluth-sohn/dornbluth-99-1-silver-dial/",
+      "image": "https://definewatches.com.au/wp-content/uploads/2022/12/Dornbluth-Sohn-99.1-Silver-Dial-1-1.jpg",
+      "dimensions": [
+        1080,
+        1080
+      ],
+      "review": "Visually reviewed; silver dial, cognac strap, fine maker lettering and blue hands. Native 1080 px retailer reference; weaker than preferred 1600 px article-source gate. Retain as shoot exploration; obtain higher-resolution source before public article selection. No upscaling."
+    },
+    "hentschel": {
+      "page": "https://hentschel-hamburg.com/watches/hentschel-h1/h1-chronometer-white-gold-or-stainless-steel.html",
+      "image": "https://hentschel-hamburg.com/wp-content/uploads/2018/02/Hentschel_H1_St_141116_084_01_Chronometer_2500x1400px.jpg",
+      "dimensions": [
+        2500,
+        1400
+      ],
+      "review": "Official photograph reviewed; single silver-dial watch, black strap; HENTSCHEL / HAMBURG and CHRONOMETER visible."
+    },
+    "kudoke": {
+      "page": "https://www.kudoke.eu/en/kudoke1_anthracite/",
+      "image": "https://www.kudoke.eu/wp-content/uploads/2021/07/KUDOKE1_anthrazit_front_sw.jpg",
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "review": "Official front image reviewed; KUDOKE plaque, GERMANY, anthracite dial, seconds at nine and infinity hand."
+    },
+    "lang": {
+      "page": "https://swisswatches-magazine.com/lang-heyne-friedrich-iii-manufacture-edition/",
+      "image": "https://swisswatches-magazine.com/uploads/2025/09/lang-and-heyne-friedrich-iii-manufaktur-edition-new-dial-5.webp",
+      "dimensions": [
+        2000,
+        1600
+      ],
+      "review": "Press editorial image reviewed; exact Manufaktur Edition, black dial and ornate hands, LANG & HEYNE / DRESDEN and MADE IN SAXONY. Source bears SWISSWATCHES watermark. Reference provenance retained; no public republication authorized by this source."
+    }
+  },
+  "resume": "Confirm account balance restored. Check recent prompts for any results before retries; six explicit balance rejections returned no IDs. Reuse recorded idempotency keys and identical arguments for those six retries. Submit the two prepared Dornblueth prompts once. Inspect completed outputs and debug_images; no extra paid corrective generations are authorized."
+}

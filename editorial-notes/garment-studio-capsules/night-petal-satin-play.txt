@@ -1,0 +1,10 @@
+Create an on-model photo of this outfit with the default image model. Each garment is a flat sketch; use every one as a reference image of that garment: - Petal Slip Dress:"
+  - link "mp.astria.ai/4zkdmbu7zyxmh8qyhbl0gklret…":
+    - /url: https://mp.astria.ai/4zkdmbu7zyxmh8qyhbl0gklretpg
+  - text: "(Fit: Regular; Fabric: Silk satin; Texture / finish: Smooth face, fluid folds, long soft highlights; Colourway: Plum / ink binding; Trims & hardware: Dark ink self-binding at neckline, armholes and straps; Ink bias binding at neck, armholes, straps) - Petal Fitted Top:"
+  - link "mp.astria.ai/3xre21ppjwwibzjo9uawmspcau…":
+    - /url: https://mp.astria.ai/3xre21ppjwwibzjo9uawmspcau7x
+  - text: "(Fit: Fitted; Fabric: Viscose-elastane jersey; Colourway: Blush / rose petal print; Print / artwork: Repeating tonal petal motif, all-over; Tonal petal print, all-over) - Petal Midi Skirt:"
+  - link "mp.astria.ai/1fu33ht7qgtt6k2kpczonlrxyb…":
+    - /url: https://mp.astria.ai/1fu33ht7qgtt6k2kpczonlrxybho
+  - text: "(Fit: Regular; Fabric: Ink crepe, organza overlay; Colourway: Ink; Curved organza petals over front) If we have not already settled in this chat which avatar (model) wears it, ask me which avatar to use before generating. End the image prompt with: realistic fashion rendering

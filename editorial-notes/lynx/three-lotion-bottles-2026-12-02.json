@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-02",
+  "workspace": {
+    "id": 896,
+    "name": "Articles"
+  },
+  "pinterestDirection": {
+    "source": "https://www.pinterest.com/search/pins/?q=lotion&rs=typed",
+    "notes": "Study of hard sunlight, graphic packaging, tactile surfaces, and ingredient props. Packshots came from the brands’ storefronts."
+  },
+  "references": [
+    {
+      "name": "Pattern Body Hydrating Body Lotion — Midnite Amber",
+      "shop": "https://patternbeauty.com/products/body-lotion",
+      "tuneId": 6064098,
+      "assets": [
+        {
+          "url": "https://patternbeauty.com/cdn/shop/files/01_PATTERNBODY_25_RED_HERO_HYDRATING-BODY-LOTION_0051_4x5_1_7ee38565-3c54-4051-8896-4e826beb8653.jpg?v=1755764880&width=1946",
+          "dimensions": [
+            1080,
+            1350
+          ],
+          "astriaUrl": "https://mp.astria.ai/ofvt52iueyw7rbraem1lquz36mfv"
+        }
+      ]
+    },
+    {
+      "name": "Wonder Valley Wild Garden Body Lotion",
+      "shop": "https://welcometowondervalley.com/collections/group-gifting/products/wild-garden-body-lotion",
+      "tuneId": 6064100,
+      "assets": [
+        {
+          "url": "https://welcometowondervalley.com/cdn/shop/files/WV_WILDGARDENBODYLOTION2025_PDP01_527ee8b0-d583-4998-8f5c-2616a6823ae6.png?v=1754344204",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "astriaUrl": "https://mp.astria.ai/6f66g154nrxnzxp9fe09azqd3y3e"
+        }
+      ]
+    },
+    {
+      "name": "Kuoca Basil Sorbet Hand & Body Lotion",
+      "shop": "https://kuoca.jp/products/basil-sorbet-hand-body-lotion",
+      "tuneId": 6064099,
+      "assets": [
+        {
+          "url": "https://kuoca.jp/cdn/shop/files/bazil_0012_1.BASILSORBET-LOTION-SR_00599.jpg?v=1715129327&width=1946",
+          "dimensions": [
+            713,
+            1070
+          ],
+          "astriaUrl": "https://mp.astria.ai/ak6ofysouos6qphuq0wevdftx1lz"
+        },
+        {
+          "url": "https://kuoca.jp/cdn/shop/files/1_6e97eafa-3e21-4bf3-be5f-ff9e626096c8.png?v=1780632046&width=1946",
+          "dimensions": [
+            1000,
+            1000
+          ],
+          "astriaUrl": "https://mp.astria.ai/3hkzprjdubkqt8zfekcmety83zv7"
+        }
+      ]
+    }
+  ],
+  "prompt": {
+    "id": 47901296,
+    "model": "Nano Banana 2 Pro",
+    "modelId": 4180298,
+    "resolution": "4K",
+    "aspectRatio": "4:3",
+    "count": 1,
+    "lynx": true,
+    "text": "Single 4:3 horizontal beauty campaign still life of exactly THREE real body-lotion pump bottles. A sunny late-afternoon editorial, built as a small sculptural set with dusty powder-blue swimming-pool tile, one low blush travertine block, and a clean terracotta ledge. A narrow hard beam from upper left throws crisp graphic shadows onto the set; a white bounce card keeps the fine print evenly lit, with small controlled speculars on shoulders and pumps. Add one torn basil leaf and a small ribbon of white lotion on the ledge far from the labels. Keep the arrangement specific and playful, with three different base heights forming a shallow triangle, a warm vintage color grade, and fine natural print-like grain in the background.\n\nLeft and a little forward: <faceid:6064098:1> bottle, the Pattern Body Midnite Amber lotion. Copy the reference's plump rounded shoulders, glossy vermilion plastic and red capped pump, the widely spaced gold PATTERN / BODY and the original tiny dark label hierarchy including HYDRATING BODY LOTION, the French line, MIDNITE AMBER and the volume line. The black fine print sits on the lower face and should remain small and close to the packshot.\n\nHigh center: <faceid:6064100:1> bottle, Wonder Valley Wild Garden Body Lotion. Keep the butter-cream bottle and cream pump, the original stacked black WONDER VALLEY wordmark, and the slender black illustrated figure and branch over the round mustard sun. Preserve the compact WILD GARDEN / BODY LOTION lines and the tiny French and volume lines underneath. Leave the type and artwork in their original positions.\n\nRight and low: <faceid:6064099:1> bottle, kuoca Basil Sorbet. Keep the matte basil-green cylinder and matching green pump. The purple print reads BASIL SORBET / GARNISHED / WITH CANDIED / FIGS & BERRIES with the small outlined LOTION and HAND & BODY beneath and the thin lowercase kuoca wordmark low on the front. Preserve the purple ink and original size, alignment and line count.\n\nCamera product-height, 70–85 mm still-life perspective, about 2 degrees downward. Bottles occupy most of the frame with enough breathing room around each silhouette. Angle each bottle only enough to see a narrow edge of the curved body, keeping every letter plane close to square with the lens. Arrange pumps and shadows away from other labels. Focus-stacked sharp text and illustration on all three fronts, real material and surface texture, no cut-off pumps, no hands, no added packages, no overlay text or invented typography. Match the reference packshots for shape, scale, cap geometry, color, all typography and iconography. --lynx"
+  },
+  "firstScene": {
+    "before": {
+      "url": "https://mp.astria.ai/kzr9bd0p903q5pzet2y3i4p0i12e",
+      "dimensions": [
+        4800,
+        3584
+      ],
+      "sha256": "6ff46f5c5cac3f1c34508e15c31b775ebae559740639fdd2069eb69bb3e58e1e"
+    },
+    "after": {
+      "url": "https://mp.astria.ai/gnmpfvr04lfdkwg96qv578ucon05",
+      "dimensions": [
+        5787,
+        4321
+      ],
+      "sha256": "fa862c8ef4dd07a93f8fbcfc630db54bb9cfe8132b9a6ea76abdb77020bc13b3"
+    },
+    "detailCrops": [
+      {
+        "title": "Pattern Body · bilingual fine print",
+        "source": "pattern.img",
+        "sourceCrop": [
+          0.34,
+          0.348,
+          0.67,
+          0.626
+        ],
+        "frameCrop": [
+          0.224,
+          0.594,
+          0.388,
+          0.832
+        ]
+      },
+      {
+        "title": "Wonder Valley · illustrated label",
+        "source": "wonder.img",
+        "sourceCrop": [
+          0.35,
+          0.405,
+          0.67,
+          0.888
+        ],
+        "frameCrop": [
+          0.446,
+          0.281,
+          0.558,
+          0.588
+        ]
+      },
+      {
+        "title": "Kuoca · purple type and wordmark",
+        "source": "kuoca-detail.img",
+        "sourceCrop": [
+          0.27,
+          0.375,
+          0.77,
+          0.844
+        ],
+        "frameCrop": [
+          0.633,
+          0.565,
+          0.786,
+          0.85
+        ]
+      }
+    ],
+    "review": "Lynx restores 300 mL on Wonder Valley and the stencil breaks in the lowercase Kuoca wordmark. Pattern’s bilingual line and volume were already readable, and composition and color remained close. Selected as a good image; label-level changes are subtle."
+  },
+  "secondScene": {
+    "reference": {
+      "name": "Dr. Bronner’s Lavender Coconut Organic Hand & Body Lotion",
+      "shop": "https://www.drbronner.com/products/lavender-coconut-organic-lotions",
+      "tuneId": 6064120,
+      "assets": [
+        {
+          "url": "https://www.drbronner.com/cdn/shop/files/dr-bronners-organic-hand-and-body-lotion-8oz-lavender-coconut-1.jpg?v=1725645962",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "astriaUrl": "https://mp.astria.ai/tikdv2y8uyij0u1pcjg35hzmpw7q"
+        }
+      ]
+    },
+    "prompt": {
+      "id": 47901472,
+      "model": "Nano Banana 2 Pro",
+      "modelId": 4180298,
+      "resolution": "4K",
+      "aspectRatio": "4:3",
+      "count": 1,
+      "lynx": true,
+      "text": "One original 4:3 landscape editorial still-life photo of exactly three real body lotion products on a glossy pale butter-yellow bathroom counter. Shot at a 30-degree downward angle with a close 65 mm lens. Hard sunlight through frosted glass from upper left puts crisp shadows across the surface. A strip of ribbed violet privacy glass along the back edge throws a narrow soft purple caustic behind the bottles. A folded undyed hand towel under the reclined bottle gives the arrangement a diagonal and keeps it in place. A small lotion swatch low in the foreground, physically separate from every bottle. Empty scene beyond these ingredients; there is no copy outside the packaging.\n\nThe main subject in the right foreground is <faceid:6064120:1> bottle, the real Dr. Bronner's Lavender Coconut Organic Hand & Body Lotion in its lavender 8 fl oz bottle with black pump. It reclines on the fold of the towel along a rising bottom-right to top-left diagonal, with its curved label facing up toward the camera, turned around 15 degrees around the bottle's long axis. Its dense front print is central and readable enough to inspect. Preserve the original tightly set small white wraparound paragraphs above and below the central lavender and cream panel, the narrow text wrapping the edges, the brand stripe, typography, line breaks, certification symbols at the foot of the cream panel and the exact small size line at the bottom. Use the real photographed label as the source for all text. Keep its tiny type at its natural scale and its black pump attached.\n\nLeft and a little farther back is <faceid:6064098:1> bottle, the glossy red Pattern Body Midnite Amber lotion. Keep it upright and turned 15 degrees inward with the front label visible. Match the gold wordmark and the fine, low-contrast dark bilingual description and quantity, including the punctuation. Keep the actual rounded shoulders, pump and red graphic.\n\nBetween those two at the back is <faceid:6064100:1> bottle, the cream Wonder Valley Wild Garden Body Lotion. It stands against the yellow tile and is turned slightly the other way. Keep the cream pump, black two-line wordmark, botanical figure over the yellow sun, and original fine French and volume lines. Preserve the volume printed on the real packshot. Do not change the art, body shape or proportion.\n\nOne cohesive photograph. All three fully visible with clean gaps between their bottle silhouettes. No cloned pumps, loose caps, secondary bottles, boxes, or rearranged label designs. Bright warm highlights, real surface reflectance, controlled speculars away from lettering, enough depth of field for all three fronts, fine natural grain in the shadows. Keep the natural foreshortening of the rounded labels and replicate the exact original packaging artwork and small lettering in all three supplied references. --lynx"
+    },
+    "selection": "Second test keeps Pattern and Wonder Valley, and adds dense wraparound typography, marks and fine print on a genuine Dr. Bronner’s product packshot. The label is reclined and partly foreshortened.",
+    "before": {
+      "url": "https://mp.astria.ai/hh91yq9mvx25e92lnl57b8449ero",
+      "dimensions": [
+        4800,
+        3584
+      ],
+      "sha256": "e4eb0dc921a7b4f15cb84b5c23d000ad5f86623b214847ec569c7360eb0e4028"
+    },
+    "after": {
+      "url": "https://mp.astria.ai/fj6bw3gp99ekcb84kxst0j46vkjq",
+      "dimensions": [
+        5787,
+        4321
+      ],
+      "sha256": "18fd6e33f7fbad09efd7699a47d863fcf2a299ad3430c4c7ba8c4fc4605df0f4"
+    },
+    "detailCrops": [
+      {
+        "title": "Dr. Bronner’s · wraparound label",
+        "source": "bronner.img",
+        "sourceCrop": [
+          0.384,
+          0.305,
+          0.627,
+          0.925
+        ],
+        "frameCrop": [
+          0.613,
+          0.507,
+          0.977,
+          0.856
+        ],
+        "rotation": -57,
+        "tight": [
+          0.306,
+          0.159,
+          0.704,
+          0.793
+        ],
+        "height": 620
+      },
+      {
+        "title": "Pattern Body · scent and volume",
+        "source": "pattern.img",
+        "sourceCrop": [
+          0.34,
+          0.348,
+          0.67,
+          0.626
+        ],
+        "frameCrop": [
+          0.241,
+          0.476,
+          0.39,
+          0.662
+        ],
+        "height": 430
+      },
+      {
+        "title": "Wonder Valley · artwork and French fine print",
+        "source": "wonder.img",
+        "sourceCrop": [
+          0.35,
+          0.405,
+          0.67,
+          0.888
+        ],
+        "frameCrop": [
+          0.45,
+          0.359,
+          0.547,
+          0.62
+        ],
+        "height": 455
+      }
+    ],
+    "review": "The Dr. Bronner’s label recovers FAMILY SOAPMAKERS, MADE WITH FAIR TRADE INGREDIENTS and ALL-ONE! and replaces visible pseudo-lettering with legible fine print. Individual tiny words around the curve still need comparison to the original. Pattern corrects IMDNITE to MIDNITE AMBER; the Wonder Valley French line is refined. Before and after crops use identical coordinates and rotation."
+  },
+  "bathroomScene": {
+    "background": {
+      "pin": "https://www.pinterest.com/pin/527343437639978197/",
+      "sourceCredit": "The Local Project (title on Pinterest)",
+      "linkedEditorialPost": "https://www.instagram.com/p/DWGbs93AXAg/",
+      "originalImage": "https://i.pinimg.com/1200x/91/94/40/919440b11f7fce09a0751b322b7f9056.jpg",
+      "astriaImage": "https://mp.astria.ai/2omkbn1jy8lu9s9qlvxfqeb1o2l2",
+      "role": "Environment reference for the carved travertine vanity, aged brass, oak and side light.",
+      "tuneId": 6064168
+    },
+    "productTuneIds": [
+      6064098,
+      6064100,
+      6064099
+    ],
+    "prompt": {
+      "id": 47901678,
+      "model": "Nano Banana 2.1",
+      "modelId": 4180298,
+      "resolution": "4K",
+      "aspectRatio": "4:3",
+      "count": 1,
+      "lynx": true,
+      "text": "A single 4:3 horizontal luxury beauty lifestyle photograph, taken at vanity height in an architecturally refined private hotel bathroom. Use <faceid:6064168:1> background as the actual environment reference: horizontally grained warm ivory honed travertine, a solid carved integrated trough, wall-mounted aged brass spout, flush mirror, pale oak fronts, a transparent glass shower and quiet side daylight. Make an original close product composition within that material palette. The camera is near the outside corner of the vanity, looking diagonally across the stone with the brass tap, far edges of the mirror and stone shower softly out of focus in the upper half. The mirror reflects stone and window light. Natural leaf-softened daylight from the right and bounced warm fill across the bottles, with grazing reflections that reveal the stone and curved plastic; labels stay lit. Gentle 35mm editorial grain in the architecture and a restrained, natural color palette.\n\nExactly three genuine product pump bottles on the dry deck, arranged asymmetrically with distinct gaps, natural relative sizes and all three pumps and labels in frame. At left in the foreground, upright <faceid:6064098:1> bottle, bright glossy red Pattern Body Midnite Amber. The reference gold PATTERN / BODY wordmark and small dark bilingual print stay their original size and positions, including MIDNITE AMBER and the exact mL and fl oz lines. Set it at a mild inward three-quarter angle with a highlight on the shoulder clear of the print. In the middle, slightly behind and on bare stone near the basin, upright <faceid:6064100:1> bottle, cream Wonder Valley Wild Garden Body Lotion. Preserve the black illustrated figure against its ochre sun, the black brand and product type, and the original fine French line and volume. On the right, offset toward camera near the edge of a neatly folded oatmeal linen washcloth, <faceid:6064099:1> bottle, matte pale basil-green Kuoca Basil Sorbet. Rotate it modestly away from a straight-on view, with the lines that wrap slightly toward the right edge still visible. Keep the purple BASIL SORBET and small boxed LOTION block, plus the original stencil breaks in the lowercase purple kuoca wordmark. Maintain exact package shapes, pump construction, label placements, illustration and fine print from the three brand packshots.\n\nThe products occupy the middle foreground and about 55 percent of the image width together, leaving room to register the bathroom. A 65 mm perspective with the labels in focus and the room gently receding. Restrained hospitality styling: the folded linen is the only prop, no other bottles, no open caps, no extra branding, no reflections that look like a fourth bottle, no overlay captions or watermarks. --lynx"
+    },
+    "before": {
+      "url": "https://mp.astria.ai/y012zxaibqpo3c7bd4dn2jnp3k39",
+      "dimensions": [
+        4800,
+        3584
+      ],
+      "sha256": "5f00004df2eb8858de8c3552eb6d5f6d64782bc67fac0e395ba3d939a1a66f35"
+    },
+    "after": {
+      "url": "https://mp.astria.ai/q5szktpdznd1e9k4kaa4npbbqvr9",
+      "dimensions": [
+        5787,
+        4321
+      ],
+      "sha256": "5c4fff8b753eebfa20ca408f48610ca2f9fe6d65491c1120a3bd74c066b180aa"
+    },
+    "status": "The original prompt 47901678 completed Lynx post-processing after the earlier worker failure. Astria returned the same original frame as its debug image.",
+    "retry": {
+      "id": 47901785,
+      "sourcePrompt": 47901678,
+      "imageIndex": 0,
+      "statusAtInitialAttempt": "failed",
+      "usedSameBaseFrame": true,
+      "workerError": "Lynx reported a missing release directory: /stitcher/releases/97e038dcf0d128cda62f3c158ad9ae4ad0e7e910."
+    },
+    "focusedRetry": {
+      "id": 47901829,
+      "sourcePrompt": 47901678,
+      "imageIndex": 0,
+      "productTuneIds": [6064098],
+      "focus": "Pattern Body bilingual fine print",
+      "statusAtInitialAttempt": "failed",
+      "usedSameBaseFrame": true
+    },
+    "review": "Lynx restores HYDRATING BODY LOTION and LOTION HYDRATANTE POUR LE CORPS on Pattern Body and recovers Lotion Pour Le Corps on Wonder Valley. Kuoca’s wordmark gains the stencil breaks visible on the shop packshot. The scene and bottle placement stay aligned, so the vertical reel shows the two clearest lettering repairs at identical crop coordinates."
+  }
+}

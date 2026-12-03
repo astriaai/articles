@@ -1,0 +1,66 @@
+[
+  {
+    "file": "01-create-lookbook-01.wav",
+    "seconds": 4.64
+  },
+  {
+    "file": "01-create-lookbook-02.wav",
+    "seconds": 13.12
+  },
+  {
+    "file": "01-create-lookbook-03.wav",
+    "seconds": 11.8
+  },
+  {
+    "file": "01-create-lookbook-04.wav",
+    "seconds": 10.48
+  },
+  {
+    "file": "01-create-lookbook-05.wav",
+    "seconds": 12.24
+  },
+  {
+    "file": "02-add-one-look-01.wav",
+    "seconds": 7.36
+  },
+  {
+    "file": "02-add-one-look-02.wav",
+    "seconds": 10.28
+  },
+  {
+    "file": "02-add-one-look-03.wav",
+    "seconds": 5.6
+  },
+  {
+    "file": "02-add-one-look-04.wav",
+    "seconds": 5.48
+  },
+  {
+    "file": "02-add-one-look-05.wav",
+    "seconds": 12.2
+  },
+  {
+    "file": "03-folder-feedback-01.wav",
+    "seconds": 11.88
+  },
+  {
+    "file": "03-folder-feedback-02.wav",
+    "seconds": 12.92
+  },
+  {
+    "file": "03-folder-feedback-03.wav",
+    "seconds": 14.36
+  },
+  {
+    "file": "03-folder-feedback-04.wav",
+    "seconds": 11.52
+  },
+  {
+    "file": "03-folder-feedback-05.wav",
+    "seconds": 10.48
+  },
+  {
+    "file": "03-folder-feedback-06.wav",
+    "seconds": 10.4
+  }
+]

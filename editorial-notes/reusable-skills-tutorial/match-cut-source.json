@@ -1,0 +1,18 @@
+{
+  "source_path": "/Users/burg/git/skills-private/match-cut/SKILL.md",
+  "source_repository": "astriaai/skills-private",
+  "source_file": "match-cut/SKILL.md",
+  "source_commit": "8b2d9e2b129269e8ca6cd5b6152876065f634d1e",
+  "source_sha256": "362f0fa9dc720987710b75108b885a383308c3b70892b8c82c3fc7edf7332a14",
+  "published_path": "static/downloads/reusable-skills/match-cut-skill.zip",
+  "published_sha256": "5dc93ef48d11835c4c2c9a3f9730a620dd0128707c9cce60fcc2a6b1c2fd10f2",
+  "edits": {
+    "**High quality (costs about double):**": "**High quality:**",
+    "one render from one prompt, at about half the cost.": "one render from one prompt."
+  },
+  "authorization": "User explicitly requested the actual mature skill from skills-private for the article on 2026-11-05.",
+  "verification": "Local match-cut source is tracked and unmodified; preview prompt 47570066 records skill_name match-cut. No claim of a new generation or second-input test.",
+  "archive_member": "match-cut/SKILL.md",
+  "note": "ZIP avoids the Worker rule forwarding .md URLs to the main application.",
+  "published_markdown_sha256": "c33c6db13c3213f4ab95e1b7c333ab8cdac9c2de240eee3e239895dca3e2002e"
+}

@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "slug": "darkroom-color-match",
+      "src": "http://localhost:3092/articles/video/darkroom-color-match/indigo-denim.mp4",
+      "time": 0.690581,
+      "duration": 48.125,
+      "error": null,
+      "cues": 14,
+      "externalTracks": 0,
+      "overflow": false
+    },
+    {
+      "slug": "lynx-product-details",
+      "src": "http://localhost:3092/articles/video/lynx/enable-lynx.mp4",
+      "time": 0.693932,
+      "duration": 14.5,
+      "error": null,
+      "cues": 4,
+      "externalTracks": 0,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

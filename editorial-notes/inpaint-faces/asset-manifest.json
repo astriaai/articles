@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "reference": {
+      "original_dimensions": [
+        1792,
+        2400
+      ],
+      "sha256": "72ba36781231f45711f878acaff1737b0cd52a58c4127f25e40a20da670b682c"
+    },
+    "before": {
+      "original_dimensions": [
+        1776,
+        2368
+      ],
+      "sha256": "c488e4ccb7508af275f003b7cd6dc43dbf2c167374ec47f699f3c150957fc575"
+    },
+    "after": {
+      "original_dimensions": [
+        2495,
+        3327
+      ],
+      "sha256": "21fba09133d106bbac51016d9da34a217cf4c7990dd5e6f044473d4744ac88ba"
+    }
+  },
+  "comparison_frame_dimensions": [
+    1776,
+    2368
+  ],
+  "detail_crop_xyxy": [
+    550,
+    150,
+    1250,
+    850
+  ],
+  "detail_dimensions": [
+    700,
+    700
+  ],
+  "processing": "WebP encoding, downsampling and matched crops only; no retouching or upscaling."
+}

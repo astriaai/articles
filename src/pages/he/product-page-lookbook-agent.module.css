@@ -1,0 +1,34 @@
+.article {
+  max-width: 850px;
+  margin: 2rem auto 4rem;
+  padding-inline: 1.25rem;
+  text-align: start;
+  line-height: 1.85;
+}
+
+.article :global(code),
+.article :global(strong) {
+  unicode-bidi: isolate;
+}
+
+.article :global(code) {
+  direction: ltr;
+}
+
+.article video {
+  direction: ltr;
+}
+
+/* Translated articles that use the blog post layout (and its CTA rail). */
+.translatedPost {
+  text-align: start;
+}
+
+.translatedPost :global(code),
+.translatedPost :global(strong) {
+  unicode-bidi: isolate;
+}
+
+.translatedPost :global(code) {
+  direction: ltr;
+}

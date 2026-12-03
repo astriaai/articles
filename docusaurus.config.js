@@ -46,6 +46,8 @@ const config = {
 
   plugins: [
     require.resolve('./plugins/article-analytics'),
+    // Stops React 18 SSR writing U+0000 at stream-buffer boundaries; see the plugin.
+    require.resolve('./plugins/react-ssr-utf8-fix'),
     [
       '@docusaurus/plugin-client-redirects',
       {
@@ -55,6 +57,8 @@ const config = {
           {from: '/face-id', to: '/ai-headshots-without-model-training'},
           {from: '/on-brand', to: '/ai-headshots-for-teams'},
           {from: '/virtual-tryon', to: '/virtual-try-on-for-fashion-brands'},
+          {from: '/product-page-lookbook-agent', to: '/create-lookbook-agent-local-folders'},
+          {from: '/he/product-page-lookbook-agent', to: '/he/create-lookbook-agent-local-folders'},
         ],
       },
     ],
@@ -94,6 +98,7 @@ const config = {
         },
         // No preset gtag: the local plugin owns pageviews and CTA events.
         sitemap: {
+          createSitemapItems: require('./plugins/article-locales'),
           lastmod: 'date',
           changefreq: 'weekly',
           priority: 0.5,
@@ -140,6 +145,7 @@ const config = {
           // },
           {href: 'https://www.astria.ai/prompts', label: 'Generate', position: 'left', target: '_self'},
           {to: '/', label: 'Articles', position: 'left'},
+          {href: 'https://www.astria.ai/academy', label: 'Academy', position: 'left', target: '_self'},
           {to: '/tags/course/', label: 'Course', position: 'left'},
           {to: '/features', label: 'How Astria works', position: 'left'},
           // {

@@ -1,0 +1,219 @@
+{
+  "id": "gen-1791991315-BiRsxw6utugxK2CLWFlG",
+  "object": "chat.completion",
+  "created": 1791991315,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can get polished supplement product images from bottle photos by using an **AI product-photo workflow**: start with the cleanest bottle shot you have, remove the background, then generate a studio or lifestyle scene around the real product. Multiple tools recommend this “real product photo + AI scene generation” approach, and stress that the source image should be sharp, well lit, fully visible, and have readable labels.[1][3][4][13]\n\nA practical workflow is:\n\n- **Clean up the source photo** first. Use a bottle photo where the entire package is visible, in focus, and not heavily cropped or blurred.[1][3][8]\n- **Remove the background** so the bottle is isolated before generation.[1][7]\n- **Generate multiple versions** with different surfaces, lighting, and angles rather than trusting the first output.[1][15]\n- **Match the brand look** by prompting for specific lighting, shadows, camera angle, and scene details such as marble, bathroom shelf, gym bag, or clinical white background, depending on the use case.[8][13][16]\n- **Check label accuracy carefully** before publishing. Sources emphasize comparing the AI result against an approved real photo to confirm the shape, color, proportions, logos, and label text remain correct.[13][17]\n\nFor supplements specifically, this matters because label readability and truthful product appearance are critical. A polished image can make the bottle look like a studio shoot, but you should avoid AI changes that distort the label, cap, dosage text, or claims.[13][17][18]\n\nIf you want the fastest route, tools like **Adobe Firefly**, **Photoroom**, **Claid**, **LightX**, **Pixlr**, and **Shopify’s AI image workflows** are all described as supporting upload of a real product photo, background removal, prompt-based scene generation, and export of commercial-ready images.[2][5][8][10][13][17]\n\nBest results usually come from this rule: **use a real, clean bottle photo as the anchor, and let AI build the environment around it**.[4][16][19]\n\nIf you want, I can also give you:\n- a **prompt template** for supplement bottles,\n- a **step-by-step workflow** for one specific tool,\n- or a **quality checklist** for Amazon, Shopify, and ads.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://dreamina.capcut.com/ai-image/can-ai-generate-product-photos-without-studio",
+              "title": "AI Product Photos Without a Studio: Best Tools and Workflow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://platephoto.com/beverage-photography",
+              "title": "AI Beverage Photography for Brands & Marketing | PlatePhoto",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/product-consistency-ai-generated-images.html",
+              "title": "How to Keep Products Consistent in AI-Generated Images - PicWish",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.kittl.com/blogs/product-photography-lnh/",
+              "title": "Product photography tips : How to turn one photo into a ... - Kittl",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.lightxeditor.com/photo-editing/ai-bottle-photography/",
+              "title": "Bottle Photography Made Easy with AI Backgrounds - LightX",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://elements.envato.com/learn/ai-product-photography-envato-shortcuts",
+              "title": "AI product photography: How to create product photos with Envato ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/in/products/firefly/discover/ai-product-photography.html",
+              "title": "Try Firefly to create AI product photography.",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pixlr.com/blog/ai-product-photography-made-easy-with-pixlr-nano-banana/",
+              "title": "AI product photography made easy with Pixlr Nano Banana",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/ai-image-generator",
+              "title": "Best AI Image-Generator Tools for Ecommerce (2026) - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.pixelbin.io/blog/best-ai-tools-for-product-photography",
+              "title": "8 best AI tools for product photography in 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://carat.im/prompt-gallery/p/8377",
+              "title": "제품 합성·조명 보정 템플릿 프롬프트",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://squareup.com/us/en/releases/retail",
+              "title": "Square Releases: New Retail Features & Updates",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-make-ai-product-images-look-real-for-e-commerce",
+              "title": "How to Make AI Product Images Look Real in 6 Steps | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wix.com/blog/how-to-make-a-winery-website",
+              "title": "How to make a winery website that pairs perfectly with your ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ltx.io/blog/ai-product-photography",
+              "title": "How To Do AI Product Photography: Make AI Product Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/ai-product-photography",
+              "title": "Shopify Sidekick",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/ai-product-photo-tools",
+              "title": "6 best AI product photography tools for ecommerce in 2026 - Claid.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://carat.im/en/prompt-gallery/bottle-design",
+              "title": "carat.im · en · prompt-galleryBottle Design Prompts | Carat",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/create-lifestyle-product-images",
+              "title": "How to Create Lifestyle Product Images Without a Studio ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 510,
+    "total_tokens": 570,
+    "cost": 0.01383,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01383,
+      "upstream_inference_prompt_cost": 0.00018,
+      "upstream_inference_completions_cost": 0.01365
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

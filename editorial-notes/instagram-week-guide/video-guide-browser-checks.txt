@@ -1,0 +1,33 @@
+HTTP 200 title Connect Instagram and Schedule a Week of Reels in Astria | Astria articles
+Images [
+  {
+    alt: 'Download and export menu with Connect Instagram in the real Astria interface',
+    loaded: true
+  },
+  {
+    alt: 'Instagram connected to the example account @your_brand_demo',
+    loaded: true
+  },
+  {
+    alt: 'Single-video posting window with Reel, Caption and Post now selected',
+    loaded: true
+  },
+  {
+    alt: 'Seven videos in the scheduling window, with Separate posts, Schedule and a one-day interval selected',
+    loaded: true
+  },
+  {
+    alt: 'Seven simulated Scheduled Reels in Astria, dated Monday through Sunday',
+    loaded: true
+  }
+]
+Video {
+  duration: 113.842382,
+  width: 1392,
+  height: 1000,
+  captions: 1,
+  cues: 42,
+  error: undefined
+}
+Mobile overflow false
+Page errors []

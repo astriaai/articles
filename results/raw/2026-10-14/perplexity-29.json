@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991138-rE9dtFuQhFzTzsJqzrbh",
+  "object": "chat.completion",
+  "created": 1791991138,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Use a **source-first QC check**: compare the AI image against your real product photos, and only approve it if the garment, body fit, scene, set, and file quality all match your selling standard.[1] In practice, this means you should treat a result as “accurate enough” only when it would pass a merchandiser-style review for **color, print, construction, length, fit, and fabric behavior**.[4][7]\n\nThe most useful checks are:\n\n- **Garment fidelity:** neckline, shoulder width, sleeve length, hem, seams, pockets, closures, logos, and print placement should match the source product exactly.[2][4]\n- **Color and texture:** the fabric should keep its real color, weave, sheen, knit, or drape; if the material looks smoother, shinier, or heavier than the source, it is not reliable for store use.[3][5]\n- **Fit and proportions:** the shoulders, waist, sleeves, and overall length should sit naturally and consistently with the size chart, not just look “nice” in the image.[2][6]\n- **Photographic realism:** shadows, light direction, reflections, and background coherence should be physically plausible and consistent across the catalog.[1][5]\n- **Consistency across angles:** if possible, generate front, three-quarter, and back views and check that construction details stay stable across them.[2]\n\nA practical rule: **if shoppers could reasonably think the image misrepresents what they will receive, don’t use it**.[9] This is especially important for complex tailoring, engineered prints, fine logos, and small hardware, which are more likely to be distorted or redrawn.[3][11]\n\nFor a quick go/no-go test, use a **small evaluation set** of 5–10 products, include both easy and difficult garments, and compare outputs side by side against source images before scaling up.[7] If you want, I can turn this into a one-page approval checklist your team can use before publishing.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/blog/ai-fashion-photography-quality-control-checklist",
+              "title": "AI Fashion Photography Quality-Control Checklist - Photta",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.linkedin.com/pulse/how-evaluate-ai-fashion-photography-seven-point-standard-luca-patrone-kbmkc",
+              "title": "Why These Failures Happen",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.jointellos.com/blog/ai-generated-clothing-photos-accuracy-guide",
+              "title": "AI Generated Clothing Photos: How Accurate Are They in 2026?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://uselamina.ai/blog/ai-clothing-product-photography-that-looks-real-in-7-tests",
+              "title": "AI clothing product photography realism test",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.rewarx.com/blogs/quality-threshold-ai-fashion-photography-believable",
+              "title": "Quality Threshold for AI Fashion Photography - Rewarx Studio",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.prova.studio/ai-clothing-try-on-accuracy",
+              "title": "How Accurate Is AI Clothing Try On? - Prova",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://uwear.ai/blog/ai-product-photography-guide",
+              "title": "AI Fashion Product Photography: Catalog Guide for Brands (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://link.springer.com/article/10.1186/s40691-026-00475-w?error=cookies_not_supported&code=ffc07bb1-44a6-48aa-b570-dc0aa809c4c7",
+              "title": "A VLM-based framework for evaluating garment consistency ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://stylitics.com/resources/blog/fashion-product-photo-ai/",
+              "title": "Do Shoppers Trust AI-Generated Product Images? We Asked",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://arxiv.org/html/2101.08301v2",
+              "title": "Exploring AI in Fashion: A Review of Aesthetics, ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.imagine.art/blogs/ai-clothing-generator-guide",
+              "title": "AI Clothing Generator: How It Works & What to Look For - Imagine.Art",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/how-to-try-on-clothes-virtually-online",
+              "title": "How to Virtually Try On Clothes Online: A Complete Guide | Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-tried-chatgpts-new-virtual-fitting-room-it-got-the-clothes-right-but-changing-my-body-defeats-the-point",
+              "title": "I tried ChatGPT's new virtual fitting room — it got the clothes right ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/what-is-ai-clothing-model-generator",
+              "title": "What Is an AI Clothing Model Generator? Full Guide for Sellers | Designkit",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/ai-fashion-model-generators",
+              "title": "8 Best AI Fashion Model Generators for E‑commerce Photos",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/best-ai-fashion-model-generators",
+              "title": "7 Best AI Fashion Model Generators for Ecommerce in 2026 ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/best-ai-virtual-try-on-tools",
+              "title": "10 Best Virtual Try-On Apps & Tools for Online Shopping in ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://dl.acm.org/doi/fullHtml/10.1145/3447239",
+              "title": "Fashion Meets Computer Vision: A Survey",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.ai/blog/can-ai-help-you-virtually-try-on-clothes-and-see-how-they-fit/",
+              "title": "Can AI Help You Virtually Try On Clothes and See How They Fit?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://documentserver.uhasselt.be/bitstream/1942/42790/1/information-15-00196.pdf",
+              "title": "[PDF] Revolutionizing Online Fashion Retailing with Hybrid Two-Objective ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 433,
+    "total_tokens": 493,
+    "cost": 0.01268,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01268,
+      "upstream_inference_prompt_cost": 0.00018,
+      "upstream_inference_completions_cost": 0.0125
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

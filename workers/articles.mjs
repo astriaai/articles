@@ -1,9 +1,13 @@
+import translations from '../article-locales.json' with {type: 'json'};
+
 const PREFIX = '/articles';
 const REDIRECTS = {
   '/fine-tuning-flux.1': '/fine-tuning-flux/',
   '/face-id': '/ai-headshots-without-model-training/',
   '/on-brand': '/ai-headshots-for-teams/',
   '/virtual-tryon': '/virtual-try-on-for-fashion-brands/',
+  '/product-page-lookbook-agent': '/create-lookbook-agent-local-folders/',
+  '/he/product-page-lookbook-agent': '/he/create-lookbook-agent-local-folders/',
 };
 const MIME = {
   html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8',
@@ -42,6 +46,29 @@ function rangeFor(value) {
       (start !== undefined && end !== undefined && end < start)) return null;
   return start === undefined ? {suffix: end} :
     end === undefined ? {offset: start} : {offset: start, length: end - start + 1};
+}
+
+function articleLanguage(request, url, manifest) {
+  for (const [slug, languages] of Object.entries(translations)) {
+    const english = `${PREFIX}/${slug}/`;
+    const hebrew = `${PREFIX}/${languages.he.path}`;
+    if (![english, hebrew].includes(url.pathname)) continue;
+    // Publish the translated document before enabling its country redirect.
+    if (!Object.hasOwn(manifest.files, `${languages.he.path}index.html`)) return null;
+    const choice = url.searchParams.get('lang');
+    const country = String(request.cf?.country || request.headers.get('cf-ipcountry') || '').trim().toUpperCase();
+    let language = url.pathname === hebrew ? 'he' : 'en';
+    if (choice === 'en' || choice === 'he') language = choice;
+    else if (choice === null && languages.he.countries.includes(country)) language = 'he';
+    const destination = language === 'he' ? hebrew : english;
+    if (destination === url.pathname) return {language};
+    const target = new URL(url);
+    target.pathname = destination;
+    return {language, response: new Response(null, {status: 302, headers: {
+      location: target.toString(), 'cache-control': 'private, no-store', vary: 'CF-IPCountry',
+    }})};
+  }
+  return null;
 }
 
 export function createHandler() {
@@ -85,6 +112,8 @@ export function createHandler() {
       if (manifests.size > 3) manifests.delete(manifests.keys().next().value);
     }
     const manifest = await manifests.get(release);
+    const localization = articleLanguage(request, url, manifest);
+    if (localization?.response) return localization.response;
     const found = Object.hasOwn(manifest.files, key);
     const entry = manifest.files[found ? key : '404.html'];
     const status = found ? 200 : 404;
@@ -128,6 +157,11 @@ export function createHandler() {
       'x-astria-articles-cache': 'MISS',
       'x-astria-release': release,
     });
+    if (localization) {
+      headers.set('content-language', localization.language);
+      headers.set('cache-control', 'private, no-store');
+      headers.set('vary', 'CF-IPCountry');
+    }
     if (status === 404) headers.set('x-robots-tag', 'noindex');
     if (request.headers.get('if-none-match') === object.httpEtag) {
       return new Response(null, {status: 304, headers});

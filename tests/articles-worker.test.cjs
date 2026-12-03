@@ -121,3 +121,57 @@ test('HEAD, conditional requests, immutable assets and media ranges keep HTTP se
   assert.equal((await request('/articles/video/demo.mp4',
     {headers: {range: 'bytes=0-1,5-6'}})).status, 416);
 });
+
+test('retired lookbook URLs permanently redirect to the matching language and preserve the query', async () => {
+  const {request} = await fixture();
+  for (const method of ['GET', 'HEAD']) {
+    for (const prefix of ['', 'he/']) {
+      for (const slash of ['', '/']) {
+        for (const query of ['', '?lang=en&utm_source=old', '?lang=he']) {
+          const response = await request('/articles/' + prefix + 'product-page-lookbook-agent' + slash + query,
+            {method, headers: {'cf-ipcountry': 'IL'}});
+          assert.equal(response.status, 301);
+          assert.equal(response.headers.get('location'),
+            'https://www.astria.ai/articles/' + prefix + 'create-lookbook-agent-local-folders/' + query);
+        }
+      }
+    }
+  }
+});
+
+async function newGuideLocalizedFixture() {
+  const fixtureData = await fixture();
+  const manifest = fixtureData.objects.get('releases/one.json');
+  manifest.files['create-lookbook-agent-local-folders/index.html'] = manifest.files['guide/index.html'];
+  manifest.files['he/create-lookbook-agent-local-folders/index.html'] = manifest.files['guide/index.html'];
+  return fixtureData;
+}
+
+test('new guide: Israeli visits redirect before cache lookup, while explicit languages override the country', async () => {
+  const {request} = await newGuideLocalizedFixture();
+  const path = '/articles/create-lookbook-agent-local-folders/';
+  assert.equal((await request(path)).status, 200);
+  const redirected = await request(path + '?utm_source=course', {headers: {'cf-ipcountry': 'IL'}});
+  assert.equal(redirected.status, 302);
+  assert.equal(redirected.headers.get('location'), 'https://www.astria.ai/articles/he/create-lookbook-agent-local-folders/?utm_source=course');
+  assert.equal(redirected.headers.get('cache-control'), 'private, no-store');
+  assert.equal(redirected.headers.get('vary'), 'CF-IPCountry');
+  const english = await request(path + '?lang=en', {headers: {'cf-ipcountry': 'IL'}});
+  assert.equal(english.status, 200);
+  assert.equal(english.headers.get('content-language'), 'en');
+  assert.equal((await request(path + '?lang=he')).status, 302);
+  assert.equal((await request(path + '?lang=fr', {headers: {'cf-ipcountry': 'IL'}})).status, 200);
+  const hebrew = await request('/articles/he/create-lookbook-agent-local-folders/', {headers: {'cf-ipcountry': 'US'}});
+  assert.equal(hebrew.status, 200);
+  assert.equal(hebrew.headers.get('content-language'), 'he');
+  const back = await request('/articles/he/create-lookbook-agent-local-folders/?lang=en');
+  assert.equal(back.headers.get('location'), 'https://www.astria.ai' + path + '?lang=en');
+});
+
+test('a missing translation never redirects an existing article or a media request', async () => {
+  const {request, objects} = await fixture();
+  const manifest = objects.get('releases/one.json');
+  manifest.files['create-lookbook-agent-local-folders/index.html'] = manifest.files['guide/index.html'];
+  assert.equal((await request('/articles/create-lookbook-agent-local-folders/', {headers: {'cf-ipcountry': 'IL'}})).status, 200);
+  assert.equal((await request('/articles/video/demo.mp4', {headers: {'cf-ipcountry': 'IL'}})).status, 200);
+});

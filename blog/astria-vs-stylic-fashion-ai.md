@@ -115,11 +115,11 @@ We used six B2B buying questions: who the product is designed for, how creative 
 | Best fit | Individual sellers producing listing images cheaply | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A cheap listing-image generator | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 11, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Stylic: three minutes to a listing image
 
-Stylic's promise is speed and price. The published workflow is three steps: upload a product image in any format, spend about a minute choosing from 500+ backgrounds and 30+ AI models, and download commercial-ready results roughly ninety seconds later. Features include single, multiple, and catalogue photoshoots, 4K and 8K output, brand watermarking, clothing colour change, custom AI models, and bulk creation. Check the vendor’s current pricing page for plans and enterprise terms.
+Stylic's promise is speed and price. The published workflow is three steps: upload a product image in any format, spend about a minute choosing from 500+ backgrounds and 30+ AI models, and download commercial-ready results roughly ninety seconds later. Features include single, multiple, and catalogue photoshoots, output up to 8K on higher tiers, brand watermarking, clothing colour and fabric changes, custom AI models, upscaling, background removal, and bulk creation. The three-minute figure is the headline; Stylic's own FAQ says most images generate in under ten minutes, so time it on your own garments. Check the vendor’s current pricing page for plans and enterprise terms.
 
 The intended audience is stated plainly: Shopify stores, Amazon sellers, Meesho brands, D2C fashion labels, fashion startups, and creative agencies. The pricing, the marketplace orientation, and the rupee-denominated savings figure all point the same way—this is a tool for sellers, not a system for brands.
 
@@ -133,7 +133,7 @@ Products, casting, references, templates, and outputs live in a brand workspace,
 
 ## Public proof: numbers versus names
 
-Stylic's evidence is aggregate and self-reported: user counts, images generated, savings, and a replacement statistic, with marketplace names such as Myntra and Flipkart mentioned as context rather than as customers with published stories.
+Stylic's evidence is aggregate and self-reported: user counts, images generated, savings, and a replacement statistic, with Myntra and Flipkart shown as partner logos rather than as customers with published stories.
 
 Astria's public materials name fashion brands—Ronny Kobo, Nununu, Gant, Lee Cooper, Nine West—alongside studios and photographers running client work. Vendor-published too, and checkable in a different way: a named brand can be looked at, and a photographer can be asked.
 
@@ -232,7 +232,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 11, 2026. Key sources include Stylic's homepage describing its three-step workflow, model and background libraries, feature list, target audiences, and published statistics, and its pricing tiers, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information first reviewed on August 11, 2026 and re-checked on December 3, 2026. Key sources include Stylic's homepage describing its three-step workflow, model and background libraries, feature list, target audiences, and published statistics, and its pricing tiers, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, feature scope, library sizes, and published statistics can change. Confirm current terms, request methodology for any performance claim, and test representative garments before making a production decision.
 

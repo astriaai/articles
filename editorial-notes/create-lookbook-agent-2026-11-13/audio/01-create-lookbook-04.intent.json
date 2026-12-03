@@ -1,0 +1,6 @@
+{
+  "text": "The agent recreates the photography with your chosen model. Check the clothes, shoes, pose and crop against your reference photos.",
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Kore",
+  "hash": "612bb25e4ab94caee314ae14cbeb97e4d1ee7c9019e6c4b09f5585f11e1102fb"
+}

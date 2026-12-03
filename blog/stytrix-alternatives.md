@@ -58,7 +58,7 @@ The most useful StyTrix alternatives depend on what you need to approve next: a 
 
 This is a shortlist for teams considering several suppliers. For the narrower two-product decision, read [Astria vs StyTrix](./astria-vs-stytrix-fashion-ai.md).
 
-**Disclosure:** Astria publishes this guide and is one of the options. Reviewed September 5, 2026 against public vendor material; no controlled image-quality, speed, or cost benchmark was run. Recommendations below are editorial judgments about workflow fit.
+**Disclosure:** Astria publishes this guide and is one of the options. Reviewed December 3, 2026 against public vendor material; no controlled image-quality, speed, or cost benchmark was run. Recommendations below are editorial judgments about workflow fit.
 
 <!-- truncate -->
 
@@ -77,7 +77,7 @@ Do not replace a design tool just because another platform makes attractive mode
 
 ## Keep StyTrix when the shared design canvas is working
 
-StyTrix's [homepage](https://www.stytrix.com/) describes collaborative visual design, including sketches, rendered garments, outfit compositions, and variations. Its [tool catalog](https://www.stytrix.com/tools) includes style training, model swapping, and virtual sampling. That is a reasonable starting point for a studio presenting options to a client.
+StyTrix's [homepage](https://www.stytrix.com/) describes a shared canvas where teams generate, organize, and collaborate on AI designs, with studio shots, multi-angle views, and video generation on paid plans. Its [tool catalog](https://www.stytrix.com/tools) includes an infinite canvas, real-time collaboration, model swap, virtual fashion sampling, and ComfyUI workflows for fashion; custom model training, batch processing, and API access are listed for enterprise accounts. That is a reasonable starting point for a studio presenting options to a client.
 
 Use [StyTrix pricing](https://www.stytrix.com/pricing) for current plans, credit allowances, and automation access. Confirm checkout terms for your account rather than relying on a dated plan table in an article.
 
@@ -95,7 +95,7 @@ Use [Fermat pricing](https://www.fermat.app/pricing) for current rates, credit u
 
 ## Browzwear: when the missing piece is technical 3D work
 
-Browzwear's [platform overview](https://browzwear.com/products) positions VStitcher around garment development and fit validation, Stylezone around review, and Lotta around development from validated pattern blocks. Its [main product description](https://browzwear.com/) specifies physics-based simulation using fabric data.
+Browzwear's [platform overview](https://browzwear.com/products) positions VStitcher around garment development and fit validation, Stylezone around review, and Lotta around development from validated pattern blocks. Its [main product description](https://browzwear.com/) specifies physics-based simulation using fabric data, and the lineup also includes Fabric Analyzer for digitizing physical fabrics and an Open Platform for integrations.
 
 **Why shortlist it:** the designer and technical team need to revise a garment's underlying construction, not just its appearance in an image. **What to test:** bring a real pattern, representative material data, and the person who will approve the result. Require a pattern change and review the resulting shape and tension before treating the visual as useful evidence.
 
@@ -141,7 +141,7 @@ Only if the work being moved is product imagery. Astria is worth evaluating for 
 
 ## Sources and methodology
 
-The linked first-party product, pricing, and documentation pages were checked on September 5, 2026. Use the linked pricing pages for current rates and billing terms. We did not test paid accounts, verify performance claims, or infer missing features from silence. The test briefs are proposed evaluation methods, not reported experiments. The cover is an editorial illustration, not a sample from a compared platform.
+The linked first-party product, pricing, and documentation pages were checked on December 3, 2026. Use the linked pricing pages for current rates and billing terms. We did not test paid accounts, verify performance claims, or infer missing features from silence. The test briefs are proposed evaluation methods, not reported experiments. The cover is an editorial illustration, not a sample from a compared platform.
 
 For a broader photography shortlist, continue to [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md). If the starting point is an existing product photo, the [Lumoo alternatives guide](./lumoo-alternatives.md) covers that decision. [Explore Astria templates](https://www.astria.ai/gallery/workspaces) when you are ready to test the imagery workflow.
 

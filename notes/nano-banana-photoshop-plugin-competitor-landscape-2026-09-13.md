@@ -2,6 +2,8 @@
 
 Internal note, researched 2026-09-13. Not a blog post. Every claim carries a source URL and the month it was read; items the research could not confirm from a primary source are marked *unverified*. Prices are USD unless stated; Gumroad prices rendered in ILS were converted approximately.
 
+Centric AI / Centric AI Studio entry added 2026-10-07; other entries retain their original research dates.
+
 ## Summary
 
 - **Adobe has closed the headline gap.** Since Photoshop 27.0 (Oct 2025) Generative Fill has a model picker, and Nano Banana 2, Nano Banana Pro, FLUX.2 pro and FLUX.1 Kontext are in it natively. "Nano Banana in Photoshop" is no longer a reason to install anything. Adobe owns the head-term SERP.
@@ -180,6 +182,15 @@ Batch API is half price. No free tier on the API for image models. No newer imag
 | Photoroom | NB "for select features" in a commerce pipeline | proprietary | no | no | subscription |
 
 Sources: <https://www.magnific.com/pricing>; <https://higgsfield.ai/blog/Top-Editing-Tool-in-2025-Nano-Banana-Pro-Inpaint>; <https://www.dzine.ai/tools/nano-banana-pro/>; <https://flora.ai/blog/a-new-pricing-model-for-flora-plus-nano-banana-on-us> (Sep 2026); <https://invoke.ai/releases/version/invokeai-6-13-0/> (May 2026).
+
+### Adjacent enterprise platform — Centric AI / Centric AI Studio
+
+Sources: [Centric AI](https://www.centricsoftware.com/centric-ai) and [Centric AI Studio](https://www.centricsoftware.com/centric-ai-studio), read Oct 2026. Vendor-described capabilities; no hands-on validation.
+
+- **Platform and buyer.** Centric AI targets brands, retailers and manufacturers with product-lifecycle decisions grounded in product, market and commercial data. Its four surfaces are Companion (conversational insights and workflow actions), MCP (connections to external AI systems), Agents (including BOM & Tech Pack automation), and Apps. The broader platform covers operational and commercial decisions beyond creative production. Source: Centric AI.
+- **Creative overlap.** Centric AI Studio is embedded in Centric PLM. It advertises concept generation from prompts, sketches or reference images; product variants and on-model imagery; editable SVG exports; and assets for sales, marketing and e-commerce. Outputs connect to styles, SKUs, materials, collections and workflows, with role-based access and approval traceability. Fashion, apparel and footwear are among its target industries. Source: Centric AI Studio.
+- **Competitive implication (inference).** Relevant to Astria's fashion/lookbook and product-visualization positioning: an enterprise buyer may prioritize existing PLM data, collaboration and approvals alongside image creation. Centric's pitch makes product-data integration a competitive axis to investigate.
+- **Unverified.** The reviewed pages do not establish a Photoshop plugin, named image-model roster, BYOK, output resolution, reference limits or garment-fidelity performance. The conversion path is a demo request; direct plugin equivalence and image quality require further validation.
 
 **Other host apps (the retoucher who is not on Photoshop)**
 

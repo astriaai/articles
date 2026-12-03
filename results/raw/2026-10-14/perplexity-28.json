@@ -1,0 +1,192 @@
+{
+  "id": "gen-1791991129-ApTzjArsNlPO0EtnUwgW",
+  "object": "chat.completion",
+  "created": 1791991129,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes—if you mean **change the background/scene around the shoe while keeping the shoe itself the same**, that is supported by several footwear-editing tools and guides. These tools explicitly say they can restage a shoe into a new scene while preserving the shoe’s silhouette, sole, proportions, and other product details.[4][5][12]\n\nA few important distinctions:\n\n- **Scene/background change:** keeps the shoe intact and only changes the environment, lighting, and surface around it.[4][5][11]\n- **Shoe color change:** keeps the same shape and sole profile, but recolors the existing shoe.[8]\n- **Full shoe swap:** replaces the entire shoe, including shape and sole, so that is *not* what you want.[1]\n\nIf your goal is to preserve the exact shoe shape and sole, look for prompts or tools that say things like **“keep the silhouette,” “do not alter sole,” “keep proportions,”** or **“change the background only.”**[4][9][12] Product-photo tools also recommend checking the result carefully for altered sole thickness, heel height, logos, stitching, or tread, because some AI editors can still introduce small changes.[4][9][13]\n\nFor the best results, use a clear photo where the shoe is fully visible, ideally on a plain background with good lighting. Several guides note that front, three-quarter, or unobstructed product shots are easiest for preserving the original shoe while swapping the scene.[3][4][10][11]\n\nIf you want, I can also help you write a prompt that tells an AI editor to **change only the scene** and **keep the shoe exactly unchanged**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://editthispic.com/edit/change-shoes-in-photo",
+              "title": "editthispic.com › edit › change-shoes-in-photoChange Shoes in Photo — Free AI Shoe Swap, No Signup (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.gaoding.art/posts/197510091",
+              "title": "保持鞋子、书本的位置、大小、角度不变，替换整个场景为清新淡雅新… - 稿定 AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://editthispic.com/edit/ai-shoe-visualizer",
+              "title": "AI Shoe Visualizer - Free AI Tool | EditThisPic",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.talkpix.ai/shoe-product-photography",
+              "title": "Shoe Product Photography AI | TalkPix",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.blendnow.com/blog/professional-shoe-product-photos-with-ai",
+              "title": "Shoe Product Photos with AI (Step-by-Step Guide) - Blend",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.reddit.com/r/3DRenderTips/comments/ddnea8/modifying_studio_assets_shoes/",
+              "title": "Modifying Studio Assets: Shoes",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://aipromptview.com/sneaker-and-shoes-product-photography-ai-prompts/",
+              "title": "10 Best AI Prompts for Sneaker and Shoes Product Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://editthispic.com/edit/change-shoe-color-in-photo",
+              "title": "Change Shoe Color in Photo — Free AI Recolor, No Signup (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://rendery3d.com/industry/footwear",
+              "title": "Footwear Product Photography With AI - Rendery3D",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://aitwo.co/ai-tools/footwear-ai",
+              "title": "aitwo.co · ai-tools · footwear-aiAI Shoes Changer — Change Shoes in Photo Free Online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://skylum.com/how-to/how-to-edit-shoes-in-photo",
+              "title": "How To Edit Shoes In Photo: Essential Editing Techniques",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://rawshot.ai/photography/footwear",
+              "title": "Footwear photography | RAWSHOT",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://wifitalents.com/best/ai-footwear-product-photography-generator/",
+              "title": "AI Footwear Product Photography Generator: Best Picks (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://manual.reallusion.com/Character-Creator-4/Content/ENU/4.0/08_Creating_Custom_Assets/Creating_Custom_Shoes_OBJ.htm",
+              "title": "Character Creator 4 Online Manual - Creating Custom Shoes",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.homestyler.com/article/mastering-d-shoe-design",
+              "title": "Mastering 3D Shoe Design: A Step-by-Step Guide to Creating ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://design.tutsplus.com/tutorials/creating-the-sole-of-a-sports-shoe-with-the-appearance-panel--vector-5796",
+              "title": "Creating the Sole of a Sports Shoe With the Appearance Panel",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 363,
+    "total_tokens": 420,
+    "cost": 0.01162,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01162,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.011449
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

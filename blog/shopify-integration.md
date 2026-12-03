@@ -14,13 +14,20 @@ keywords:
   - upload AI images to Shopify
 ---
 
+<!-- truncate -->
+
+<figure className="benchmark-card--source" style={{margin: '1.5rem 0'}}>
+  <video controls muted playsInline preload="metadata" poster="/articles/video/shopify-integration/connect-poster.webp" aria-label="Screencast: connecting a Shopify store to Astria" style={{display: 'block', width: '100%', height: 'auto', borderRadius: '12px'}}>
+    <source src="/articles/video/shopify-integration/connect-shopify.mp4" type="video/mp4" />
+  </video>
+  <figcaption>29 seconds · silent screencast with numbered steps.</figcaption>
+</figure>
+
 Connect your Shopify store to Astria to:
 
 1. **Import products** as references, with all their variants and photos.
 2. **Generate** product photos and lookbooks with those references.
 3. **Upload** the images you like back to the product. Each image is added to the product's gallery, and you can make one of them the image of the variants you pick, such as every size of one color.
-
-<!-- truncate -->
 
 **Before you start**
 
@@ -29,13 +36,6 @@ Connect your Shopify store to Astria to:
 - A workspace connects to one Shopify store at a time.
 
 ## Connect your store
-
-<figure className="benchmark-card--source" style={{margin: '1.5rem 0'}}>
-  <video controls muted playsInline preload="metadata" poster="/articles/video/shopify-integration/connect-poster.webp" aria-label="Screencast: connecting a Shopify store to Astria" style={{display: 'block', width: '100%', height: 'auto', borderRadius: '12px'}}>
-    <source src="/articles/video/shopify-integration/connect-shopify.mp4" type="video/mp4" />
-  </video>
-  <figcaption>29 seconds · silent screencast with numbered steps.</figcaption>
-</figure>
 
 ### 1. Open Connectors in Astria
 

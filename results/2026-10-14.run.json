@@ -1,0 +1,1376 @@
+{
+  "run_date": "2026-10-14",
+  "archived_on": "2026-10-15",
+  "timezone": "Asia/Jerusalem",
+  "captured_from": "2026-10-14T18:13:58.746975+03:00",
+  "captured_to": "2026-10-14T18:22:22.965713+03:00",
+  "question_count": 60,
+  "answer_count": 180,
+  "system_prompt": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "system_prompt_sha256": "9e426899d8d696971b3efb8053656fc8235a2634dc9ba2fe508cc493081b50fc",
+  "configuration": [
+    {
+      "engine": "anthropic",
+      "route": "anthropic",
+      "model": "claude-sonnet-4-6",
+      "analysis_version": "2026-10-14-v2",
+      "extraction_model": "gpt-4.1-mini"
+    },
+    {
+      "engine": "openai",
+      "route": "openai",
+      "model": "gpt-4.1",
+      "analysis_version": "2026-10-14-v2",
+      "extraction_model": "gpt-4.1-mini"
+    },
+    {
+      "engine": "perplexity",
+      "route": "openrouter",
+      "model": "perplexity/sonar-pro",
+      "analysis_version": "2026-10-14-v2",
+      "extraction_model": "gpt-4.1-mini"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "1",
+      "category": "shoot_planning",
+      "question": "How do I get decent photos of my clothing line when I can't organize a full photoshoot?"
+    },
+    {
+      "question_id": "2",
+      "category": "shoot_planning",
+      "question": "What photos do I actually need before I launch my first online clothing store?"
+    },
+    {
+      "question_id": "3",
+      "category": "shoot_planning",
+      "question": "How can a small fashion brand make its product photos look more professional?"
+    },
+    {
+      "question_id": "4",
+      "category": "shoot_planning",
+      "question": "We have a new collection arriving next week and no shoot booked. What are our options?"
+    },
+    {
+      "question_id": "5",
+      "category": "shoot_planning",
+      "question": "How do I plan a clothing photoshoot when I have lots of styles and only a small team?"
+    },
+    {
+      "question_id": "6",
+      "category": "shoot_planning",
+      "question": "Is there a way to launch a collection without shipping every sample to a photography studio?"
+    },
+    {
+      "question_id": "7",
+      "category": "shoot_planning",
+      "question": "How do I decide which product photos need a real shoot and which ones I can make another way?"
+    },
+    {
+      "question_id": "8",
+      "category": "shoot_planning",
+      "question": "How can I refresh old product photos without reshooting my whole catalog?"
+    },
+    {
+      "question_id": "9",
+      "category": "shoot_planning",
+      "question": "What should I put in a photography brief so the images actually look like my brand?"
+    },
+    {
+      "question_id": "10",
+      "category": "shoot_planning",
+      "question": "How do I compare doing product photos myself with hiring a studio or using AI?"
+    },
+    {
+      "question_id": "11",
+      "category": "on_model",
+      "question": "I've only got flat lays of my clothes. How can I show what they look like on a person?"
+    },
+    {
+      "question_id": "12",
+      "category": "on_model",
+      "question": "Can I turn mannequin photos into model photos without changing the clothes?"
+    },
+    {
+      "question_id": "13",
+      "category": "on_model",
+      "question": "How can I show the same outfit on different kinds of models without doing several shoots?"
+    },
+    {
+      "question_id": "14",
+      "category": "on_model",
+      "question": "How do I get front and back model photos when all I have are pictures of the garment?"
+    },
+    {
+      "question_id": "15",
+      "category": "on_model",
+      "question": "Can I make on-model photos from supplier images for my online boutique?"
+    },
+    {
+      "question_id": "16",
+      "category": "on_model",
+      "question": "How can I photograph kids' clothes for my store without organizing a child model shoot?"
+    },
+    {
+      "question_id": "17",
+      "category": "on_model",
+      "question": "What is the easiest way to show shoes being worn when I only have packshots?"
+    },
+    {
+      "question_id": "18",
+      "category": "on_model",
+      "question": "How can I show the size of a handbag on a person without booking a model?"
+    },
+    {
+      "question_id": "19",
+      "category": "on_model",
+      "question": "Can I create believable lifestyle photos for swimwear from product pictures?"
+    },
+    {
+      "question_id": "20",
+      "category": "on_model",
+      "question": "What should I check before using AI model photos on my clothing product pages?"
+    },
+    {
+      "question_id": "21",
+      "category": "product_accuracy",
+      "question": "How do I stop AI from changing the print or buttons on the clothes in my photos?"
+    },
+    {
+      "question_id": "22",
+      "category": "product_accuracy",
+      "question": "Why do my AI product photos look good but show a slightly different product?"
+    },
+    {
+      "question_id": "23",
+      "category": "product_accuracy",
+      "question": "How can I keep clothing colors accurate when I change the background or lighting?"
+    },
+    {
+      "question_id": "24",
+      "category": "product_accuracy",
+      "question": "What reference photos should I take so AI gets my products right?"
+    },
+    {
+      "question_id": "25",
+      "category": "product_accuracy",
+      "question": "Can AI handle lace and embroidery well enough for wedding dress product photos?"
+    },
+    {
+      "question_id": "26",
+      "category": "product_accuracy",
+      "question": "How do I keep a jewelry design exactly the same in different lifestyle pictures?"
+    },
+    {
+      "question_id": "27",
+      "category": "product_accuracy",
+      "question": "How can I make beauty product photos without the label text getting messed up?"
+    },
+    {
+      "question_id": "28",
+      "category": "product_accuracy",
+      "question": "Can I change the scene around a shoe without changing its shape or sole?"
+    },
+    {
+      "question_id": "29",
+      "category": "product_accuracy",
+      "question": "How can I tell if an AI clothing photo is accurate enough to put on my store?"
+    },
+    {
+      "question_id": "30",
+      "category": "product_accuracy",
+      "question": "How do I avoid making clothes look like they fit better than they really do in generated images?"
+    },
+    {
+      "question_id": "31",
+      "category": "brand_consistency",
+      "question": "How do I make all my product photos look like they belong to the same brand?"
+    },
+    {
+      "question_id": "32",
+      "category": "brand_consistency",
+      "question": "Can I use the same model across a whole collection without booking them for every shoot?"
+    },
+    {
+      "question_id": "33",
+      "category": "brand_consistency",
+      "question": "How do I keep the same face when I generate different outfits and poses?"
+    },
+    {
+      "question_id": "34",
+      "category": "brand_consistency",
+      "question": "How can I make a lookbook from the product photos I already have?"
+    },
+    {
+      "question_id": "35",
+      "category": "brand_consistency",
+      "question": "What makes a fashion lookbook feel like a campaign instead of a bunch of unrelated images?"
+    },
+    {
+      "question_id": "36",
+      "category": "brand_consistency",
+      "question": "How do I reuse a visual style from one collection for the next collection?"
+    },
+    {
+      "question_id": "37",
+      "category": "brand_consistency",
+      "question": "How can I turn a mood board into a repeatable style for my product photography?"
+    },
+    {
+      "question_id": "38",
+      "category": "brand_consistency",
+      "question": "Can my team reuse the same setup for new products instead of writing prompts from scratch?"
+    },
+    {
+      "question_id": "39",
+      "category": "brand_consistency",
+      "question": "How do I keep a consistent studio background across hundreds of product photos?"
+    },
+    {
+      "question_id": "40",
+      "category": "brand_consistency",
+      "question": "How can I create campaign images that match my product pages and social posts?"
+    },
+    {
+      "question_id": "41",
+      "category": "catalog_operations",
+      "question": "We have hundreds of SKUs. How do we get product images done without editing each one by hand?"
+    },
+    {
+      "question_id": "42",
+      "category": "catalog_operations",
+      "question": "How can I speed up image production when every product comes in several colors?"
+    },
+    {
+      "question_id": "43",
+      "category": "catalog_operations",
+      "question": "What's a good workflow for updating product photos every time we drop a new collection?"
+    },
+    {
+      "question_id": "44",
+      "category": "catalog_operations",
+      "question": "How do I organize product references so the wrong clothes don't end up in the wrong images?"
+    },
+    {
+      "question_id": "45",
+      "category": "catalog_operations",
+      "question": "Can I automate product photography from a folder or spreadsheet of products?"
+    },
+    {
+      "question_id": "46",
+      "category": "catalog_operations",
+      "question": "How can our designer and ecommerce team review AI product photos together?"
+    },
+    {
+      "question_id": "47",
+      "category": "catalog_operations",
+      "question": "How do I connect an AI image tool to the catalog workflow we already use?"
+    },
+    {
+      "question_id": "48",
+      "category": "catalog_operations",
+      "question": "Can I use a coding assistant to help make and organize images for my online store?"
+    },
+    {
+      "question_id": "49",
+      "category": "catalog_operations",
+      "question": "How do I test an AI photography workflow before committing my whole collection to it?"
+    },
+    {
+      "question_id": "50",
+      "category": "catalog_operations",
+      "question": "How do I measure whether AI product photography is actually saving my team time?"
+    },
+    {
+      "question_id": "51",
+      "category": "campaign_content",
+      "question": "How can I make more ad creative from the product photos I already have?"
+    },
+    {
+      "question_id": "52",
+      "category": "campaign_content",
+      "question": "How do I create seasonal campaign photos without doing a new shoot every season?"
+    },
+    {
+      "question_id": "53",
+      "category": "campaign_content",
+      "question": "Can I turn a fashion product image into a short video for social media?"
+    },
+    {
+      "question_id": "54",
+      "category": "campaign_content",
+      "question": "How do I make several ad versions while keeping the product looking the same?"
+    },
+    {
+      "question_id": "55",
+      "category": "campaign_content",
+      "question": "How can I create lifestyle photos for skincare products without building a studio set?"
+    },
+    {
+      "question_id": "56",
+      "category": "campaign_content",
+      "question": "How do I get polished product images for a supplement brand when I only have bottle photos?"
+    },
+    {
+      "question_id": "57",
+      "category": "campaign_content",
+      "question": "What tools can help my small agency deliver fashion campaigns faster?"
+    },
+    {
+      "question_id": "58",
+      "category": "campaign_content",
+      "question": "How can a freelance art director offer product photos and lookbooks without owning a studio?"
+    },
+    {
+      "question_id": "59",
+      "category": "campaign_content",
+      "question": "How do I choose an AI photography tool that my team can use for real client work?"
+    },
+    {
+      "question_id": "60",
+      "category": "campaign_content",
+      "question": "What should I ask an AI creative production provider before trusting them with my brand's images?"
+    }
+  ],
+  "results_file": "results/2026-10-14.csv",
+  "summary_file": "results/2026-10-14.summary.json",
+  "research_directory": "research/citation-gaps-2026-10-14",
+  "cited_urls_attempted": 1725,
+  "usable_cited_pages": 1616,
+  "unavailable_or_unusable_cited_pages": 109,
+  "astria_pages_attempted": 101,
+  "implementation_note": "Scripts archived October 15 after capture. The answer runner now isolates raw folders by output stem for independent same-day repeats; answer prompt and measurement definitions are unchanged. Gap review scripts retain October 14 configuration.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 161,
+      "sha256": "07a2f16a4c1d142f78480827e993bc97606423a69c2d46c4d4250c6d85c51eb9"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 824,
+      "sha256": "fc9fdab1a3a14a6dd12df79af797eddb9355ecb4314d8173675258390987709c"
+    },
+    {
+      "path": "questions.csv",
+      "bytes": 6049,
+      "sha256": "5dacf8e594c95729334aadecbfcaed9996884385240e40f86ed2c5bca24bc2e8"
+    },
+    {
+      "path": "results/README.md",
+      "bytes": 3052,
+      "sha256": "007834229db05350b5b92664f3b341fe6641d2a9d971d0fd5b0252d7b97fb850"
+    },
+    {
+      "path": "research/README.md",
+      "bytes": 2369,
+      "sha256": "4f8d2de974c1f89b32ae4270995bf13835c4a6cc30570c4388f10d44b6f811a5"
+    },
+    {
+      "path": "scripts/CITATION-AUDIT.md",
+      "bytes": 8205,
+      "sha256": "ab6660243dafcc6fb535aeb504db1213daab5638e86f6d059e7853bd89f33cf0"
+    },
+    {
+      "path": "scripts/citation_audit.py",
+      "bytes": 27344,
+      "sha256": "ca81f24e5ea8a9566ab425528ae052a89a13bf0392286a9e633c1bfd34003288"
+    },
+    {
+      "path": "scripts/citation_gap_audit.py",
+      "bytes": 20001,
+      "sha256": "e6f776d08555bb965bb918cc4246a8b07d5a272585546227dbda542b114e29f8"
+    },
+    {
+      "path": "scripts/citation_gap_compare.py",
+      "bytes": 10708,
+      "sha256": "914ca6e9f4c870fd78610b3c703b42e57d9346c0f81a7ca19aec0a98ad986b29"
+    },
+    {
+      "path": "scripts/citation_gap_openings.py",
+      "bytes": 6737,
+      "sha256": "a0299b807c2b09b3e4914fecde0259f3173b80f402231b28efae4dfb1701574d"
+    },
+    {
+      "path": "scripts/citation_gap_report.py",
+      "bytes": 21093,
+      "sha256": "26d23cd69ed4cc336f947d04320a7c61acab0f1e25d7b3cd15b494a336bb3f6f"
+    },
+    {
+      "path": "scripts/citation_review_overrides.json",
+      "bytes": 2247,
+      "sha256": "bf9f06bdeb29053ef2093ecd96e0a96f9444b410111d60302b04e7062ab5bc70"
+    },
+    {
+      "path": "tests/test_citation_audit.py",
+      "bytes": 5533,
+      "sha256": "3b1a7b2c6e562c3953c00f65a84b5cab7ac5e19bc95d03279a9a39da58f2dda5"
+    },
+    {
+      "path": "results/2026-10-14.csv",
+      "bytes": 745144,
+      "sha256": "4ea0b9bc735a8d5d07f439e343729d3f95d711966e625bfee23877a22e0bed63"
+    },
+    {
+      "path": "results/2026-10-14.summary.json",
+      "bytes": 1080,
+      "sha256": "dc6a4b14dcfbd8046f4bae5c4574bbc405f7601b7997c5c78ed415a2f1244fbc"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-1.json",
+      "bytes": 60199,
+      "sha256": "862fac697b2d1a997ce503dcab958ca53432a80050382c0b6069f8f2314acbe4"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-10.json",
+      "bytes": 61033,
+      "sha256": "27ad54a5247069625906894cefb01fb4c65bfbf325e8a3b2380f0e33c3f18374"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-11.json",
+      "bytes": 35134,
+      "sha256": "28bb0534d2120d1093200a2327007ec7896bba163a400e41b1910deba329a741"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-12.json",
+      "bytes": 63226,
+      "sha256": "1977256c7778792a8e4caaf5db17efd7775415ac10d414ac6ad47bd1c689a9bb"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-13.json",
+      "bytes": 58283,
+      "sha256": "eba8d513a1f5e2b86be581d7de332b9c76f16c3223ebe3ac30c2045af5863bd5"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-14.json",
+      "bytes": 60595,
+      "sha256": "b4c2e5b1d799dc305743093fb74002b6246650c5af6f9b93e8780cfd4b988022"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-15.json",
+      "bytes": 58690,
+      "sha256": "3204a4bb4e5aef7f0604ad6acba87a5c1b9befb3b70f370c733eff2fdb77753d"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-16.json",
+      "bytes": 59777,
+      "sha256": "2b371302eaadacbdfde513bfd281cc1ddff13079c6a63b9d1e2881b4e558cfe8"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-17.json",
+      "bytes": 56590,
+      "sha256": "680ccf17e7bcd2a3ea2b791bd53f0670285fdfb7683e640d50ff6643027ef5ee"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-18.json",
+      "bytes": 61451,
+      "sha256": "87b9159df2faa1e4402cb0574e799cefedaa6c5140b540187c4c3563df60b8fc"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-19.json",
+      "bytes": 56090,
+      "sha256": "1676faa1529d67e4e3435ae0f3f1abe8f29b6e66ecbfbe5108e7f04068f5b904"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-2.json",
+      "bytes": 62598,
+      "sha256": "28581df76bfbcea338754d7cca086f98f00fcd9f4095847bd0d64d9d31be26db"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-20.json",
+      "bytes": 60168,
+      "sha256": "fc540e63e9a8e88d708bd86a4920da59f3048cfed26221c3dec106634121e2a1"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-21.json",
+      "bytes": 53042,
+      "sha256": "e953882ff56035604943805af825d94313e8b48b4489db104e744c89c14b08a5"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-22.json",
+      "bytes": 60818,
+      "sha256": "cd501fc1ce170b7305c28c0642ee34bee73438b73858c6a785521a742ee018d7"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-23.json",
+      "bytes": 64730,
+      "sha256": "22f495743caf3758b8242fa8a81b64def3afa6b13c44f3020e90c2355e685451"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-24.json",
+      "bytes": 57386,
+      "sha256": "efb19139e4209202a7bd77df32761295686417526babc51776abccf5e6446a99"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-25.json",
+      "bytes": 58347,
+      "sha256": "621d4d60205b2dd14b1ef6a00acb7fda1199b9ec82ae5aaf53c1d670a60eea08"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-26.json",
+      "bytes": 58774,
+      "sha256": "256d3a57da19fcdfbb135e784de5efacb1131653eb754859d1911d164a2aa7c5"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-27.json",
+      "bytes": 58486,
+      "sha256": "6391da0be6649bd030ddde5f988acc6367192ea2c7b3d57dae2d54c49eb83d90"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-28.json",
+      "bytes": 59621,
+      "sha256": "d131878f83e8ed0916acca28e072c1f89ada66adc129b4bea565c164b9d4f8b3"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-29.json",
+      "bytes": 58663,
+      "sha256": "5336928902c4e18cf9b812ffe78d52309add2afa92ac43ba884697e86e1d14dd"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-3.json",
+      "bytes": 39678,
+      "sha256": "af814b9715f2115b9e923719074addcf1e52660dd278c98e446ee880180f8244"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-30.json",
+      "bytes": 56028,
+      "sha256": "30acf7c13a12cfcdd053da4afc3ed73ba986ad4533548b78b43a5b1c7c2ee30b"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-31.json",
+      "bytes": 65715,
+      "sha256": "d490df386efc4233246adca91db7d5fdaf8c3dc5221303bcd94d9a08d6525001"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-32.json",
+      "bytes": 54949,
+      "sha256": "34470a89117e1c7973372ef5b53b8e3024f51acdad653128749c149a8b27f9f9"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-33.json",
+      "bytes": 35979,
+      "sha256": "e3596822ffc5eed035dcf48d111837cb7814eea49198a1c30abbf9f6eb958a9e"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-34.json",
+      "bytes": 34951,
+      "sha256": "ce6867dae9f5242be4369b85e039642027493724cf66eec3079983a4c604716d"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-35.json",
+      "bytes": 55390,
+      "sha256": "e63b93f73e3d2208fba65ab8efb58ca1b38926bfb40f3cec02956c4526fb2353"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-36.json",
+      "bytes": 58170,
+      "sha256": "fce01e14e2848cd25dbad3d04fdb93b0c2bee9e4f87432c6ddd39725447aa358"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-37.json",
+      "bytes": 66326,
+      "sha256": "629c27565384c5c753b2827ab93590b1e0dab83e2c7cc9294463681003bc4a63"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-38.json",
+      "bytes": 56942,
+      "sha256": "6489c463f6d2008891fa2919c45d89b9d749bc79566fc40e37c8ffd67e377c86"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-39.json",
+      "bytes": 61096,
+      "sha256": "dfca60ec84254bdc9ad0c849ea9890d60eaa47285cd24143dc1abe84c2f8fbf1"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-4.json",
+      "bytes": 55332,
+      "sha256": "4a44fe6de770563fe5f91797f07025e800ef9d1a0925459845e0c39b8121aab2"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-40.json",
+      "bytes": 57929,
+      "sha256": "25c84319fc4ea7e2a67e286719294822b13387b719b8b5fded4799015ecbb17c"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-41.json",
+      "bytes": 58284,
+      "sha256": "36d1b0e5aa3ad08d8431de024a2265adde3af9883d8df28e544f35c47095985d"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-42.json",
+      "bytes": 57844,
+      "sha256": "da7921f21aeeb5fd72ee8e813228b74c45fff3b2e401300236f6c2e06680c9fa"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-43.json",
+      "bytes": 60699,
+      "sha256": "b9ac383cf8ec94a85667e68b09d2e06db4b0befe8840307b3c494f38f97ec925"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-44.json",
+      "bytes": 58732,
+      "sha256": "86739a4650de0c5da395a7025576a438b4b84c0fd56d77cea393de846cc7753f"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-45.json",
+      "bytes": 60483,
+      "sha256": "f3f9173a870a3b4220e193c438597cee44d2871934f1cc7c274776e16485f29a"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-46.json",
+      "bytes": 55865,
+      "sha256": "d295083d162421b8e5c7a949f3891199fd50dfaea5d2592004f9bafd2bdfed39"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-47.json",
+      "bytes": 57978,
+      "sha256": "92c6b75b4e14216a553a5fca7d1803918e55ca0701382f5744bca2ce3e0923d1"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-48.json",
+      "bytes": 53841,
+      "sha256": "b801ad6f307f42c1022352573ac4372736c5d68ba26ef3e548442dcfaf882c4c"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-49.json",
+      "bytes": 55357,
+      "sha256": "8048d46624508ba39821b77bdc15c032960b7bed7447dff78ae6bdb8e70c89c8"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-5.json",
+      "bytes": 56448,
+      "sha256": "a7568a7c6446aabe6684a6a051c52e977dba7223fc31aa9fa925455056e5752d"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-50.json",
+      "bytes": 61303,
+      "sha256": "c4fc0d46e6862c3aab5d64e90c471dbdda1d70fccddb5169fc627027cd5e1e3c"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-51.json",
+      "bytes": 59574,
+      "sha256": "b0e05d3119df978dd01869fe31ae6d9b257179bbbc046477fe6215ec463523ba"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-52.json",
+      "bytes": 56487,
+      "sha256": "184c317340435c766be3f1f2635df0e0d49167099d307f1fa922b089dc42ed59"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-53.json",
+      "bytes": 57533,
+      "sha256": "dd6722ac30c92a4142eeae58f47307cefc7948e35c77317aa0a9cbad67aa0534"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-54.json",
+      "bytes": 61282,
+      "sha256": "d4881013883998ddf65a2251ffcf71868075a18c3dba95ee2a452a381f0be9d0"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-55.json",
+      "bytes": 58415,
+      "sha256": "4285c3952b098d97cb8e71c463d6bc339d03864fd52b2c06153ae68184ed77bb"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-56.json",
+      "bytes": 58374,
+      "sha256": "8e9dcae32bd4786fcee8a734a2b193cdd3c5ce5496328aad136972e8e143a748"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-57.json",
+      "bytes": 56072,
+      "sha256": "80d4e025f00b967d920e90f3913ab801a1713a221cf48d6044bf215d140da18a"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-58.json",
+      "bytes": 61810,
+      "sha256": "58e4ebedb02d1325dceec46ceb6976719caa044ab1122a4b7a8bfff5b93f3e39"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-59.json",
+      "bytes": 61021,
+      "sha256": "c1361ab546164379d22655792d84082b6d9bbfff416a308839298a67ceb1b2fb"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-6.json",
+      "bytes": 59669,
+      "sha256": "4734c18d7d704d12208c2351526248767e6d27204639db240862cd9384916f71"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-60.json",
+      "bytes": 66127,
+      "sha256": "3009acd91470678add10e0a9d4630167c9b3c8eaee269992cc6ddb87a6fc0b41"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-7.json",
+      "bytes": 62731,
+      "sha256": "009e8a6c768d19ce4595ed9361549a9e73053da88a9626ac4b5b10812c55a219"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-8.json",
+      "bytes": 60902,
+      "sha256": "5395c948bc4b8316d28e966c65b2d1147708f73e5121691a5e04ecc4e1ddc262"
+    },
+    {
+      "path": "results/raw/2026-10-14/anthropic-9.json",
+      "bytes": 67335,
+      "sha256": "a89d7f5f7a1532651b589d71bd1a15f7bbd9901b02c3ee0af8203373547e7522"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-1.json",
+      "bytes": 7944,
+      "sha256": "2429a6e52eb009c9d51a8e2ff72cbcb9a16171c36fc030b6915d1177bc16be44"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-10.json",
+      "bytes": 10293,
+      "sha256": "7b1edfbbe673fe058c3aa116462420570b89bec3a42ff2c04b154f4f2c625a28"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-11.json",
+      "bytes": 8028,
+      "sha256": "047d1a31424ad1b402c7336f6de9112ce0d5d2aa9f08e7e070b843106147a547"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-12.json",
+      "bytes": 7409,
+      "sha256": "b157f3172b70e95ab5d88609c9916e8e3ca0df43a3fce88f517830272a71997a"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-13.json",
+      "bytes": 6878,
+      "sha256": "abe51da54554a2e15f87f1eaa25696281e992df919de8c78b5bba3d8c2325415"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-14.json",
+      "bytes": 7072,
+      "sha256": "8ec8effa70cd35a18e5f02c1f57fe71ae0edb27894cb72a9f4d0f655d8b56152"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-15.json",
+      "bytes": 8940,
+      "sha256": "d4ec7cba0855ffde6eed2e9667cce231c9d6022bafe6738b67842c50e31988c3"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-16.json",
+      "bytes": 8818,
+      "sha256": "86dc24f513d5e1070b4b45167b6218dae59177d3d7584ed8fdfacfb7616a686e"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-17.json",
+      "bytes": 6726,
+      "sha256": "e08ce44ebbd73314ca7072416797edb373847ee1a4cd4760690a92ae5332ae1f"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-18.json",
+      "bytes": 8148,
+      "sha256": "c69a5cf02df4e9cdf78f30ee4c29130d05735d74dc4f75714edbee66b57bc13b"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-19.json",
+      "bytes": 7540,
+      "sha256": "a1db5c72ab9b12fa5d1c52ac93e3b9cad023899b48327ce8e92941bcb1834cc9"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-2.json",
+      "bytes": 7732,
+      "sha256": "1464b0cb1335c46ef483f0fab6752d444c9d2d4530f5a212808b3c7028541a15"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-20.json",
+      "bytes": 9541,
+      "sha256": "6450b05cb02268e7c7219bc87c89b453e8eac5f703ae26d8786fff2d21885a3f"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-21.json",
+      "bytes": 7765,
+      "sha256": "0bdff9dd3cf386c5e9841dacd6dcb923e7e814c0399a5a6c12a31cef0355b029"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-22.json",
+      "bytes": 7475,
+      "sha256": "c1a906f8112842c3615f101fdb970c5ad2417be345eb9fbd8e5739bb509a03f3"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-23.json",
+      "bytes": 9996,
+      "sha256": "6e3848112821a4c9eba3fb05a38d502f3fab6e4743e4200f432e06be9a5e3de9"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-24.json",
+      "bytes": 6865,
+      "sha256": "508c6d072d255c8c8d4a4fa2e6be84af07cbdbdff7b577fd080edfe277f7ef5f"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-25.json",
+      "bytes": 8180,
+      "sha256": "506b59ea80aef5d0aaa4743cc51070931212eb984df7bac303885e2395c345ca"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-26.json",
+      "bytes": 8489,
+      "sha256": "fabfc3098abfdf4435038d3d6d4cde31e5d87bb09550d63c09aab91e5bc2de2f"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-27.json",
+      "bytes": 9721,
+      "sha256": "89a8ffeadad819faae19982c46b9ce3ef9d8f46ed4dade5a6ac63980727e66c8"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-28.json",
+      "bytes": 7410,
+      "sha256": "eb5bd4c86d11669c795b6710f9a3159aac37f5d4015627e433a725aa32ff7f00"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-29.json",
+      "bytes": 7034,
+      "sha256": "8ec897649cee8bf177fec24fa2fc1050d99fa8b07c65b554d941fd2ca786b4c6"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-3.json",
+      "bytes": 10566,
+      "sha256": "e3285b64b71f975847f13ab2c484e5edb7aadb503c8942d9c83b0c8f3d4aa3bf"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-30.json",
+      "bytes": 7852,
+      "sha256": "8a619b7c3aa9ff27b4962b8d0fa12220091a887b583cdf5bdbef99008267a0bc"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-31.json",
+      "bytes": 8060,
+      "sha256": "602091636d7d5ea349d01dec147d84e677298b6752082622f86bfb3f5914fac9"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-32.json",
+      "bytes": 6595,
+      "sha256": "856f4f443d7972ba71ce4196b68e29a8bcbeb2281c9ab31d4b2e2803daa303f0"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-33.json",
+      "bytes": 8098,
+      "sha256": "abd728fcb4c3a29b012924ffef4e4361fb9f2c1153d585f55355064ac21432fb"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-34.json",
+      "bytes": 7785,
+      "sha256": "28a7d7c9e12c894750c5e9dba3294feb263e618ca18843eeae6eaba77f5932aa"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-35.json",
+      "bytes": 7121,
+      "sha256": "ca7795bf65cdfff7a35d894f28147a497585d0ed6d2608b9a2d978b8860e3626"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-36.json",
+      "bytes": 7162,
+      "sha256": "912df450f9785683ea8ecbe2e7690cd029fc2e1fa06b2ebf8a0d89aee9ea0d3b"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-37.json",
+      "bytes": 8853,
+      "sha256": "4a751a863fa152f71b3491fe3bf8f3d7a416a769f1199f52f78bb0db335d7a15"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-38.json",
+      "bytes": 6293,
+      "sha256": "393f099dfd086fb3143f9e20ee2858b954b31598913283b996dad163937dcd40"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-39.json",
+      "bytes": 7720,
+      "sha256": "ad3709cdab7ee3ce4c91503847523e76fb58f5d5589ca654dbb554d2c538264d"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-4.json",
+      "bytes": 7852,
+      "sha256": "2085434cce214dc9a16bdec2f7bdefcb345e8dd626807a1c8e10a056e8b666b0"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-40.json",
+      "bytes": 8157,
+      "sha256": "2ded723b09e907af35615cff6e7530f224d49e5d0d69425cdb0e042412fb2364"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-41.json",
+      "bytes": 8356,
+      "sha256": "279b162d38f2ede40b68cfc2b3e5747a32c029ed571858c2ee2cc80e1bbccb99"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-42.json",
+      "bytes": 9536,
+      "sha256": "f4ca881e21d6182a605f5d4dea1cf1ede0e1b38d4c3f537d3fac4e0bd3ad87b1"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-43.json",
+      "bytes": 8987,
+      "sha256": "64595d05455348505e168e9ff0b1b96343deeb23ac92c7b8ffedccadd7a9ad91"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-44.json",
+      "bytes": 7336,
+      "sha256": "5fb50aa18c56a50a4987d731fd1b138666d32a7245e7f9df6dfd5e5eb5461234"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-45.json",
+      "bytes": 8714,
+      "sha256": "d079b00ab71caa2a791d3aa09f07fbd983a02a601df052aeacabc1fdb4e4a23a"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-46.json",
+      "bytes": 7010,
+      "sha256": "b0ddbaf67d3f3ce86cfb3080b6c61e07d0b92dcd33df1422a1539cccf4258ef8"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-47.json",
+      "bytes": 6730,
+      "sha256": "c569f575409541ad1fa5b89b1c4696a1f18897c0fa35bf3fea2671240ab2d958"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-48.json",
+      "bytes": 7817,
+      "sha256": "b33a173340ce1ba49140b9277f736a6e056d6e92abe35dca06ea1cb946bc98e9"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-49.json",
+      "bytes": 8253,
+      "sha256": "f9cdc6aeaa3b525613c210e742a52fb2149faa0510b6111402c16d6a485a2f9a"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-5.json",
+      "bytes": 8892,
+      "sha256": "71168e28ba3cfcf1122d50f3ff34e62ac2ae438cd34d58454068ed43d7941e51"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-50.json",
+      "bytes": 9268,
+      "sha256": "798b643bfc0b9d19ef6fa2955e2b5188fb0ea6c1c0cf1f3f6557adf65b9567cd"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-51.json",
+      "bytes": 8260,
+      "sha256": "7cfa00ab7c263092823350eb925ef25d64a7900e7c2f80fa7c7067ba72fbc72e"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-52.json",
+      "bytes": 8527,
+      "sha256": "5385d81b89b13785c76e9e08a248fe8d087792116878c6a354969924d1e5cf26"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-53.json",
+      "bytes": 7558,
+      "sha256": "8636ebdebd1ea2f379ce3ac8a574f92556ff33c1413cebd8a2b9463cc041cfa9"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-54.json",
+      "bytes": 7837,
+      "sha256": "65e7e9709c686db796bf00aacb577ece1cfc5e0bedb7a0496ee968b8d8544d8f"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-55.json",
+      "bytes": 10827,
+      "sha256": "8f93470f6df118cb57ac561b2458e41c306789200e0f3291f4b0e882c5091cf3"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-56.json",
+      "bytes": 8026,
+      "sha256": "6d619812ce2f564c31c598ebbdd34218a59a22221ad054d88aef102b91604b6a"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-57.json",
+      "bytes": 8562,
+      "sha256": "f42fbf2f7da4cd0c019fd7d6972f51cc96357625042086529265d4f88fbedd8b"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-58.json",
+      "bytes": 7343,
+      "sha256": "333727ced3ed3f82ba4f2376d73a59cdf5d026228105166a6ad3ed3c30afd9ef"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-59.json",
+      "bytes": 7633,
+      "sha256": "6a3b9fba806bb18d1b21f5204b70d817af584b91fc9a6e3a2ad2338214b3b5e5"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-6.json",
+      "bytes": 6745,
+      "sha256": "30a2074ae6c2a305bf7b1d7f1970d4a920d7f9f90e781daf9c87d1a3b364ebfa"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-60.json",
+      "bytes": 8891,
+      "sha256": "2dd44fc5b2cca3db4fd99033a82c0d1f040b7bf9e8a12503d3ce73128a1c0712"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-7.json",
+      "bytes": 8284,
+      "sha256": "e108063d0e89aff67bda8d6a3c1f785d0573c1032b87fa94a7efca7600f510bb"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-8.json",
+      "bytes": 8184,
+      "sha256": "976dffcd245bc100f897e1bd33d3e386f3c685471cfef3631f1e28bf337ea6d9"
+    },
+    {
+      "path": "results/raw/2026-10-14/openai-9.json",
+      "bytes": 8595,
+      "sha256": "8a0b458282a67986324e5df119407965c4d07d0cfdb07ad8998f89ff058fddb5"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-1.json",
+      "bytes": 10020,
+      "sha256": "ca0d16f38448f39888e6ef0760347ab9d8679c68f76eca00897ff707bb20893e"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-10.json",
+      "bytes": 9777,
+      "sha256": "f02e1a030dd8d5a48a095875b9375d6823301feb22a0a11e49a790211b8ef6f9"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-11.json",
+      "bytes": 8583,
+      "sha256": "b5ca4cc12e54e53940e91fc9003ce7eacfc7ef9c163cf5c016dff1e2f1dc8324"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-12.json",
+      "bytes": 9355,
+      "sha256": "267875cf2936d4ee9d7c558e1d91cf1bca36e4a391087576f22362d4be1baf28"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-13.json",
+      "bytes": 10080,
+      "sha256": "cc16cb35a62695c1cad64162bde1383d0431c61c65b5ae8e2d92c18974bddfb8"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-14.json",
+      "bytes": 8082,
+      "sha256": "b67376481032fb7416a7a10ce1decb8f24370650aff026ae67ba3e97531cfef3"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-15.json",
+      "bytes": 8077,
+      "sha256": "1965b2570841bd193df187fee62c66fb0e08b70b77b0975160615b6ac89f991c"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-16.json",
+      "bytes": 6627,
+      "sha256": "75f6372dabf87411d16d8953055011dd3745a314f2ea7e6b313b9d19c866468c"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-17.json",
+      "bytes": 8578,
+      "sha256": "9817c632a778a438fc9e9e52f158b03eea73fd4c3b2edaaec5b2b2482aa5f268"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-18.json",
+      "bytes": 9604,
+      "sha256": "3da6530d9bf6c48aea624edeb0a15444e6236f3cc06c4df8e7cb4328ee6ba2df"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-19.json",
+      "bytes": 9736,
+      "sha256": "368829d86fb74600b484b90634e10ab5afd24087e2d2b2819ce152044af960fe"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-2.json",
+      "bytes": 9026,
+      "sha256": "a43e98b1270724874b666fc0e7aef3e5883031ea3c93627f9654aba37524c0a5"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-20.json",
+      "bytes": 10050,
+      "sha256": "1d737fd73be8d849d9beb0039bf41386cac502d7859781d2bef231862b0884b3"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-21.json",
+      "bytes": 12998,
+      "sha256": "819fab5b6384b0d06d9577489e633951ead58a911f3f1db304e1a5fed55307bb"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-22.json",
+      "bytes": 9569,
+      "sha256": "521b2b639ee877190b4e3f95b175f5455d477723fe752c6431693664769a50a9"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-23.json",
+      "bytes": 8454,
+      "sha256": "5eb47899fc2b0ba3c38e45a87f43ed08c72914e23e2abb6ca911c5ecfa653394"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-24.json",
+      "bytes": 9914,
+      "sha256": "04400d9a03035e9e82fe22a2eff55d559d8015c8315d4f93568df73bfd448b23"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-25.json",
+      "bytes": 9522,
+      "sha256": "cc81d0f7c7f8dc39cc2a940a0bbfd4155feb043f137cd91dbbebdab4358b484f"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-26.json",
+      "bytes": 7316,
+      "sha256": "4a9764e02518c208e363c901d249821f7c91990695e95f955a3ca269946b3502"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-27.json",
+      "bytes": 8910,
+      "sha256": "3fc911b74de73a013813d67806470e7c2cef0dfe9ed0eb98a810f9c470523c61"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-28.json",
+      "bytes": 8154,
+      "sha256": "acb2feb2db7860b615b32ed71a442004309868d8ab018a0cac1bc8cad2b91d74"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-29.json",
+      "bytes": 10033,
+      "sha256": "3ae59f89c87e497c5eb8fcc334862e4e7fd9a6b65d0dcfe3ff98fa88311e47f5"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-3.json",
+      "bytes": 10015,
+      "sha256": "92b46ea6f948071caf20003d87b436e7ef3a9a2739805d4844400a35b6de112f"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-30.json",
+      "bytes": 8840,
+      "sha256": "76fb030a218a6eae23f5e1494682f3c37c085f08c3f0c6c08d112e5c148df142"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-31.json",
+      "bytes": 12866,
+      "sha256": "f35cbc32e15e11c32bc40fdb3b9178f97cb1a4156233efa3071c5c29f02e51c0"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-32.json",
+      "bytes": 8837,
+      "sha256": "343c96c43415f3853c81f69c70e5104cd61a8309dca3bfcfc004cf5079ea9117"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-33.json",
+      "bytes": 8728,
+      "sha256": "fd27d636afab89cd9c6b472ef9a0c1408cf3a69638214fe4171d3e03f7ffe7d4"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-34.json",
+      "bytes": 9497,
+      "sha256": "e25987f6cb9055bb2a92cfb961c8eb297e4c11509d59ae2478142a22cbe09a2e"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-35.json",
+      "bytes": 9392,
+      "sha256": "2dd7c3d5dfc667f0fbcff4a3a1e21fcb32e78a295e9a145e34a5d2620155f6f1"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-36.json",
+      "bytes": 9717,
+      "sha256": "f49aa1a2d4fb2abd93093beb194caf32197b9a3daf869e848effa667a69d0525"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-37.json",
+      "bytes": 9902,
+      "sha256": "69b18bc7b468b051c26ce61ac0da3392a33151ede4f6a466aae61af9d759fe59"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-38.json",
+      "bytes": 9397,
+      "sha256": "0a7f775d586aa0ced515df16f63b703138e14180bcbc5f4198092ed030203671"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-39.json",
+      "bytes": 9599,
+      "sha256": "fb88944d544433ea40a1cfa11c31b1f471d3b77c49437f3d0a2142c1f8c8a653"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-4.json",
+      "bytes": 10045,
+      "sha256": "b6f78655d1809b6533fb6a1d280500a8b8955fe0e0644073e0f210224bae716c"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-40.json",
+      "bytes": 8597,
+      "sha256": "99ae0ac07b044171c68b1176d4323273340a86bdbd2a1ffe0de05fcd14cc789c"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-41.json",
+      "bytes": 9504,
+      "sha256": "00fef96d3b6761bcb93d411f848e32e8a9917827c3c8d796753e17ad79242b46"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-42.json",
+      "bytes": 9712,
+      "sha256": "f5e70b478e9b79fded45f3c269c9f74544910c72b4d3f316d9d745d76ec1c606"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-43.json",
+      "bytes": 10041,
+      "sha256": "6a87d5b5d27fc6b0c13cd55b3fad81fa4fbfef25cf5e44e01d1874f5d3ca0004"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-44.json",
+      "bytes": 9821,
+      "sha256": "d2a000252e5d5797c056019e3c9971e26dd0224b303f13b3e4fa8dab1219182d"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-45.json",
+      "bytes": 9418,
+      "sha256": "709dab9f410fa42a26a84d69767e7042c2b0b6443231bee1125c3a1a20a3e968"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-46.json",
+      "bytes": 16017,
+      "sha256": "2584580085388e92979609448147cb918914cd6679def7a862b4cdf15b70bd29"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-47.json",
+      "bytes": 9763,
+      "sha256": "5f89fea259105391d1e75f6756e6950671041d69a79e8ed999a632596bf2b2e9"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-48.json",
+      "bytes": 24892,
+      "sha256": "1858f39ea8e3a9aa8c5fe99f9325e1f1e0aa5c3e565039e620b28843a7e7dc39"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-49.json",
+      "bytes": 8992,
+      "sha256": "910a8f14b415148e72287e762ff0957487b3c240480410edc6bb65cf90caefad"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-5.json",
+      "bytes": 9962,
+      "sha256": "fb64302598120fac2bb88ca4c76c06420be0c041988a2e031802fdb3eaba4a2c"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-50.json",
+      "bytes": 11059,
+      "sha256": "ecdde5b0c06ec30529769703575093f5760af2e0c4da54a2fea89c09dad2f6c3"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-51.json",
+      "bytes": 17902,
+      "sha256": "3adf3f52c0817569d14fe292eb341c727ad1938a6ae6f2b482482d5381aca43b"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-52.json",
+      "bytes": 9822,
+      "sha256": "3e3cba4f4c1d3f99157b0ab7077d9bf4ae7d4f9f92356d2db988fee8f9d8bdbb"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-53.json",
+      "bytes": 8552,
+      "sha256": "92daf5009c75ce012a0c0af242ab86c654d6f8f36af66756ac3e6b6f4caf1ede"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-54.json",
+      "bytes": 9380,
+      "sha256": "772084b9d2b9f91d7ca695be8e058bef76e5edf271f6ced2edf8dc24f8370b55"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-55.json",
+      "bytes": 9991,
+      "sha256": "f240d7bf5da35adc4352d031ae010381d0ae975eaf6db5b9782b8a8b76c903ab"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-56.json",
+      "bytes": 9654,
+      "sha256": "c80c5d7f21916f3400fb9d41cf85ee7fbe5a438a1675c60e25eb98a485f45d2c"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-57.json",
+      "bytes": 9913,
+      "sha256": "52d775ec05737930e501a51c19daa6f947ad43f318bef95c7b8a19840ca50c6a"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-58.json",
+      "bytes": 8783,
+      "sha256": "d0c58936f501f8ffc1eb843f2806fa4589521fffe06fe477bb172fbe743d0cb0"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-59.json",
+      "bytes": 10088,
+      "sha256": "acad82fa5e242d25dba819e7c7806aceb71a72020704bf666cd569613c6ecbba"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-6.json",
+      "bytes": 7307,
+      "sha256": "9ed4e5badfe6c5a11931de43f501c15e74bd3a66d7500318e95abc4fc74b96e3"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-60.json",
+      "bytes": 10309,
+      "sha256": "c8252560144584d91812ad234d3a451e3394ed1f349a51dc93861bae495462ad"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-7.json",
+      "bytes": 9908,
+      "sha256": "bf1cb7162fb402b743e4b70870fbe84d844a7190a8af6c0a0f3948a411006a64"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-8.json",
+      "bytes": 9595,
+      "sha256": "5286f695817b8cad0311b6c1255fb4162ee3f843ebe6008b26dc851034cf3114"
+    },
+    {
+      "path": "results/raw/2026-10-14/perplexity-9.json",
+      "bytes": 8647,
+      "sha256": "f0e06406927fe37493d7d51431a9c81beac61057e104bff5ffa5ae381a419b84"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/astria-inventory.json",
+      "bytes": 23793,
+      "sha256": "48cde65bf45be90f10b69ee9aca1df1cb1bd2463a775e31651bf35be45f7c265"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/astria-question-map.json",
+      "bytes": 20440,
+      "sha256": "b489d99000a75afe6f06606bea3c86442103c4e9a5fa2751b0a348d1d6eec08f"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/audit-summary.json",
+      "bytes": 3755,
+      "sha256": "8f0873ba1a0506b6b1cff92ac9d86463bda802f12f234ef88d6626f2c12c004f"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/editorial-review.json",
+      "bytes": 12620,
+      "sha256": "5d02716656c8b2f8eaaa8bfe19e88a72c1056c673f7a3ba97156aedd255526af"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/manifest.json",
+      "bytes": 562257,
+      "sha256": "e3d4b8f5c2d824bed90f1dfd53e4936f737b9e2b063b79ad1e1ab5e475bab6c4"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/missing-content-ranked.csv",
+      "bytes": 37049,
+      "sha256": "d1e15f3fc8a372d0a23fee87ea58ec08d9bb432d4ea478c3c9523f5ba3b5660a"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/opening-verification-summary.json",
+      "bytes": 357,
+      "sha256": "9cf9c6980670d1cc7c27984a375126822bf67a9aca520a04f5a53134a915e06f"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/page-features.csv",
+      "bytes": 2293589,
+      "sha256": "48492532b001a5e2552124194935a8cc405380258241c115ac7137602a92f37d"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/question-page-comparison.csv",
+      "bytes": 5012557,
+      "sha256": "43d25a78341f00b39a99af56ecda5567d352ee8304008754a2274c50157228fe"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/question-source-evidence.csv",
+      "bytes": 805118,
+      "sha256": "4b309c0d284db72ea5fe45df6431415cb013af7aba2a3b66fef34440ed70487b"
+    },
+    {
+      "path": "research/citation-gaps-2026-10-14/question-topic-summary.csv",
+      "bytes": 116649,
+      "sha256": "e85cde6853b359e10a4dd4694a0cc15342c0a88bcf556bbd95c04788c25603fa"
+    }
+  ]
+}

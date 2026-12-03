@@ -1,0 +1,164 @@
+{
+  "id": "resp_03a0acb8b64f9599016acf9dff66d887d2bcb724dd588b4359",
+  "object": "response",
+  "created_at": 1791991295,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791991299,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_03a0acb8b64f9599016acf9dff98f087d2a2ff7555a0aa1eff",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How do I make several ad versions while keeping the product looking the same?"
+        ],
+        "query": "How do I make several ad versions while keeping the product looking the same?"
+      }
+    },
+    {
+      "id": "msg_03a0acb8b64f9599016acf9e01be2087d29921d8aae27bc9ce",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 612,
+              "start_index": 470,
+              "title": "Keeping a product looking identical across every shot in an ad — how are you handling it?",
+              "url": "https://www.reddit.com/r/AI_UGC_Marketing/comments/1ukd3bv/keeping_a_product_looking_identical_across_every/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1027,
+              "start_index": 904,
+              "title": "How to Create Multiple AI Ad Variations from One Creative",
+              "url": "https://mujoai.com/blog/2026/09/how-to-create-multiple-ai-ad-variations-from-one-creative?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1438,
+              "start_index": 1338,
+              "title": "CapCut AI Design: Create Consistent Product Ads",
+              "url": "https://www.capcut.com/resource/capcut-ai-design-batch-replacement?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1730,
+              "start_index": 1603,
+              "title": "How to create Ad variations from an existing ad | Zeely Help Center",
+              "url": "https://help.zeely.ai/en/articles/17338151-how-to-create-ad-variations-from-an-existing-ad?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2038,
+              "start_index": 1958,
+              "title": "Genyad | Video Ad Variation: How to Build, Test and Scale Them",
+              "url": "https://www.genyad.com/post/video-ad-variation?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2469,
+              "start_index": 2374,
+              "title": "Why Do Brands Run So Many Versions of the Same Ad? | Hello Radio",
+              "url": "https://www.hellorad.io/blog/why-brands-run-many-ad-versions?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s a balanced, practical guide (around 300 words) on creating multiple ad versions while ensuring your product looks identical across them:\n\nTo achieve variation without compromising product consistency, treat the product visual as a locked element within your ad workflow. In AI-driven setups, use a node-based approach where the product image or asset is referenced once and reused across all variants—this prevents any drift in appearance, labels, or proportions ([reddit.com](https://www.reddit.com/r/AI_UGC_Marketing/comments/1ukd3bv/keeping_a_product_looking_identical_across_every/?utm_source=openai)).\n\nStart by building a single, approved “baseline” creative—whether static or video—with your product perfectly framed, lit, and styled. Then generate variations that differ only in specific elements like hook script, call-to-action, pacing, or background while keeping the product unchanged ([mujoai.com](https://mujoai.com/blog/2026/09/how-to-create-multiple-ai-ad-variations-from-one-creative?utm_source=openai)).\n\nUse tools that support template-based creation. For example, CapCut Design Studio offers batch replacement for product images in a predefined ad layout. You design the master template once—locking background, logo, text placement—then swap out product imagery in one click to produce multiple consistent ads ([capcut.com](https://www.capcut.com/resource/capcut-ai-design-batch-replacement?utm_source=openai)). Similarly, Zeely allows you to lock elements like product and layout while varying other parts such as background or text, making controlled A/B variations easier ([help.zeely.ai](https://help.zeely.ai/en/articles/17338151-how-to-create-ad-variations-from-an-existing-ad?utm_source=openai)).\n\nWhen testing, vary only one variable per ad set to isolate performance differences effectively. Whether it's the headline, visual angle, or messaging, small but intentional changes offer clearer insights into what works best ([genyad.com](https://www.genyad.com/post/video-ad-variation?utm_source=openai)).\n\nFinally, if your goal is to improve performance via ad platforms, consider running multiple versions under a single campaign. The delivery system can automatically optimize which creative resonates most—for example, Mazda uses over 100 versions of one ad for targeting flexibility—while the core product presentation remains uniform ([hellorad.io](https://www.hellorad.io/blog/why-brands-run-many-ad-versions?utm_source=openai)).\n\nBy combining template locking, variation of one element at a time, and tools that support batch workflows, you can efficiently produce visually consistent yet performance-optimized ad variants.\n\nLet me know if you'd like suggestions tailored to your platform or product type!"
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17479,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2176
+    },
+    "output_tokens": 500,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17979
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -1,6 +1,6 @@
 ---
 title: "1.3: How to Cast an AI Fashion Model with Astria’s Agent"
-description: "Use Astria’s Agent and unique headshot skill to describe a fashion model’s face and hair, review the casting, and refine one feature at a time."
+description: "Use Astria’s Agent and avatar skill to describe a fashion model’s face and hair, review the casting, and refine one feature at a time."
 slug: cast-ai-fashion-model-astria-agent
 date: 2026-10-03
 unlisted: false
@@ -16,7 +16,7 @@ keywords:
 
 **Astria Workshops · Series 1: Your first AI lookbook · Lesson 3**
 
-Cast an AI model that suits your brand’s visual direction. You’ll open Astria’s Agent, choose the unique headshot skill, and turn a clear description of the face and hair into a casting task you can review and refine.
+Cast an AI model that suits your brand’s visual direction. You’ll open Astria’s Agent, choose the avatar skill, and turn a clear description of the face and hair into a casting task you can review and refine.
 
 Follow [workshop 1.3: Casting an AI Model](https://www.astria.ai/academy/watch/academy-1-3/). The screenshots focus on the Agent controls and written instructions you’ll use.
 
@@ -41,13 +41,13 @@ On Generate, open **Agent** at the top of the page. Its chat opens on the right.
   <figcaption><strong>Open the Agent.</strong> Use Agent at the top of Generate to open the chat. Video: 00:53.</figcaption>
 </figure>
 
-## Step 3: Choose unique headshot
+## Step 3: Choose avatar
 
-Select **unique headshot** from the list. The skill appears in the message box and guides the Agent’s choice of tools and how it creates the portrait. A headshot is a portrait focused on the face.
+Select **avatar** from the list (formerly called unique headshot). The skill appears in the message box and guides the Agent’s choice of tools and how it creates the portrait. A headshot is a portrait focused on the face.
 
 <figure className="benchmark-card benchmark-card--source" style={{margin: '1.25rem 0 2rem'}}>
   <img src="/articles/img/workshops/cast-ai-fashion-model-astria-agent/unique-headshot-skill.webp" alt="Unique-headshot entry in the skills menu above the message box and Skills control" width="500" height="375" loading="lazy" style={{aspectRatio: '500 / 375'}} />
-  <figcaption><strong>Choose unique headshot.</strong> Select the portrait skill from the list below the message box. Video: 00:59.</figcaption>
+  <figcaption><strong>Choose avatar.</strong> Select the portrait skill from the list below the message box. Video: 00:59.</figcaption>
 </figure>
 
 ## Step 4: Describe the face and hair

@@ -1,0 +1,61 @@
+question_id,category,question
+1,shoot_planning,How do I get decent photos of my clothing line when I can't organize a full photoshoot?
+2,shoot_planning,What photos do I actually need before I launch my first online clothing store?
+3,shoot_planning,How can a small fashion brand make its product photos look more professional?
+4,shoot_planning,We have a new collection arriving next week and no shoot booked. What are our options?
+5,shoot_planning,How do I plan a clothing photoshoot when I have lots of styles and only a small team?
+6,shoot_planning,Is there a way to launch a collection without shipping every sample to a photography studio?
+7,shoot_planning,How do I decide which product photos need a real shoot and which ones I can make another way?
+8,shoot_planning,How can I refresh old product photos without reshooting my whole catalog?
+9,shoot_planning,What should I put in a photography brief so the images actually look like my brand?
+10,shoot_planning,How do I compare doing product photos myself with hiring a studio or using AI?
+11,on_model,I've only got flat lays of my clothes. How can I show what they look like on a person?
+12,on_model,Can I turn mannequin photos into model photos without changing the clothes?
+13,on_model,How can I show the same outfit on different kinds of models without doing several shoots?
+14,on_model,How do I get front and back model photos when all I have are pictures of the garment?
+15,on_model,Can I make on-model photos from supplier images for my online boutique?
+16,on_model,How can I photograph kids' clothes for my store without organizing a child model shoot?
+17,on_model,What is the easiest way to show shoes being worn when I only have packshots?
+18,on_model,How can I show the size of a handbag on a person without booking a model?
+19,on_model,Can I create believable lifestyle photos for swimwear from product pictures?
+20,on_model,What should I check before using AI model photos on my clothing product pages?
+21,product_accuracy,How do I stop AI from changing the print or buttons on the clothes in my photos?
+22,product_accuracy,Why do my AI product photos look good but show a slightly different product?
+23,product_accuracy,How can I keep clothing colors accurate when I change the background or lighting?
+24,product_accuracy,What reference photos should I take so AI gets my products right?
+25,product_accuracy,Can AI handle lace and embroidery well enough for wedding dress product photos?
+26,product_accuracy,How do I keep a jewelry design exactly the same in different lifestyle pictures?
+27,product_accuracy,How can I make beauty product photos without the label text getting messed up?
+28,product_accuracy,Can I change the scene around a shoe without changing its shape or sole?
+29,product_accuracy,How can I tell if an AI clothing photo is accurate enough to put on my store?
+30,product_accuracy,How do I avoid making clothes look like they fit better than they really do in generated images?
+31,brand_consistency,How do I make all my product photos look like they belong to the same brand?
+32,brand_consistency,Can I use the same model across a whole collection without booking them for every shoot?
+33,brand_consistency,How do I keep the same face when I generate different outfits and poses?
+34,brand_consistency,How can I make a lookbook from the product photos I already have?
+35,brand_consistency,What makes a fashion lookbook feel like a campaign instead of a bunch of unrelated images?
+36,brand_consistency,How do I reuse a visual style from one collection for the next collection?
+37,brand_consistency,How can I turn a mood board into a repeatable style for my product photography?
+38,brand_consistency,Can my team reuse the same setup for new products instead of writing prompts from scratch?
+39,brand_consistency,How do I keep a consistent studio background across hundreds of product photos?
+40,brand_consistency,How can I create campaign images that match my product pages and social posts?
+41,catalog_operations,We have hundreds of SKUs. How do we get product images done without editing each one by hand?
+42,catalog_operations,How can I speed up image production when every product comes in several colors?
+43,catalog_operations,What's a good workflow for updating product photos every time we drop a new collection?
+44,catalog_operations,How do I organize product references so the wrong clothes don't end up in the wrong images?
+45,catalog_operations,Can I automate product photography from a folder or spreadsheet of products?
+46,catalog_operations,How can our designer and ecommerce team review AI product photos together?
+47,catalog_operations,How do I connect an AI image tool to the catalog workflow we already use?
+48,catalog_operations,Can I use a coding assistant to help make and organize images for my online store?
+49,catalog_operations,How do I test an AI photography workflow before committing my whole collection to it?
+50,catalog_operations,How do I measure whether AI product photography is actually saving my team time?
+51,campaign_content,How can I make more ad creative from the product photos I already have?
+52,campaign_content,How do I create seasonal campaign photos without doing a new shoot every season?
+53,campaign_content,Can I turn a fashion product image into a short video for social media?
+54,campaign_content,How do I make several ad versions while keeping the product looking the same?
+55,campaign_content,How can I create lifestyle photos for skincare products without building a studio set?
+56,campaign_content,How do I get polished product images for a supplement brand when I only have bottle photos?
+57,campaign_content,What tools can help my small agency deliver fashion campaigns faster?
+58,campaign_content,How can a freelance art director offer product photos and lookbooks without owning a studio?
+59,campaign_content,How do I choose an AI photography tool that my team can use for real client work?
+60,campaign_content,What should I ask an AI creative production provider before trusting them with my brand's images?

@@ -1,0 +1,486 @@
+[
+  {
+    "question_id": "1",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-fashion-photoshoot-guide/",
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "2",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-fashion-photoshoot-guide/",
+      "https://www.astria.ai/articles/ecommerce-product-photography-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "3",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-fashion-photoshoot-guide/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "4",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-fashion-photoshoot-guide/",
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "5",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-fashion-photoshoot-guide/",
+      "https://www.astria.ai/articles/how-to-create-a-lookbook/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "6",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/",
+      "https://www.astria.ai/articles/ai-lookbook-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "7",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "8",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-product-photography/",
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "9",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-fashion-photoshoot-guide/",
+      "https://www.astria.ai/articles/how-to-create-a-lookbook/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "10",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/",
+      "https://www.astria.ai/articles/product-photography-cost-per-sku/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "11",
+    "astria_urls": [
+      "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "https://www.astria.ai/articles/virtual-try-on-for-fashion-brands/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "12",
+    "astria_urls": [
+      "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "https://www.astria.ai/articles/ghost-mannequin-alternative/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "13",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-fashion-models/",
+      "https://www.astria.ai/articles/flat-lay-to-on-model/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "14",
+    "astria_urls": [
+      "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "15",
+    "astria_urls": [
+      "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "https://www.astria.ai/articles/virtual-try-on-for-fashion-brands/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "16",
+    "astria_urls": [
+      "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "https://www.astria.ai/articles/ai-fashion-models/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "17",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-footwear-photography/",
+      "https://www.astria.ai/articles/ecommerce-product-photography-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "18",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-product-photography/",
+      "https://www.astria.ai/articles/3d-packshots-ecommerce/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "19",
+    "astria_urls": [
+      "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "https://www.astria.ai/articles/ai-fashion-photography-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "20",
+    "astria_urls": [
+      "https://www.astria.ai/articles/virtual-try-on-for-fashion-brands/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "21",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-product-photography/",
+      "https://www.astria.ai/articles/best-ai-image-models-fashion/",
+      "https://www.astria.ai/articles/ecommerce-product-photography-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "22",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-product-photography/",
+      "https://www.astria.ai/articles/how-we-benchmark-ai-image-models/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "23",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-product-photography/",
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "24",
+    "astria_urls": [
+      "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "25",
+    "astria_urls": [
+      "https://www.astria.ai/articles/wedding-dress-photography-prompts/",
+      "https://www.astria.ai/articles/best-ai-image-models-fashion/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "26",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-jewelry-photography/",
+      "https://www.astria.ai/articles/jewelry-photography-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "27",
+    "astria_urls": [
+      "https://www.astria.ai/articles/beauty-product-photography-prompts/",
+      "https://www.astria.ai/articles/gpt-image-2-for-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "28",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-footwear-photography/",
+      "https://www.astria.ai/articles/best-ai-image-models-fashion/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "29",
+    "astria_urls": [
+      "https://www.astria.ai/articles/flat-lay-to-on-model/",
+      "https://www.astria.ai/articles/how-we-benchmark-ai-image-models/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "30",
+    "astria_urls": [
+      "https://www.astria.ai/articles/virtual-try-on-for-fashion-brands/",
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "31",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://www.astria.ai/articles/ecommerce-product-photography-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "32",
+    "astria_urls": [
+      "https://www.astria.ai/articles/consistent-ai-fashion-models/",
+      "https://www.astria.ai/articles/ai-fashion-models/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "33",
+    "astria_urls": [
+      "https://www.astria.ai/articles/consistent-ai-fashion-models/",
+      "https://www.astria.ai/articles/ai-lookbook-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "34",
+    "astria_urls": [
+      "https://www.astria.ai/articles/how-to-create-a-lookbook/",
+      "https://www.astria.ai/articles/ai-lookbook-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "35",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-lookbook-guide/",
+      "https://www.astria.ai/articles/ai-lookbook-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "36",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://www.astria.ai/articles/ai-lookbook-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "37",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://www.astria.ai/articles/ai-fashion-photoshoot-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "38",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://www.astria.ai/articles/ai-lookbook-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "39",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ecommerce-product-photography-prompts/",
+      "https://www.astria.ai/articles/features/production-workspaces/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "40",
+    "astria_urls": [
+      "https://www.astria.ai/articles/fashion-video-ads-guide/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "41",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://docs.astria.ai/docs/api/prompt/create/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "42",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://www.astria.ai/articles/ecommerce-product-photography-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "43",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://www.astria.ai/articles/ai-lookbook-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "44",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "45",
+    "astria_urls": [
+      "https://docs.astria.ai/docs/api/overview/",
+      "https://docs.astria.ai/docs/api/tune/create/",
+      "https://docs.astria.ai/docs/api/prompt/create/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "46",
+    "astria_urls": [
+      "https://www.astria.ai/articles/features/production-workspaces/",
+      "https://www.astria.ai/academy/watch/astria-tour/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "47",
+    "astria_urls": [
+      "https://docs.astria.ai/docs/api/overview/",
+      "https://docs.astria.ai/docs/api/tune/create/",
+      "https://docs.astria.ai/docs/api/prompt/create/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "48",
+    "astria_urls": [
+      "https://docs.astria.ai/docs/api/overview/",
+      "https://docs.astria.ai/docs/api/prompt/create/",
+      "https://www.astria.ai/articles/features/production-workspaces/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "49",
+    "astria_urls": [
+      "https://www.astria.ai/articles/how-we-benchmark-ai-image-models/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "50",
+    "astria_urls": [
+      "https://www.astria.ai/articles/product-photography-cost-per-sku/",
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "51",
+    "astria_urls": [
+      "https://www.astria.ai/articles/fashion-video-ads-guide/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "52",
+    "astria_urls": [
+      "https://www.astria.ai/articles/ai-lookbook-guide/",
+      "https://www.astria.ai/articles/fashion-video-ads-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "53",
+    "astria_urls": [
+      "https://www.astria.ai/articles/apparel-product-video-guide/",
+      "https://www.astria.ai/articles/ai-fashion-film-guide/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "54",
+    "astria_urls": [
+      "https://www.astria.ai/articles/fashion-video-ads-guide/",
+      "https://www.astria.ai/articles/ecommerce-product-photography-prompts/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "55",
+    "astria_urls": [
+      "https://www.astria.ai/articles/beauty-product-photography-prompts/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "56",
+    "astria_urls": [
+      "https://www.astria.ai/articles/vitamin-supplement-photography-prompts/",
+      "https://www.astria.ai/articles/ai-product-photography/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "57",
+    "astria_urls": [
+      "https://www.astria.ai/articles/best-ai-fashion-photography-platforms/",
+      "https://www.astria.ai/articles/features/production-workspaces/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "58",
+    "astria_urls": [
+      "https://www.astria.ai/articles/how-to-create-a-lookbook/",
+      "https://www.astria.ai/articles/features/production-workspaces/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "59",
+    "astria_urls": [
+      "https://www.astria.ai/articles/best-ai-fashion-photography-platforms/",
+      "https://www.astria.ai/articles/how-we-benchmark-ai-image-models/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  },
+  {
+    "question_id": "60",
+    "astria_urls": [
+      "https://www.astria.ai/articles/best-ai-fashion-photography-platforms/",
+      "https://www.astria.ai/articles/ai-product-photography-vs-studio/"
+    ],
+    "reason": "Editorial match to the specific production task; primary guide first, complementary workflow or product documentation next."
+  }
+]

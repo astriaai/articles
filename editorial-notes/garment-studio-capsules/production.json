@@ -1,0 +1,126 @@
+{
+  "workspace": {
+    "boards": 1161,
+    "renders": 896,
+    "narration": 896
+  },
+  "cast": {
+    "skills": 6010260,
+    "articles": 6046562
+  },
+  "boards": [
+    47802348,
+    47802351,
+    47802352
+  ],
+  "renders": {
+    "salt-index-main": {
+      "prompt": 47802376,
+      "args": {
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "seed": "16249",
+        "text": "Photograph a clean two-look fashion line sheet: two separate full-length photographs of the SAME <faceid:6046562:1> woman with her short copper coils, warm umber skin, and real facial proportions. Studio background pale warm grey, same natural daylight from camera left, no props, relaxed stance, level camera, shoes and heads entirely visible with generous headroom. Consistent scale in both halves, simple continuous background, no frames, captions or text. Interpret these exact technical flat references as real clothes: <faceid:6046565:1> trousers, <faceid:6046566:1> shirt, <faceid:6046567:1> hoodie. On the left she wears the ivory boxy sailor T-shirt with thin navy stripes and a tiny red woven flag sticking out of the side hem, over ankle-cropped wide indigo trousers with a red tab at the waistband. On the right she wears the same outfit plus the open tomato red loopback zip hoodie. Keep flat sneakers cream. Show the cropped trouser hem clearly. Fabric: dry diagonal-weave cotton twill on the trousers, soft cotton jersey for the tee, smooth-faced cotton loopback for the hoodie. realistic fashion rendering",
+        "idempotency_key": "garment-capsules-20261123-salt-index-main-1"
+      },
+      "referenceIDs": [
+        6046565,
+        6046566,
+        6046567
+      ],
+      "flatURLs": [
+        "https://mp.astria.ai/fmm6ecl4pogikdc8otdx49w8kaz8",
+        "https://mp.astria.ai/7xb976f44p3t2tq08r0cma6jrj01",
+        "https://mp.astria.ai/1e2ukkd2gycmzp2u24lrzb4f5qf6"
+      ],
+      "file": "https://mp.astria.ai/49p1bsndqbvq7asowgbsoc6y6pf4",
+      "model": "Nano Banana 2.1"
+    },
+    "clay-shift-main": {
+      "prompt": 47802377,
+      "args": {
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "seed": "16249",
+        "text": "Photograph a clean two-look fashion line sheet: two separate full-length photographs of the SAME <faceid:6046562:1> woman with her short copper coils, warm umber skin, and real facial proportions. Studio background pale warm grey, same natural daylight from camera left, no props, relaxed stance, level camera, shoes and heads entirely visible with generous headroom. Consistent scale in both halves, simple continuous background, no frames, captions or text. Interpret these exact technical flat references as real clothes: <faceid:6046569:1> shirt, <faceid:6046570:1> trousers, <faceid:6046571:1> dress. On the left she wears the ochre short-sleeved work shirt with its slanted chest pocket, tucked into the chalk wide-leg trousers. On the right she wears the dark umber sleeveless apron dress over the ochre shirt. Keep the angular waist tool pocket with three distinct channels and ivory topstitching; show the entire pocket opening. Cream flat shoes. Fabric: washed cotton poplin shirt and washed canvas trousers and dress. realistic fashion rendering",
+        "idempotency_key": "garment-capsules-20261123-clay-shift-main-1"
+      },
+      "referenceIDs": [
+        6046569,
+        6046570,
+        6046571
+      ],
+      "flatURLs": [
+        "https://mp.astria.ai/bvhc73qdnloz2oy1sjm7eg01t3sp",
+        "https://mp.astria.ai/yyaqxqpkki1k34m7w9s42mwrrrg2",
+        "https://mp.astria.ai/24o82mishkppnfw05qzpzrfymlht"
+      ],
+      "file": "https://mp.astria.ai/blib1w8torwed84kzv2c21ld6qde",
+      "model": "Nano Banana 2.1"
+    },
+    "night-petal-poplin": {
+      "prompt": 47802378,
+      "args": {
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "seed": "16249",
+        "text": "Photograph a clean two-look fashion line sheet: two separate full-length photographs of the SAME <faceid:6046562:1> woman with her short copper coils, warm umber skin, and real facial proportions. Studio background pale warm grey, same natural daylight from camera left, no props, relaxed stance, level camera, shoes and heads entirely visible with generous headroom. Consistent scale in both halves, simple continuous background, no frames, captions or text. Interpret these exact technical flat references as real clothes: <faceid:6046572:1> dress, <faceid:6046573:1> shirt, <faceid:6046574:1> skirt. On the left she wears just the plum sleeveless A-line dress with dark ink narrow binding defining its V-shaped neckline. On the right she wears the blush fitted cap-sleeve top with tiny tonal petal repeat and the ink midi skirt with two curved petal-shaped organza overlays. Cream flat shoes. Dress File — Fabric: Matte cotton poplin. realistic fashion rendering",
+        "idempotency_key": "garment-capsules-20261123-night-petal-poplin-1"
+      },
+      "referenceIDs": [
+        6046572,
+        6046573,
+        6046574
+      ],
+      "flatURLs": [
+        "https://mp.astria.ai/26180aqwv1x3xgbyb5wafkbx2nt6",
+        "https://mp.astria.ai/r0mavc5lz5k9swnoc3gmip8ul682",
+        "https://mp.astria.ai/wfdw7dymo5tjdm9usxq0n0pe8spl"
+      ],
+      "file": "https://mp.astria.ai/ox2sr0r91s6hl1ifgdg4rpk3m8fd",
+      "model": "Nano Banana 2.1"
+    },
+    "night-petal-satin": {
+      "prompt": 47802379,
+      "args": {
+        "workspace": "896",
+        "model": "nano-banana-2",
+        "resolution": "4K",
+        "aspect_ratio": "4:3",
+        "num_images": "1",
+        "seed": "16249",
+        "text": "Photograph a clean two-look fashion line sheet: two separate full-length photographs of the SAME <faceid:6046562:1> woman with her short copper coils, warm umber skin, and real facial proportions. Studio background pale warm grey, same natural daylight from camera left, no props, relaxed stance, level camera, shoes and heads entirely visible with generous headroom. Consistent scale in both halves, simple continuous background, no frames, captions or text. Interpret these exact technical flat references as real clothes: <faceid:6046572:1> dress, <faceid:6046573:1> shirt, <faceid:6046574:1> skirt. On the left she wears just the plum sleeveless A-line dress with dark ink narrow binding defining its V-shaped neckline. On the right she wears the blush fitted cap-sleeve top with tiny tonal petal repeat and the ink midi skirt with two curved petal-shaped organza overlays. Cream flat shoes. Dress File — Fabric: Silk satin. Texture / finish: Smooth face, fluid folds, long soft highlights. realistic fashion rendering",
+        "idempotency_key": "garment-capsules-20261123-night-petal-satin-1"
+      },
+      "referenceIDs": [
+        6046572,
+        6046573,
+        6046574
+      ],
+      "flatURLs": [
+        "https://mp.astria.ai/26180aqwv1x3xgbyb5wafkbx2nt6",
+        "https://mp.astria.ai/r0mavc5lz5k9swnoc3gmip8ul682",
+        "https://mp.astria.ai/wfdw7dymo5tjdm9usxq0n0pe8spl"
+      ],
+      "file": "https://mp.astria.ai/swwnjb2ahmfgocdbw73yrvkxjmke",
+      "model": "Nano Banana 2.1"
+    }
+  },
+  "narration": {
+    "id": 47802360,
+    "model": "Gemini 3.8 Flash TTS",
+    "voice": "Sulafat",
+    "voice_style": "Warm, conversational fashion designer guiding a colleague. Speak clearly at an unhurried tutorial pace. Leave a short beat between instructions.",
+    "script": "In a new chat, open Skills. Search for Garment Studio and choose the card. Click the title on the white board, type Salt Index, and press Enter. This line is for someone who cycles to the morning market. Start with the piece she needs most. Click the plus and choose wide-leg trousers. Under Shape, shorten the leg so the hem clears the chain. Under Style, pick a deep indigo. Open File. Write cotton twill under Fabric, and dry hand, visible diagonal weave under Texture and finish. Now ask the Agent to build around the trousers. Add a striped sailor tee and a tomato hoodie. Repeat a little red flag tab on the tee and trousers. Save the board. Press the triangle to render on a model. Choose the same saved model for every look, and tell the Agent which pieces go together. Here are three ways to read the result. Look for the flag tab in Salt Index, the angled tool pocket in Clay Shift, and the curve of the skirt in Night Petal. Compare the plum dress in matte poplin and satin. Follow the light across the folds to see what the fabric direction changed.",
+    "file": "https://mp.astria.ai/9qbv8x5dd3vghvrp7b5qki4cp911"
+  }
+}

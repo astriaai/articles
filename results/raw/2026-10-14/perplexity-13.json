@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991036-h3AJRrncbsiUY3x5x4Lm",
+  "object": "chat.completion",
+  "created": 1791991036,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "You can do this with **virtual try-on / digital fashion** workflows: create one digital garment asset, then render it on multiple model types using 3D avatars or AI-generated fashion models instead of reshooting the clothing each time.[9][12][20]\n\nThe most practical options are:\n\n- **3D garment + multiple avatars:** Build the outfit once as a digital garment, then apply it to different body models with varying size, pose, and proportions. 3D modeling and cloth simulation let the garment adapt to different bodies while preserving fabric behavior like drape, stretch, and folds.[1][3][10][12]\n- **Virtual try-on software:** These systems use body pose estimation, human/body parsing, and garment warping or diffusion-based rendering to place the same item on different people in an image or video.[13][18][11]\n- **AI model generation:** Some tools generate fashion models from prompts or source images, then project the garment texture onto the generated figure, adjusting perspective and wrinkles automatically.[16][19]\n\nIf your goal is marketing images, the simplest workflow is usually:\n- photograph the garment once,\n- turn it into a clean digital asset,\n- choose several target model types,\n- generate new images with a virtual try-on or fashion model tool.[12][16][19]\n\nWhat to look for in a tool:\n- **body-shape controls**\n- **pose control**\n- **fabric simulation**\n- **realistic rendering**\n- **export to e-commerce assets**[8][10][12][13]\n\nIf you want the most realistic result, 3D garment simulation is stronger; if you want speed and volume, AI-generated model imagery is faster and cheaper to scale.[10][12][16]\n\nIf you want, I can also suggest a **low-cost workflow**, a **studio-quality workflow**, or specific **tools by budget**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://genies.com/blog/how-to-create-digital-fashion-from-start-to-finis",
+              "title": "How to Create Digital Fashion From Start to Finis - Genies",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://link.springer.com/article/10.1007/s11042-026-21423-2?error=cookies_not_supported&code=047c2563-91c0-4300-96a4-707636ac9833",
+              "title": "Review on three-dimensional clothing modelling and digital ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://genies.com/blog/how-to-create-digital-fashion-a-beginner-s-guide",
+              "title": "How to Create Digital Fashion: A Beginner's Guide - Genies",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.atlantis-press.com/article/126002747.pdf",
+              "title": "Advancements in Three-Dimensional Virtual Try-On ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://e-space.mmu.ac.uk/618034/3/TRC2015_Paper_Abu%20Sayem%20(1).pdf",
+              "title": "[PDF] Advances in Virtual Prototyping: Opportunities for Clothing ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://cs231n.stanford.edu/2025/papers/text_file_840505495-CS231N%20Project%20Final%20Report.pdf",
+              "title": "Building An AI-Powered Fashion Application: Virtual Clothing ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://link.springer.com/article/10.1007/s11042-026-21423-2?error=cookies_not_supported&code=5a9f9d75-af30-42ba-90c2-2aadf4d86a1f",
+              "title": "Review on three-dimensional clothing modelling and digital human ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/ai-powered-3d-modeling-and-virtual-try-on-the-future-of-e-commerce-experience/",
+              "title": "AI-Powered 3D Modeling and Virtual Try-On",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tandfonline.com/doi/full/10.1080/17543266.2023.2247425",
+              "title": "Developing digital skills: a fashion business masterclass in virtual ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/how-to-design-virtual-clothing-efficiently-with-digital-tools/",
+              "title": "How to Design Virtual Clothing Efficiently with Digital Tools",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://arxiv.org/html/2412.14465v2",
+              "title": "DiffusionTrend: A Minimalist Approach to Virtual Fashion ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/virtual-try-on-technology-and-3d-marketing-assets-transforming-digital-fashion/",
+              "title": "Virtual Try-On Technology and 3D Marketing Assets Transforming ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/blog/virtual-try-on-technology",
+              "title": "Virtual Try-On Technology in 2026: How It Works",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/39672/MP-L1-3.pdf",
+              "title": "[PDF] A 3D Virtual Show Room for Online Apparel Retail Shop - huscap",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://arxiv.org/pdf/2204.00625",
+              "title": "An ICT based Solution for Virtual Garment Fitting for Online ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.fashiondiffusion.ai/blog/virtual-model-ai",
+              "title": "Virtual Model AI: Generate Fashion Models Free Online",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13076755/",
+              "title": "Research and implementation of intelligent clothing ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8908950/",
+              "title": "pmc.ncbi.nlm.nih.gov › articles › PMC8908950You can try without visiting: a comprehensive survey on virtually...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://aws.amazon.com/blogs/machine-learning/virtual-fashion-styling-with-generative-ai-using-amazon-sagemaker/",
+              "title": "Virtual fashion styling with generative AI using Amazon SageMaker | Amazon Web Services",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://photogenicsmedia.com/glossary/virtual-fashion-model-what-is-it-and-how-is-it-revolutionizing-the-fashion-industry/",
+              "title": "Virtual Fashion Model: What Is It and How ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 406,
+    "total_tokens": 465,
+    "cost": 0.01227,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01227,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.012093
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

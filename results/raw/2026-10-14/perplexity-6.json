@@ -1,0 +1,165 @@
+{
+  "id": "gen-1791990986-bpxf1WwaUOOlRSoqiRjO",
+  "object": "chat.completion",
+  "created": 1791990986,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Yes. You can **launch with digital samples / 3D renders** instead of shipping every physical sample to a photography studio, then produce only one final confirmation sample for quality and fit if needed.[11][12][13]\n\nFor a practical launch, the common workflow is:\n\n- Build your collection in **tech packs** and either create physical prototypes or use **3D virtual sampling** first.[1][6][11]\n- Use the approved digital garment to generate **product images, animations, and mockups** for your site and social channels.[10][11][13]\n- Validate demand with **pre-orders**, a small test run, or digital mockups before committing to full production.[3][4][5]\n- Keep one **final physical sample** for checking fit, drape, stitching, color, and wash behavior against the digital version.[2][5][11]\n\nThis approach is especially useful if you want to move fast or reduce shipping costs. Style3D says digital samples can replace the first 2–3 physical rounds for pilot styles, while still recommending a final physical sample after the digital version is locked.[11] Style3D also describes this as a way to cut sampling costs and speed up collection development.[10][12]\n\nThere are tradeoffs: digital assets can speed marketing, but they do not fully replace the need to verify **real fabric behavior** and **construction quality** in person.[2][5][11] If your brand depends heavily on texture, tailoring, or premium finishing, one physical sample is still the safer final check.[2][5]\n\nIf you want, I can outline a **low-shipping launch workflow** for a fashion collection step by step.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tapstitch.com/blog/post/how-to-start-your-own-fashion-brand",
+              "title": "www.tapstitch.com · blog · postHow to Start Your Own Fashion Brand: A Step-by-Step Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tryly.ai/blog/starting-a-clothing-brand",
+              "title": "Starting a Clothing Brand: A Step-by-Step Launch Plan [2026]",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.xero.com/us/guides/how-to-start-a-clothing-line/",
+              "title": "How to start a clothing line | Xero US",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/206934729-how-to-start-a-clothing-line",
+              "title": "How To Start a Clothing Brand in 14 Steps (2026) - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.printful.com/blog/how-to-start-a-clothing-brand",
+              "title": "How to start a clothing brand in 2026: A 10-step guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/how-to-start-a-clothing-line-7-steps-from-concept-to-launch/",
+              "title": "How to Start a Clothing Line: 7 Steps from Concept to Launch",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://elementor.com/blog/start-a-clothing-business/",
+              "title": "How to Start a Clothing Business – 2026 Step-by-Step Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://tegmade.com/resources/how-to-launch-fashion-collection-tips-teg/",
+              "title": "How to Launch a Fashion Collection | TEG's Expert Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.launchmetrics.com/resources/blog/launch-fashion-collection",
+              "title": "How to Launch a Clothing Line Successfully - Launchmetrics",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.ai/blog/what-ai-tools-can-replace-traditional-fashion-photoshoots/",
+              "title": "What AI Tools Can Replace Traditional Fashion Photoshoots?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/digital-samples-for-fashion-how-3d-ai-cut-sampling-costs-and-speed-up-collections-july-2026/",
+              "title": "Digital Samples for Fashion: How 3D + AI Cut Sampling Costs ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.ai/blog/how-can-ai-help-you-build-a-fashion-brand-efficiently/",
+              "title": "How Can AI Help You Build a Fashion Brand Efficiently? - Style3D AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.style3d.com/blog/digital-fashion-workflow-how-style3d-transforms-design-to-delivery-june-2026/",
+              "title": "Digital Fashion Workflow: How Style3D Transforms Design to ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 369,
+    "total_tokens": 428,
+    "cost": 0.01171,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01171,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.011533
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

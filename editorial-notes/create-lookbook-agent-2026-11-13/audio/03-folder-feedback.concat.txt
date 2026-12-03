@@ -1,0 +1,6 @@
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/03-folder-feedback-01.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/03-folder-feedback-02.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/03-folder-feedback-03.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/03-folder-feedback-04.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/03-folder-feedback-05.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/03-folder-feedback-06.wav'

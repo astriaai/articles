@@ -1,0 +1,201 @@
+{
+  "id": "gen-1791991023-wNTBdeK0wSw7ceJYswBh",
+  "object": "chat.completion",
+  "created": 1791991023,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "If you only have **flat lays**, the fastest way to show clothes on a person is to use an **AI on-model tool** that takes an overhead garment photo and generates a model image from it.[5][11] If you want a more realistic result, a **ghost-mannequin** style image can also help preserve the garment shape without showing a full person.[5]\n\nPractical options:\n\n- **Use an AI fashion-model generator**: Upload a sharp flat lay, pick a body type, pose, and background, then generate an on-model image. Photoroom and WearView both describe this workflow explicitly.[5][11]\n- **Keep a product-first version too**: Platforms recommend checking that color, fit, logos, zippers, and prints still look accurate after generation.[5]\n- **Make the flat lay as strong as possible first**: Smooth wrinkles, remove lint, keep the garment centered, and shoot straight overhead to avoid distortion.[1][2][6]\n- **Choose a consistent setup**: Neutral backgrounds and the same crop/angle across products make listings look more professional and easier to compare.[1][8]\n- **If you need higher realism**: Use a real model shoot or custom model photography when possible, because AI can still miss fine details or slightly alter garment proportions.[5][8]\n\nA good workflow is:\n\n1. Clean up the flat lay image.\n2. Upload it into an AI tool made for clothing.\n3. Select a model that matches your audience.\n4. Review the output carefully for fit and details.\n5. Export both the flat lay and the on-model image for your listing.[5][7][11]\n\nIf you want, I can also suggest the **best free or low-cost tools** for this, or give you a **step-by-step workflow** for Shopify, Etsy, or Instagram.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tryly.ai/blog/clothing-product-photography",
+              "title": "Clothing product photography: flat lay, mannequin or model - Tryly.ai",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/clothing-photography-without-a-model.html",
+              "title": "picwish.com › clothing-photography-without-a-modelClothing Photography Without a Model | 5 Methods",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.tryly.ai/blog/flat-lay-photography",
+              "title": "Flat lay photography for clothes: how to style and shoot it",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://help.photoroom.com/en/articles/12380955-how-to-use-flat-lay",
+              "title": "How to use Flat Lay | Photoroom Help Center",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/how-to-turn-flat-lay-photos-into-on-model-images",
+              "title": "How to turn flat lay photos into on-model images for e‑commerce",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wikihow.com/Photograph-Clothing-Laying-Flat",
+              "title": "www.wikihow.com · Photograph-Clothing-Laying-FlatEasy Ways to Photograph Clothing Laying Flat: 13 Steps - wikiHow",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://help.photoroom.com/en/articles/13169135-show-clothing-laid-flat-with-flat-lay-web-app",
+              "title": "Show clothing laid flat with Flat Lay (Web App)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/ae/blog/clothing-photography",
+              "title": "Clothing Photography: How To Photograph Clothes (2025)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://picwish.com/flat-lay-clothing-photos.html",
+              "title": "Step 4. Preview The Result",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://help.photoroom.com/en/articles/13168353-show-clothing-laid-flat-with-flat-lay-ios",
+              "title": "Show clothing laid flat with Flat Lay (iOS) - Photoroom Help Center",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/flatlay-to-model-ai",
+              "title": "Flatlay to Model AI: Flat Lays Into On-Model Shots",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://on-model.com/blog/flat-lay-to-model-ecommerce",
+              "title": "Flat-Lay to On-Model: How AI Turns Product Photos Into ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/tools/flat-lay",
+              "title": "Create Flat Lay Clothing Photos Instantly with AI - Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://orbitvu.com/blog/how-shoot-flat-lay-clothing",
+              "title": "a complete guide to flat lay fashion photography - Orbitvu",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://koozee.ai/tools/flat-lay-clothes",
+              "title": "Turn Model Photos into Flat Lay Images with AI - Koozee",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://mirrormirrorai.com/blog/how-to-create-flat-lays-with-ai",
+              "title": "Flat Lay Photography: How to Create Flat Lays with AI",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.reddit.com/r/dropship/comments/17smawe/ai_to_turn_flatlay_images_into_model_photos_in/",
+              "title": "AI to turn flatlay images into model photos in different poses in 20 seconds",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 394,
+    "total_tokens": 458,
+    "cost": 0.0121,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0121,
+      "upstream_inference_prompt_cost": 0.000192,
+      "upstream_inference_completions_cost": 0.011908
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

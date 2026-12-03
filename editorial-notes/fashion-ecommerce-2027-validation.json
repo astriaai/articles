@@ -1,0 +1,221 @@
+{
+  "checks": {
+    "tests": "48 passed",
+    "typecheck": "passed",
+    "build": "passed",
+    "search_audit": "177 URLs passed",
+    "visual_review": "Chrome article and source/output images inspected"
+  },
+  "reconciliation": {
+    "article_comparisons": [
+      {
+        "path": "ai-watch-photography/index.html",
+        "body_equal": true,
+        "live_chars": 18013,
+        "build_chars": 18013
+      },
+      {
+        "path": "astria-vs-artiso-fashion-ai/index.html",
+        "body_equal": true,
+        "live_chars": 9464,
+        "build_chars": 9464
+      },
+      {
+        "path": "astria-vs-claid-fashion-ai/index.html",
+        "body_equal": true,
+        "live_chars": 7586,
+        "build_chars": 7586
+      },
+      {
+        "path": "astria-vs-modelia-fashion-ai/index.html",
+        "body_equal": true,
+        "live_chars": 9144,
+        "build_chars": 9144
+      },
+      {
+        "path": "astria-vs-photoroom-fashion-ai/index.html",
+        "body_equal": true,
+        "live_chars": 7317,
+        "build_chars": 7317
+      },
+      {
+        "path": "astria-vs-picjam-fashion-ai/index.html",
+        "body_equal": true,
+        "live_chars": 7884,
+        "build_chars": 7884
+      },
+      {
+        "path": "astria-vs-uwear-fashion-ai/index.html",
+        "body_equal": true,
+        "live_chars": 7759,
+        "build_chars": 7759
+      },
+      {
+        "path": "astria-vs-weon-fashion-ai/index.html",
+        "body_equal": true,
+        "live_chars": 9995,
+        "build_chars": 9995
+      },
+      {
+        "path": "astria-vs-weshop-fashion-ai/index.html",
+        "body_equal": true,
+        "live_chars": 7630,
+        "build_chars": 7630
+      },
+      {
+        "path": "create-reusable-astria-skill/index.html",
+        "body_equal": true,
+        "live_chars": 11974,
+        "build_chars": 11974
+      },
+      {
+        "path": "darkroom-color-match/index.html",
+        "body_equal": true,
+        "live_chars": 10527,
+        "build_chars": 10527
+      },
+      {
+        "path": "gpt-image-2-6-product-details/index.html",
+        "body_equal": true,
+        "live_chars": 5339,
+        "build_chars": 5339
+      },
+      {
+        "path": "inpaint-faces/index.html",
+        "body_equal": true,
+        "live_chars": 7913,
+        "build_chars": 7913
+      },
+      {
+        "path": "product-page-lookbook-agent/index.html",
+        "body_equal": true,
+        "live_chars": 3740,
+        "build_chars": 3740
+      }
+    ],
+    "sitemap": {
+      "before": 176,
+      "after": 177,
+      "missing": [],
+      "added": [
+        "https://www.astria.ai/articles/ai-fashion-ecommerce-tools-2027/"
+      ]
+    }
+  },
+  "scope": {
+    "base_release": "20261111T183453Z-d4edce01ead6",
+    "scoped_files": 445,
+    "html_files": 41,
+    "missing_resources": [],
+    "new_html_routes": [
+      "ai-fashion-ecommerce-tools-2027/index.html"
+    ],
+    "existing_article_html_overwritten": [],
+    "article_canonical_faq_media_checks": "pass"
+  },
+  "source_reconciliation": {
+    "articles": [
+      {
+        "path": "blog/ai-watch-photography.md",
+        "sha256": "97a3b01a98f3d01db3ccc3f2528fd0e4e4c702bd92092459f6144422114e2738"
+      },
+      {
+        "path": "blog/astria-vs-artiso-fashion-ai.md",
+        "sha256": "e3137aebb642955a23b86ab80481319d0a58e07177d6293b01b5b1b8dc090550"
+      },
+      {
+        "path": "blog/astria-vs-claid-fashion-ai.md",
+        "sha256": "44a1513e3b451a3a0b51164a0614c197ebf74dd1aaea986520bb1dfe8242d97d"
+      },
+      {
+        "path": "blog/astria-vs-modelia-fashion-ai.md",
+        "sha256": "4eaf30f14e7bbcc1c9d55d5ca9e70454819a8a7ccce30f9dfd33eb6f30887d7e"
+      },
+      {
+        "path": "blog/astria-vs-photoroom-fashion-ai.md",
+        "sha256": "59ed219fb8441e99c819061592c160790628b98fc3a3ac300b33708311583113"
+      },
+      {
+        "path": "blog/astria-vs-picjam-fashion-ai.md",
+        "sha256": "5bcf9a7bdca19d39469d5272831260ad8f4ea3b78b89a6eab90d64f72f1b9783"
+      },
+      {
+        "path": "blog/astria-vs-uwear-fashion-ai.md",
+        "sha256": "24bba960dbac325b0ed4d89805dc152d5a1c6ee2fa6703d167032f6c0134a69b"
+      },
+      {
+        "path": "blog/astria-vs-weon-fashion-ai.md",
+        "sha256": "471f530156f97a98c5a612a08ed3f088b01c90a8229e0b7dc8fffd49019793e8"
+      },
+      {
+        "path": "blog/astria-vs-weshop-fashion-ai.md",
+        "sha256": "690ab790486f1161d3285eacede8389b791cdb65e15cb8ba7b0deaea299ce183"
+      },
+      {
+        "path": "blog/create-reusable-astria-skill.md",
+        "sha256": "62db14ac63cceb26214d6aba48ecf0fd3583f7aa9b84d25a08fab8fe782bef24"
+      },
+      {
+        "path": "blog/darkroom-color-match.md",
+        "sha256": "b2b159447b477961f695775f120ee745f9c03086bdea0c1e68c29d20db28b5bb"
+      },
+      {
+        "path": "blog/gpt-image-2-6-product-details.md",
+        "sha256": "95c34d279c2723071edc1dacf85300661a9e5cae720ecc6679752f370a3ab562"
+      },
+      {
+        "path": "blog/inpaint-faces.md",
+        "sha256": "59b8f4585d0260b8e21a7808bb67203715a67480b161b932de86256e3b8f5521"
+      },
+      {
+        "path": "blog/product-page-lookbook-agent.md",
+        "sha256": "8e0890d540e4426eee4fae9810ac4be979edef5f4e07bf1c8b17a5ac4b378e7c"
+      }
+    ],
+    "verified_media_copied": 133
+  },
+  "live_verification": {
+    "url": "https://www.astria.ai/articles/ai-fashion-ecommerce-tools-2027/",
+    "http_status": 200,
+    "canonical": "https://www.astria.ai/articles/ai-fashion-ecommerce-tools-2027/",
+    "faq_schema": true,
+    "noindex": false,
+    "assets": [
+      {
+        "url": "https://www.astria.ai/articles/assets/css/styles.7063f919.css",
+        "status": 200,
+        "bytes": 140370
+      },
+      {
+        "url": "https://www.astria.ai/articles/assets/js/main.ff7ae5c7.js",
+        "status": 200,
+        "bytes": 541474
+      },
+      {
+        "url": "https://www.astria.ai/articles/assets/js/runtime~main.db2a13a9.js",
+        "status": 200,
+        "bytes": 19728
+      },
+      {
+        "url": "https://www.astria.ai/articles/img/logo@2x.webp",
+        "status": 200,
+        "bytes": 119504
+      },
+      {
+        "url": "https://www.astria.ai/articles/img/lynx/47336169-reference.webp",
+        "status": 200,
+        "bytes": 615716
+      },
+      {
+        "url": "https://www.astria.ai/articles/img/lynx/47336203-after.webp",
+        "status": 200,
+        "bytes": 299934
+      }
+    ],
+    "sitemap_urls": 177,
+    "sitemap_existing_preserved": true,
+    "listed_on_index": true,
+    "release": "fashion-ecommerce-2027-20261111-efb50a95",
+    "source_commit": "efb50a95"
+  }
+}

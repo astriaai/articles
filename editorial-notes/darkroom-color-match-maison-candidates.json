@@ -1,0 +1,193 @@
+[
+  {
+    "slug": "zara-brown-jacket",
+    "reference": {
+      "id": 3908258,
+      "title": "08490701700-e2",
+      "name": "jacket",
+      "cube_label": "Jacket",
+      "filter_names": [
+        "coat",
+        "parka",
+        "jacket",
+        "buttoned shirt",
+        "pullover"
+      ],
+      "orig_images": [
+        "https://mp.astria.ai/cwxmqn4h7xsrf3beqd23nqspb0l0",
+        "https://mp.astria.ai/7umlcdovrm7bjoattmsoken2nrx6"
+      ],
+      "orig_image_display_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/cwxmqn4h7xsrf3beqd23nqspb0l0",
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/7umlcdovrm7bjoattmsoken2nrx6"
+      ],
+      "orig_image_thumbnail_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/cwxmqn4h7xsrf3beqd23nqspb0l0",
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/7umlcdovrm7bjoattmsoken2nrx6"
+      ]
+    },
+    "prompts": [
+      {
+        "id": 35210528,
+        "url": "https://mp.astria.ai/3x0gmzr8juvko9oifyodiyuwwg8l",
+        "text": "Detailed editorial close-up photograph focusing on the upper body of <faceid:3908227:1.0> woman in a minimalist studio. Background is seamless off-white #F5F5F5. The reference <faceid:3908258:1.0> jacket is worn open, revealing the reference <faceid:3904548:1.0> shirt underneath. Paired with the reference <faceid:3907514:1.0> skirt waistband. Focus on the layering and textures. Soft studio light. Kodak film 400 grain.",
+        "model": 4180298,
+        "resolution": null
+      },
+      {
+        "id": 35210511,
+        "url": "https://mp.astria.ai/m93uq0j1nhgo90oii2877aw5wjdm",
+        "text": "Editorial half-body photograph from a 45-degree angle capturing the head to hip of <faceid:3908227:1.0> woman in a minimalist studio. Background is seamless off-white #F5F5F5. Frames the partially zipped reference <faceid:3908258:1.0> jacket and reference <faceid:3907514:1.0> skirt. Focus on fabric textures and stylish drape of the jacket. Soft studio light. Kodak film 400 grain.",
+        "model": 4180298,
+        "resolution": null
+      }
+    ]
+  },
+  {
+    "slug": "zara-knit-sweater",
+    "reference": {
+      "id": 3912127,
+      "title": "02756151090-e2 Back",
+      "name": "shirt",
+      "cube_label": "Top",
+      "filter_names": [
+        "shirt",
+        "dress",
+        "sweater",
+        "t-shirt",
+        "hoodie",
+        "tank top",
+        "bra",
+        "swimsuit",
+        "tshirt",
+        "tanktop",
+        "outfit",
+        "clothing",
+        "swimming suit",
+        "bathing suit",
+        "blouse",
+        "vest",
+        "sweatshirt",
+        "sweatshirt",
+        "suit",
+        "uniform",
+        "costume",
+        "robe",
+        "kimono",
+        "tunic",
+        "gown",
+        "overalls",
+        "coveralls",
+        "jumpsuit",
+        "romper",
+        "onesie",
+        "pajamas",
+        "nightgown",
+        "nightshirt",
+        "nightwear",
+        "nightie",
+        "bikini"
+      ],
+      "orig_images": [
+        "https://mp.astria.ai/k3iq4ke68b74kqmort1fiepy7nri",
+        "https://mp.astria.ai/tfo9fcjlw9o48ewz9ff0id6sthy1"
+      ],
+      "orig_image_display_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/k3iq4ke68b74kqmort1fiepy7nri",
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/tfo9fcjlw9o48ewz9ff0id6sthy1"
+      ],
+      "orig_image_thumbnail_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/k3iq4ke68b74kqmort1fiepy7nri",
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/tfo9fcjlw9o48ewz9ff0id6sthy1"
+      ]
+    },
+    "prompts": [
+      {
+        "id": 35244008,
+        "url": "https://mp.astria.ai/j9wn89t5pvkpd008u49vxan7wvko",
+        "text": "Shirt hero shot. A half-body editorial photograph from a 45-degree angle, highlighting the <faceid:3912127:1.0> shirt . <faceid:3904080:1.0> woman with sleek bun hair, Minimalist studio background, seamless off-white #F5F5F5. Soft studio light. Kodak film 400 grain.",
+        "model": 4180298,
+        "resolution": "2K"
+      },
+      {
+        "id": 35245633,
+        "url": "https://mp.astria.ai/9pumqle8od63j8xytk5v7ewfad7e",
+        "text": "shirt hero shot. An editorial photograph of <faceid:3904080:1.0> woman with sleek bun hair standing still in the minimalist office. She is looking intently off-camera to the side, showing a profile gaze. She wears <faceid:3912127:1.0> shirt and <faceid:3912194:1.0> pants, holding <faceid:3912145:1.0> bag loosely. The background shows the light wood paneling and the large window frame. Soft natural daylight. High grain film look. by William Eggleston.",
+        "model": 4180298,
+        "resolution": "2K"
+      }
+    ]
+  },
+  {
+    "slug": "zara-shirt",
+    "reference": {
+      "id": 3907023,
+      "title": "03920089087-e1",
+      "name": "shirt",
+      "cube_label": "Top",
+      "filter_names": [
+        "shirt",
+        "dress",
+        "sweater",
+        "t-shirt",
+        "hoodie",
+        "tank top",
+        "bra",
+        "swimsuit",
+        "tshirt",
+        "tanktop",
+        "outfit",
+        "clothing",
+        "swimming suit",
+        "bathing suit",
+        "blouse",
+        "vest",
+        "sweatshirt",
+        "sweatshirt",
+        "suit",
+        "uniform",
+        "costume",
+        "robe",
+        "kimono",
+        "tunic",
+        "gown",
+        "overalls",
+        "coveralls",
+        "jumpsuit",
+        "romper",
+        "onesie",
+        "pajamas",
+        "nightgown",
+        "nightshirt",
+        "nightwear",
+        "nightie",
+        "bikini"
+      ],
+      "orig_images": [
+        "https://mp.astria.ai/sfijvktmt7vgu8gbg41chg1quoq5"
+      ],
+      "orig_image_display_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/sfijvktmt7vgu8gbg41chg1quoq5"
+      ],
+      "orig_image_thumbnail_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/sfijvktmt7vgu8gbg41chg1quoq5"
+      ]
+    },
+    "prompts": [
+      {
+        "id": 35191943,
+        "url": "https://mp.astria.ai/7qhpicyw3vboo3nsn8ouht8g31r9",
+        "text": "Shirt hero shot. A half-body editorial photograph from a three-quarter angle of <lora:3904080:1.0> ohwx woman in a minimalist studio. Her hair is tied up in a messy updo with loose strands. Background is seamless off-white #F5F5F5. The framing focuses on the reference <faceid:3907023:1.0> shirt and upper part of the reference <faceid:3904319:1.0> skirt. Kodak film 400 grain.",
+        "model": 4180298,
+        "resolution": "2K"
+      },
+      {
+        "id": 35191900,
+        "url": "https://mp.astria.ai/o1pbsjg2le42aqhk2tz0hy85a34b",
+        "text": "Shirt hero shot. A close-up photograph from a 45-degree angle of <lora:3904080:1.0> ohwx woman standing on a paved urban street with neutral-toned stone buildings in the background. Her hair is gathered into a messy updo. The shot focuses on her upper body, showing the texture of the reference <faceid:3907023:1.0> shirt . Her expression is neutral or contemplative. Soft, natural light. High ISO film grain, by William Eggleston.",
+        "model": 4180298,
+        "resolution": "2K"
+      }
+    ]
+  }
+]

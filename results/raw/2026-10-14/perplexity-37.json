@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991188-HDztV6XZt4Uh22dqwsGY",
+  "object": "chat.completion",
+  "created": 1791991188,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Turn the mood board into a **style system** by extracting the repeatable decisions behind the images, then codifying them into a shoot recipe you can reuse. The key is to separate **mandatory** style rules from optional inspiration, so each new product shot still looks like the same brand. [1][3][7]\n\nA practical workflow:\n\n- **Define the job first**: product, channel, and feeling, such as “skincare, ecommerce hero, clean and calm.” This keeps the board tied to an actual use case, not just aesthetics. [3][7]\n- **Audit the board for repeated patterns**: note lighting, surfaces, color temperature, camera distance, object density, negative space, product placement, props, pose, and emotional tone. [1][4]\n- **Filter for consistency**: keep images that agree on light and palette, and remove images you only like for the subject. A tighter board makes the style easier to repeat. [3][8][10]\n- **Translate visuals into rules**: write a one-line directive for each element, such as “soft side light,” “matte neutral surface,” “two props max,” or “shot at 45 degrees.” Adobe and other workflow guides emphasize documenting lighting, composition, colors, and story direction. [2][4][15]\n- **Create a capture template**: standardize key light, fill, and backlight placement; measure distances; record flash power; and lock camera settings like aperture, shutter speed, and ISO for each shot type. [2]\n- **Build prompt or shot templates**: if you use AI, turn the style into reusable prompt blocks and test generations until the output is reliable. If you shoot manually, build a checklist for setup, framing, props, and retouching. [1][6]\n- **Save examples and version them**: keep a small library of approved references for different use cases, such as hero shots, bundles, and lifestyle scenes. [6]\n\nThe most useful deliverable is usually a one-page style guide with: **palette**, **lighting**, **background/surface**, **camera angle**, **prop rules**, **composition**, and **don’ts**. That turns a mood board from inspiration into a repeatable production system. [7][15][19]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.attentionclaw.com/blog/manual-mood-boards-vs-ai-style-systems",
+              "title": "Manual Mood Boards vs AI Style Systems for Social Creative",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.picjam.ai/blog/product-photography-workflow",
+              "title": "How Ai Can Scale Your...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://kive.ai/learn/mood-board-examples-for-brands",
+              "title": "Mood Board Examples: 5 Boards Built for Brands and Shoots (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/uk/products/firefly/features/moodboard/examples.html",
+              "title": "Mood board examples that spark inspiration | Adobe Firefly UK",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/in/products/firefly/features/moodboard.html",
+              "title": "Firefly AI Moodboards",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.mindstudio.ai/blog/krea-2-mood-boards-consistent-ai-image-generation",
+              "title": "Krea 2 Mood Boards: How to Lock In a Visual Style for ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.vistaprint.com/hub/mood-board-examples",
+              "title": "Brand Mood Board Examples | VistaPrint US",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/uk/express/discover/ideas/mood-board",
+              "title": "Be inspired by these mood board ideas | Adobe Express",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/uk/express/learn/blog/what-is-a-mood-board",
+              "title": "www.adobe.com › learn › blogWhat is a mood board? Meaning, purpose and tips. - Adobe",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://petapixel.com/what-is-a-mood-board-and-how-do-you-make-a-mood-board/",
+              "title": "What is a Mood Board and How Do You Make One?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.figma.com/resource-library/how-to-make-a-mood-board/",
+              "title": "How To Make a Mood Board in 5 Steps | FigJam",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/uk/products/firefly/discover/ai-mood-board-use-cases.html",
+              "title": "AI Mood Boards: How Generative Tools Transform Creative ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/create/mood-boards/",
+              "title": "Create Inspiring Mood Boards Online with Canva",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/uk/express/discover/examples/mood-board",
+              "title": "www.adobe.com · uk · express6 Mood board examples | Adobe Express",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.viscerastudio.com/blog/from-composition-to-creating-story-driven-images",
+              "title": "From Composition to Creating Story-Driven Images",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/learn/make-a-mood-board/",
+              "title": "How to create a mood board - Canva",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://miro.com/moodboard/",
+              "title": "UX/UI Moodboards: Strategic Design Decisions Over ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.naba.it/en/pov/moodboard",
+              "title": "Moodboard: what it is, what it's used for, and how to use it at NABA",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.linkedin.com/posts/gemma-wood-23a454187_why-every-product-shoot-needs-an-initial-activity-7328348461945286657-K1f2",
+              "title": "Why every product shoot needs a mood board",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adobe.com/products/firefly/features/moodboard/examples/fashion.html",
+              "title": "What is a fashion mood board (with examples) - Adobe Firefly",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 492,
+    "total_tokens": 551,
+    "cost": 0.01356,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01356,
+      "upstream_inference_prompt_cost": 0.000177,
+      "upstream_inference_completions_cost": 0.013383
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -21,6 +21,8 @@ keywords:
 
 <aside className="astria-article-cta" aria-label="Generate with Muse"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Reference-first test</p><h2 className="astria-article-cta__title">Give every reference one role</h2><p className="astria-article-cta__copy">Use a person, garment, and accessory reference together, then inspect each one separately.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/best-ai-image-models-fashion"><span>Compare models</span><span aria-hidden="true">→</span></a></div></aside>
 
+**Reviewed December 3, 2026.** Muse Image (Astria model `5605622`) is still listed in Astria's live model catalog. The result below is the dated September 2026 one-output finding.
+
 ## The complete input reference set
 
 The source set is the approved Maison Urban material from prompt `46557199`, copied into workspace `896` (Articles). Muse received all three references in one request.

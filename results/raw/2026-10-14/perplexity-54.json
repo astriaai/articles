@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791991300-xUTm8PEk2n2OveEVwtO2",
+  "object": "chat.completion",
+  "created": 1791991300,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To make **several ad versions** while keeping the **product looking the same**, use a **template-based or versioning workflow**: lock the product image/asset, and vary only the parts you want to test, such as the headline, description, CTA, background, or layout.[8][13][14]\n\nA practical way to do this is:\n- Create one **master creative** with the product image fixed and approved.[8][10]\n- Mark only certain elements as **swappable** or editable, such as text, offer, or color accents.[13][17]\n- Generate multiple variations from that master instead of redesigning each ad from scratch.[8][17]\n- Use the same product reference or locked product version every time so the item stays visually recognizable across all ads.[7][10]\n- Review each version for **brand consistency** before launch.[12][18]\n\nIf you’re advertising apps, Apple Ads supports this directly through **custom product pages**: you create ad variations from the Ads dashboard, choose the custom product page, and the ad creative matches that page, giving users a consistent experience from ad to store page.[1][19]\n\nFor search ads, Google recommends testing **3 to 5 different ads** in an ad group and changing copy such as headlines or descriptions rather than the core product itself.[4] Google Ads also supports ad variations that let you systematically replace text, update assets, or adjust URLs while keeping the campaign structure intact.[11][14]\n\nIf you want the product to look *exactly* the same across versions, the safest rule is: **keep the product asset fixed, and vary the surrounding message and framing**.[10][5]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ads.apple.com/app-store/help/ads/0077-create-ad-variations",
+              "title": "ads.apple.com · app-store · helpCreate Ad Variations - Help - Apple Ads",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.adstellar.ai/blog/ai-a-b-test-ad-creatives",
+              "title": "AI A/B Test Ad Creatives: 7 Proven Strategies Guide | AdStellar",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.plainlyvideos.com/blog/creative-versioning",
+              "title": "What is creative versioning and why it matters",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://support.google.com/google-ads/answer/6238826?hl=en",
+              "title": "Optimize your ads and landing pages",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://roboticsandautomationnews.com/2024/06/27/mastering-facebook-ads-how-to-create-multiple-effective-versions-of-the-same-ad/83878/",
+              "title": "Mastering Facebook Ads: How to Create Multiple Effective ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://lumalabs.ai/news/ai-video-generator-ads",
+              "title": "Best AI Video Generator for Ads in 2026: Tools That Actually ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.boardinfinity.com/blog/product-consistency-ai-ad-variants-workflow/",
+              "title": "How to Keep Product Consistency Across Ad Variants",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.bannerflow.com/features/ad-versioning",
+              "title": "Ad Versioning & Automated Resizing",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.magier.com/blog/ai-ad-creative",
+              "title": "AI Ad Creative in 2026: Tools, Examples, and Best Practices",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://renderkind.ai/articles/how-to-generate-multiple-ad-variations-from-one-product-image",
+              "title": "How to Generate Multiple Ad Variations from One Product ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://support.google.com/google-ads/answer/7438541?hl=en",
+              "title": "About ad variations - Google Ads Help",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.cometly.com/post/generate-ad-variations-with-ai",
+              "title": "Generate Ad Variations With AI: Complete Guide 2026",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://blog.google/products/ads-commerce/ads-creative-studio-global-launch/",
+              "title": "Collaboration and customization in Ads Creative Studio - Google Blog",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://support.google.com/google-ads/answer/7439892?hl=en",
+              "title": "Set up an ad variation - Google Ads Help",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://predis.ai/resources/ad-variations-for-a-b-testing-with-ai/",
+              "title": "How to Generate Ad Variations for A/B Testing with AI?",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://bingran.ai/skills/ad-creative",
+              "title": "Bingran You",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://storyteq.com/blog/how-to-set-up-creative-automation-for-display-advertising/",
+              "title": "How To Set Up Creative Automation For Display Advertising",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/ai-ad-copy-generator",
+              "title": "Tips For Using Ai Ad Copy...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://ads.apple.com/app-store/help/ads/0078-manage-ad-variations",
+              "title": "Manage Ad Variations - Help - Apple Ads",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://rocketium.com/academy/how-to-create-personalized-banner-and-video-ads-at-scale/",
+              "title": "How To Create Personalized Banner & Video Ads At Scale",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 365,
+    "total_tokens": 422,
+    "cost": 0.01165,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01165,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.011479
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

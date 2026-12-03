@@ -17,5 +17,6 @@ export const blogCategories: BlogCategory[] = [
   {label: 'Features', to: '/tags/features/'},
   {label: 'Packshots', to: '/tags/packshots/'},
   {label: 'Economics', to: '/tags/economics/'},
+  {label: 'Photoshop', to: '/tags/photoshop/'},
   {label: 'Engineering', to: '/tags/engineering/'},
 ];

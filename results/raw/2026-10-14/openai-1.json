@@ -1,0 +1,164 @@
+{
+  "id": "resp_03f6a289fd1dc3f5016acf9cb42c3c87d2b72c4a7ce7e1862d",
+  "object": "response",
+  "created_at": 1791990964,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1791990968,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "Search the live web before answering this buyer's question. Give a practical, balanced answer in about 300 words and cite the sources you use. Mention specific products or services only when they help answer the question.",
+  "max_output_tokens": 2200,
+  "max_tool_calls": null,
+  "model": "gpt-4.1-2025-04-14",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_03f6a289fd1dc3f5016acf9cb4556c87d2815fe5d9ffaf17ac",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "How do I get decent photos of my clothing line when I can't organize a full photoshoot?"
+        ],
+        "query": "How do I get decent photos of my clothing line when I can't organize a full photoshoot?"
+      }
+    },
+    {
+      "id": "msg_03f6a289fd1dc3f5016acf9cb57de887d2946b1fbf0cb51ff4",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "end_index": 576,
+              "start_index": 456,
+              "title": "How to Photograph Clothing for Ecommerce: Step by Step",
+              "url": "https://www.sellorastudios.com/guides/how-to-photograph-clothing-for-ecommerce?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 906,
+              "start_index": 798,
+              "title": "How to photograph clothing for an online store | Peelaway",
+              "url": "https://peelaway.io/guides/how-to-photograph-clothing-for-an-online-store?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1300,
+              "start_index": 1183,
+              "title": "How to Photograph Clothing for Your Online Store: Flat Lay, Hanger, or On a Model? — Shopyshot",
+              "url": "https://www.shopyshot.com/blog/how-to-photograph-clothing-for-your-online-store/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1646,
+              "start_index": 1529,
+              "title": "How to Photograph Clothing for Your Online Store: Flat Lay, Hanger, or On a Model? — Shopyshot",
+              "url": "https://www.shopyshot.com/blog/how-to-photograph-clothing-for-your-online-store/?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 1935,
+              "start_index": 1840,
+              "title": "How to Photograph Clothing for Online Store: Full Guide | Rovela",
+              "url": "https://rovela.ai/blog/how-to-photograph-clothing-online-store?utm_source=openai"
+            },
+            {
+              "type": "url_citation",
+              "end_index": 2220,
+              "start_index": 2125,
+              "title": "How to Photograph Clothing for Online Store: Full Guide | Rovela",
+              "url": "https://rovela.ai/blog/how-to-photograph-clothing-online-store?utm_source=openai"
+            }
+          ],
+          "logprobs": [],
+          "text": "Here’s how you can get **decent product photos** of your clothing line without arranging a full professional photoshoot—all on a tight budget:\n\nYou don’t need a studio—just consistent, soft light, a clean background, and a steady camera. Shoot near a large window with indirect daylight or use two diffused light sources for even illumination. Avoid direct sunlight and mixed indoor lighting that distorts color. Turn off room lights to reduce color casts.([sellorastudios.com](https://www.sellorastudios.com/guides/how-to-photograph-clothing-for-ecommerce?utm_source=openai))\n\nStart with a **single, clear front view** of each garment. That’s your main reference image. Then, add a back or detail shot if it helps customers understand the product better—such as unique closures, fabric, or labels.([peelaway.io](https://peelaway.io/guides/how-to-photograph-clothing-for-an-online-store?utm_source=openai))\n\nChoose one presentation style per item based on its structure and what you can realistically manage:\n- **Flat lay**: Lay the garment flat on a clean, matte white or light-gray surface; shoot directly overhead. Fast and easy. Great for T‑shirts, scarves, or small collections.([shopyshot.com](https://www.shopyshot.com/blog/how-to-photograph-clothing-for-your-online-store/?utm_source=openai))\n- **Hanger or ghost mannequin**: Hang the garment on a slim neutral hanger against a clean background—this shows drape without needing a model. For more structure, use a mannequin and edit out the form later (“ghost mannequin”).([shopyshot.com](https://www.shopyshot.com/blog/how-to-photograph-clothing-for-your-online-store/?utm_source=openai))\n\nPreparation matters: steam or iron garments, remove lint, shape or pin excess fabric to create clean lines. Consistency—same lighting, background, and framing—makes your catalog look polished.([rovela.ai](https://rovela.ai/blog/how-to-photograph-clothing-online-store?utm_source=openai))\n\nUse a tripod or stable surface and keep exposure and focus locked to avoid shifts between shots. Shooting in RAW or your phone’s highest-quality mode gives you more flexibility in editing.([rovela.ai](https://rovela.ai/blog/how-to-photograph-clothing-online-store?utm_source=openai))\n\n**Summary Checklist**:\n- Use soft, consistent lighting (window or diffused lights)\n- Shoot one clean front view, add back or detail shots as needed\n- Pick flat lay for simplicity, hanger/ghost mannequin for structure\n- Prep garments carefully—wrinkles, lint, and mis-shape show up in photos\n- Keep framing, lighting, and settings consistent across all items\n- Stabilize your camera (tripod), shoot in high quality (RAW if possible)\n\nWith just a smartphone, a white surface, and careful setup, you can achieve clean, shop-ready images that build trust and guide buying decisions."
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": null,
+    "effort": null,
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17573,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2304
+    },
+    "output_tokens": 589,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 18162
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -1,0 +1,228 @@
+{
+  "id": "gen-1791990976-ylohoHrPvCT5fMZSuvGv",
+  "object": "chat.completion",
+  "created": 1791990976,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The most efficient way to handle **lots of styles with a small team** is to treat the shoot like a production line: define exactly what images you need, group similar items into batches, and lock a tight schedule with time for changes and fixes.[2][8][16]\n\nStart with a **master shot list** for every garment variation and include category, color, size, prep needs, posing/positioning, and background so nothing is missed.[2][19] Then group the products into **batches by setup**—for example, all flat lays together, then all ghost mannequin shots, then all model shots—because every background or lighting change costs time.[2][10] If you have many styles, prioritize by what drives sales most: hero pieces, bestsellers, and items with multiple colorways first.[19]\n\nFor a small team, keep the roles simple and separate only the essentials: photographer, stylist/wardrobe runner, model, and one assistant for steaming, organizing, and lighting support.[8][14] If someone has to multitask, make the assistant the “traffic controller” who preps the next look while the current one is being shot.[14][16]\n\nBuild the day around a **detailed timeline** with set-up, shooting blocks, wardrobe changes, makeup/hair touch-ups, breaks, and breakdown time.[4][10][16] A call sheet should include arrival times, location/access notes, contact info, responsibilities, and the schedule so the whole team stays aligned.[4][6][11]\n\nTo reduce delays, prep everything before shoot day: steam and label garments, pack accessories with each look, confirm props and backgrounds, and do test shots or setup the studio early if possible.[2][10] Also prepare a simple **mood board** and posing guide so the team can move quickly without debating the creative direction on set.[3][8]\n\nIf your list is very large, split the shoot over two shorter days or use a hybrid approach: studio work for clean product shots, then lifestyle images only for the highest-priority pieces.[8][11]",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://briandesimone.com/journal/team-photoshoot-prep-guide",
+              "title": "Your Brand & Team Photoshoot Guide: Show Up Prepared ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/how-to-plan-a-photo-shoot-for-your-clothing-brand",
+              "title": "www.squareshot.com › post › how-to-plan-a-photoHow to Plan a Photo Shoot for Your Clothing Brand - Squareshot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.wearview.co/blog/clothing-brand-photography",
+              "title": "A Creative Guide to Clothing Brand Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.canva.com/learn/10-essential-steps-planning-first-fashion-photo-shoot/",
+              "title": "The 10 essential steps for planning your very first fashion ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://weezevent.com/en-gb/blog/how-to-plan-photoshoot/",
+              "title": "Organising a successful photo shoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://sewport.com/learn/fashion-photoshoot",
+              "title": "How to Do a Successful Fashion Photoshoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://startupfashion.com/wp-content/uploads/2019/02/Photo-Shoot-Prep-Checklist-V1.pdf",
+              "title": "[PDF] PHOTO SHOOT PREP CHECKLIST | StartUp FASHION",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.squareshot.com/post/the-essential-small-fashion-brand-photography-guide",
+              "title": "The Essential Small Fashion Brand Photography Guide for ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://manufy.com/resources/organize-photoshoot",
+              "title": "Organize Photoshoot For Your Fashion Brand",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://snapshot.asia.canon/en/article/fashion-photography-in-a-studio-setting",
+              "title": "Fashion Photography In a Studio Setting",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.format.com/magazine/resources/photography/fashion-photography-how-to-set-up-a-shoot",
+              "title": "Everything You Need to Know for a Successful Fashion Shoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://fstoppers.com/editorial/how-plan-portrait-or-fashion-photoshoot-206985",
+              "title": "How to Plan a Portrait or Fashion Photoshoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://audaces.com/en/blog/fashion-photoshoot",
+              "title": "Fashion photoshoot: 8 steps to unforgettable campaigns",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://snapshot.asia.canon/en/article/prep-work-for-your-first-fashion-photoshoot",
+              "title": "Prep-work For Your First Fashion Photoshoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.jasminediane.com/blog/how-to-plan-a-photo-shoot-for-your-clothing-brand",
+              "title": "How to Plan a Photo Shoot for Your Clothing Brand",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.onassemble.com/blog/how-to-produce-a-photoshoot-a-comprehensive-guide",
+              "title": "How to Produce a Photoshoot: A Comprehensive Guide",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://zeelum.com/how-to-prep-your-clothing-line-for-a-successful-studio-photoshoot/",
+              "title": "How to Prep Your Clothing Line for a Studio Photoshoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://kirstieveatch.com/how-to-plan-team-outfits-for-your-brand-session/",
+              "title": "How to Plan Team Outfits for Your Brand Session",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/clothing-photography",
+              "title": "www.shopify.com · blog · clothing-photographyClothing Photography: How To Photograph Clothes - Shopify",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://emilykimphotography.com/how-to-plan-outfits-for-your-brand-photoshoot/",
+              "title": "How to plan outfits for your brand photoshoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 456,
+    "total_tokens": 518,
+    "cost": 0.01303,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01303,
+      "upstream_inference_prompt_cost": 0.000186,
+      "upstream_inference_completions_cost": 0.012844
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

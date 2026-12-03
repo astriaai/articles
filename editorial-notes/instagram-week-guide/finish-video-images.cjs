@@ -1,0 +1,3 @@
+const sharp=require('/Users/burg/git/sdbooth/node_modules/sharp');const fs=require('fs'),path=require('path');const root=path.resolve(__dirname,'../..');
+(async()=>{for(const name of fs.readdirSync(root+'/static/img/instagram-week-guide').filter(n=>/^1[0-6]-.*\.png$/.test(n))){await sharp(root+'/static/img/instagram-week-guide/'+name).webp({quality:88}).toFile(root+'/static/img/instagram-week-guide/'+name.replace('.png','.webp'));}
+await sharp('/tmp/instagram-video-guide/15-week-schedule-full.png').extract({left:48,top:0,width:1392,height:1000}).webp({quality:88}).toFile(root+'/static/img/instagram-week-guide/17-walkthrough-poster.webp');})();

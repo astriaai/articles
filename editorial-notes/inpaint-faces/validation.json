@@ -1,0 +1,20 @@
+{
+  "checked_on": "2026-10-26",
+  "article": "blog/inpaint-faces.md",
+  "checks": {
+    "yarn test": "passed: 48 tests",
+    "yarn typecheck": "passed",
+    "yarn build": "passed",
+    "yarn audit:search": "passed: no errors",
+    "git diff --check": "passed"
+  },
+  "browser": {
+    "url": "http://127.0.0.1:3012/articles/inpaint-faces",
+    "viewports": [[1440, 1000], [390, 1000]],
+    "horizontal_overflow": false,
+    "article_images_loaded": "6 of 6 at both sizes",
+    "page_errors": [],
+    "visual_review": "Shared ImageModelComparison widget used for complete frames and matched face crops, as in Lynx. Scan-line overlay, keyboard slider input, divider position, swap, return to side-by-side and absence of horizontal overflow verified at desktop and mobile widths."
+  },
+  "publication": "Added locally; no deployment performed."
+}

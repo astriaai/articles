@@ -80,7 +80,7 @@ Those are five different inputs, contracts, and failure modes.
 
 **Upfront disclosure:** this comparison is published by Astria, and Astria is our recommendation when a fashion brand needs a fast rotation video and multi-angle stills from one flat-lay photo. Astria calls the workflow a “3D ghost packshot,” but the delivered rotation is an MP4—not a dimensionally accurate interactive 3D model. That distinction is central to the comparison.
 
-**Reviewed September 2, 2026.** Vendor capabilities below come from first-party public material. Claims about price, capacity, efficiency, or commercial outcomes are labeled as vendor-reported and should be tested in your own workflow.
+**Reviewed December 3, 2026.** Vendor capabilities below come from first-party public material. Claims about price, capacity, efficiency, or commercial outcomes are labeled as vendor-reported and should be tested in your own workflow.
 
 <!-- truncate -->
 
@@ -135,7 +135,7 @@ GoPackshot is the closest match for a buyer who means, “Take our products and 
 
 The important word is **managed**. You ship physical inventory and buy an operating service, not a self-serve 3D application. That makes GoPackshot a credible choice when color, garment construction, marketplace rules, product handling, and accountability matter more than owning the capture line.
 
-GoPackshot also publishes claims about color tolerances, daily capacity, studio count, integrations, and tracked logistics. Treat those as **vendor-reported claims**, then put the relevant ones into the contract or test brief. A public capacity number does not establish capacity for your garment mix, revision policy, or launch window.
+Its services page now also lists AI-powered content production, including packshot-to-model try-on; ask which deliverables in a quote are captured and which are generated. GoPackshot also publishes claims about color tolerances, peak daily capacity, simultaneous studio setups, integrations, and tracked logistics. Treat those as **vendor-reported claims**, then put the relevant ones into the contract or test brief. A public capacity number does not establish capacity for your garment mix, revision policy, or launch window.
 
 Its public service description includes 360-degree video, but does not describe the output as a freely navigable GLB or USDZ model. If you need true 3D, ask three blunt questions:
 
@@ -151,7 +151,7 @@ Orbitvu sells automated photography systems rather than operating as your outsou
 
 This route changes the economics. Instead of paying a service per project or SKU, you own equipment, studio utilization, operators, styling, color management, maintenance, and workflow integration. The best candidate already has products moving through one facility and a team that can keep a capture recipe stable.
 
-Vendor language such as “web-ready content in minutes” is **vendor-reported** and should be separated into capture time, operator touch time, retouching time, rework, and publishing time. A fast turntable does not dress a mannequin, correct a crushed collar, approve color, or resolve a barcode mismatch.
+Vendor language promising content “in minutes” is **vendor-reported** and should be separated into capture time, operator touch time, retouching time, rework, and publishing time. A fast turntable does not dress a mannequin, correct a crushed collar, approve color, or resolve a barcode mismatch.
 
 Choose Orbitvu when the problem is repeatable physical capture at sustained volume. Do not choose it because the word “360” appears near “3D.” Confirm the exact output your selected system produces.
 

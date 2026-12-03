@@ -1,0 +1,165 @@
+{
+  "id": "gen-1791991120-z1vVDS1fDU1Wh7IHCwMs",
+  "object": "chat.completion",
+  "created": 1791991120,
+  "model": "perplexity/sonar-pro",
+  "provider": "Perplexity",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "To keep a jewelry design **exactly the same** across different lifestyle pictures, the key is to lock the **product image** and vary only the **scene around it**. In practice, that means using a consistent source photo or cutout, then applying the same lighting, angle, scale, and color handling every time.[9][10]\n\nThe most reliable workflow is:\n\n- **Start with one master product image** of the jewelry shot cleanly and accurately, then reuse it across scenes instead of re-photographing the piece from scratch.[3][10]\n- Use a tool or workflow with a **“precise”/locked product mode** that preserves the jewelry’s original position, angle, reflections, and proportions while changing only the background or lifestyle setting.[10]\n- Keep a documented **style guide** covering lighting, background type, crop, color palette, and post-processing so every image follows the same rules.[1][2][8]\n- Match the **same camera feel** across images: similar angle, focal length look, brightness, white balance, and shadow intensity.[2][6][8]\n- If you’re generating AI lifestyle images, give the AI only the **background, mood, and setting**; avoid re-describing the jewelry itself, because that increases the chance it changes shape, metal tone, or stone details.[10]\n- Use **batch editing/templates** for resizing, background placement, and final retouching so the jewelry appears identical across different outputs.[9][11]\n\nA practical rule: if the design details matter more than the setting, keep the jewelry as a fixed layer and treat the lifestyle image as a controlled backdrop. That is the safest way to preserve exact design fidelity while still getting variety in scenes.[3][9][10]\n\nIf you want, I can also give you a **step-by-step workflow for Photoshop, Canva, Photoroom, or AI generation tools**.",
+        "refusal": null,
+        "reasoning": null,
+        "annotations": [
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photta.app/resources/jewelry-lifestyle-photography",
+              "title": "www.photta.app · resources · jewelry-lifestyleJewelry Lifestyle Photography: Create Atmospheric Editorial ...",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.shopify.com/blog/jewelry-photography",
+              "title": "Jewelry photography tips",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://acquireconvert.com/ecommerce-photography/photo-jewelry/",
+              "title": "Photo Jewelry: Showcase Fine Pieces in Listings (2026)",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://tryhylo.com/learn/inspiration/lifestyle-jewelry-photography",
+              "title": "Lifestyle Jewelry Photography: Lighting, Props, and Setup",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://soona.co/blog/how-to-photography-jewelry",
+              "title": "The 2024 Guide to Jewelry Product Photography that Shines - Soona",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://nightjar.so/blog/jewelry-photography-with-ai-capturing-sparkle-metal-and-detail",
+              "title": "Jewelry Photography with AI: Capturing Sparkle, Metal, and Detail",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://retouch4.me/blog/how-to-photograph-jewelry-complete-jewelry-photography-guide-2026",
+              "title": "How to Photograph Jewelry: Complete Guide to Jewelry Photography",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.slrlounge.com/jewelry-photography/",
+              "title": "Jewelry Photography Tips and Ideas - SLR Lounge",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/ai-product-photography/jewelry",
+              "title": "Jewelry AI Product Photography for All Your Listings",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://claid.ai/blog/article/jewelry-photos",
+              "title": "Professional jewelry photography made simple with AI Photoshoot",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.designkit.com/product-photography-generator/jewelry",
+              "title": "AI Jewelry Product Photography: Studio-Quality Images in Minutes",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://clippingmagic.com/resources/photographing-your-jewelry",
+              "title": "Photographing your Jewelry",
+              "start_index": 0,
+              "end_index": 0
+            }
+          },
+          {
+            "type": "url_citation",
+            "url_citation": {
+              "url": "https://www.photoroom.com/blog/jewelry-product-photography",
+              "title": "Jewelry product photography tips for stunning photos | Photoroom",
+              "start_index": 0,
+              "end_index": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 409,
+    "total_tokens": 466,
+    "cost": 0.01231,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.01231,
+      "upstream_inference_prompt_cost": 0.000171,
+      "upstream_inference_completions_cost": 0.012139
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

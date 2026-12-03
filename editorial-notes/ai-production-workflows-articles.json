@@ -1,0 +1,75 @@
+[
+  {
+    "slug": "create-lookbooks-with-codex",
+    "date": "2026-10-12",
+    "status": "unlisted_review",
+    "cover": "fashion-hero"
+  },
+  {
+    "slug": "create-lookbooks-with-claude-code",
+    "date": "2026-10-13",
+    "status": "unlisted_review",
+    "cover": "fashion-hero"
+  },
+  {
+    "slug": "bulk-pdp-images-with-ai",
+    "date": "2026-10-14",
+    "status": "unlisted_review",
+    "cover": "fashion-hero"
+  },
+  {
+    "slug": "automating-pdp-images-with-agents",
+    "date": "2026-10-15",
+    "status": "unlisted_review",
+    "cover": "fashion-hero"
+  },
+  {
+    "slug": "iterate-fashion-campaigns-with-chatgpt",
+    "date": "2026-10-16",
+    "status": "unlisted_review",
+    "cover": "fashion-hero"
+  },
+  {
+    "slug": "collaborative-ai-studio",
+    "date": "2026-10-17",
+    "status": "unlisted_review",
+    "cover": "fashion-hero"
+  },
+  {
+    "slug": "ai-fashion-collection-production",
+    "date": "2026-10-18",
+    "status": "unlisted_review",
+    "cover": "fashion-hero"
+  },
+  {
+    "slug": "ai-shoe-photography",
+    "date": "2026-10-19",
+    "status": "unlisted_review",
+    "cover": "shoes-reference"
+  },
+  {
+    "slug": "ai-beauty-campaign-production",
+    "date": "2026-10-20",
+    "status": "unlisted_review",
+    "cover": "beauty-edit"
+  },
+  {
+    "slug": "ai-supplement-product-photography",
+    "date": "2026-10-21",
+    "status": "unlisted_review",
+    "cover": "supplement-reference",
+    "evidence_gate": "generated_packaging_example_failed_label_review"
+  },
+  {
+    "slug": "ai-creative-production-pilot",
+    "date": "2026-10-22",
+    "status": "unlisted_review",
+    "cover": "fashion-hero"
+  },
+  {
+    "slug": "prepare-product-references-for-ai",
+    "date": "2026-10-23",
+    "status": "unlisted_review",
+    "cover": "jacket-reference"
+  }
+]
