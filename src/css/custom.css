@@ -352,3 +352,68 @@ h4 {
     grid-template-columns: 1fr;
   }
 }
+
+/* Article tables: primary-tinted header, soft borders, rounded frame. */
+.markdown table {
+  --table-border: rgba(82, 81, 246, 0.14);
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--table-border);
+  border-radius: 10px;
+  font-size: 0.95em;
+  width: fit-content;
+  max-width: 100%;
+}
+.markdown table thead tr {
+  background: rgba(82, 81, 246, 0.08);
+  border: 0;
+}
+.markdown table th {
+  color: var(--ifm-color-primary-darker);
+  font-weight: 600;
+  text-align: left;
+  border-bottom: 2px solid rgba(82, 81, 246, 0.28);
+}
+.markdown table th,
+.markdown table td {
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  padding: 0.65rem 0.95rem;
+  vertical-align: top;
+}
+.markdown table tbody td {
+  border-bottom: 1px solid var(--table-border);
+}
+.markdown table tbody tr {
+  border: 0;
+  background: transparent;
+}
+.markdown table tbody tr:nth-child(2n) {
+  background: rgba(82, 81, 246, 0.025);
+}
+.markdown table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.markdown table tbody tr:hover {
+  background: rgba(82, 81, 246, 0.05);
+}
+.markdown table thead tr th:first-child { border-top-left-radius: 9px; }
+.markdown table thead tr th:last-child { border-top-right-radius: 9px; }
+
+[data-theme='dark'] .markdown table {
+  --table-border: rgba(184, 205, 255, 0.16);
+}
+[data-theme='dark'] .markdown table thead tr {
+  background: rgba(184, 205, 255, 0.1);
+}
+[data-theme='dark'] .markdown table th {
+  color: var(--ifm-color-primary);
+  border-bottom-color: rgba(184, 205, 255, 0.3);
+}
+[data-theme='dark'] .markdown table tbody tr:nth-child(2n) {
+  background: rgba(184, 205, 255, 0.03);
+}
+[data-theme='dark'] .markdown table tbody tr:hover {
+  background: rgba(184, 205, 255, 0.06);
+}
