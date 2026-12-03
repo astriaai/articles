@@ -78,7 +78,7 @@ Lumoo Air starts with a product photo and turns it into a connected set of visua
 
 ## Where to check current pricing
 
-For current rates, credit allowances, billing terms, and plan features, use [Lumoo pricing](https://lumoo.com/products/air) and [Astria pricing](https://www.astria.ai/pricing).
+For current rates, credit allowances, billing terms, and plan features, use Lumoo pricing and [Astria pricing](https://www.astria.ai/pricing).
 
 Compare the same collection, output settings, additional attempts, review time, and approved deliverables. Use the [cost-per-SKU worksheet](./product-photography-cost-per-sku.md) with the rates from those pages.
 
@@ -94,7 +94,7 @@ Compare the same collection, output settings, additional attempts, review time, 
 
 ## Lumoo review: one image, many outputs
 
-Lumoo's [product page](https://lumoo.com/products/air) shows a source image branching into model shots, detail views, and video. It lists cropping, colour controls, template packages, and live collaboration; Basic and Pro also list Shopify integration. The page names brands including GANT, Gina Tricot, Holebrook, NEUW, and Nikben. Those are vendor-published references, not independent evidence of image quality.
+Lumoo's product page shows a source image branching into model shots, detail views, and video. It lists cropping, colour controls, template packages, and live collaboration; Basic and Pro also list Shopify integration. The page names brands including GANT, Gina Tricot, Holebrook, NEUW, and Nikben. Those are vendor-published references, not independent evidence of image quality.
 
 Our assessment: the appeal is keeping adjacent tasks in one place. If the team currently passes each image between a generator, an editor, and a crop tool, test whether a connected flow reduces that work. The public feature list alone does not establish how much time it will save or how reliably casting carries from one item to the next.
 
@@ -108,7 +108,7 @@ For the comparison, give both tools the same collection references and approved 
 
 ## A realistic workflow comparison: when one image becomes 150
 
-Suppose 150 style-colourways each need four approved images: 600 deliverables. Use [Lumoo pricing](https://lumoo.com/products/air) to budget for that count plus additional attempts, try-ons, and clips. A larger plan may be appropriate; exceeding the base allowance does not make the workflow unsuitable.
+Suppose 150 style-colourways each need four approved images: 600 deliverables. Use Lumoo pricing to budget for that count plus additional attempts, try-ons, and clips. A larger plan may be appropriate; exceeding the base allowance does not make the workflow unsuitable.
 
 Keep a simple ledger during the pilot: operation, credits consumed, human review minutes, correction work, and whether the output shipped. Use [product photography cost per SKU](./product-photography-cost-per-sku.md) to turn that into a useful budget.
 
@@ -150,6 +150,6 @@ Test the collection workflow rather than deciding from the base allowance alone.
 
 Reviewed September 5, 2026. This is an Astria-authored review of public product documentation and pricing, not an independent customer review or a controlled image-quality benchmark. The recommendations are our assessment of workflow fit; vendor examples do not establish results for your garments.
 
-Primary sources checked: [Lumoo Air product and plan page](https://lumoo.com/products/air), [Astria fashion offering](https://www.astria.ai/ecommerce), and [Astria lookbook gallery](https://www.astria.ai/gallery/workspaces). Prices, estimated output counts, and product scope can change.
+Primary sources checked: Lumoo Air product and plan page, [Astria fashion offering](https://www.astria.ai/ecommerce), and [Astria lookbook gallery](https://www.astria.ai/gallery/workspaces). Prices, estimated output counts, and product scope can change.
 
 [Explore Astria for fashion and ecommerce](https://www.astria.ai/ecommerce).

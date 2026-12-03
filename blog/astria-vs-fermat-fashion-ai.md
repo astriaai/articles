@@ -76,7 +76,7 @@ Fermat brings design exploration and photography into the same fashion toolbox. 
 
 ## Where to check current pricing
 
-For current rates, credit allowances, billing terms, and plan features, use [Fermat pricing](https://www.fermat.app/pricing) and [Astria pricing](https://www.astria.ai/pricing).
+For current rates, credit allowances, billing terms, and plan features, use Fermat pricing and [Astria pricing](https://www.astria.ai/pricing).
 
 Compare the same collection, output settings, additional attempts, review time, and approved deliverables. Use the [cost-per-SKU worksheet](./product-photography-cost-per-sku.md) with the rates from those pages.
 
@@ -92,15 +92,15 @@ Compare the same collection, output settings, additional attempts, review time, 
 
 ## Fermat review: design tools with photography overlap
 
-Fermat's [homepage](https://www.fermat.app/) describes sketch rendering, design changes, material work, and virtual models. It also describes bulk automation and a shared workspace that preserves iterations and decisions. That is more than a folder of exported design files.
+Fermat's homepage describes sketch rendering, design changes, material work, and virtual models. It also describes bulk automation and a shared workspace that preserves iterations and decisions. That is more than a folder of exported design files.
 
-The [photography workflow](https://www.fermat.app/use-cases/photography) explicitly covers ecommerce and campaign imagery, garment extraction, model visualisation, background and pose changes, and exports up to 4K. That puts it in direct consideration for a photography brief as well as a design brief.
+The photography workflow explicitly covers ecommerce and campaign imagery, garment extraction, model visualisation, background and pose changes, and exports up to 4K. That puts it in direct consideration for a photography brief as well as a design brief.
 
 Our assessment: the breadth is valuable when design and content share inputs. The test is how much setup and correction survives between tools. Can a reviewer trace an image back to the approved garment reference? Can another operator reproduce the treatment? A long tool list answers neither question on its own.
 
 ## Enterprise security and IP questions
 
-Fermat publishes SOC 2 Type II, private-model, content-ownership, and SSO/on-premise claims on its [site](https://www.fermat.app/). Treat these as vendor statements and request the current documents and exact plan scope during procurement. This review has not audited the certification or deployment options.
+Fermat publishes SOC 2 Type II, private-model, content-ownership, and SSO/on-premise claims on its site. Treat these as vendor statements and request the current documents and exact plan scope during procurement. This review has not audited the certification or deployment options.
 
 Ask both suppliers how uploaded brand assets are handled, who can access shared work, and how exports and deletion work. Obtain answers for the service and plan you would actually buy. A homepage badge is a starting point for that conversation, not its conclusion.
 
@@ -154,6 +154,6 @@ The answer depends on the brief. Compare the same garments, channel outputs, rev
 
 Reviewed September 5, 2026. This is an Astria-authored review of public product documentation and pricing, not an independent customer review or a controlled image-quality benchmark. The recommendations are our assessment of workflow fit; vendor examples do not establish results for your garments.
 
-Primary sources checked: [Fermat homepage](https://www.fermat.app/), [photography use case](https://www.fermat.app/use-cases/photography), [pricing](https://www.fermat.app/pricing), [Astria fashion offering](https://www.astria.ai/ecommerce), and [Astria API documentation](https://docs.astria.ai/docs/api/tune/create/). Pricing, plan entitlements, security claims, and product scope can change.
+Primary sources checked: Fermat homepage, photography use case, pricing, [Astria fashion offering](https://www.astria.ai/ecommerce), and [Astria API documentation](https://docs.astria.ai/docs/api/tune/create/). Pricing, plan entitlements, security claims, and product scope can change.
 
 [Explore Astria for fashion and ecommerce](https://www.astria.ai/ecommerce).

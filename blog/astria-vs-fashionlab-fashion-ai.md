@@ -147,7 +147,7 @@ On FashionLab, the batch flow handles the womenswear and kids imagery well, and 
 
 On Astria, each line gets a brand workspace, the treatment is approved once per line, and the 200 SKUs import from Shopify or Google Drive and run against it. The accessories capsule uses jewelry templates rather than being forced through an apparel flow. Motion for social comes from the same approved stills. When the brand hires an outside art director, that person works in the workspace and the direction stays after the invoice is paid.
 
-## The differences that matter most
+## Hiring creative talent and reusing a brand’s visual direction {#the-differences-that-matter-most}
 
 ### A marketplace for AI creative talent — winner: FashionLab
 
@@ -171,13 +171,13 @@ We found no video capability in FashionLab's material reviewed. Astria animates 
 
 ### Account structure and collaboration — winner: Astria
 
-Brand, project, and collaborator allowances can affect a business with multiple lines and an outside agency. Check [FashionLab pricing](https://fashionlab.tech/pricing) for current terms. Astria's brand workspaces and multiplayer Board with named cursors and live voice are built for that shape rather than metering it.
+Brand, project, and collaborator allowances can affect a business with multiple lines and an outside agency. Check FashionLab pricing for current terms. Astria's brand workspaces and multiplayer Board with named cursors and live voice are built for that shape rather than metering it.
 
 ### Collection scale and commercial fit — winner: Astria
 
 Use the vendor’s current pricing page and [Astria pricing](https://www.astria.ai/pricing) to budget for the same collection. Include the required brands, collaborators, projects, output settings, and rework before comparing total production costs.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate in a workspace shared by the whole production, and the next season starts from them. On FashionLab, what accumulates is a library of generated looks and, if you used the marketplace, a relationship with a freelancer.
 
@@ -196,7 +196,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate in a 
 - Social motion should carry the same casting and styling as the campaign.
 - Review should happen on a shared canvas with voice, with your external partners inside it.
 
-## The bottom line
+## When to choose Astria or FashionLab {#the-bottom-line}
 
 For fashion brands producing a full season, Astria is the stronger choice: broader categories, motion, workspaces that match how brands are actually organised, and a model where the expertise you pay for stays with you. FashionLab has built the most interesting answer to the skills gap in this category, and a brand that knows it needs people as well as tooling should take its marketplace seriously.
 

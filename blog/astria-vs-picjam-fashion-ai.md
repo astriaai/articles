@@ -79,9 +79,9 @@ The distinction is where the process starts. Both services need a real productio
 
 ## Picjam review: score the listing, then fill the gaps
 
-Picjam's [platform description](https://www.picjam.ai/) positions it as visual merchandising for ecommerce catalogs. It describes generating missing shots after scoring a listing, while also allowing teams to generate directly when they already know the shot they need. The site also advertises batch generation, outfit pairing and creative split testing.
+Picjam's platform description positions it as visual merchandising for ecommerce catalogs. It describes generating missing shots after scoring a listing, while also allowing teams to generate directly when they already know the shot they need. The site also advertises batch generation, outfit pairing and creative split testing.
 
-Its [Listing Image Score page](https://www.picjam.ai/tools/listing-image-score) explains the coverage categories: angles, lifestyle, on-model, flatlay and video. The proposed output is a prioritized production queue. This makes Picjam relevant when inconsistent product galleries leave an operations team unsure what to commission next.
+Its Listing Image Score page explains the coverage categories: angles, lifestyle, on-model, flatlay and video. The proposed output is a prioritized production queue. This makes Picjam relevant when inconsistent product galleries leave an operations team unsure what to commission next.
 
 Treat that queue as an input to merchandising judgment. Some products need a construction detail more urgently than a lifestyle frame. An unavailable back photograph is a source-material problem, even if the audit correctly identifies a missing back view.
 
@@ -124,7 +124,7 @@ If you later test conversion, hold other changes steady where practical and use 
 
 ## Pricing: scope the work being bought
 
-Use [Picjam's current pricing](https://beta.picjam.ai/pricing-plans) and [Astria pricing](https://www.astria.ai/pricing). Confirm the scoring, generation and managed-service scope you actually need with each vendor.
+Use Picjam's current pricing and [Astria pricing](https://www.astria.ai/pricing). Confirm the scoring, generation and managed-service scope you actually need with each vendor.
 
 Compare total effort per completed product gallery: audit, source preparation, generation, corrections, review and delivery. If an audit reduces unnecessary production, account for that separately from the cost and quality of the assets generated.
 
@@ -165,6 +165,6 @@ Potentially. A team could use a listing audit to define missing shots and evalua
 
 Reviewed December 3, 2026. Vendor capabilities above are published claims; the pilot instructions are our assessment of what a buyer should test. The Astria illustration is an existing synthetic fixture, not a customer result or a competitor output. No measured speed, conversion or fidelity winner is claimed.
 
-Primary sources: [Picjam platform](https://www.picjam.ai/), [Picjam Listing Image Score](https://www.picjam.ai/tools/listing-image-score), [Picjam pricing](https://beta.picjam.ai/pricing-plans), [Astria fashion offering](https://www.astria.ai/ecommerce), [Astria brand workspaces](https://www.astria.ai/gallery/workspaces). Feature scope and access can change; recheck the linked vendor pages before buying.
+For Astria’s workflows and examples, see the [Astria fashion offering](https://www.astria.ai/ecommerce) and [Astria brand workspaces](https://www.astria.ai/gallery/workspaces).
 
 For the wider shortlist, see [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md).

@@ -141,7 +141,7 @@ The Figma Weave path is attractive because the design lead can build exactly wha
 
 The Astria path starts further along. The team picks a fashion template appropriate to the category, loads the products, sets casting and styling, approves the treatment, and runs the SKU set imported from Shopify or Google Drive. What the brand maintains is a creative decision, not a piece of software. When someone new arrives, they inherit an approved treatment rather than a graph.
 
-## The differences that matter most
+## Editing tools, reusable workflows and lookbook production {#the-differences-that-matter-most}
 
 ### Supplied knowledge versus built knowledge — winner: Astria
 
@@ -165,9 +165,9 @@ Both scale, differently. Figma Weave scales a workflow once the workflow exists.
 
 ### Commercial model for brands — winner: Astria
 
-Figma Weave runs on its own credit-based plans, billed separately from Figma, while Weave tools used inside Figma Design draw on Figma AI credits—a structure designed for a design organization rather than for a collection's production budget. See [Figma Weave pricing](https://weave.figma.com/pricing) for current terms. Astria's brand pricing is scoped to usage—pay for what you create, sized to the production. No claim is made here that Astria is cheaper; the point is that two credit meters across two subscriptions are a hard thing to map onto 200 SKUs across four channels. Model a full collection, including rework, before comparing.
+Figma Weave runs on its own credit-based plans, billed separately from Figma, while Weave tools used inside Figma Design draw on Figma AI credits—a structure designed for a design organization rather than for a collection's production budget. See Figma Weave pricing for current terms. Astria's brand pricing is scoped to usage—pay for what you create, sized to the production. No claim is made here that Astria is cheaper; the point is that two credit meters across two subscriptions are a hard thing to map onto 200 SKUs across four channels. Model a full collection, including rework, before comparing.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate in a workspace shared by the photographer, the studio, and the agency. In Figma Weave, what accumulates is a library of workflows—valuable, and dependent on the people who authored them.
 
@@ -186,7 +186,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate in a 
 - The people who own the creative decision should be able to change it themselves.
 - Review should happen on a shared canvas with voice, alongside your photographer and agency.
 
-## The bottom line
+## When to choose Astria or Figma Weave {#the-bottom-line}
 
 For fashion brands, Astria is the stronger choice: it starts where a node graph would need to be built, and it keeps the creative decision editable by the person who made it. Figma Weave is exceptional general-purpose creative software, and for a design team with broad output it may well be the better investment—just not the faster route to a season's catalog.
 
@@ -222,7 +222,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information reviewed on December 3, 2026. Key sources include Figma's [Weave solution page](https://www.figma.com/solutions/figma-ai-tool-weave/), the [Figma Weave product site](https://weave.figma.com/), Figma's [Weave FAQ](https://help.figma.com/hc/en-us/articles/35965787376919) on plans, credits, and Weave tools in Figma Design, and Figma's [acquisition announcement](https://www.figma.com/blog/welcome-weavy-to-figma/) dated October 30, 2025, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information reviewed on December 3, 2026. Key sources include Figma's Weave solution page, the Figma Weave product site, Figma's Weave FAQ on plans, credits, and Weave tools in Figma Design, and Figma's acquisition announcement dated October 30, 2025, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Model availability, workflow features, integration scope, and credit terms can change. Confirm current terms and test representative garments before making a production decision.
 

@@ -119,7 +119,7 @@ Tellos positions itself as an AI fashion video and photo studio for ecommerce br
 
 Two capabilities stand out. Tellos advertises private AI models trained on a brand's style, fits, and visual language, which is a serious answer to consistency rather than a menu of presets. And its heritage in shoppable video shows: the company sells a storefront video layer priced by monthly traffic, separate from its generation studio.
 
-That heritage also produces its best evidence. Tellos publishes a [customer story with Inglot](https://www.jointellos.com/brand-stories/inglot) reporting a 17% conversion-rate uplift and an 11% increase in average order value from shoppable video on the storefront. It is vendor-written and specific to that brand's implementation, but it is a commerce outcome rather than a production-speed claim, which makes it more useful than most case studies in this category.
+That heritage also produces its best evidence. Tellos publishes a customer story with Inglot reporting a 17% conversion-rate uplift and an 11% increase in average order value from shoppable video on the storefront. It is vendor-written and specific to that brand's implementation, but it is a commerce outcome rather than a production-speed claim, which makes it more useful than most case studies in this category.
 
 ## Astria: a professional fashion-production environment
 
@@ -141,9 +141,9 @@ With Tellos, the team uploads product shots and generates on-model stills and cl
 
 With Astria, the team establishes casting, styling, lighting, crop, and format once and approves it. The 40 styles run against that treatment; the late colorways inherit it; the campaign image and the social crops are extensions of the same direction rather than separate jobs. When the clip is generated, it animates a still the brand already signed off, which is why the motion looks like the campaign instead of adjacent to it.
 
-## The differences that matter most
+## Shoppable video and consistent campaign imagery {#the-differences-that-matter-most}
 
-### Where the creative decision lives — winner: Astria
+### Saving an approved look for the next product — winner: Astria {#where-the-creative-decision-lives--winner-astria}
 
 Tellos's brand-trained models are a genuine consistency mechanism, and they deserve more credit than a preset menu. But a trained model captures a look, not a process. It cannot tell the next operator that this brand crops footwear tight at the ankle, casts older than the category, and never shoots on a white sweep. Astria encodes those decisions as a reusable treatment, which is what makes an approved direction survive a new hire, a new agency, or a new season.
 
@@ -163,7 +163,7 @@ We could not verify multiplayer review, shared brand workspaces, or role-based a
 
 Tellos can turn a catalog into clips in bulk, but each asset is still an independent generation, and the commercial model reflects that: a monthly generation balance for the studio, and a separate storefront product priced by how much traffic the site receives. Neither meter tracks the thing a brand is actually buying, which is a finished collection. Astria treats the collection as the unit of work—the SKU set imports from Shopify or Google Drive and runs against the approved setup—and brand pricing is scoped to usage: pay for what you create. A monthly balance is not a production budget; model a full collection, including rework, before comparing costs.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate across the season, and the photographer, the in-house studio, and the social agency work from the same source of truth. With Tellos, what accumulates is a library of published assets and a trained model. Both are useful. Only one of them is a workflow another person can pick up.
 
@@ -182,7 +182,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate acros
 - Review should happen on a shared canvas with voice, not through exported files.
 - Stills, campaign, editorial, and motion should all come from the same approved treatment.
 
-## The bottom line
+## When to choose Astria or Tellos {#the-bottom-line}
 
 For professional fashion brands, Astria is the stronger choice: it turns art direction into a system that produces the collection and everything downstream of it. Tellos is a well-aimed product for a narrower job—getting convincing video onto the storefront and the feed, with commerce evidence to back it.
 
@@ -220,7 +220,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on December 3, 2026. Key sources include Tellos's homepage and product pages, its [pricing page](https://www.jointellos.com/pricing) covering studio balances and traffic-tiered storefront plans, and its [Inglot brand story](https://www.jointellos.com/brand-stories/inglot), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include Tellos's homepage and product pages, its pricing page covering studio balances and traffic-tiered storefront plans, and its Inglot brand story, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model libraries, and workflow support can change. Confirm current terms and test representative products before making a production decision.
 

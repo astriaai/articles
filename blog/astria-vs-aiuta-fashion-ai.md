@@ -143,13 +143,13 @@ Here is how the season plays out. Product images and a brief go in; polished out
 
 With Astria, the crop change is an edit to the approved treatment, applied instantly across everything already produced and everything still to come. The campaign frames and lookbook come from the same treatment rather than a different supplier. And the try-on integration—if the retailer wants it—stays exactly where it is, doing the job it is genuinely good at.
 
-## The differences that matter most
+## Virtual try-on, creative approval and lookbook production {#the-differences-that-matter-most}
 
 ### Enterprise shopper-facing try-on — winner: Aiuta
 
 This is Aiuta's genuine edge and the one concession that matters here. Rendering a specific shopper into a garment in seconds, deployed at ASOS and adidas Originals scale, with SDK and API integration paths, is hard infrastructure that Astria does not build. Retailers whose bottleneck is fit confidence at the point of purchase should evaluate Aiuta on those merits and not expect a production tool to substitute.
 
-### Who holds the creative decision — winner: Astria
+### Who approves the styling and final shots? — winner: Astria {#who-holds-the-creative-decision--winner-astria}
 
 A QA-checked delivery pipeline is dependable precisely because it is standardized, and standardization is the opposite of art direction. In Astria the treatment is the brand's object: editable by the brand's creative director, visible to the brand's team, and applied on the brand's schedule.
 
@@ -173,7 +173,7 @@ Aiuta's team surface is technical integration. Astria's is creative review: priv
 
 Studio throughput is bounded by the QA and delivery cycle, and no pricing is published, so a brand cannot model a season before entering a sales process. Astria treats the collection as the unit of work—import the SKU set from Shopify or Google Drive, run it against the approved setup—with brand pricing scoped to usage: pay for what you create. No claim is made here that Astria is cheaper. The point is that a delivery cycle you cannot price is hard to plan a season around; model a full collection, including revisions, before comparing.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 After a year with a delivery service, a brand has a large set of finished files. After a year with Astria, it has the files plus the casting, references, templates, and approvals that produced them—and the next season starts from those.
 
@@ -192,7 +192,7 @@ After a year with a delivery service, a brand has a large set of finished files.
 - Your photographer, studio, and agency need to work in the same workspace.
 - You want the creative recipe at the end of the season, not only the files.
 
-## The bottom line
+## When to choose Astria or Aiuta {#the-bottom-line}
 
 For fashion brands producing their own imagery, Astria is the stronger choice: the creative decision stays with the people who own it, and iteration costs minutes rather than a delivery cycle. Aiuta is a serious enterprise try-on vendor, and its studio service is a reasonable convenience for retailers who want finished catalog files—just not a substitute for owning production.
 
@@ -230,7 +230,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information reviewed on December 3, 2026. Key sources include Aiuta's [Studio page](https://www.aiuta.com/aiuta-studio) describing its managed workflow, human QA step, first-pass QA rate, and casting options, and its [shopper experience page](https://www.aiuta.com/shopper-experience) listing named retail customers and integration options, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for either Aiuta product in this review.
+This article compares public product information reviewed on December 3, 2026. Key sources include Aiuta's Studio page describing its managed workflow, human QA step, first-pass QA rate, and casting options, and its shopper experience page listing named retail customers and integration options, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for either Aiuta product in this review.
 
 Product scope, turnaround commitments, integrations, and commercial terms can change. Confirm current terms and test representative garments before making a production decision.
 

@@ -18,6 +18,8 @@ someone else — competitor comparisons and model coverage. Those claims rot in 
 the risk this file manages. Workflow guides that only explain how to do something in our own
 product are deliberately not listed; they age, but they do not become wrong about a third party.
 
+For competitor fact checks, [look up the source URLs by article](./editorial-notes/competitor-link-sources.json). Keep competitor websites and marketplace listings in this internal record.
+
 **Ask the file instead of reading it:**
 
 ```
@@ -44,9 +46,9 @@ competitor pricing and feature scope move fastest.
 
 | Article | Primary query | Published | Last fact check | Volatile | Next review | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
-| astria-vs-raspberry-ai-fashion-lookbooks | Astria vs Raspberry AI for fashion lookbooks | 2026-11-30 | 2026-12-03 | F M S | 2027-01-02 | comparisons |
-| astria-vs-the-new-black-fashion-ai | Astria vs The New Black | 2026-12-01 | 2026-12-03 | F M S | 2027-01-02 | comparisons |
-| astria-vs-figma-weave-lookbook-launch | Astria vs Figma Weave for a lookbook launch | 2026-12-02 | 2026-12-03 | F M S | 2027-01-02 | comparisons |
+| astria-vs-raspberry-ai-fashion-lookbooks | Astria vs Raspberry AI for fashion lookbooks | 2026-11-30 | 2026-12-03 | F M | 2027-01-02 | comparisons |
+| astria-vs-the-new-black-fashion-ai | Astria vs The New Black | 2026-12-01 | 2026-12-03 | F M | 2027-01-02 | comparisons |
+| astria-vs-figma-weave-lookbook-launch | Astria vs Figma Weave for lookbooks | 2026-12-02 | 2026-12-03 | F M | 2027-01-02 | comparisons |
 | create-lookbooks-with-codex | create lookbook with Codex | 2026-10-12 | 2026-12-03 | F S | 2027-01-02 | guides |
 | create-lookbooks-with-claude-code | Claude Code lookbook | 2026-10-13 | 2026-12-03 | F S | 2027-01-02 | guides |
 | ai-citation-audit-buyer-questions | AI citation audit | 2026-10-14 | 2026-12-03 | M F S | 2027-01-02 | guides |

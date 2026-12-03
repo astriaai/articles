@@ -79,11 +79,11 @@ This is a workflow comparison. No matched image-quality test establishes a winne
 
 ## WeShop AI review: a wide toolset for commerce imagery
 
-WeShop AI's [platform](https://www.weshop.ai/) lists fashion models, product imagery, virtual try-on, pose and outfit tools, image corrections and video. It also promotes several underlying image and video models. For buyers, that breadth creates several possible production routes worth testing.
+WeShop AI's platform lists fashion models, product imagery, virtual try-on, pose and outfit tools, image corrections and video. It also promotes several underlying image and video models. For buyers, that breadth creates several possible production routes worth testing.
 
-Its [Virtual Try-On page](https://www.weshop.ai/apps/virtualtryon) describes supplying a garment image and choosing a model or setting. The [AI Fashion Model page](https://www.weshop.ai/apps/aimodel) also covers flatlay or mannequin inputs, pose variation and styled outfits.
+Its Virtual Try-On page describes supplying a garment image and choosing a model or setting. The AI Fashion Model page also covers flatlay or mannequin inputs, pose variation and styled outfits.
 
-WeShop publishes an [API documentation entry point](https://open.weshop.ai/authorization/apikey). API keys require a separate API plan, and an integration team should confirm the exact supported operations rather than assuming every web tool is exposed in the same form through the API.
+WeShop publishes an API documentation entry point. API keys require a separate API plan, and an integration team should confirm the exact supported operations rather than assuming every web tool is exposed in the same form through the API.
 
 ## Astria: organize the work around a reusable treatment
 
@@ -124,7 +124,7 @@ Choose after reviewing the completed set, revision history and handoff effort. N
 
 ## Pricing for the complete workflow
 
-Use [WeShop AI pricing](https://www.weshop.ai/member) and [Astria pricing](https://www.astria.ai/pricing). Confirm the relevant tools, resolution, video and API access directly with the vendor.
+Use WeShop AI pricing and [Astria pricing](https://www.astria.ai/pricing). Confirm the relevant tools, resolution, video and API access directly with the vendor.
 
 Build an estimate for the whole approved set, including generation, retries, local corrections and review. If the process changes tools several times, include the transfer work. Compare that total with the value of the repeatable workflow your team actually needs.
 
@@ -165,6 +165,6 @@ No. Model availability does not establish garment accuracy or a repeatable produ
 
 Reviewed December 3, 2026. Vendor capabilities above are published claims; the pilot instructions are our assessment of what a buyer should test. The Astria illustration is an existing synthetic fixture, not a customer result or a competitor output. No measured speed, conversion or fidelity winner is claimed.
 
-Primary sources: [WeShop AI platform](https://www.weshop.ai/), [WeShop Virtual Try-On](https://www.weshop.ai/apps/virtualtryon), [WeShop AI Fashion Model](https://www.weshop.ai/apps/aimodel), [WeShop API authorization](https://open.weshop.ai/authorization/apikey), [WeShop pricing](https://www.weshop.ai/member), [Astria fashion offering](https://www.astria.ai/ecommerce), [Astria brand workspaces](https://www.astria.ai/gallery/workspaces). Feature scope and access can change; recheck the linked vendor pages before buying.
+For Astria’s workflows and examples, see the [Astria fashion offering](https://www.astria.ai/ecommerce) and [Astria brand workspaces](https://www.astria.ai/gallery/workspaces).
 
 For the wider shortlist, see [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md).

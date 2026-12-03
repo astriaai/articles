@@ -34,11 +34,11 @@ keywords:
 
 ## Compare Astria with the right Weon product
 
-[Weon Studio](https://weon.ai/products/weon-studio) is the direct content-production comparison: packshots, on-model imagery, environments, retouching and bulk mode. Its product page also describes workflows for approval and brand consistency.
+Weon Studio is the direct content-production comparison: packshots, on-model imagery, environments, retouching and bulk mode. Its product page also describes workflows for approval and brand consistency.
 
-[Weon Fit](https://weon.ai/products/weon-fit) addresses a different task. It sits beside the store's size selector; shoppers choose a similar body and provide height and weight to receive a product-specific size recommendation. Evaluate that through a separate ecommerce implementation and sizing study.
+Weon Fit addresses a different task. It sits beside the store's size selector; shoppers choose a similar body and provide height and weight to receive a product-specific size recommendation. Evaluate that through a separate ecommerce implementation and sizing study.
 
-[Weon Dressing Room](https://weon.ai/products/weon-dressing-room) is labeled coming soon and in closed pilot at the time of this review. Its stated aim combines visual try-on with size guidance. Do not treat that roadmap as a generally available Studio feature.
+Weon Dressing Room is labeled coming soon and in closed pilot at the time of this review. Its stated aim combines visual try-on with size guidance. Do not treat that roadmap as a generally available Studio feature.
 
 A convincing image of a garment on a model does not validate the size a particular shopper should order. Keep visual-production acceptance and sizing accuracy on separate scorecards.
 
@@ -52,11 +52,11 @@ A convincing image of a garment on a model does not validate the size a particul
 | Bring another operator into the work | Vendor-supported onboarding | A workspace and template handoff the colleague can continue |
 | Recommend a shopper's size | Separate Fit product | Outside this article's photoshoot recommendation |
 
-The Studio workflow and onboarding are described in [Weon's FAQ](https://weon.ai/faq). The [Studio launch article](https://weon.ai/blog/introducing-weon-studio) details its library and retouching approach. Astria's [fashion offering](https://www.astria.ai/ecommerce) presents product inputs and creative templates. This table maps evaluation priorities; it does not establish a speed or fidelity winner.
+The Studio workflow and onboarding are described in Weon's FAQ. The Studio launch article details its library and retouching approach. Astria's [fashion offering](https://www.astria.ai/ecommerce) presents product inputs and creative templates. This table maps evaluation priorities; it does not establish a speed or fidelity winner.
 
 ## Weon Studio: assess the revision, not just the first result
 
-Weon's launch article describes selecting models, poses, studios and environments from a library. It positions Retouch as a way to alter a chosen garment or scene detail while preserving the rest of the image. These are useful claims to test against an approved image with recognizable details. [Source: Weon Studio introduction](https://weon.ai/blog/introducing-weon-studio).
+Weon's launch article describes selecting models, poses, studios and environments from a library. It positions Retouch as a way to alter a chosen garment or scene detail while preserving the rest of the image. These are useful claims to test against an approved image with recognizable details.
 
 For example, ask for a background-object removal while keeping the jacket, face and lighting fixed. Then request a crop change. Compare each result to the approved version, not just to the initial source pack. A correction that repairs the background but changes a fastening has moved the review work elsewhere.
 
@@ -108,7 +108,7 @@ This existing [Astria generation](https://www.astria.ai/prompts/47211236?ws=896)
 
 ## Pricing and the cost of getting to approval
 
-Use the current [Weon Studio pricing page](https://weon.ai/pricing/weon-studio) and [Astria pricing page](https://www.astria.ai/pricing). Confirm commercial terms for your required deliverables and workflow directly with the vendor.
+Use the current Weon Studio pricing page and [Astria pricing page](https://www.astria.ai/pricing). Confirm commercial terms for your required deliverables and workflow directly with the vendor.
 
 Weon's pricing page organizes its offer around approved images, which it describes as outputs approved and exported for commercial use, with separate image types for packshot, studio and campaign work. The FAQ does not set out detailed approval criteria. That makes the approval boundary a useful procurement question: define the required product accuracy, output format, resolution and revision process before the pilot.
 
@@ -122,15 +122,15 @@ Astria is our recommendation for teams that want a reusable photoshoot setup and
 
 ### Does Weon Studio support bulk production and retouching?
 
-Yes. Weon's public Studio material describes both. Ask for a demonstration that changes one approved detail and carries the result into the next product without unintended changes. See [Weon Studio](https://weon.ai/products/weon-studio).
+Yes. Weon's public Studio material describes both. Ask for a demonstration that changes one approved detail and carries the result into the next product without unintended changes. See Weon Studio.
 
 ### Is Weon Fit the same as generating on-model images?
 
-No. Fit is a shopper-facing size recommendation product. Producing a marketing image and recommending an order size require different validation. See [Weon Fit](https://weon.ai/products/weon-fit).
+No. Fit is a shopper-facing size recommendation product. Producing a marketing image and recommending an order size require different validation. See Weon Fit.
 
 ### Is Weon Dressing Room available to every brand?
 
-The reviewed product page lists a closed pilot and an early-access waitlist. Confirm current availability with Weon before including it in a deployment plan. See [Dressing Room](https://weon.ai/products/weon-dressing-room).
+The reviewed product page lists a closed pilot and an early-access waitlist. Confirm current availability with Weon before including it in a deployment plan. See Dressing Room.
 
 ## Which workflow should you choose?
 
@@ -142,4 +142,4 @@ The reviewed product page lists a closed pilot and an early-access waitlist. Con
 
 ## Sources and review scope
 
-Reviewed December 3, 2026. Primary sources: [Weon Studio](https://weon.ai/products/weon-studio), [Studio launch article](https://weon.ai/blog/introducing-weon-studio), [Weon FAQ](https://weon.ai/faq), [Studio pricing](https://weon.ai/pricing/weon-studio), [Weon Fit](https://weon.ai/products/weon-fit), [Dressing Room](https://weon.ai/products/weon-dressing-room), [Astria fashion](https://www.astria.ai/ecommerce), and [Astria workspaces](https://www.astria.ai/gallery/workspaces). Weon's capabilities are vendor-published claims. No savings, returns, integration, customer relationship or compliance claim was independently verified.
+Reviewed December 3, 2026. Primary sources: Weon Studio, Studio launch article, Weon FAQ, Studio pricing, Weon Fit, Dressing Room, [Astria fashion](https://www.astria.ai/ecommerce), and [Astria workspaces](https://www.astria.ai/gallery/workspaces). Weon's capabilities are vendor-published claims. No savings, returns, integration, customer relationship or compliance claim was independently verified.

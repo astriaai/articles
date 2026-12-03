@@ -39,7 +39,7 @@ export const faqSchema = {
       name: "How do the pricing models compare at catalog volume?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Check https://www.gotolstoy.com/pricing and https://www.astria.ai/pricing for current rates and allowances. Budget for the complete collection, rework, and any storefront services before comparing.",
+        text: "Check Tolstoy’s published pricing and https://www.astria.ai/pricing for current rates and allowances. Budget for the complete collection, rework, and any storefront services before comparing.",
       },
     },
     {
@@ -108,7 +108,7 @@ We used six B2B buying questions: how much of the product is actually about prod
 | Campaign and editorial work | Ad creative via Ads Studio; lookbook and editorial work not the focus | Campaign, editorial, and social treatments from the same approved setup | **Astria** |
 | Motion | Product and creator-style video, plus shoppable video on the storefront | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Team production | Team seats, with Shop Bots drafting work for the team to review | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
-| Collection scale | [See current Tolstoy pricing](https://www.gotolstoy.com/pricing) | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
+| Collection scale | See current Tolstoy pricing | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
 | Commercial model for brands | Bundled plans metered three ways: Studio credits, Onsite AI credits, and video viewers with overage | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Storefront merchandising and shopper assistance | Shoppable video, try-on, and an AI personal shopper, with published lift figures | Not attempted | **Tolstoy** |
 | Best fit | Shopify brands buying content, shoppable widgets, and an assistant as one bundle | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
@@ -140,13 +140,13 @@ Astria's public materials show a production base among fashion brands and the pr
 
 Consider a fashion brand on Shopify with 400 SKUs and a two-person ecommerce team. It needs four PDP images per SKU, a lookbook, campaign assets, and social content, and it is attracted to buying one platform instead of three.
 
-A 400-SKU catalog at four images requires 1,600 images before rejected frames, colorways, or campaign assets. Check [Tolstoy pricing](https://www.gotolstoy.com/pricing) for current plan, credit, and video-viewer terms, and budget for each required service.
+A 400-SKU catalog at four images requires 1,600 images before rejected frames, colorways, or campaign assets. Check Tolstoy pricing for current plan, credit, and video-viewer terms, and budget for each required service.
 
 The creative question matters more. Brand guidelines are an input Tolstoy consumes per asset; they are not the same as an approved treatment that fixes casting, crop, and styling across a collection. The lookbook and campaign work is outside what the content module is aimed at, so it still needs an answer.
 
 With Astria, the 400 SKUs import from Shopify and run against one approved treatment. The lookbook and campaign extend that direction rather than starting over, motion animates approved stills, and pricing is scoped to what the brand creates rather than to three separate meters. If the brand also wants shoppable video and an AI personal shopper on the storefront, those remain available to buy—from Tolstoy or anyone else—without conflating them with production.
 
-## The differences that matter most
+## Storefront merchandising, video and campaign imagery {#the-differences-that-matter-most}
 
 ### Depth versus breadth — winner: Astria
 
@@ -156,7 +156,7 @@ A platform serving apparel, skincare, and small appliances optimizes for the com
 
 This is Tolstoy's genuine edge and the one concession that matters here. Shoppable video with published conversion lift, plus try-on and an AI personal shopper, plus Shopify-native distribution, is a coherent commerce surface that Astria does not offer. Brands whose bottleneck is on-site merchandising rather than content production should evaluate Tolstoy on that basis—and should ask for the methodology behind the published lift figures.
 
-### Where the creative direction lives — winner: Astria
+### How brands save and reuse their creative direction — winner: Astria {#where-the-creative-direction-lives--winner-astria}
 
 Feeding brand guidelines into each generation is not the same as approving a treatment once and running it. The first produces assets that are roughly on-brand and individually variable; the second produces a collection that is consistent because consistency is the stored object, not an instruction repeated per asset.
 
@@ -172,7 +172,7 @@ Tolstoy's team surface is seats on a plan and review of what its Shop Bots draft
 
 Three meters with separate allowances make a collection hard to plan and easy to over-run: Studio credits for images and video, Onsite AI credits for shopper conversations and try-on, and video viewers with overage for the storefront. Astria treats the collection as the unit of work and prices to usage—pay for what you create. This article makes no claim that Astria is cheaper; it observes that a bundle across three meters is not a production budget. Model a full collection, including rework and every channel, before comparing.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria the workspace accumulates products, avatars, templates, approvals, and outputs, and the next season starts from them. In Tolstoy the durable asset is the merchandising surface on the storefront, which is valuable and does not make the next collection easier to produce.
 
@@ -191,7 +191,7 @@ In Astria the workspace accumulates products, avatars, templates, approvals, and
 - A creative director, photographer, or agency needs to install a workflow other people can reuse.
 - Review should happen on a shared canvas with voice, not through exported files.
 
-## The bottom line
+## When to choose Astria or Tolstoy {#the-bottom-line}
 
 For fashion brands, Astria is the stronger choice: it is built for how a collection is produced rather than for how a product page is merchandised. Tolstoy is a capable commerce platform, and its content module is a convenience within that platform rather than a reason to choose it over a production system.
 
@@ -213,7 +213,7 @@ No. Its published customers span beauty, skincare, and homeware alongside appare
 
 ### How do the pricing models compare at catalog volume?
 
-Check [Tolstoy pricing](https://www.gotolstoy.com/pricing) and [Astria pricing](https://www.astria.ai/pricing) for current rates and allowances. Budget for the complete collection, rework, and any storefront services before comparing.
+Check Tolstoy pricing and [Astria pricing](https://www.astria.ai/pricing) for current rates and allowances. Budget for the complete collection, rework, and any storefront services before comparing.
 
 ### Which is better for campaign and editorial work?
 
@@ -229,7 +229,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on December 3, 2026. Key sources include Tolstoy's homepage describing Media Studio, Ads Studio, Storefront Studio, Personal Shopper, and Shop Bots with named customers and published lift figures, and its [pricing page](https://www.gotolstoy.com/pricing) covering bundled plans, credit meters, seats, and video-viewer overage, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include Tolstoy's homepage describing Media Studio, Ads Studio, Storefront Studio, Personal Shopper, and Shop Bots with named customers and published lift figures, and its pricing page covering bundled plans, credit meters, seats, and video-viewer overage, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, credit allowances, product scope, and published metrics can change. Confirm current terms and request methodology for any performance claim before making a decision.
 

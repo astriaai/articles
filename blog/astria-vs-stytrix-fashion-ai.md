@@ -53,7 +53,7 @@ export const faqSchema = {
 
 StyTrix and Astria overlap in fashion image generation, but the brief matters more than the overlap. A designer developing a garment needs room to change it. An ecommerce team photographing an approved garment needs it to stay the same.
 
-**The short answer:** shortlist StyTrix for design development and test Astria for the collection's final imagery. StyTrix's saved assets make the comparison closer than a simple “design tool versus production tool” label suggests. Check the linked pricing pages, then test the handoff from one approved look to the rest of the collection.
+**The short answer:** shortlist StyTrix for design development and test Astria for the collection's final imagery. StyTrix's saved assets make the comparison closer than a simple “design tool versus production tool” label suggests. Confirm current plan terms, then test the handoff from one approved look to the rest of the collection.
 
 <!-- truncate -->
 
@@ -78,7 +78,7 @@ StyTrix and Astria overlap in fashion image generation, but the brief matters mo
 
 ## Where to check current pricing
 
-For current rates, credit allowances, billing terms, and plan features, use [StyTrix pricing](https://www.stytrix.com/pricing) and [Astria pricing](https://www.astria.ai/pricing).
+For current rates, credit allowances, billing terms, and plan features, use StyTrix pricing and [Astria pricing](https://www.astria.ai/pricing).
 
 Compare the same collection, output settings, additional attempts, review time, and approved deliverables. Use the [cost-per-SKU worksheet](./product-photography-cost-per-sku.md) with the rates from those pages.
 
@@ -94,7 +94,7 @@ Compare the same collection, output settings, additional attempts, review time, 
 
 ## StyTrix review: the design room, digitised
 
-StyTrix documents sketch rendering, outfit assembly, image-to-sketch, split layers, and style training. Its guide also describes reusable model, fabric, and style libraries, plus shared-canvas comments. Those capabilities are described in the [StyTrix user guide](https://www.stytrix.com/guide).
+StyTrix documents sketch rendering, outfit assembly, image-to-sketch, split layers, and style training. Its guide also describes reusable model, fabric, and style libraries, plus shared-canvas comments. Those capabilities are described in the StyTrix user guide.
 
 Our assessment: these tools are a sensible starting point when the expensive loop is trying ideas, discussing them, and changing the design. The production test comes later. A garment that looks persuasive in a proposal still needs to match the approved sample before it appears on a product page.
 
@@ -148,6 +148,6 @@ Include the required operations, additional attempts, seats, storage, and automa
 
 Reviewed September 5, 2026. This is an Astria-authored review of public product documentation and pricing, not an independent customer review or a controlled image-quality benchmark. The recommendations are our assessment of workflow fit; vendor examples do not establish results for your garments.
 
-Primary sources checked: [StyTrix pricing](https://www.stytrix.com/pricing), [StyTrix user guide](https://www.stytrix.com/guide), [Astria fashion offering](https://www.astria.ai/ecommerce), and [Astria API documentation](https://docs.astria.ai/docs/api/tune/create/). Prices and entitlements can change; the pricing-page/guide discrepancy remains unresolved by the vendor.
+Primary sources checked: StyTrix pricing, StyTrix user guide, [Astria fashion offering](https://www.astria.ai/ecommerce), and [Astria API documentation](https://docs.astria.ai/docs/api/tune/create/). Prices and entitlements can change; the pricing-page/guide discrepancy remains unresolved by the vendor.
 
 [Explore Astria for fashion and ecommerce](https://www.astria.ai/ecommerce).

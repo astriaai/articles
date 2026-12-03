@@ -147,7 +147,7 @@ The gaps appear at the edges of the season. The spring campaign needs imagery wi
 
 With Astria, the styled looks come from an approved treatment that also produces the campaign, the editorial frames, the social crops, and the motion. Jewelry and beauty have their own template categories. The art director works inside the brand workspace, reviewing on the multiplayer Board with live voice, and what the stylist decided is stored rather than remembered.
 
-## The differences that matter most
+## Outfit styling, catalog publishing and campaign imagery {#the-differences-that-matter-most}
 
 ### Outfit styling and PIM publishing — winner: Lookgen
 
@@ -177,7 +177,7 @@ Lookgen's model centers on a stylist creating and adjusting. Astria's multiplaye
 
 Both generate at volume. Astria's difference is where the collection enters and how far it travels: the SKU set imports from Shopify or Google Drive, runs against the approved treatment, and extends into every channel. With no published pricing on Lookgen's side, a brand also cannot model a season in advance; Astria's brand pricing is scoped to usage—pay for what you create. This article makes no claim about which is cheaper. Model a full collection, including campaign and social, before comparing.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate in a workspace the whole production shares. In Lookgen, the durable output is a catalog full of well-styled looks — genuinely useful, and it does not make next season's campaign easier to produce.
 
@@ -196,7 +196,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate in a 
 - External art directors, photographers, or agencies should work inside the workspace.
 - You want to validate the workflow on your own products before committing.
 
-## The bottom line
+## When to choose Astria or Lookgen {#the-bottom-line}
 
 For fashion brands producing a full season, Astria is the stronger choice: it stores the brand's direction rather than restyling per look, and it covers the channels a collection actually needs. Lookgen is a well-focused product with a real specialism, and for a retailer merchandising styled combinations into a PIM it may be the more direct answer to that specific job.
 

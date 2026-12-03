@@ -107,7 +107,7 @@ We used six B2B buying questions: product fidelity on real garments, fashion-spe
 | Motion | 10-second catalog videos, metered per second of generation | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Team production | Team access depends on plan | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
 | Collection scale | Bulk runs output marketplace variations, listing by listing | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | [See current Ayna pricing](https://www.getayna.com/pricing) | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Commercial model for brands | See current Ayna pricing | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Best fit | Marketplace sellers and catalog teams automating routine listing imagery and copy | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | The fast lane for routine marketplace listings | The stronger platform for professional fashion production | **Astria** |
 
@@ -127,7 +127,7 @@ Templates cover fashion-specific categories beyond standard apparel PDPs—beaut
 
 ## Public proof: marketplace throughput versus professional production
 
-Ayna's case-study library is genuine adoption evidence, concentrated in marketplace-first fashion: [customer stories](https://www.getayna.com/resources/case-studies) describe Zucchini scaling catalog throughput, Aditya Birla Fashion cutting per-SKU photoshoot spend, Crossroads speeding catalog launches, and D2C labels such as Saree Haveli and Sport Canvas launching without a physical shoot. Ayna also says it is trusted by 3,000+ fashion brands, as self-reported platform data. These are vendor-written accounts rather than independent benchmarks, but they show real listing-volume adoption, including at enterprise brand houses.
+Ayna's case-study library is genuine adoption evidence, concentrated in marketplace-first fashion: customer stories describe Zucchini scaling catalog throughput, Aditya Birla Fashion cutting per-SKU photoshoot spend, Crossroads speeding catalog launches, and D2C labels such as Saree Haveli and Sport Canvas launching without a physical shoot. Ayna also says it is trusted by 3,000+ fashion brands, as self-reported platform data. These are vendor-written accounts rather than independent benchmarks, but they show real listing-volume adoption, including at enterprise brand houses.
 
 Astria's public materials show a professional production base: recognizable brands including Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work on the platform. This is also vendor-published evidence, but the signal points toward brand-directed production—lookbooks, campaigns, and social—rather than listing automation alone.
 
@@ -135,11 +135,11 @@ Astria's public materials show a professional production base: recognizable bran
 
 Imagine a brand launching 60 garments needing four PDP images per SKU, a small lookbook, paid-social variations, and a late colorway addition.
 
-With Ayna, the team uploads flat-lays, picks models and scene presets, and generates listings quickly—including marketplace variations and AI-written copy pushed straight to the store. Use [Ayna pricing](https://www.getayna.com/pricing) to budget for the full shot list and additional attempts. Each listing is also an independent generation: the lookbook, the social variants, and the late colorway each start from menu choices again, and image corrections route through an edit queue measured in working days.
+With Ayna, the team uploads flat-lays, picks models and scene presets, and generates listings quickly—including marketplace variations and AI-written copy pushed straight to the store. Use Ayna pricing to budget for the full shot list and additional attempts. Each listing is also an independent generation: the lookbook, the social variants, and the late colorway each start from menu choices again, and image corrections route through an edit queue measured in working days.
 
 With Astria, the team defines casting, styling, lighting, and format once, approves the treatment, and runs the collection against it. The late colorway inherits the approved setup automatically. Campaign crops and video extend the same direction instead of restarting it, and reviewers work on the same board rather than trading screenshots.
 
-## The differences that matter most
+## Marketplace listings, product photos and reusable styling {#the-differences-that-matter-most}
 
 ### Creative direction and repeatability — winner: Astria
 
@@ -180,7 +180,7 @@ Ayna offers team seats, with the seat count rising by plan tier. Astria combines
 - Review should happen on a shared canvas with voice, not through exported files.
 - Video, campaign, and social work should extend the collection, not restart it.
 
-## The bottom line
+## When to choose Astria or Ayna {#the-bottom-line}
 
 For professional fashion brands, Astria is the stronger choice: it converts art direction into infrastructure that compounds across the season. Ayna is a capable, honestly positioned listing-automation platform—and the right answer when the entire job is routine marketplace content.
 
@@ -218,7 +218,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on December 3, 2026. Key sources include Ayna's homepage and product pages for photography, models, video, and listings, its [pricing page](https://www.getayna.com/pricing) with plan allowances and credit rates, and its case-study library, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include Ayna's homepage and product pages for photography, models, video, and listings, its pricing page with plan allowances and credit rates, and its case-study library, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model libraries, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

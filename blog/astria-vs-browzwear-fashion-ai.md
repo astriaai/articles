@@ -146,7 +146,7 @@ With Astria, the same team works from the product photography it already produce
 
 The two are not in conflict. The 3D investment keeps paying for itself upstream—fewer samples, better fit, faster development—while imagery production stops depending on which styles happen to have twins.
 
-## The differences that matter most
+## Garment sampling, casting and campaign production {#the-differences-that-matter-most}
 
 ### Digital product creation, fit, and sampling — winner: Browzwear
 
@@ -191,7 +191,7 @@ Browzwear does not publish pricing in the material reviewed, and the real cost o
 - One approved creative direction must carry across the collection and its channels.
 - Review should happen on a shared canvas with voice, not through rendered files.
 
-## The bottom line
+## When to choose Astria or Browzwear {#the-bottom-line}
 
 These two products belong in different parts of the year, and the most common right answer is both. For designing garments, validating fit, and cutting samples, Browzwear is a mature and well-proven investment. For producing the imagery that sells the finished collection, Astria is the stronger choice: it works from what the brand already has, covers every channel from one approved direction, and does not make marketing output depend on the state of the 3D pipeline.
 
@@ -227,7 +227,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on December 3, 2026. Key sources include Browzwear's homepage with its stated platform outcomes and customer base, and its [VStitcher product page](https://browzwear.com/products/v-stitcher) describing virtual twins, fabric physics, fit tools, and tech pack output, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for Browzwear in this review.
+This article compares public product information available on December 3, 2026. Key sources include Browzwear's homepage with its stated platform outcomes and customer base, and its VStitcher product page describing virtual twins, fabric physics, fit tools, and tech pack output, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for Browzwear in this review.
 
 Product scope, licensing, integrations, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

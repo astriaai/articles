@@ -32,7 +32,7 @@ export const faqSchema = {
       name: "How does Rewarx Studio's credit model behave at collection scale?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Use https://www.rewarx.com/#pricing for current output rates and allowances, and https://www.astria.ai/pricing for Astria rates. Budget for the complete collection, including rejected images and motion.",
+        text: "Use Rewarx’s published pricing for current output rates and allowances, and https://www.astria.ai/pricing for Astria rates. Budget for the complete collection, including rejected images and motion.",
       },
     },
     {
@@ -110,7 +110,7 @@ We used six B2B buying questions: how much of the product is about fashion speci
 | Motion | Cinematic video clips from a static shot | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Catalog import | Marketplace and store integrations: Shopify, Amazon, Etsy, eBay | SKU import from Shopify or Google Drive into a brand workspace | **Astria** |
 | Team production | No shared review canvas found in the material reviewed | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
-| Collection scale | [See current Rewarx pricing](https://www.rewarx.com/#pricing) | The full SKU set runs against one approved setup | **Astria** |
+| Collection scale | See current Rewarx pricing | The full SKU set runs against one approved setup | **Astria** |
 | Commercial model for brands | Credit-metered plans with a free starting tier | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Public customer proof | Aggregate figures and first-name testimonials; no named brands found | Named fashion brands plus studios and photographers running client work | **Astria** |
 | Ready-made ecommerce output types | Ghost mannequin, group shot, mockup, product page sets, ad poster, marketplace formatting | Fashion production outputs, without marketplace listing templates | **Rewarx Studio** |
@@ -147,21 +147,21 @@ Consider a contemporary womenswear label with 60 styles going live: four images 
 
 The first week goes well. Ghost mannequin on the knitwear is fast and clean, background removal saves the offshore clipping-path budget, and the Shopify export is genuinely convenient. Then three questions arrive at once.
 
-Budget for all required images, clips, and rejected attempts using [current Rewarx pricing](https://www.rewarx.com/#pricing). Check capacity for the complete drop before choosing a plan.
+Budget for all required images, clips, and rejected attempts using current Rewarx pricing. Check capacity for the complete drop before choosing a plan.
 
 Collaboration: the stylist wants to review with the ecommerce lead and the freelance photographer. Rewarx's public pages describe no shared review canvas, so the team should confirm which plan includes multi-user access and how review happens outside the account.
 
 Direction: the brand wants its own recurring look held across the season. Smart style templates can carry a style and lighting setup across the line; casting, crop, and format conventions still need to be held by whoever is at the keyboard.
 
-Then the campaign brief lands. An ad poster puts typography over a product focal point, which is a listing asset rather than a campaign. A real lookbook is not one lighting setup applied consistently. Include the social calendar alongside the catalog when checking [current Rewarx pricing](https://www.rewarx.com/#pricing).
+Then the campaign brief lands. An ad poster puts typography over a product focal point, which is a listing asset rather than a campaign. A real lookbook is not one lighting setup applied consistently. Include the social calendar alongside the catalog when checking current Rewarx pricing.
 
 With Astria, casting is a library the brand builds and keeps, the 60 styles run against one approved treatment, the campaign and editorial frames come from that same direction, motion animates stills that already passed review, and the photographer is in the workspace rather than outside the account. Nothing in the season is rationed by a plan tier.
 
-## The differences that matter most
+## Product image formats, casting and saved styling {#the-differences-that-matter-most}
 
 ### Ready-made ecommerce output types — winner: Rewarx Studio
 
-This is Rewarx's genuine edge and the one concession that matters here. Ghost mannequin, group shots, pattern mockups, eight-image product page sets, and ad posters, all exporting into Amazon, Etsy, eBay, and Shopify formats, cover a marketplace seller's asset list without anyone having to decide what a listing should look like. If your job is to put correct, consistent, well-lit images against many SKUs across a mixed catalog, that toolkit is a real advantage, and self-serve onboarding supports an initial evaluation. Check [Rewarx pricing](https://www.rewarx.com/#pricing) for current trial terms.
+This is Rewarx's genuine edge and the one concession that matters here. Ghost mannequin, group shots, pattern mockups, eight-image product page sets, and ad posters, all exporting into Amazon, Etsy, eBay, and Shopify formats, cover a marketplace seller's asset list without anyone having to decide what a listing should look like. If your job is to put correct, consistent, well-lit images against many SKUs across a mixed catalog, that toolkit is a real advantage, and self-serve onboarding supports an initial evaluation. Check Rewarx pricing for current trial terms.
 
 ### Fashion depth versus catalog breadth — winner: Astria
 
@@ -185,9 +185,9 @@ Rewarx's public pages describe tools an operator runs, and we found no shared re
 
 ### Collection scale and commercial fit — winner: Astria
 
-Check [Rewarx pricing](https://www.rewarx.com/#pricing) and [Astria pricing](https://www.astria.ai/pricing) for current rates and plan features. Model a full collection, including a realistic rejection rate, collaborators, and every channel, before comparing costs.
+Check Rewarx pricing and [Astria pricing](https://www.astria.ai/pricing) for current rates and plan features. Model a full collection, including a realistic rejection rate, collaborators, and every channel, before comparing costs.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, casting, templates, approvals, and outputs accumulate in a workspace shared by the whole production, and next season starts from them. A photographer, the in-house studio, and a social agency work from the same references and approvals instead of re-uploading assets and rebuilding briefs. In Rewarx, what accumulates is a stored asset library and style templates — without the full casting and direction that produced them.
 
@@ -207,7 +207,7 @@ In Astria, products, casting, templates, approvals, and outputs accumulate in a 
 - Your photographer, stylist, or agency should work inside the brand workspace, not around a single account.
 - You want a real lookbook and a real campaign, not standardized lighting and a poster template.
 
-## The bottom line
+## When to choose Astria or Rewarx Studio {#the-bottom-line}
 
 For fashion brands, Astria is the stronger choice: it is built for how a collection is cast, directed, and produced, and nothing about the season is rationed by a plan tier. Rewarx Studio is a broad, capable ecommerce product-photography suite with unusually complete listing output — a sensible pick for a marketplace seller whose catalog holds more than clothes.
 
@@ -223,7 +223,7 @@ For single-product transformations, yes. Rewarx Studio is an AI product-photogra
 
 ### How does Rewarx Studio's credit model behave at collection scale?
 
-Use [Rewarx pricing](https://www.rewarx.com/#pricing) for current output rates and allowances, and [Astria pricing](https://www.astria.ai/pricing) for Astria rates. Budget for the complete collection, including rejected images and motion.
+Use Rewarx pricing for current output rates and allowances, and [Astria pricing](https://www.astria.ai/pricing) for Astria rates. Budget for the complete collection, including rejected images and motion.
 
 ### Can a fashion team collaborate inside Rewarx Studio?
 
@@ -241,7 +241,7 @@ For adjacent decisions, see how Astria compares with [Emilia AI Studio](./astria
 
 ## Sources and methodology
 
-This article compares public product information first reviewed on August 23, 2026 and re-checked on December 3, 2026. Key sources include the [Rewarx Studio homepage](https://www.rewarx.com/) describing its eight production tools, twenty-plus industry profiles, marketplace integrations, and published statistics; its [plans and pricing](https://www.rewarx.com/#pricing) (tier details were not publicly displayed at the December re-check, so tier-specific entitlements are not asserted here); its [fashion and apparel use case](https://www.rewarx.com/use-cases/fashion-apparel-photography.html) covering ghost mannequin, catalog standardization, resolution, and commercial rights; its [AI Model Studio](https://www.rewarx.com/tools/model-studio.html) and [Virtual Model Try-on](https://www.rewarx.com/tools/virtual-model-try-on.html) pages covering archetypes, Lookalike consistency, and batching; and its [developer API](https://www.rewarx.com/tools/rewarx-api.html) page — plus Astria's [fashion and ecommerce offering](https://www.astria.ai/ecommerce), template gallery, and workspace documentation.
+This article compares public product information first reviewed on August 23, 2026 and re-checked on December 3, 2026. Key sources include the Rewarx Studio homepage describing its eight production tools, twenty-plus industry profiles, marketplace integrations, and published statistics; its plans and pricing (tier details were not publicly displayed at the December re-check, so tier-specific entitlements are not asserted here); its fashion and apparel use case covering ghost mannequin, catalog standardization, resolution, and commercial rights; its AI Model Studio and Virtual Model Try-on pages covering archetypes, Lookalike consistency, and batching; and its developer API page — plus Astria's [fashion and ecommerce offering](https://www.astria.ai/ecommerce), template gallery, and workspace documentation.
 
 Pricing, credit costs, plan entitlements, and product scope can change. Confirm current terms and test representative garments before making a production decision.
 

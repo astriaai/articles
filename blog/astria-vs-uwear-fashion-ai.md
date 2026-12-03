@@ -79,11 +79,11 @@ Compare the working handoff and the review evidence, not just the names of saved
 
 ## Uwear review: reusable direction is an explicit feature
 
-Uwear's [Art Direction documentation](https://uwear.ai/art-direction) describes a saved brief with visual rules, models, product requirements, variation controls and review expectations. It also describes refining that direction conversationally and reusing it across its production surfaces.
+Uwear's Art Direction documentation describes a saved brief with visual rules, models, product requirements, variation controls and review expectations. It also describes refining that direction conversationally and reusing it across its production surfaces.
 
-The [platform overview](https://uwear.ai/) adds catalog and Shop the Look workflows, video from approved stills, automation triggers, an API and MCP access. This is substantial overlap with a repeatable fashion-production brief. An assessment based on occasional garment-to-model generation would miss that scope.
+The platform overview adds catalog and Shop the Look workflows, video from approved stills, automation triggers, an API and MCP access. This is substantial overlap with a repeatable fashion-production brief. An assessment based on occasional garment-to-model generation would miss that scope.
 
-Its [Review and QA page](https://uwear.ai/qa-retries) describes a separate AI reviewer checking outputs against inputs, with reasons and optional retries. Those are useful capabilities to inspect. Their presence does not tell a buyer how often a subtle product error is missed.
+Its Review and QA page describes a separate AI reviewer checking outputs against inputs, with reasons and optional retries. Those are useful capabilities to inspect. Their presence does not tell a buyer how often a subtle product error is missed.
 
 ## Astria: begin with a treatment the team can reuse
 
@@ -124,7 +124,7 @@ Both should be judged on the full set and handoff. Neither has been declared the
 
 ## Pricing for ongoing production
 
-Use [Uwear pricing](https://uwear.ai/pricing) and [Astria pricing](https://www.astria.ai/pricing). Include generation, optional checks, retries, direction setup and human review in the same production estimate.
+Use Uwear pricing and [Astria pricing](https://www.astria.ai/pricing). Include generation, optional checks, retries, direction setup and human review in the same production estimate.
 
 Keep setup effort separate from repeat-run effort. A system that takes longer to establish may be worthwhile over several collections; a direction requiring extensive repair on every new garment may not be. Use current vendor rates rather than fixed examples from an article.
 
@@ -165,6 +165,6 @@ There is no tested winner in this review. Compare Uwear saved directions and Ast
 
 Reviewed December 3, 2026. Vendor capabilities above are published claims; the pilot instructions are our assessment of what a buyer should test. The Astria illustration is an existing synthetic fixture, not a customer result or a competitor output. No measured speed, conversion or fidelity winner is claimed.
 
-Primary sources: [Uwear platform](https://uwear.ai/), [Uwear Art Direction](https://uwear.ai/art-direction), [Uwear Review and QA](https://uwear.ai/qa-retries), [Uwear pricing](https://uwear.ai/pricing), [Astria fashion offering](https://www.astria.ai/ecommerce), [Astria brand workspaces](https://www.astria.ai/gallery/workspaces). Feature scope and access can change; recheck the linked vendor pages before buying.
+For Astria’s workflows and examples, see the [Astria fashion offering](https://www.astria.ai/ecommerce) and [Astria brand workspaces](https://www.astria.ai/gallery/workspaces).
 
 For the wider shortlist, see [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md).

@@ -30,15 +30,15 @@ Use the final column to turn a feature list into a practical evaluation. These a
 | Tool | Consider it for | Relevant documented capabilities | Ask it to demonstrate |
 | --- | --- | --- | --- |
 | **Astria** | A repeatable fashion workflow from brand direction through finishing | Agent workspace, reusable templates, Lynx, Darkroom and assistant integrations. [Product updates](https://www.astria.ai/updates). | Approve one treatment, replace the SKU, correct a detail, match color and deliver the reviewed set. |
-| **Lumoo** | Fashion teams evaluating an agent with shared creative context | Iris advertises research, scheduled workflows and visual creation, and is listed as live. [Iris](https://lumoo.com/iris). | Carry an approved brief into a new product and a teammate's session. |
-| **FASHN** | Fashion-specific agent interaction and on-model production | Product-to-model, try-on, packshots, editing, video, shared workspaces and API; the site also describes brand learning. [FASHN](https://fashn.ai/). | Keep the same garment and cast across new views, then correct a difficult product detail. |
-| **Botika** | On-model catalog production and editorial imagery | Flatlay and ghost-mannequin inputs, on-model images and fashion video. [Botika](https://botika.com/). | Produce a coherent collection with your required crops, poses and product details. |
-| **Caimera** | Editorial templates and fashion visual production | Catalog and editorial imagery, sketch-to-image, video, recoloring, backgrounds and templates. [Caimera](https://www.caimera.ai/). | Reuse a template on an existing SKU without accidentally redesigning it. |
-| **Modelia** | Styled outfits, accessories and pose variations | Outfit assembly, Repose, flatlay-to-model, image-to-video, Shopify app and API. [Modelia](https://modelia.ai/). | Change one item in a layered outfit while preserving the other products. |
-| **Photoroom** | Ecommerce image operations and product finishing | Backgrounds, staging, fashion tools, batch workflows and a connector for Claude, Cowork and Claude Code. [Photoroom](https://www.photoroom.com/api/claude). | Replace backgrounds and process a product set while retaining edges, shadows and product detail. |
-| **Higgsfield** | Campaign films, social formats and broad creative production | Image/video creation through assistants, including ChatGPT and Claude, plus reusable production presets. [Higgsfield MCP](https://higgsfield.ai/mcp). | Turn your approved product imagery into motion and inspect garment continuity through every shot. |
+| **Lumoo** | Fashion teams evaluating an agent with shared creative context | Iris advertises research, scheduled workflows and visual creation, and is listed as live. | Carry an approved brief into a new product and a teammate's session. |
+| **FASHN** | Fashion-specific agent interaction and on-model production | Product-to-model, try-on, packshots, editing, video, shared workspaces and API; the site also describes brand learning. | Keep the same garment and cast across new views, then correct a difficult product detail. |
+| **Botika** | On-model catalog production and editorial imagery | Flatlay and ghost-mannequin inputs, on-model images and fashion video. | Produce a coherent collection with your required crops, poses and product details. |
+| **Caimera** | Editorial templates and fashion visual production | Catalog and editorial imagery, sketch-to-image, video, recoloring, backgrounds and templates. | Reuse a template on an existing SKU without accidentally redesigning it. |
+| **Modelia** | Styled outfits, accessories and pose variations | Outfit assembly, Repose, flatlay-to-model, image-to-video, Shopify app and API. | Change one item in a layered outfit while preserving the other products. |
+| **Photoroom** | Ecommerce image operations and product finishing | Backgrounds, staging, fashion tools, batch workflows and a connector for Claude, Cowork and Claude Code. | Replace backgrounds and process a product set while retaining edges, shadows and product detail. |
+| **Higgsfield** | Campaign films, social formats and broad creative production | Image/video creation through assistants, including ChatGPT and Claude, plus reusable production presets. | Turn your approved product imagery into motion and inspect garment continuity through every shot. |
 
-If your priority is API-driven catalog processing, add **[Claid](https://claid.ai/)**. Its published tools include fashion imagery, backgrounds, enhancement, video and automation. Include a simple image-model-plus-manual-editing workflow as a baseline, too: it helps reveal whether the specialized platform earns its place in your process.
+If your priority is API-driven catalog processing, add **Claid**. Its published tools include fashion imagery, backgrounds, enhancement, video and automation. Include a simple image-model-plus-manual-editing workflow as a baseline, too: it helps reveal whether the specialized platform earns its place in your process.
 
 ## What people actually want answered
 
@@ -46,7 +46,7 @@ The questions behind this guide came from actual X replies, Instagram comments, 
 
 - On X, a reader asked whether a conversational lookbook starts with a hero image or the entire sequence. **Plan the sequence first, then approve a pilot before producing the full set.** [Original question](https://x.com/jimmyf0508/status/2118360759369617601).
 - Under Shreya Jain's LinkedIn lookbook, a creative asked whether the template came from Astria or from the creator. **You can build your own reusable creative treatment; distinguish that generation template from the final page layout.** Shreya described making her own prompt-template system. [Discussion](https://www.linkedin.com/posts/jainshreya15_work-until-you-dont-have-to-introduce-yourself-ugcPost-7446819240692645888-TptN/).
-- Under Natalie de Groot's Lumoo work, another creator asked whether she sketches first. **Choose inputs according to the job.** Sketches help communicate a design concept; an existing product for sale needs photographs showing its actual construction, colors and details. [Discussion](https://www.linkedin.com/posts/nataliedegrootla_aifashion-creativedirection-lumoo-ugcPost-7435770051452088320-OarC/).
+- Under Natalie de Groot's Lumoo work, another creator asked whether she sketches first. **Choose inputs according to the job.** Sketches help communicate a design concept; an existing product for sale needs photographs showing its actual construction, colors and details.
 
 Other comments raised unwanted changes during editing, account confusion and whether a paid workflow was worth it. Those deserve concrete answers, too.
 
@@ -121,7 +121,7 @@ Integrations themselves are no longer exclusive. Photoroom documents Claude Code
 
 The human expertise around the software matters. A fashion campaign requires casting, styling, composition, sequencing and selection even when the images are generated.
 
-**CI898**, described on its site as Astria's creative execution arm, was founded by creative director **Miki Turgeman** and fashion photographer and film director **Shai Yehezkel**. Its portfolio labels client work for brands including **Noizz, Ronny Kobo, Nununu, Sacks and Nine West**. That provides a concrete professional production context for evaluating Astria. [CI898 portfolio](https://www.astria.ai/w/ci898).
+A photographer can set the lighting and poses for the first outfit while a creative director chooses the frames that tell the collection’s story. The brand and its creative partners can review the shots together and save the approved setup for the next garment. [Astria Board walkthrough](https://www.astria.ai/updates/11).
 
 There is also a creator-to-brand handoff opportunity. [Tammy Montag's UNTOUCHABLE series](https://www.instagram.com/tammymontag_studio/p/DeOv9d0ESBi/) is presented as an Astria template; [Stav Almon's workflow](https://www.instagram.com/stavalmon.studio/p/DdD_olaglH7/) describes a reusable visual world a brand can continue using. A creative director can deliver the treatment along with the images.
 

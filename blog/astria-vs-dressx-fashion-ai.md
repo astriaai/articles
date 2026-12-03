@@ -122,7 +122,7 @@ In Astria, the approved treatment is the unit of production. Casting, styling, s
 
 That template runs across the whole SKU set imported from Shopify or Google Drive, turning product references, including flat lays, into on-model and product imagery that holds the garment's color, pattern, and construction. The same setup then extends into lookbooks, campaign and editorial frames, social formats, and video animated from approved stills. Templates span beauty, jewelry, footwear, sports, luxury, and editorial alongside apparel.
 
-## Public proof
+## Published customer examples and adoption claims {#public-proof}
 
 DRESSX publishes brand implementations and conversion-oriented statistics, mainly for its try-on product.
 
@@ -136,7 +136,7 @@ With DRESSX AI Studio, the team imports the SKUs, chooses models, and art-direct
 
 With Astria, the team approves one treatment, runs all 80 SKUs against it, and reviews the results together on the Board. The lookbook, campaign frames, social crops, and video come from the same casting and direction, and a late colorway is one more run of the approved setup. Astria Agent or the API can drive the batch so the team spends its time on review rather than on operating the tool.
 
-## The differences that matter most
+## Virtual try-on, casting and garment accuracy {#the-differences-that-matter-most}
 
 ### The brand owns its creative direction — winner: Astria
 
@@ -174,7 +174,7 @@ DRESSX's try-on products put a shopper into a garment on the product page or an 
 - A creative director, photographer, or agency should build a workflow other people can reuse.
 - Review should happen together on a shared canvas, and repeat runs should be automatable.
 
-## The bottom line
+## When to choose Astria or DRESSX {#the-bottom-line}
 
 For producing a fashion brand's imagery, Astria is the stronger platform. DRESSX AI Studio generates catalog images and product video; Astria turns the brand's own direction into a reusable template, runs the whole collection against it with controlled casting, and carries it into lookbook, campaign, social, and video, with the team reviewing together and the agent, API, or MCP handling the volume.
 
@@ -210,7 +210,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on December 3, 2026. Key sources include DRESSX's homepage describing its AI suite, its [AI try-on page](https://dressx.com/product/ai-try-on) with integration options and published outcome claims, its [AI Studio enterprise page](https://dressx.com/product/ai-studio) and [small-business AI Studio page](https://dressx.com/product/ai-studio-smb), its [case studies](https://dressx.com/case-studies), and its [Mirror article](https://dressx.com/news/how-dressx-mirror-is-transforming-virtual-try-on-in-physical-retail), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. Enterprise pricing for the DRESSX suite is not published; see the small-business AI Studio page for its current plan terms.
+This article compares public product information available on December 3, 2026. Key sources include DRESSX's homepage describing its AI suite, its AI try-on page with integration options and published outcome claims, its AI Studio enterprise page and small-business AI Studio page, its case studies, and its Mirror article, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. Enterprise pricing for the DRESSX suite is not published; see the small-business AI Studio page for its current plan terms.
 
 Product scope, integrations, published metrics, and commercial terms can change. Confirm current terms and request methodology for any performance claim before making a decision.
 

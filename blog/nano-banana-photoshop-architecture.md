@@ -361,7 +361,7 @@ The table below is a **testing plan**, not an architecture benchmark or a rankin
 
 Astria lists these model families on its [Photoshop plugin page](https://www.astria.ai/nano-banana-photoshop). Resolution and reference support vary by model and integration; verify the selected model's controls instead of assuming every model supports the same settings.
 
-Photoshop's native Generative Fill also supports partner models and reference images, as [Adobe documents](https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/use-reference-images-for-consistent-results.html). Evaluate Astria around its actual panel workflow and available models, rather than the outdated claim that Photoshop only offers Adobe models.
+Photoshop's native Generative Fill also supports partner models and reference images, as Adobe documents. Evaluate Astria around its actual panel workflow and available models, rather than the outdated claim that Photoshop only offers Adobe models.
 
 ## Compare models on the same architectural problem
 

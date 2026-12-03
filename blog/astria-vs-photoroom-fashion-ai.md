@@ -78,13 +78,13 @@ These are documented capabilities and evaluation criteria. They are not measured
 
 ## Photoroom review: a broad catalog platform
 
-Photoroom's [platform overview](https://www.photoroom.com/) describes product generation, background removal, batch editing, a product catalog, team workspaces, an image API, an MCP connector and a video generator for product video ads. It is a relevant option for teams standardizing assets from many suppliers and preparing them for several channels.
+Photoroom's platform overview describes product generation, background removal, batch editing, a product catalog, team workspaces, an image API, an MCP connector and a video generator for product video ads. It is a relevant option for teams standardizing assets from many suppliers and preparing them for several channels.
 
-Its [AI Fashion Models page](https://www.photoroom.com/tools/virtual-model) adds an important fashion-specific detail: teams can save custom models in Brand Kit for later collections. The documented flow includes product uploads, model choice, pose, background, format and output resolution. Lookbooks are explicitly in scope, and the page says the workflow is available through the Photoroom API.
+Its AI Fashion Models page adds an important fashion-specific detail: teams can save custom models in Brand Kit for later collections. The documented flow includes product uploads, model choice, pose, background, format and output resolution. Lookbooks are explicitly in scope, and the page says the workflow is available through the Photoroom API.
 
 That makes the buying question more precise: can the same setup meet both your catalog rules and the creative brief? A clean listing crop and an editorial opening image have different acceptance criteria, even when they show the same jacket.
 
-## Where Astria fits
+## How Astria turns product photos into collection lookbooks {#where-astria-fits}
 
 Astria's [fashion offering](https://www.astria.ai/ecommerce) starts with a creative template and product photos. The [brand lookbooks gallery](https://www.astria.ai/gallery/workspaces) gives a team concrete collection treatments to inspect before building its own.
 
@@ -112,7 +112,7 @@ Keeping an existing catalog editor alongside Astria can also be sensible. Compar
 
 ## Pricing: compare the delivered set
 
-Use [Photoroom pricing](https://www.photoroom.com/pricing), its [API pricing](https://www.photoroom.com/api/pricing) if you are integrating, and [Astria pricing](https://www.astria.ai/pricing). Confirm feature access for your intended setup directly on those pages.
+Use Photoroom pricing, its API pricing if you are integrating, and [Astria pricing](https://www.astria.ai/pricing). Confirm feature access for your intended setup directly on those pages.
 
 Build the estimate from generation, additional attempts, corrections, integration work and human approval. Divide that total by accepted deliverables. A low generation cost is useful only if the output reaches your product and brand standards. The [cost-per-SKU guide](./product-photography-cost-per-sku.md) provides the budgeting framework.
 
@@ -153,6 +153,6 @@ Use the current Astria pricing page and Photoroom pricing pages, including its s
 
 Reviewed December 3, 2026. Vendor capabilities above are published claims; the pilot instructions are our assessment of what a buyer should test. The Astria illustration is an existing synthetic fixture, not a customer result or a competitor output. No measured speed, conversion or fidelity winner is claimed.
 
-Primary sources: [Photoroom platform](https://www.photoroom.com/), [AI Fashion Models](https://www.photoroom.com/tools/virtual-model), [Photoroom pricing](https://www.photoroom.com/pricing), [Photoroom API pricing](https://www.photoroom.com/api/pricing), [Astria fashion offering](https://www.astria.ai/ecommerce), [Astria brand workspaces](https://www.astria.ai/gallery/workspaces). Feature scope and access can change; recheck the linked vendor pages before buying.
+For Astria’s workflows and examples, see the [Astria fashion offering](https://www.astria.ai/ecommerce) and [Astria brand workspaces](https://www.astria.ai/gallery/workspaces).
 
 For the wider shortlist, see [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md).

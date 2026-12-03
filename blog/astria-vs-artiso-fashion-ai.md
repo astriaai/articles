@@ -42,13 +42,13 @@ keywords:
 | Preserve brand direction | Brand memory across its workflow | Save and extend the approved photoshoot setup |
 | Evaluate repeatability | Demonstrate a second collection and operator handoff | Run the next garment through the saved template |
 
-The Artiso column summarizes its [product overview](https://www.artiso.ai/). Astria's [fashion page](https://www.astria.ai/ecommerce) presents a template-and-product-input workflow. These are starting points for an evaluation, not measured performance rankings.
+The Artiso column summarizes its product overview. Astria's [fashion page](https://www.astria.ai/ecommerce) presents a template-and-product-input workflow. These are starting points for an evaluation, not measured performance rankings.
 
 ## What Artiso is built around
 
-Artiso positions itself as a fashion operating system. Its [October 28, 2026 funding announcement](https://www.artiso.ai/news/artiso-pre-seed-round) describes connecting creative direction, design, product development and marketing through shared brand knowledge. It describes working with mid-sized to enterprise brands and lists support for customers' enterprise rollouts among the uses of the new funding. Its homepage also displays customer logos and self-reported efficiency figures. Those are company statements, not adoption or performance figures we independently verified.
+Artiso positions itself as a fashion operating system. Its October 28, 2026 funding announcement describes connecting creative direction, design, product development and marketing through shared brand knowledge. It describes working with mid-sized to enterprise brands and lists support for customers' enterprise rollouts among the uses of the new funding. Its homepage also displays customer logos and self-reported efficiency figures. Those are company statements, not adoption or performance figures we independently verified.
 
-Its [founder page](https://www.artiso.ai/about-us) identifies Sarah Iglesias Hiller, Lucas Pastur Romay and Matthias Brenninkmeijer, with backgrounds in creative direction, generative AI and data science at Mango. That background helps explain the product's emphasis on connecting fashion departments; it does not establish output quality.
+Its founder page identifies Sarah Iglesias Hiller, Lucas Pastur Romay and Matthias Brenninkmeijer, with backgrounds in creative direction, generative AI and data science at Mango. That background helps explain the product's emphasis on connecting fashion departments; it does not establish output quality.
 
 For a design director, the useful demonstration would follow one evolving garment through decisions and revisions. Ask the operator to show how a changed detail reaches every dependent deliverable. A polished campaign frame alone cannot establish that the technical handoff is complete.
 
@@ -98,7 +98,7 @@ This existing [Astria generation](https://www.astria.ai/prompts/47211236?ws=896)
 
 ## Access, pricing and implementation questions
 
-Artiso's reviewed website directs buyers to a demo and tailored onboarding. We did not find a public rate card on the pages reviewed; [contact Artiso through its official site](https://www.artiso.ai/) for current terms. For Astria, use the current [pricing page](https://www.astria.ai/pricing).
+Artiso's reviewed website directs buyers to a demo and tailored onboarding. We did not find a public rate card on the pages reviewed; contact Artiso through its official site for current terms. For Astria, use the current [pricing page](https://www.astria.ai/pricing).
 
 Scope the actual work before comparing quotes: image and video requirements, resolution, team access, integration work, onboarding and ongoing review. Calculate cost per approved deliverable using current vendor rates, adding setup and correction effort. Keep technical-development deliverables separate from finished marketing assets so that the comparison reflects what each team needs to buy.
 
@@ -112,7 +112,7 @@ Astria is our recommendation for brands and studios that want reusable photoshoo
 
 ### Can Artiso make fashion images as well as support design?
 
-Yes. Its published scope includes visual content alongside design and pre-production. Confirm the required formats and workflow in a demo using your own products. See [Artiso's product overview](https://www.artiso.ai/).
+Yes. Its published scope includes visual content alongside design and pre-production. Confirm the required formats and workflow in a demo using your own products. See Artiso's product overview.
 
 ### Does this comparison establish that Astria replaces a fashion development system?
 
@@ -132,4 +132,4 @@ Change one product after approving the first look, then ask a second operator to
 
 ## Sources and review scope
 
-Reviewed December 3, 2026. Primary sources: [Artiso product overview](https://www.artiso.ai/), [Artiso founders](https://www.artiso.ai/about-us), [Artiso company announcement](https://www.artiso.ai/news/artiso-pre-seed-round), [Astria fashion offering](https://www.astria.ai/ecommerce), [Astria workspaces gallery](https://www.astria.ai/gallery/workspaces), and [Astria API overview](https://docs.astria.ai/docs/api/overview). Capabilities attributed to Artiso are vendor-published claims. No customer relationship, savings claim, technical-export accuracy or integration behavior was independently verified.
+Reviewed December 3, 2026. Primary sources: Artiso product overview, Artiso founders, Artiso company announcement, [Astria fashion offering](https://www.astria.ai/ecommerce), [Astria workspaces gallery](https://www.astria.ai/gallery/workspaces), and [Astria API overview](https://docs.astria.ai/docs/api/overview). Capabilities attributed to Artiso are vendor-published claims. No customer relationship, savings claim, technical-export accuracy or integration behavior was independently verified.

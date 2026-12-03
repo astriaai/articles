@@ -108,7 +108,7 @@ We used six B2B buying questions: what infrastructure the workflow requires befo
 | Motion | Not publicly verified in the material reviewed | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Team production | Studio operator roles; multiplayer review not publicly verified | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
 | Collection scale | Throughput depends on studio capture capacity or prepared ghost imagery, plus the processing queue | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | [See current Looklet pricing](https://www.looklet.com/looklet-pricing/) | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Commercial model for brands | See current Looklet pricing | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Best fit | Retail groups running in-house capture studios at very high catalog volume | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | The mature choice for industrial catalog capture | The stronger platform for professional fashion production | **Astria** |
 
@@ -120,7 +120,7 @@ Looklet was founded in 2009, and its architecture reflects that lineage. It now 
 
 The model library is the part competitors cannot easily replicate. Looklet's digitized models are real people captured with a large range of facial expressions and body movements, alongside a smaller set of AI-generated models. Its pricing page lists AI-generated model portfolios for Virtual Studio plans, so confirm which model library your tier includes. For a retailer with licensing sensitivities, digitized real models are a meaningfully different proposition from synthetic faces.
 
-The customer evidence is correspondingly serious. Looklet's [Saks Fifth Avenue case study](https://www.looklet.com/case-study/saks-fifth-avenue/) describes deployment across five studios, single-operator shoots replacing eight-person crews, and looks live within 6–24 hours. It is vendor-written, but the operational detail is specific enough to be checkable, and it describes exactly the buyer Looklet is built for.
+The customer evidence is correspondingly serious. Looklet's Saks Fifth Avenue case study describes deployment across five studios, single-operator shoots replacing eight-person crews, and looks live within 6–24 hours. It is vendor-written, but the operational detail is specific enough to be checkable, and it describes exactly the buyer Looklet is built for.
 
 ## Astria: a professional fashion-production environment
 
@@ -142,7 +142,7 @@ Choosing Looklet means choosing an operating model. Virtual Studio lets the bran
 
 Choosing Astria means the product photos the brand already produces become the input. Casting, styling, lighting, crop, and format get defined once and approved; the SKU set imports from Shopify or Google Drive and runs against that treatment. The lookbook and campaign extend the same direction, motion animates stills that already passed review, and there is no sample-to-studio logistics chain in the middle.
 
-## The differences that matter most
+## Digitized models, catalog volume and campaign imagery {#the-differences-that-matter-most}
 
 ### The prerequisite — winner: Astria
 
@@ -166,9 +166,9 @@ Looklet's collaboration model centers on studio operators and production roles; 
 
 ### Collection scale and commercial fit — winner: Astria
 
-Looklet's scale is catalog throughput, bounded by studio capacity or the supply of prepared ghost imagery, and by the processing queue. Astria's scale is the collection as a unit of work: import the SKUs, run them against the approved setup, extend into campaign and motion. For current commercial terms, see [Looklet pricing](https://www.looklet.com/looklet-pricing/) and [Astria pricing](https://www.astria.ai/pricing). A per-image plan rate is not a production budget; model a full collection, including rework and the channels beyond the catalog, before comparing costs.
+Looklet's scale is catalog throughput, bounded by studio capacity or the supply of prepared ghost imagery, and by the processing queue. Astria's scale is the collection as a unit of work: import the SKUs, run them against the approved setup, extend into campaign and motion. For current commercial terms, see Looklet pricing and [Astria pricing](https://www.astria.ai/pricing). A per-image plan rate is not a production budget; model a full collection, including rework and the channels beyond the catalog, before comparing costs.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate, and the photographer, in-house studio, and social agency work from one source of truth. In Looklet, what accumulates is a library of captured items and digitized looks—valuable, but tied to the pipeline that produced them.
 
@@ -187,7 +187,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate, and 
 - Review should happen on a shared canvas with voice, not through exported files.
 - Your channel mix is broader than the product grid.
 
-## The bottom line
+## When to choose Astria or Looklet {#the-bottom-line}
 
 For fashion brands, Astria is the stronger choice: it produces the collection and its channels from assets the brand already owns, and it keeps the creative direction reusable. Looklet remains the mature answer to a different question—how a retailer industrializes on-model catalog imagery without losing consistency.
 
@@ -225,7 +225,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information reviewed on December 3, 2026. Key sources include Looklet's homepage describing its Virtual Studio and Enterprise input paths, its about page, its [pricing page](https://www.looklet.com/looklet-pricing/) covering Virtual Studio plans and the Enterprise offering, and its [Saks Fifth Avenue case study](https://www.looklet.com/case-study/saks-fifth-avenue/), plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information reviewed on December 3, 2026. Key sources include Looklet's homepage describing its Virtual Studio and Enterprise input paths, its about page, its pricing page covering Virtual Studio plans and the Enterprise offering, and its Saks Fifth Avenue case study, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model portfolios, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

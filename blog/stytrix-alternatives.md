@@ -77,25 +77,25 @@ Do not replace a design tool just because another platform makes attractive mode
 
 ## Keep StyTrix when the shared design canvas is working
 
-StyTrix's [homepage](https://www.stytrix.com/) describes a shared canvas where teams generate, organize, and collaborate on AI designs, with studio shots, multi-angle views, and video generation on paid plans. Its [tool catalog](https://www.stytrix.com/tools) includes an infinite canvas, real-time collaboration, model swap, virtual fashion sampling, and ComfyUI workflows for fashion; custom model training, batch processing, and API access are listed for enterprise accounts. That is a reasonable starting point for a studio presenting options to a client.
+StyTrix's homepage describes a shared canvas where teams generate, organize, and collaborate on AI designs, with studio shots, multi-angle views, and video generation on paid plans. Its tool catalog includes an infinite canvas, real-time collaboration, model swap, virtual fashion sampling, and ComfyUI workflows for fashion; custom model training, batch processing, and API access are listed for enterprise accounts. That is a reasonable starting point for a studio presenting options to a client.
 
-Use [StyTrix pricing](https://www.stytrix.com/pricing) for current plans, credit allowances, and automation access. Confirm checkout terms for your account rather than relying on a dated plan table in an article.
+Use StyTrix pricing for current plans, credit allowances, and automation access. Confirm checkout terms for your account rather than relying on a dated plan table in an article.
 
 Before switching, write down the failed task. “We cannot get a clean sleeve revision” is useful. “Another tool has more credits” is not yet a production requirement.
 
 ## Fermat: a close shortlist for visual design iteration
 
-Fermat is the first alternative to investigate when you want to stay in image-based fashion design. Its [product page](https://www.fermat.app/) shows sketch visualization, design changes, material and print work, and on-model imagery. It also describes photography workflows, so it should not be assessed only as a sketch renderer.
+Fermat is the first alternative to investigate when you want to stay in image-based fashion design. Its product page shows sketch visualization, design changes, material and print work, and on-model imagery. It also describes photography workflows, so it should not be assessed only as a sketch renderer.
 
 **Why shortlist it:** your team needs to explore the same design through several material, construction, or styling proposals. **What to test:** submit one approved sketch and ask for a sleeve change, a new fabric, and a print-scale revision separately. Have the designer mark every unintended change. A compelling output that quietly changes the garment is a failed revision.
 
-Use [Fermat pricing](https://www.fermat.app/pricing) for current rates, credit usage, team access, and enterprise options. Budget for the same required deliverables and collaborators when comparing tools.
+Use Fermat pricing for current rates, credit usage, team access, and enterprise options. Budget for the same required deliverables and collaborators when comparing tools.
 
 **Stay with StyTrix if** your existing canvas already handles the brief and Fermat does not improve the revision result enough to justify moving projects. See the separate [Fermat comparison](./astria-vs-fermat-fashion-ai.md) for its relationship to Astria.
 
 ## Browzwear: when the missing piece is technical 3D work
 
-Browzwear's [platform overview](https://browzwear.com/products) positions VStitcher around garment development and fit validation, Stylezone around review, and Lotta around development from validated pattern blocks. Its [main product description](https://browzwear.com/) specifies physics-based simulation using fabric data, and the lineup also includes Fabric Analyzer for digitizing physical fabrics and an Open Platform for integrations.
+Browzwear's platform overview positions VStitcher around garment development and fit validation, Stylezone around review, and Lotta around development from validated pattern blocks. Its main product description specifies physics-based simulation using fabric data, and the lineup also includes Fabric Analyzer for digitizing physical fabrics and an Open Platform for integrations.
 
 **Why shortlist it:** the designer and technical team need to revise a garment's underlying construction, not just its appearance in an image. **What to test:** bring a real pattern, representative material data, and the person who will approve the result. Require a pattern change and review the resulting shape and tension before treating the visual as useful evidence.
 
@@ -141,7 +141,7 @@ Only if the work being moved is product imagery. Astria is worth evaluating for 
 
 ## Sources and methodology
 
-The linked first-party product, pricing, and documentation pages were checked on December 3, 2026. Use the linked pricing pages for current rates and billing terms. We did not test paid accounts, verify performance claims, or infer missing features from silence. The test briefs are proposed evaluation methods, not reported experiments. The cover is an editorial illustration, not a sample from a compared platform.
+We checked the vendors’ product documentation and pricing on December 3, 2026. We did not test paid accounts, verify performance claims, or infer missing features from silence. The test briefs are proposed evaluation methods, not reported experiments. The cover is an editorial illustration, not a sample from a compared platform.
 
 For a broader photography shortlist, continue to [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md). If the starting point is an existing product photo, the [Lumoo alternatives guide](./lumoo-alternatives.md) covers that decision. [Explore Astria templates](https://www.astria.ai/gallery/workspaces) when you are ready to test the imagery workflow.
 

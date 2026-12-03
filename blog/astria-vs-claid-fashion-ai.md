@@ -79,11 +79,11 @@ The right column describes what to evaluate in Astria, not evidence that Claid l
 
 ## Claid review: fashion generation and production infrastructure
 
-Claid's [fashion studio](https://claid.ai/fashion) covers on-model images from flatlay or ghost mannequin inputs, AI backgrounds and lifestyle scenes, a model library, face swap and video. It positions one garment input as the source for catalog, lookbook, campaign and marketplace assets, and also offers custom-built workflows. That makes it relevant to creative teams as well as catalog engineering teams.
+Claid's fashion studio covers on-model images from flatlay or ghost mannequin inputs, AI backgrounds and lifestyle scenes, a model library, face swap and video. It positions one garment input as the source for catalog, lookbook, campaign and marketplace assets, and also offers custom-built workflows. That makes it relevant to creative teams as well as catalog engineering teams.
 
-Its [Fashion Models API](https://claid.ai/api-products/ai-fashion-models) documents control over poses, backgrounds and styling, a set of predefined studio poses, and custom model photographs you have the rights to use. Treat repeatable casting as a shared evaluation requirement rather than assuming either service owns that capability.
+Its Fashion Models API documents control over poses, backgrounds and styling, a set of predefined studio poses, and custom model photographs you have the rights to use. Treat repeatable casting as a shared evaluation requirement rather than assuming either service owns that capability.
 
-For an integration, the useful detail is in the [input and output documentation](https://docs.claid.ai/ai-fashion-models-api/ai-fashion-models-i-o). It accepts several garment URLs and an optional model image, describes outfit auto-completion, and supports connected cloud storage for input and output. A pipeline needs those input and delivery decisions before a large job starts.
+For an integration, the useful detail is in the input and output documentation. It accepts several garment URLs and an optional model image, describes outfit auto-completion, and supports connected cloud storage for input and output. A pipeline needs those input and delivery decisions before a large job starts.
 
 ## Astria: evaluate the creative setup and its reuse
 
@@ -120,7 +120,7 @@ Choose on acceptance rate, repeatability and operating effort after using the sa
 
 ## Pricing and procurement
 
-Use [Claid pricing](https://claid.ai/pricing) and [Astria pricing](https://www.astria.ai/pricing), and ask for the terms applicable to the exact production route you need. Model settings, additional attempts, integration and human review belong in the estimate.
+Use Claid pricing and [Astria pricing](https://www.astria.ai/pricing), and ask for the terms applicable to the exact production route you need. Model settings, additional attempts, integration and human review belong in the estimate.
 
 Budget per accepted SKU set using current rates as inputs. Keep storage and support requirements in the scope so a technically successful generation does not leave the team with an unfinished delivery process.
 
@@ -161,6 +161,6 @@ No. It reviews public documentation and proposes an evaluation. Measure complete
 
 Reviewed December 3, 2026. Vendor capabilities above are published claims; the pilot instructions are our assessment of what a buyer should test. The Astria illustration is an existing synthetic fixture, not a customer result or a competitor output. No measured speed, conversion or fidelity winner is claimed.
 
-Primary sources: [Claid fashion studio](https://claid.ai/fashion), [Claid Fashion Models API](https://claid.ai/api-products/ai-fashion-models), [Fashion API input and output](https://docs.claid.ai/ai-fashion-models-api/ai-fashion-models-i-o), [Claid pricing](https://claid.ai/pricing), [Astria fashion offering](https://www.astria.ai/ecommerce), [Astria brand workspaces](https://www.astria.ai/gallery/workspaces). Feature scope and access can change; recheck the linked vendor pages before buying.
+For Astria’s workflows and examples, see the [Astria fashion offering](https://www.astria.ai/ecommerce) and [Astria brand workspaces](https://www.astria.ai/gallery/workspaces).
 
 For the wider shortlist, see [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md).

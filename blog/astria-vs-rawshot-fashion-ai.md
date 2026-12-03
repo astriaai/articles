@@ -138,11 +138,11 @@ Rawshot's public evidence is different in kind. The company publishes extensive 
 
 Consider a knitwear label with 24 styles, each in three colorways, needing PDP and detail shots, a small lookbook, and paid-social crops.
 
-With Rawshot, an operator configures the first look—model, pose, framing, lighting, background—and generates. The result arrives in well under a minute, labelled for AI disclosure. Keeping that model consistent across variations in the shoot is supported, but because configurations cannot yet be saved, the next shoot starts from the menus again. Use [Rawshot pricing](https://rawshot.ai/pricing) to budget for the full collection, model creation, and rejected attempts.
+With Rawshot, an operator configures the first look—model, pose, framing, lighting, background—and generates. The result arrives in well under a minute, labelled for AI disclosure. Keeping that model consistent across variations in the shoot is supported, but because configurations cannot yet be saved, the next shoot starts from the menus again. Use Rawshot pricing to budget for the full collection, model creation, and rejected attempts.
 
 With Astria, the team defines casting, styling, lighting, crop, and format once, approves the treatment, and runs the collection against it. Colorway two and three inherit the approved setup rather than repeating the configuration. The lookbook and social crops extend the same direction instead of restarting it, and the reviewers work on the shared board rather than passing exports around.
 
-## The differences that matter most
+## Casting, editing controls and image provenance {#the-differences-that-matter-most}
 
 ### Menu choice versus art direction — winner: Astria
 
@@ -164,7 +164,7 @@ Rawshot's published material describes a browser interface; we could not verify 
 
 Rawshot's credit model is transparent and easy to start—which is exactly why the arithmetic matters. Credits are consumed by every generation, including the ones a creative director rejects, and monthly allowances are sized for steady trickles rather than collection pushes. Astria treats the collection as the unit of work: the SKU set imports from Shopify or Google Drive, the approved setup runs across it, and brand pricing is scoped to usage—pay for what you create, sized to the production. A per-image credit price is not a production budget; model a full collection, including rework, before comparing costs.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate: each stage of the season keeps what the last one approved, and the same source of truth serves the photographer, the studio, and the agency. In Rawshot, what accumulates is a folder of generated images and an operator's memory of which settings produced them.
 
@@ -183,7 +183,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate: each
 - Review should happen on a shared canvas with voice, not through exported files.
 - Video, campaign, and social work should extend the collection, not restart it.
 
-## The bottom line
+## When to choose Astria or Rawshot {#the-bottom-line}
 
 For professional fashion brands, Astria is the stronger choice: it turns art direction into infrastructure that compounds across a season. Rawshot is the easiest on-ramp in this category and an honest one about what it is—a fast, well-labelled image generator for people who do not want to learn prompts.
 
@@ -221,7 +221,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on December 3, 2026. Key sources include Rawshot's homepage, its [AI fashion photography solution page](https://rawshot.ai/solution/ai-fashion-photography), and its [pricing page](https://rawshot.ai/pricing) covering plan tiers and credit metering, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include Rawshot's homepage, its AI fashion photography solution page, and its pricing page covering plan tiers and credit metering, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model libraries, compliance scope, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

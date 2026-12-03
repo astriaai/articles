@@ -139,7 +139,7 @@ With FASHN, the agency works tool by tool. Product to model for the catalog shot
 
 With Astria, each client gets a private brand workspace. The agency defines the treatment once per client, approves it, and runs the collection against it. Client approvers join the multiplayer Board and review the actual canvas with voice rather than receiving a folder of exports. When the catalog client adds a colorway in week six, it inherits the approved setup instead of restarting it—and when the agency hands the workflow back to the client's in-house team, the recipe goes with it.
 
-## The differences that matter most
+## Try-on API integration and bulk lookbook production {#the-differences-that-matter-most}
 
 ### Unit of work: operation versus treatment — winner: Astria
 
@@ -151,7 +151,7 @@ This is FASHN's genuine edge and the one concession that matters here. If the re
 
 ### Collaboration, review, and handoff — winner: Astria
 
-FASHN gives teams a shared organization with shared credits and a shared gallery; check [FASHN pricing](https://fashn.ai/pricing) for current seat terms. Astria treats review as part of production: private brand workspaces, a multiplayer Board with named cursors, and live voice over the actual looks. For work that passes between a photographer, an in-house studio, and an agency, the question is not how many logins exist but whether the next person inherits the decisions.
+FASHN gives teams a shared organization with shared credits and a shared gallery; check FASHN pricing for current seat terms. Astria treats review as part of production: private brand workspaces, a multiplayer Board with named cursors, and live voice over the actual looks. For work that passes between a photographer, an in-house studio, and an agency, the question is not how many logins exist but whether the next person inherits the decisions.
 
 ### Collection scale — winner: Astria
 
@@ -161,7 +161,7 @@ Scaling FASHN to a full catalog is possible and well documented, but the path ru
 
 FASHN's app plans pair monthly credit allowances with a fixed seat count per tier, and its endpoints are pay-per-credit; credits are consumed by every generation, including the frames a creative director rejects. That is a sensible model for individual operations and an awkward one for a collection push, where rework is the norm and contributors multiply across the work. Astria's brand pricing is scoped to usage—pay for what you create, sized to the production engagement. A per-credit rate is not a production budget; model a full collection, including rework, before comparing costs.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate, and each stage of the season keeps what the last one approved. With FASHN, what accumulates is a library of finished images plus, if you built one, an integration. Both have value. Only one of them is the brand's creative capability.
 
@@ -180,7 +180,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate, and 
 - Review should happen on a shared canvas with voice, not through exported files.
 - Campaign, editorial, video, and social should extend the collection, not restart it.
 
-## The bottom line
+## When to choose Astria or FASHN {#the-bottom-line}
 
 For fashion brands and the studios that serve them, Astria is the stronger choice: it converts art direction into a system the whole team can run. FASHN is the better answer to a narrower and genuinely different question—how to put clothes on a person, reliably, wherever you need that capability to live.
 
@@ -218,7 +218,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on December 3, 2026. Key sources include FASHN's homepage, its [app product page](https://fashn.ai/products/app), its [endpoint product page](https://fashn.ai/products/api), and its [pricing page](https://fashn.ai/pricing) covering plan tiers, seat limits, and credit allowances, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include FASHN's homepage, its app product page, its endpoint product page, and its pricing page covering plan tiers, seat limits, and credit allowances, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model libraries, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

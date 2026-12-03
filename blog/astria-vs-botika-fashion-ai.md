@@ -123,7 +123,7 @@ Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Botika: transformation flows, editorial, video, and a managed tier
 
-Botika transforms clothing photography into new results through separate [on-model](https://botika.com/products/on-model), flat-lay, ghost-mannequin, and fashion-video flows. Its on-model flow keeps the source pose: users pick a library model and a background, generate, review, and bulk-download. Editorial shoots add scene, pose, and framing choices so one garment can carry across a campaign, and the Studio Director chat agent helps plan styling and shoots from the catalog. Botika sells through self-serve tiers, a Shopify app, and an Enterprise tier on which a dedicated Botika team builds a brand book and brand-exclusive custom models with the customer and reviews every image before delivery.
+Botika transforms clothing photography into new results through separate on-model, flat-lay, ghost-mannequin, and fashion-video flows. Its on-model flow keeps the source pose: users pick a library model and a background, generate, review, and bulk-download. Editorial shoots add scene, pose, and framing choices so one garment can carry across a campaign, and the Studio Director chat agent helps plan styling and shoots from the catalog. Botika sells through self-serve tiers, a Shopify app, and an Enterprise tier on which a dedicated Botika team builds a brand book and brand-exclusive custom models with the customer and reviews every image before delivery.
 
 ## Astria: production built around the brand's own direction
 
@@ -131,9 +131,9 @@ In Astria, the approved treatment is the unit of production. Casting, styling, s
 
 The template runs across the full SKU set imported from Shopify or Google Drive, turning product references, including flat lays, into on-model and product imagery. The same setup extends into lookbooks, campaign and editorial frames, social formats, and video animated from approved stills. The templates gallery provides fashion-specific starting points, and brand references keep results from collapsing into a generic AI aesthetic.
 
-## Public proof
+## Published customer examples and adoption claims {#public-proof}
 
-Botika's [case-study library](https://botika.com/resources/case-studies) includes named examples from Jordache, Get Dressed Collective, BLVCK, Nil+Mon, and JUAN & ME.
+Botika's case-study library includes named examples from Jordache, Get Dressed Collective, BLVCK, Nil+Mon, and JUAN & ME.
 
 Astria's homepage and fashion materials show a production base among brands and the professionals who create for them: Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and professional photographers building client workflows on Astria. Both are vendor-published accounts rather than independent benchmarks.
 
@@ -145,7 +145,7 @@ With Botika, the team prepares product photography, chooses library models and b
 
 With Astria, the team establishes casting, styling, scene, lighting, crop, and format once, runs all 60 SKUs against that template, and reviews the results together on the Board. The lookbook, campaign crops, social formats, and video reuse the same approved setup; a late colorway is one more run. Astria Agent or the API can drive the batch so the team's time goes into review.
 
-## The differences that matter most
+## Casting, product accuracy and consistency across a collection {#the-differences-that-matter-most}
 
 ### The brand owns its creative direction — winner: Astria
 
@@ -177,7 +177,7 @@ Botika's Studio Director helps plan styling and shoots in chat, and its API is a
 
 ### Commercial model — winner: Astria
 
-Botika publishes self-serve tiers that meter credits per image and video, plus custom Enterprise terms; see [Botika pricing](https://botika.com/pricing) for current terms. Astria's brand pricing is scoped to usage, and because the approved setup is reused rather than re-prompted, the commercial conversation follows how a brand actually produces. Model a full collection, including rework, before comparing.
+Botika publishes self-serve tiers that meter credits per image and video, plus custom Enterprise terms; see Botika pricing for current terms. Astria's brand pricing is scoped to usage, and because the approved setup is reused rather than re-prompted, the commercial conversation follows how a brand actually produces. Model a full collection, including rework, before comparing.
 
 ### Where Botika is distinct
 
@@ -192,7 +192,7 @@ Botika's Enterprise tier is a done-with-you service: its team builds the brand b
 - Creative review should happen together on a shared canvas, and repeat runs should be automatable.
 - The durable deliverable should include the creative recipe, not only the exported images.
 
-## The bottom line
+## When to choose Astria or Botika {#the-bottom-line}
 
 For fashion brands, Astria is the stronger platform. Botika offers capable transformation flows, editorial shoots, and video, with a vendor-run tier for brand setup; Astria puts the brand's direction in reusable templates the brand owns, runs whole collections against them with controlled casting, and carries the work from PDP to lookbook, campaign, and video, with the team reviewing together and the agent, API, or MCP handling volume.
 

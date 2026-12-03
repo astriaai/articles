@@ -13,6 +13,7 @@
 - Articles that assert facts about a third party (competitor comparisons, model coverage) need a row in `CONTENT-LEDGER.md`. `yarn test` fails without one. Workflow guides about our own product are deliberately not tracked there.
 - `node scripts/content-review.cjs` reports which tracked articles are due for a fact check and which claim types to re-verify.
 - Put embedded article videos at the top, below the title and any language switcher and before the introduction, screenshots, and written steps. Group multiple clips there in viewing order.
+- Frame lookbook comparisons around producing lookbooks. Describe photographers and creative directors as creative partners using their roles. Keep storefront integrations secondary to the lookbook decision.
 
 # Article narration
 
@@ -23,7 +24,7 @@
 # Article pricing
 
 - Do not publish prices, rate tables, per-operation credit charges, plan allowances, promotional credit amounts, or benchmark billing amounts in articles, metadata, FAQs, or article components. Keep benchmark costs in internal records.
-- Direct Astria pricing questions and pricing calls to action to https://www.astria.ai/pricing. Link to the relevant vendor pricing page for competitor rates instead of copying figures.
+- Direct Astria pricing questions and pricing calls to action to https://www.astria.ai/pricing. Keep competitor URLs, including their pricing pages and marketplace listings, in `editorial-notes/competitor-link-sources.json`. Cite competitors by name in public article copy. Give section headings a concrete subject, such as the product detail being corrected or the workflow being compared.
 - Keep budgeting guidance qualitative or formula-based, using current pricing-page rates as inputs rather than fixed monetary examples.
 - These rules cover Astria's own prices. A market survey of what third-party studios or agencies charge for creative work may cite typical ranges, without naming the studio or its clients; allowlist it in `marketPriceSurveys` in `tests/article-policy.test.cjs`.
 

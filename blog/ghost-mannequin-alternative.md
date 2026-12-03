@@ -114,7 +114,7 @@ If you already know you want to keep the hollow garment format, use the [ghost m
 
 A queue of unfinished collars is a capacity problem. Changing the entire catalog to on-model imagery introduces casting, styling, and gallery decisions before it fixes that queue.
 
-Pixelz describes its [ghost mannequin service](https://www.pixelz.com/invisible-ghost-mannequin-service/) as combining multiple supplied product images in post-production, with manual, FTP, and API upload options. That is a concrete alternative to making every composite in-house. It still needs the source photographs.
+Pixelz describes its ghost mannequin service as combining multiple supplied product images in post-production, with manual, FTP, and API upload options. That is a concrete alternative to making every composite in-house. It still needs the source photographs.
 
 Before switching formats, ask a retouching provider to process a representative set using your existing crop, garment shape, and color standard. Compare revision time and accepted results with the current process. If the catalog presentation is already useful, moving the joining work may be enough.
 
@@ -144,7 +144,7 @@ This is a decision about what to document. A brand can still use ghost mannequin
 
 AI on-model is worth testing when the missing asset is a styled presentation and the product has already been photographed clearly. It can make an existing reference library useful in more contexts. It also introduces a new approval task: checking that the rendered garment still describes the item being sold.
 
-Pixelz's August 2026 [synthetic-model workflow](https://www.pixelz.com/blog/pixelz-creates-synthetic-models/) starts with real product imagery, prepares it before generation, reviews the generated result, and sends selected outputs through final post-production. Its description supports the practical boundary: generation is one stage of production, and convincing outputs can still contain product errors. This is a vendor-described process, not evidence of an approval rate.
+Pixelz's August 2026 synthetic-model workflow starts with real product imagery, prepares it before generation, reviews the generated result, and sends selected outputs through final post-production. Its description supports the practical boundary: generation is one stage of production, and convincing outputs can still contain product errors. This is a vendor-described process, not evidence of an approval rate.
 
 [Astria's ecommerce workflow](https://www.astria.ai/ecommerce) lets brands select creative templates, upload product photographs, and generate imagery for lookbooks, social, and campaigns. For a team moving beyond product-only presentation, that provides a route to test an on-model treatment using existing inputs.
 
@@ -216,7 +216,7 @@ Keep accurate existing images while testing the new format. A product-only view 
 
 ## Sources and methodology
 
-Research checked September 5, 2026: [Shopify's clothing photography guide](https://www.shopify.com/blog/clothing-photography), [Pixelz's ghost mannequin service](https://www.pixelz.com/invisible-ghost-mannequin-service/), [Pixelz's synthetic-model production account](https://www.pixelz.com/blog/pixelz-creates-synthetic-models/), and [Astria's ecommerce product page](https://www.astria.ai/ecommerce). These are first-party descriptions of formats and services. The decision tables and pilot are our editorial recommendations; no side-by-side production trial was conducted for this article. The cover is an AI-generated editorial illustration, not a tested product conversion.
+Research checked September 5, 2026: [Shopify's clothing photography guide](https://www.shopify.com/blog/clothing-photography), Pixelz's ghost mannequin service, Pixelz's synthetic-model production account, and [Astria's ecommerce product page](https://www.astria.ai/ecommerce). These are first-party descriptions of formats and services. The decision tables and pilot are our editorial recommendations; no side-by-side production trial was conducted for this article. The cover is an AI-generated editorial illustration, not a tested product conversion.
 
 [Explore Astria for fashion and ecommerce](https://www.astria.ai/ecommerce).
 

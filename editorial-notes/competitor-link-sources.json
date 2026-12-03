@@ -1,0 +1,360 @@
+{
+  "competitorDomains": [
+    "adobe.com",
+    "aiuta.com",
+    "artiso.ai",
+    "bielfor.com",
+    "botika.com",
+    "browzwear.com",
+    "caimera.ai",
+    "claid.ai",
+    "dressx.com",
+    "emilia.digital",
+    "fashionlab.tech",
+    "fashn.ai",
+    "fermat.app",
+    "figma.com",
+    "flora.ai",
+    "getayna.com",
+    "gopackshot.com",
+    "gotolstoy.com",
+    "graswald.ai",
+    "higgsfield.ai",
+    "jointellos.com",
+    "looklet.com",
+    "lumoo.com",
+    "magnific.com",
+    "medicalworkseg.com",
+    "modelia.ai",
+    "orbitvu.com",
+    "photorobot.com",
+    "photoroom.com",
+    "picjam.ai",
+    "picture-instruments.com",
+    "pixelz.com",
+    "pletor.ai",
+    "pouyaeti.com",
+    "raspberry.ai",
+    "rawshot.ai",
+    "rewarx.com",
+    "stytrix.com",
+    "thenewblack.ai",
+    "threekit.com",
+    "trypablo.com",
+    "uwear.ai",
+    "vntana.com",
+    "wearview.co",
+    "weavy.ai",
+    "weon.ai",
+    "weshop.ai"
+  ],
+  "externalListings": [
+    "https://aescripts.com/creator-max/",
+    "https://aescripts.com/nano-banana-generative-fill-for-photoshop/",
+    "https://www.linkedin.com/posts/nataliedegrootla_aifashion-creativedirection-lumoo-ugcPost-7435770051452088320-OarC/",
+    "https://www.youtube.com/@pouyaeti"
+  ],
+  "sourcesByArticle": {
+    "blog/ai-fashion-ecommerce-tools-2027.md": [
+      "https://botika.com/",
+      "https://claid.ai/",
+      "https://fashn.ai/",
+      "https://higgsfield.ai/mcp",
+      "https://lumoo.com/iris",
+      "https://modelia.ai/",
+      "https://www.caimera.ai/",
+      "https://www.linkedin.com/posts/nataliedegrootla_aifashion-creativedirection-lumoo-ugcPost-7435770051452088320-OarC/",
+      "https://www.photoroom.com/api/claude"
+    ],
+    "blog/ai-fashion-models.md": [
+      "https://docs.fashn.ai/"
+    ],
+    "blog/ai-product-photography-vs-studio.md": [
+      "https://gopackshot.com/services"
+    ],
+    "blog/astria-plugin-vs-photoshop-generative-fill.md": [
+      "https://blog.adobe.com/en/publish/2025/11/20/google-gemini-3-nano-banana-pro-firefly-photoshop",
+      "https://community.adobe.com/bug-reports-699/p-generated-images-violate-user-guidelines-667663",
+      "https://community.adobe.com/bug-reports-711/nano-banana-pro-in-photoshop-could-not-complete-your-request-because-of-a-program-error-works-intermittently-very-slow-fails-most-times-1550456",
+      "https://community.adobe.com/questions-712/why-is-the-quality-of-nano-banana-pro-generation-in-photoshop-significantly-worse-than-in-the-web-version-of-gemini-3-will-it-be-fixed-1551410",
+      "https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html",
+      "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html",
+      "https://helpx.adobe.com/legal/product-descriptions/adobe-firefly.html",
+      "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html",
+      "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-prompt-to-edit.html",
+      "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/use-reference-images-for-consistent-results.html",
+      "https://helpx.adobe.com/photoshop/desktop/generative-ai/frequently-asked-questions-about-generative-ai-features.html",
+      "https://helpx.adobe.com/photoshop/desktop/whats-new/photoshop-on-desktop-release-notes.html",
+      "https://www.adobe.com/ai/overview/generative-credits.html",
+      "https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/creative-cloud/adobe-partner-models-security-fact-sheet.pdf"
+    ],
+    "blog/astria-vs-aiuta-fashion-ai.md": [
+      "https://www.aiuta.com/aiuta-studio",
+      "https://www.aiuta.com/shopper-experience"
+    ],
+    "blog/astria-vs-artiso-fashion-ai.md": [
+      "https://www.artiso.ai/",
+      "https://www.artiso.ai/about-us",
+      "https://www.artiso.ai/news/artiso-pre-seed-round"
+    ],
+    "blog/astria-vs-ayna-fashion-ai.md": [
+      "https://www.getayna.com/pricing",
+      "https://www.getayna.com/resources/case-studies"
+    ],
+    "blog/astria-vs-botika-fashion-ai.md": [
+      "https://botika.com/pricing",
+      "https://botika.com/products/on-model",
+      "https://botika.com/resources/case-studies"
+    ],
+    "blog/astria-vs-browzwear-fashion-ai.md": [
+      "https://browzwear.com/products/v-stitcher"
+    ],
+    "blog/astria-vs-caimera-fashion-ai.md": [
+      "https://www.caimera.ai/case-study/adoreme",
+      "https://www.caimera.ai/case-study/agora",
+      "https://www.caimera.ai/case-study/blissclub",
+      "https://www.caimera.ai/case-study/floafers",
+      "https://www.caimera.ai/case-study/ioniswim",
+      "https://www.caimera.ai/case-study/maggie-the-label",
+      "https://www.caimera.ai/pricing"
+    ],
+    "blog/astria-vs-claid-fashion-ai.md": [
+      "https://claid.ai/api-products/ai-fashion-models",
+      "https://claid.ai/fashion",
+      "https://claid.ai/pricing",
+      "https://docs.claid.ai/ai-fashion-models-api/ai-fashion-models-i-o"
+    ],
+    "blog/astria-vs-creator-max-photoshop-plugin.md": [
+      "https://aescripts.com/creator-max/",
+      "https://bielfor.com/creator-max",
+      "https://bielfor.com/refund",
+      "https://bielfor.com/releases",
+      "https://exchange.adobe.com/apps/cc/16702550/creator-max"
+    ],
+    "blog/astria-vs-dressx-fashion-ai.md": [
+      "https://dressx.com/case-studies",
+      "https://dressx.com/news/how-dressx-mirror-is-transforming-virtual-try-on-in-physical-retail",
+      "https://dressx.com/product/ai-studio",
+      "https://dressx.com/product/ai-studio-smb",
+      "https://dressx.com/product/ai-try-on"
+    ],
+    "blog/astria-vs-emilia-fashion-ai.md": [
+      "https://ai.emilia.digital/en/about",
+      "https://ai.emilia.digital/pricing"
+    ],
+    "blog/astria-vs-eti-image-photoshop-plugin.md": [
+      "https://university.pouyaeti.com/eti-image-photoshop-plugin",
+      "https://www.youtube.com/@pouyaeti"
+    ],
+    "blog/astria-vs-fashionlab-fashion-ai.md": [
+      "https://fashionlab.tech/pricing"
+    ],
+    "blog/astria-vs-fashn-fashion-ai.md": [
+      "https://fashn.ai/pricing",
+      "https://fashn.ai/products/api",
+      "https://fashn.ai/products/app"
+    ],
+    "blog/astria-vs-fermat-fashion-ai.md": [
+      "https://www.fermat.app/",
+      "https://www.fermat.app/pricing",
+      "https://www.fermat.app/use-cases/photography"
+    ],
+    "blog/astria-vs-figma-weave-fashion-ai.md": [
+      "https://help.figma.com/hc/en-us/articles/35965787376919",
+      "https://weave.figma.com/",
+      "https://weave.figma.com/pricing",
+      "https://www.figma.com/blog/welcome-weavy-to-figma/",
+      "https://www.figma.com/solutions/figma-ai-tool-weave/"
+    ],
+    "blog/astria-vs-figma-weave-lookbook-launch.md": [
+      "https://help.weavy.ai/en/articles/12267755-tools",
+      "https://help.weavy.ai/en/articles/16202764-running-weave-tools-and-models-from-external-agents-mcp",
+      "https://help.weavy.ai/en/articles/16440592-figma-node",
+      "https://www.figma.com/blog/the-tldr-on-figma-weave/"
+    ],
+    "blog/astria-vs-flora-fashion-ai.md": [
+      "https://flora.ai/pricing",
+      "https://flora.ai/solution-fashion"
+    ],
+    "blog/astria-vs-graswald-fashion-ai.md": [
+      "https://www.graswald.ai/case-study/puma-uses-graswald-ai-to-localise-product-imagery-in-the-us-driving-relevance-and-conversion",
+      "https://www.graswald.ai/case-study/vaude-produces-on-model-imagery-in-hours",
+      "https://www.graswald.ai/pricing"
+    ],
+    "blog/astria-vs-higgsfield-fashion-ai.md": [
+      "https://higgsfield.ai/ai-product-photography",
+      "https://higgsfield.ai/canvas-intro",
+      "https://higgsfield.ai/creator-hub/case-studies/madonna-and-dolce-gabbana-with-sasha-kasiuha",
+      "https://higgsfield.ai/creator-hub/case-studies/sinecera-hybrid-production-higgsfield",
+      "https://higgsfield.ai/creator-hub/help-center/business/team-and-business-higgsfield",
+      "https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work",
+      "https://higgsfield.ai/creator-hub/help-center/plans/how-do-higgsfield-plans-work",
+      "https://higgsfield.ai/enterprise",
+      "https://higgsfield.ai/marketing-studio-intro",
+      "https://higgsfield.ai/soul-intro"
+    ],
+    "blog/astria-vs-looklet-fashion-ai.md": [
+      "https://www.looklet.com/case-study/saks-fifth-avenue/",
+      "https://www.looklet.com/looklet-pricing/"
+    ],
+    "blog/astria-vs-lumoo-fashion-ai.md": [
+      "https://lumoo.com/products/air"
+    ],
+    "blog/astria-vs-medicraft-nano-banana-generative-fill.md": [
+      "https://aescripts.com/nano-banana-generative-fill-for-photoshop/",
+      "https://exchange.adobe.com/apps/cc/7ca530ba/nano-banana-generative-fill-for-photoshop",
+      "https://unwarp.medicalworkseg.com/NanoBanana_readme.pdf"
+    ],
+    "blog/astria-vs-modelia-fashion-ai.md": [
+      "https://modelia.ai/",
+      "https://modelia.ai/integration-shopify",
+      "https://modelia.ai/outfit-generator",
+      "https://modelia.ai/pose-changer",
+      "https://modelia.ai/pricing"
+    ],
+    "blog/astria-vs-pablo-photoshop-plugin.md": [
+      "https://exchange.adobe.com/apps/cc/e5ace85b/pablo",
+      "https://trypablo.com",
+      "https://trypablo.com/blog",
+      "https://trypablo.com/pricing",
+      "https://trypablo.com/terms"
+    ],
+    "blog/astria-vs-photoroom-fashion-ai.md": [
+      "https://www.photoroom.com/",
+      "https://www.photoroom.com/api/pricing",
+      "https://www.photoroom.com/pricing",
+      "https://www.photoroom.com/tools/virtual-model"
+    ],
+    "blog/astria-vs-picjam-fashion-ai.md": [
+      "https://beta.picjam.ai/pricing-plans",
+      "https://www.picjam.ai/",
+      "https://www.picjam.ai/tools/listing-image-score"
+    ],
+    "blog/astria-vs-pixelz-fashion-ai.md": [
+      "https://www.pixelz.com/pricing/",
+      "https://www.pixelz.com/terms/"
+    ],
+    "blog/astria-vs-pletor-fashion-ai.md": [
+      "https://www.pletor.ai/pricing"
+    ],
+    "blog/astria-vs-raspberry-ai-fashion-lookbooks.md": [
+      "https://www.raspberry.ai/agency",
+      "https://www.raspberry.ai/help-docs/user-guide/boards/agents-overview",
+      "https://www.raspberry.ai/help-docs/user-guide/boards/boards-overview",
+      "https://www.raspberry.ai/help-docs/user-guide/on-body/batch-on-body-presentation-in-boards",
+      "https://www.raspberry.ai/products/ai-design-editor",
+      "https://www.raspberry.ai/products/ai-tech-packs",
+      "https://www.raspberry.ai/products/raspberry-overview"
+    ],
+    "blog/astria-vs-rawshot-fashion-ai.md": [
+      "https://rawshot.ai/pricing",
+      "https://rawshot.ai/solution/ai-fashion-photography"
+    ],
+    "blog/astria-vs-rewarx-fashion-ai.md": [
+      "https://www.rewarx.com/",
+      "https://www.rewarx.com/#pricing",
+      "https://www.rewarx.com/tools/model-studio.html",
+      "https://www.rewarx.com/tools/rewarx-api.html",
+      "https://www.rewarx.com/tools/virtual-model-try-on.html",
+      "https://www.rewarx.com/use-cases/fashion-apparel-photography.html"
+    ],
+    "blog/astria-vs-stytrix-fashion-ai.md": [
+      "https://www.stytrix.com/guide",
+      "https://www.stytrix.com/pricing"
+    ],
+    "blog/astria-vs-tellos-fashion-ai.md": [
+      "https://www.jointellos.com/brand-stories/inglot",
+      "https://www.jointellos.com/pricing"
+    ],
+    "blog/astria-vs-the-new-black-fashion-ai.md": [
+      "https://help.thenewblack.ai/create-ai-fashion-model-images-in-bulk",
+      "https://help.thenewblack.ai/how-do-i-invite-my-team",
+      "https://help.thenewblack.ai/how-to-make-a-lookbook",
+      "https://help.thenewblack.ai/make-a-tech-pack-from-a-photo-or-sketch",
+      "https://help.thenewblack.ai/what-if-a-result-has-issues-or-distortions",
+      "https://help.thenewblack.ai/what-is-the-ai-fashion-agent",
+      "https://help.thenewblack.ai/what-tools-are-in-the-new-black-ai"
+    ],
+    "blog/astria-vs-tolstoy-fashion-ai.md": [
+      "https://www.gotolstoy.com/pricing"
+    ],
+    "blog/astria-vs-uwear-fashion-ai.md": [
+      "https://uwear.ai/",
+      "https://uwear.ai/art-direction",
+      "https://uwear.ai/pricing",
+      "https://uwear.ai/qa-retries"
+    ],
+    "blog/astria-vs-wearview-fashion-ai.md": [
+      "https://www.wearview.co/",
+      "https://www.wearview.co/pricing"
+    ],
+    "blog/astria-vs-weon-fashion-ai.md": [
+      "https://weon.ai/blog/introducing-weon-studio",
+      "https://weon.ai/faq",
+      "https://weon.ai/pricing/weon-studio",
+      "https://weon.ai/products/weon-dressing-room",
+      "https://weon.ai/products/weon-fit",
+      "https://weon.ai/products/weon-studio"
+    ],
+    "blog/astria-vs-weshop-fashion-ai.md": [
+      "https://open.weshop.ai/authorization/apikey",
+      "https://www.weshop.ai/",
+      "https://www.weshop.ai/apps/aimodel",
+      "https://www.weshop.ai/apps/virtualtryon",
+      "https://www.weshop.ai/member"
+    ],
+    "blog/best-3d-packshot-services-ecommerce.md": [
+      "https://community.threekit.com/learn/platform-overview",
+      "https://gopackshot.com/services",
+      "https://orbitvu.com/industry/ecommerce",
+      "https://www.photorobot.com/gallery",
+      "https://www.photorobot.com/ghost-mannequins",
+      "https://www.vntana.com/products/3d-commerce/"
+    ],
+    "blog/best-nano-banana-photoshop-plugins.md": [
+      "https://aescripts.com/creator-max/",
+      "https://aescripts.com/nano-banana-generative-fill-for-photoshop/",
+      "https://blog.adobe.com/en/publish/2025/11/20/google-gemini-3-nano-banana-pro-firefly-photoshop",
+      "https://community.adobe.com/questions-712/why-is-the-quality-of-nano-banana-pro-generation-in-photoshop-significantly-worse-than-in-the-web-version-of-gemini-3-will-it-be-fixed-1551410",
+      "https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html",
+      "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html",
+      "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html",
+      "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-prompt-to-edit.html",
+      "https://higgsfield.ai/creator-hub/help-center/plans/how-do-higgsfield-plans-work",
+      "https://higgsfield.ai/plugins/photoshop",
+      "https://picture-instruments.com/products/index.php?id=90",
+      "https://trypablo.com",
+      "https://trypablo.com/pricing",
+      "https://university.pouyaeti.com/eti-image-photoshop-plugin",
+      "https://www.adobe.com/ai/overview/generative-credits.html",
+      "https://www.magnific.com/ai/docs/adobe-photoshop-plugin",
+      "https://www.magnific.com/plugins/photoshop",
+      "https://www.magnific.com/pricing"
+    ],
+    "blog/ghost-mannequin-alternative.md": [
+      "https://www.pixelz.com/blog/pixelz-creates-synthetic-models/",
+      "https://www.pixelz.com/invisible-ghost-mannequin-service/"
+    ],
+    "blog/lumoo-alternatives.md": [
+      "https://docs.fashn.ai/",
+      "https://fashn.ai/pricing",
+      "https://lumoo.com/products/air",
+      "https://www.wearview.co/pricing"
+    ],
+    "blog/nano-banana-photoshop-architecture.md": [
+      "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/use-reference-images-for-consistent-results.html"
+    ],
+    "blog/nano-banana-photoshop-guide.md": [
+      "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html"
+    ],
+    "blog/stytrix-alternatives.md": [
+      "https://browzwear.com/",
+      "https://browzwear.com/products",
+      "https://www.fermat.app/",
+      "https://www.fermat.app/pricing",
+      "https://www.stytrix.com/",
+      "https://www.stytrix.com/pricing",
+      "https://www.stytrix.com/tools"
+    ]
+  }
+}

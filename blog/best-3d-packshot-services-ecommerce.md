@@ -131,7 +131,7 @@ The trade-off is equally important. Astria infers views that the one input photo
 
 ## 2. GoPackshot: managed physical production
 
-GoPackshot is the closest match for a buyer who means, “Take our products and return ecommerce-ready assets.” Its [services page](https://gopackshot.com/services) describes packshot, model, ghost-mannequin and flat-lay photography; video and 360-degree content; product logistics; retouching; quality control; and delivery into brand systems.
+GoPackshot is the closest match for a buyer who means, “Take our products and return ecommerce-ready assets.” Its services page describes packshot, model, ghost-mannequin and flat-lay photography; video and 360-degree content; product logistics; retouching; quality control; and delivery into brand systems.
 
 The important word is **managed**. You ship physical inventory and buy an operating service, not a self-serve 3D application. That makes GoPackshot a credible choice when color, garment construction, marketplace rules, product handling, and accountability matter more than owning the capture line.
 
@@ -147,7 +147,7 @@ If the answers are “sequence,” “no,” and “no,” you are buying a phot
 
 ## 3. Orbitvu: bring automated capture in-house
 
-Orbitvu sells automated photography systems rather than operating as your outsourced packshot studio. Its [ecommerce product line](https://orbitvu.com/industry/ecommerce) covers stills, 360-degree images and video; its fashion positioning includes ghost mannequin, flat lay, on-figure work, and standardized footwear angles.
+Orbitvu sells automated photography systems rather than operating as your outsourced packshot studio. Its ecommerce product line covers stills, 360-degree images and video; its fashion positioning includes ghost mannequin, flat lay, on-figure work, and standardized footwear angles.
 
 This route changes the economics. Instead of paying a service per project or SKU, you own equipment, studio utilization, operators, styling, color management, maintenance, and workflow integration. The best candidate already has products moving through one facility and a team that can keep a capture recipe stable.
 
@@ -157,15 +157,15 @@ Choose Orbitvu when the problem is repeatable physical capture at sustained volu
 
 ## 4. PhotoRobot: automated capture with a wider output menu
 
-PhotoRobot also sells hardware and workflow software for in-house or studio operators. Its [public output gallery](https://www.photorobot.com/gallery) explicitly separates still images, 360 spins, “3D spins,” photogrammetry 3D models, and 360 video. That taxonomy is useful because it exposes how different outputs are often grouped under one marketing label.
+PhotoRobot also sells hardware and workflow software for in-house or studio operators. Its public output gallery explicitly separates still images, 360 spins, “3D spins,” photogrammetry 3D models, and 360 video. That taxonomy is useful because it exposes how different outputs are often grouped under one marketing label.
 
-For fashion, PhotoRobot sells [ghost-mannequin equipment](https://www.photorobot.com/ghost-mannequins) and describes workflows for stills, spins, and ecommerce 3D models. Those are **vendor-reported capabilities**. Ask to see an output from the same product class and material as yours: a matte sneaker is not evidence for patent leather; a rigid bag is not evidence for a soft dress.
+For fashion, PhotoRobot sells ghost-mannequin equipment and describes workflows for stills, spins, and ecommerce 3D models. Those are **vendor-reported capabilities**. Ask to see an output from the same product class and material as yours: a matte sneaker is not evidence for patent leather; a rigid bag is not evidence for a soft dress.
 
 PhotoRobot is the more relevant shortlist entry when you want a configurable automated studio and may need several capture modes. The procurement risk is complexity: a system that can produce five asset types still needs five acceptance standards.
 
 ## 5. Threekit: true 3D, configuration, and AR
 
-Threekit belongs in the shortlist only when the buying problem is interactive 3D rather than photography. Its [platform overview](https://community.threekit.com/learn/platform-overview) distinguishes virtual photography, WebGL-based interactive 3D, and augmented reality. Its platform can create glTF and USDZ variants for web AR and supports configurable products whose visual state changes with selected options.
+Threekit belongs in the shortlist only when the buying problem is interactive 3D rather than photography. Its platform overview distinguishes virtual photography, WebGL-based interactive 3D, and augmented reality. Its platform can create glTF and USDZ variants for web AR and supports configurable products whose visual state changes with selected options.
 
 That is a materially different deliverable. The shopper can interact with geometry and materials, and the same product definition can support many configurations. It is especially relevant to customizable bags, footwear, jewelry, furniture, equipment, or other structured products where options and spatial understanding affect purchase.
 
@@ -175,7 +175,7 @@ For a single non-configurable garment, this can be more system than the buying q
 
 ## 6. VNTANA: optimize and distribute models you already have
 
-VNTANA is best understood as a 3D asset pipeline. Its [3D commerce page](https://www.vntana.com/products/3d-commerce/) describes taking existing CAD or 3D files, optimizing them, and distributing web-ready 3D and AR assets to commerce channels.
+VNTANA is best understood as a 3D asset pipeline. Its 3D commerce page describes taking existing CAD or 3D files, optimizing them, and distributing web-ready 3D and AR assets to commerce channels.
 
 That is valuable when product development already produces usable 3D assets. It is not the same as shipping a garment to a photography studio. Ask whether model creation or cleanup is included in your scope, because “upload your 3D file” assumes the most expensive input may already exist.
 
@@ -244,6 +244,6 @@ A comparable quote should name the source inputs, output files, number of views 
 
 ## Sources and methodology
 
-This comparison uses public first-party material from [Astria](https://www.astria.ai/w/3d-packshots), [GoPackshot](https://gopackshot.com/services), [Orbitvu](https://orbitvu.com/industry/ecommerce), [PhotoRobot](https://www.photorobot.com/gallery), [Threekit](https://community.threekit.com/learn/platform-overview), [VNTANA](https://www.vntana.com/products/3d-commerce/), and [Shopify](https://help.shopify.com/en/manual/products/product-media/expert-3d-model). We did not accept vendor conversion, capacity, or efficiency claims as independent evidence. Astria’s output, workflow, timing, and price statements are also first-party claims and are labeled accordingly. Availability, integrations, pricing, and technical limits change; confirm them in a written scope and test the hardest products in your catalog.
+This comparison uses public first-party material from [Astria](https://www.astria.ai/w/3d-packshots), GoPackshot, Orbitvu, PhotoRobot, Threekit, VNTANA, and [Shopify](https://help.shopify.com/en/manual/products/product-media/expert-3d-model). We did not accept vendor conversion, capacity, or efficiency claims as independent evidence. Astria’s output, workflow, timing, and price statements are also first-party claims and are labeled accordingly. Availability, integrations, pricing, and technical limits change; confirm them in a written scope and test the hardest products in your catalog.
 
 [Create an Astria 3D ghost packshot](https://www.astria.ai/w/3d-packshots).

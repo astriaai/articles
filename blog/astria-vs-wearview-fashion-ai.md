@@ -32,7 +32,7 @@ export const faqSchema = {
       "name": "Where can I check WearView generation rates?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use the WearView pricing page at https://www.wearview.co/pricing for current rates for your intended workflow and resolution."
+        "text": "Use WearView’s published pricing for current rates for your intended workflow and resolution."
       }
     },
     {
@@ -78,7 +78,7 @@ WearView starts with garment-to-model photography and extends into poses, video,
 
 ## Where to check current pricing
 
-For current rates, credit allowances, billing terms, and plan features, use [WearView pricing](https://www.wearview.co/pricing) and [Astria pricing](https://www.astria.ai/pricing).
+For current rates, credit allowances, billing terms, and plan features, use WearView pricing and [Astria pricing](https://www.astria.ai/pricing).
 
 Compare the same collection, output settings, additional attempts, review time, and approved deliverables. Use the [cost-per-SKU worksheet](./product-photography-cost-per-sku.md) with the rates from those pages.
 
@@ -94,7 +94,7 @@ Compare the same collection, output settings, additional attempts, review time, 
 
 ## WearView review: more than a product-page tool
 
-WearView's [homepage](https://www.wearview.co/) lists virtual try-on, product-to-model, consistent models, pose control, ghost mannequin, model swap, and video. It explicitly presents lookbook and brand-campaign use cases. Include those outputs when comparing it with Astria.
+WearView's homepage lists virtual try-on, product-to-model, consistent models, pose control, ghost mannequin, model swap, and video. It explicitly presents lookbook and brand-campaign use cases. Include those outputs when comparing it with Astria.
 
 Our assessment: this is a relevant shortlist for an apparel team whose first task is putting real garments on models. A broader use-case list still needs testing. A lookbook requires a sequence and a consistent point of view; a set of attractive pose variations does not establish either.
 
@@ -140,7 +140,7 @@ Yes. WearView explicitly advertises both uses. Test a complete set for garment f
 
 ### Where can I check WearView generation rates?
 
-Use [WearView pricing](https://www.wearview.co/pricing) for current rates for your intended workflow and resolution.
+Use WearView pricing for current rates for your intended workflow and resolution.
 
 ### Is Astria cheaper than WearView?
 
@@ -150,6 +150,6 @@ This review does not establish that. Price identical approved deliverables, incl
 
 Reviewed September 5, 2026. This is an Astria-authored review of public product documentation and pricing, not an independent customer review or a controlled image-quality benchmark. The recommendations are our assessment of workflow fit; vendor examples do not establish results for your garments.
 
-Primary sources checked: [WearView pricing](https://www.wearview.co/pricing), [WearView homepage](https://www.wearview.co/), [Astria fashion offering](https://www.astria.ai/ecommerce), and [Astria lookbook gallery](https://www.astria.ai/gallery/workspaces). Prices, credit selectors, rollover conditions, and product scope can change.
+Primary sources checked: WearView pricing, WearView homepage, [Astria fashion offering](https://www.astria.ai/ecommerce), and [Astria lookbook gallery](https://www.astria.ai/gallery/workspaces). Prices, credit selectors, rollover conditions, and product scope can change.
 
 [Explore Astria for fashion and ecommerce](https://www.astria.ai/ecommerce).

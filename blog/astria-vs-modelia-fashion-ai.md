@@ -88,11 +88,11 @@ These entries map an evaluation. They do not establish a fidelity or speed advan
 
 ## Modelia review: outfit assembly and pose variation
 
-Modelia's [platform](https://modelia.ai/) presents flatlay-to-model, mannequin-to-model, outfit creation, video and accessory tools. Its [Outfit Generator](https://modelia.ai/outfit-generator) describes combining tops, bottoms and accessories with model customization and different backgrounds.
+Modelia's platform presents flatlay-to-model, mannequin-to-model, outfit creation, video and accessory tools. Its Outfit Generator describes combining tops, bottoms and accessories with model customization and different backgrounds.
 
-The [Pose Changer](https://modelia.ai/pose-changer) starts from an image and a selected or described pose. Modelia says it aims to preserve identity and styling while changing the pose or camera perspective. Treat that as a feature to test with your collection, especially where the new view reveals details hidden in the original.
+The Pose Changer starts from an image and a selected or described pose. Modelia says it aims to preserve identity and styling while changing the pose or camera perspective. Treat that as a feature to test with your collection, especially where the new view reveals details hidden in the original.
 
-Modelia also publishes a [Shopify integration](https://modelia.ai/integration-shopify) for generating image sets and video reels from product photos, publishing to product pages, and reusing saved models. Store delivery belongs in the evaluation alongside styling. We have reviewed that published workflow, not tested the app or its publishing behavior.
+Modelia also publishes a Shopify integration for generating image sets and video reels from product photos, publishing to product pages, and reusing saved models. Store delivery belongs in the evaluation alongside styling. We have reviewed that published workflow, not tested the app or its publishing behavior.
 
 For an ecommerce stylist, those workflows fit an immediate need: show a coordinated look, then build useful variations. The harder question is whether every product remains a faithful representation through the sequence.
 
@@ -137,7 +137,7 @@ If both pass, compare the work needed for the second outfit and later product re
 
 ## Pricing and the cost of revisions
 
-Check [Modelia pricing](https://modelia.ai/pricing) and [Astria pricing](https://www.astria.ai/pricing). Scope the intended images, video, resolution and production access directly with the vendor where needed.
+Check Modelia pricing and [Astria pricing](https://www.astria.ai/pricing). Scope the intended images, video, resolution and production access directly with the vendor where needed.
 
 Estimate a complete styled set, including pose retries, accessory corrections and human review. Use accepted looks and accepted SKU coverage as the denominator. An output that omits a required bag is not a completed look merely because the rest of the outfit passes.
 
@@ -182,6 +182,6 @@ No. A coherent overall look can conceal a wrong accessory, altered fastening or 
 
 Reviewed December 3, 2026. Vendor capabilities above are published claims; the pilot instructions are our assessment of what a buyer should test. The Astria illustration is an existing synthetic fixture, not a customer result or a competitor output. No measured speed, conversion or fidelity winner is claimed.
 
-Primary sources: [Modelia platform](https://modelia.ai/), [Modelia Outfit Generator](https://modelia.ai/outfit-generator), [Modelia Pose Changer](https://modelia.ai/pose-changer), [Modelia Shopify integration](https://modelia.ai/integration-shopify), [Modelia pricing](https://modelia.ai/pricing), [Astria fashion offering](https://www.astria.ai/ecommerce), [Astria brand workspaces](https://www.astria.ai/gallery/workspaces). Feature scope and access can change; recheck the linked vendor pages before buying.
+For Astria’s workflows and examples, see the [Astria fashion offering](https://www.astria.ai/ecommerce) and [Astria brand workspaces](https://www.astria.ai/gallery/workspaces).
 
 For the wider shortlist, see [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md).

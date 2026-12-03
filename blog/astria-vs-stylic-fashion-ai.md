@@ -145,7 +145,7 @@ The Stylic era made sense: cheap listing images, generated fast, good enough for
 
 With Astria, the stylist sets casting, styling, lighting, crop, and format once, the founder approves it, and the 70 styles run against that treatment imported from Shopify or Google Drive. The lookbook and campaign come from the same direction. The crop change is a single edit applied everywhere. And the stylist's judgment is now an asset the brand keeps.
 
-## The differences that matter most
+## Time to first image, casting and repeatable styling {#the-differences-that-matter-most}
 
 ### Time to first image — winner: Stylic
 
@@ -175,7 +175,7 @@ Stylic reads as a single-operator tool in the material reviewed. Astria's brand 
 
 Bulk and catalogue photoshoot modes handle volume, and the plans are sized for listing throughput rather than for a season with revisions. Astria treats the collection as the unit of work and prices to usage—pay for what you create. This article makes no claim that Astria is cheaper; at these tiers Stylic plainly costs less per month. The question is what the money buys: listing images, or a production capability that carries a brand's direction across a collection.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 After a year on Stylic, a seller has a large set of listing images. After a year on Astria, a brand has the images plus the casting, references, templates, and approvals that produced them—and the stylist's eye is still in the building.
 
@@ -194,7 +194,7 @@ After a year on Stylic, a seller has a large set of listing images. After a year
 - One approved creative direction must carry across catalog, lookbook, campaign, social, and motion.
 - Review should happen on a shared canvas with the people who own the look.
 
-## The bottom line
+## When to choose Astria or Stylic {#the-bottom-line}
 
 For fashion brands, Astria is the stronger choice by a wide margin: it captures creative direction instead of substituting for it, covers the channels a brand actually sells through, and keeps the collection consistent as it grows. Stylic is a cheap, fast listing-image tool, and for a marketplace seller that is a perfectly reasonable thing to buy.
 

@@ -47,7 +47,7 @@ export const faqSchema = {
       name: "How does the credit model behave at collection scale?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Check https://ai.emilia.digital/pricing for current credit rates and allowances, and https://www.astria.ai/pricing for Astria rates. Include the resolution you need and rejected attempts in the collection budget.",
+        text: "Check Emilia’s published pricing for current credit rates and allowances, and https://www.astria.ai/pricing for Astria rates. Include the resolution you need and rejected attempts in the collection budget.",
       },
     },
     {
@@ -144,13 +144,13 @@ Astria's public materials name fashion brands including Ronny Kobo, Nununu, Gant
 
 Consider a womenswear label with 60 styles going live, needing four images per style at 4K, plus campaign assets and social crops. The team evaluates Emilia against that complete brief.
 
-The first week goes well. The editor is pleasant, packshots and lifestyle scenes look good, and the store import saves real time. Then two constraints arrive together. Casting: the brand wants three recurring models for different segments of the line, so it needs to check that the plan supports its casting requirements. Credits: use [current Emilia pricing](https://ai.emilia.digital/pricing) to budget for every required image and rejected attempt.
+The first week goes well. The editor is pleasant, packshots and lifestyle scenes look good, and the store import saves real time. Then two constraints arrive together. Casting: the brand wants three recurring models for different segments of the line, so it needs to check that the plan supports its casting requirements. Credits: use current Emilia pricing to budget for every required image and rejected attempt.
 
 Then the campaign brief lands. Style presets and trend-inspired scenes applied to a product shot are a starting point rather than a brand's campaign, and a lookbook has to express the collection's direction, not a single product's. Motion for social is not something we could verify the product does at all.
 
 With Astria, casting is a library the brand builds and keeps, the 60 styles run against one approved treatment, the campaign and editorial frames come from that same direction, and motion animates stills that already passed review. Nothing in the season is rationed by a plan tier.
 
-## The differences that matter most
+## Image editing, casting and saved shoot settings {#the-differences-that-matter-most}
 
 ### Hands-on image editing — winner: Emilia AI Studio
 
@@ -162,7 +162,7 @@ A product serving food, furniture, and apparel optimizes for what they share: a 
 
 ### Casting that scales with the collection — winner: Astria
 
-This is the sharpest structural difference. Emilia makes custom-presenter access depend on the plan; check [current Emilia pricing](https://ai.emilia.digital/pricing). For a seller shooting one product line that is generous. For a fashion brand, casting is not a feature allowance: a womenswear line, a kids range, and an extended-size offer are three casting requirements before anyone discusses campaigns. Astria treats casting as a reusable library, alongside locations, poses, and brand references that accumulate season over season.
+This is the sharpest structural difference. Emilia makes custom-presenter access depend on the plan; check current Emilia pricing. For a seller shooting one product line that is generous. For a fashion brand, casting is not a feature allowance: a womenswear line, a kids range, and an extended-size offer are three casting requirements before anyone discusses campaigns. Astria treats casting as a reusable library, alongside locations, poses, and brand references that accumulate season over season.
 
 ### What survives between sessions — winner: Astria
 
@@ -178,9 +178,9 @@ Emilia's higher tiers are pitched at teams, but we found no shared review canvas
 
 ### Collection scale and commercial fit — winner: Astria
 
-Check [Emilia pricing](https://ai.emilia.digital/pricing) and [Astria pricing](https://www.astria.ai/pricing) for current rates and plan features. Model a full collection, including rework, collaborators, and every channel, before comparing costs.
+Check Emilia pricing and [Astria pricing](https://www.astria.ai/pricing) for current rates and plan features. Model a full collection, including rework, collaborators, and every channel, before comparing costs.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate in a workspace shared by the whole production, and next season starts from them. In Emilia, what accumulates is a library of generated images in project folders, plus a plan-capped set of presenters and styles — not the approved direction that produced them.
 
@@ -199,7 +199,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate in a 
 - Your photographer, stylist, or agency should work inside the brand workspace.
 - You want a real lookbook and a real campaign, not style presets applied to product shots.
 
-## The bottom line
+## When to choose Astria or Emilia AI Studio {#the-bottom-line}
 
 For fashion brands, Astria is the stronger choice: it is built for how a collection is cast, directed, and produced, and nothing about the season is rationed by a plan tier. Emilia AI Studio is a well-made, genuinely broad ecommerce product studio with an unusually good editor — a sensible pick for a small seller whose shelf holds more than clothes.
 
@@ -223,7 +223,7 @@ Not necessarily. Emilia lists a Lookbook tool inside its product studio, but we 
 
 ### How does the credit model behave at collection scale?
 
-Check [Emilia pricing](https://ai.emilia.digital/pricing) for current credit rates and allowances, and [Astria pricing](https://www.astria.ai/pricing) for Astria rates. Include the resolution you need and rejected attempts in the collection budget.
+Check Emilia pricing for current credit rates and allowances, and [Astria pricing](https://www.astria.ai/pricing) for Astria rates. Include the resolution you need and rejected attempts in the collection budget.
 
 ### Is Astria better than Emilia AI Studio for fashion brands?
 
@@ -235,7 +235,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information first reviewed on August 14, 2026 and re-checked on December 3, 2026. Key sources include Emilia AI Studio's homepage and studio interface describing its output styles, category libraries, catalog import, and editor operations, its FAQ, its [about page](https://ai.emilia.digital/en/about) with company background and published statistics, and its [pricing page](https://ai.emilia.digital/pricing) covering credit tiers, per-resolution credit costs, and the custom presenter, custom style, and image-history terms on each plan, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information first reviewed on August 14, 2026 and re-checked on December 3, 2026. Key sources include Emilia AI Studio's homepage and studio interface describing its output styles, category libraries, catalog import, and editor operations, its FAQ, its about page with company background and published statistics, and its pricing page covering credit tiers, per-resolution credit costs, and the custom presenter, custom style, and image-history terms on each plan, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, credit costs, plan entitlements, and product scope can change, and we could not verify video generation or inspect the Lookbook tool without an account in the material reviewed. Confirm current terms and test representative garments before making a production decision.
 

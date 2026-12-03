@@ -107,7 +107,7 @@ We used six B2B buying questions: which stage of the funnel each product serves,
 | Motion | Video and UGC output within credit allowances | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Review experience | Marketing workflow and versioning | Multiplayer canvas with named cursors and live voice over the actual looks | **Astria** |
 | Collection scale | Credit allowances sized for ad output | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | [See current Pletor pricing](https://www.pletor.ai/pricing) | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Commercial model for brands | See current Pletor pricing | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Ad variant production at campaign pace | Purpose-built: one campaign into every version it needs | Not the product's focus | **Pletor** |
 | Best fit | Marketing and growth teams producing high ad variant volume | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A capable ad-production engine | The stronger platform for professional fashion production | **Astria** |
@@ -118,7 +118,7 @@ Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 Pletor's framing is deliberate: production infrastructure, not a generative toy. It orchestrates third-party image, video, and language models alongside brand context and marketing intelligence, so a team can produce product imagery from a catalog, performance ads at campaign pace, and AI-generated UGC. The clearest statement of intent is its promise to turn one campaign into every version it needs to be: languages, formats, markets, seasons.
 
-Use [Pletor pricing](https://www.pletor.ai/pricing) for current plans, credit allowances, rollover, and team access. For Astria rates and terms, see [Astria pricing](https://www.astria.ai/pricing).
+Use Pletor pricing for current plans, credit allowances, rollover, and team access. For Astria rates and terms, see [Astria pricing](https://www.astria.ai/pricing).
 
 Its published references—agency leaders, a creative director, a global consumer electronics brand—describe marketing organizations rather than fashion brands. That is consistent with the positioning. Pletor is not claiming to be a fashion product, and a fair comparison should not pretend otherwise.
 
@@ -142,7 +142,7 @@ Pletor is excellent at one third of this, and it is the third that comes last. V
 
 Astria produces the source. Casting, styling, lighting, crop, and format get approved once and applied across the 90 pieces imported from Shopify or Google Drive; the lookbook and campaign frames come from the same treatment; motion extends approved stills. The growth team then has something worth versioning—and can version it in Pletor, or anywhere else, without conflict.
 
-## The differences that matter most
+## Ad variations, casting and reusable campaign styling {#the-differences-that-matter-most}
 
 ### Ad variant production at campaign pace — winner: Pletor
 
@@ -156,7 +156,7 @@ A general marketing engine has no opinion about drape, casting conventions, or h
 
 Pletor generates people as part of an output. Astria treats casting as a production asset: a reusable library across ages and body types, including children and extended-size casting, that persists between seasons and stays consistent across a collection.
 
-### Where the creative decision lives — winner: Astria
+### Saving an approved look for the next product — winner: Astria {#where-the-creative-decision-lives--winner-astria}
 
 Feeding brand context into an orchestration system produces outputs that are approximately on-brand. Storing an approved treatment produces outputs that are consistent because consistency is the object being stored, not an instruction repeated per asset.
 
@@ -166,13 +166,13 @@ Pletor's collaboration model is generous on access—unlimited team invites—an
 
 ### Collection scale — winner: Astria
 
-Pletor's credit tiers are sized around ad and campaign output, which suits variant volume and is a different shape from a catalog run; see [Pletor pricing](https://www.pletor.ai/pricing) for current allowances. Astria imports the whole SKU set and runs it against the approved treatment, then extends into campaign, editorial, social, and motion.
+Pletor's credit tiers are sized around ad and campaign output, which suits variant volume and is a different shape from a catalog run; see Pletor pricing for current allowances. Astria imports the whole SKU set and runs it against the approved treatment, then extends into campaign, editorial, social, and motion.
 
 ### Commercial model for brands — winner: Astria
 
 Credit tiers with limited rollover are a sensible fit for campaign bursts and an awkward one for a season's production, where volume is predictable but revision-heavy and the unit that matters is a finished collection rather than a variant count. Astria's brand pricing is scoped to usage—pay for what you create. No claim is made here that Astria is cheaper; the two meters measure different work. Model a full collection, including rework, before comparing.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate, and next season starts from them. In Pletor, what accumulates is a library of campaign variants — valuable while the campaign runs, and superseded when the next one starts.
 
@@ -191,7 +191,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate, and 
 - Your photographer, studio, and agency should work in the same brand workspace.
 - Review should happen on a shared canvas with voice, not in a marketing workflow tool.
 
-## The bottom line
+## When to choose Astria or Pletor {#the-bottom-line}
 
 These two are complementary far more than they are competitive, and the honest advice is to be clear about which problem you have. If you cannot produce enough ad variants, Pletor solves that well. If your ads are constrained by not having enough good source imagery of your own collection, a versioning engine will not help — and Astria is the stronger choice.
 
@@ -227,7 +227,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information reviewed on December 3, 2026. Key sources include Pletor's homepage describing its orchestration approach, supported models, and marketing use cases, its published customer references, and its [pricing page](https://www.pletor.ai/pricing) covering credit tiers, rollover, and team access, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information reviewed on December 3, 2026. Key sources include Pletor's homepage describing its orchestration approach, supported models, and marketing use cases, its published customer references, and its pricing page covering credit tiers, rollover, and team access, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, credit allowances, model availability, and product scope can change. Confirm current terms and test representative garments before making a production decision.
 
