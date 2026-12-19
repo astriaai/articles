@@ -46,6 +46,8 @@ competitor pricing and feature scope move fastest.
 
 | Article | Primary query | Published | Last fact check | Volatile | Next review | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
+| seedance-2-6-fashion-video | Seedance 2.6 vs Muse Video 2 vs HappyWan | 2026-12-19 | 2026-12-19 | F M | 2027-01-18 | models |
+| muse-video-2-muse-image-2-fashion | Muse Video 2 and Muse Image 2 for fashion | 2026-12-18 | 2026-12-19 | F M S | 2027-01-18 | models |
 | astria-vs-raspberry-ai-fashion-lookbooks | Astria vs Raspberry AI for fashion lookbooks | 2026-11-30 | 2026-12-03 | F M | 2027-01-02 | comparisons |
 | astria-vs-the-new-black-fashion-ai | Astria vs The New Black | 2026-12-01 | 2026-12-03 | F M | 2027-01-02 | comparisons |
 | astria-vs-figma-weave-lookbook-launch | Astria vs Figma Weave for lookbooks | 2026-12-02 | 2026-12-03 | F M | 2027-01-02 | comparisons |
