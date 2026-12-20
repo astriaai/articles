@@ -1,229 +1,129 @@
 ---
-title: "Astria vs Tellos (2026): Which Is Better for Fashion Brands?"
-description: "Astria vs Tellos for fashion brands: compare AI fashion video, shoppable storefront content, art direction, catalog production, collaboration, and scale."
+title: "Astria vs Tellos (2026) for AI Fashion Lookbooks and Video"
+description: "Compare Astria and Tellos for fashion lookbooks, from flat lays to finished images. See Lynx correct a pocket label and test how a team adds a new colorway."
 slug: astria-vs-tellos-fashion-ai
 date: 2026-08-04
 hide_table_of_contents: true
-image: /img/covers/astria-vs-tellos-fashion-ai.webp
+image: /img/lynx/tidal-index/sofa-after.webp
 authors: [astria]
 tags: [comparisons]
 keywords:
   - Astria vs Tellos
   - Tellos alternative
+  - AI lookbook generator
+  - AI fashion photography
   - AI fashion video generator
-  - AI fashion photo and video studio
 ---
 
-export const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Is Tellos an Astria alternative?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes, for AI fashion photo and video generation. They diverge on what happens around the asset: Tellos optimizes publishing video to the storefront and social, while Astria runs a brand's creative direction across a collection and every format it needs.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Which is better for AI fashion video?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Tellos is built video-first, integrates with Shopify, and aims its clips at product pages, ads, and campaigns. Astria carries an already-approved still into motion using a choice of current video options, so the campaign's casting and styling survive into the clip.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do brand-trained AI models solve consistency?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "They help with look, not with process. A trained model reproduces a visual style; it does not carry the casting, styling, crop, format, approvals, and handoff that keep a collection consistent across contributors and channels.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How do Astria and Tellos pricing models compare?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Tellos sells a monthly generation balance for its studio and prices shoppable video by storefront traffic tier. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is Astria better than Tellos for fashion brands?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "For brands producing on-brand imagery and motion across a collection and its channels, yes. Brands whose main goal is adding shoppable video to a Shopify storefront should evaluate Tellos for that specific job.",
-      },
-    },
-  ],
-};
+import ImageModelComparison from '@site/src/components/ImageModelComparison';
 
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}
-/>
+Your creative director loves the group shot. Then the merchandiser zooms in. The tiny label on the cargo trousers spells the brand name wrong, and a second colorway is due tomorrow. Can the team fix the label and give the new pair the same look?
 
-Tellos comes at AI fashion content from the storefront: product video for Shopify product pages, ads, and campaigns, photo generation alongside it, and a shoppable video layer with real conversion evidence behind it. Astria comes at it from the studio: a workspace where a brand's casting, styling, and art direction become a reusable system that produces the collection and everything downstream of it.
+**We recommend Astria for teams producing a lookbook together.** Its proprietary Lynx model can correct invented product details from reference photos. The photographer and creative director can save the approved setup in a shared workspace, then a teammate can use Astria Agent to carry it into the next shoot.
 
-**The short answer:** Astria is the clear overall winner for fashion brands building a durable visual production capability. Choose Tellos when the priority is getting shoppable video onto a Shopify storefront and social feeds quickly.
+**Tellos is a strong choice for brands turning flat lays into on-model photos, lookbooks and shoppable video.** Its custom brand models and batch tools are especially useful when the same catalog needs both stills and clips for a storefront.
 
 <!-- truncate -->
 
-<aside className="astria-article-cta" aria-label="Start creating with Astria">
-  <div className="astria-article-cta__mark">
-    <img src="/articles/img/logo@2x.webp" alt="" />
-  </div>
-  <p className="astria-article-cta__eyebrow">Fashion production workspace</p>
-  <h2 className="astria-article-cta__title">Create your next campaign with Astria</h2>
-  <p className="astria-article-cta__copy">Generate fashion visuals from your products, or start with a production-ready template.</p>
+## Astria and Tellos for a seasonal collection {#quick-verdict-astria-vs-tellos}
+
+| Production task | Tellos | Astria |
+| --- | --- | --- |
+| Set the look | Choose a model and setting in AI Lookbook Generator. Train a custom model on the brand’s visual style. | Save casting, lighting, pose, crop and product references in a reusable shot template. |
+| Check the garment | Tellos recommends comparing labels, stitching and hardware with the sample. | Enable Lynx to refine small details against the reference, then inspect the result. |
+| Refine the face | Choose or swap the model. Tellos’s realism guide covers skin texture and expression. | Use face inpainting to refine skin texture or restore likeness from a person reference. |
+| Repeat the shoot | Generate a batch from product photos with consistent casting and backgrounds. | Run ecommerce and fashion Skills with the native Astria Agent or connect an assistant through MCP. |
+| Review the collection | Tellos’s lookbook guide suggests PDF or Figma review for the layout. | Compare shots on the shared Board and discuss revisions in a workspace chat or by voice. |
+| Make a clip | Animate a product or on-model photo and offer shopping directly in the video. | Choose a video model and use the approved lookbook still as the starting frame. |
+
+Reviewed December 17, 2026. Astria publishes this comparison. We reviewed public product materials and Astria’s model catalog. We did not run a matched image-quality test against Tellos.
+
+## How Tellos turns product photos into a lookbook
+
+Tellos accepts flat lays, mannequin shots and hanger photos. Its AI Lookbook Generator recommends supplying front and back views and keeping one model and background style across a series. A brand can also train a private model on its styling, palette and lighting. That gives a studio a practical starting point for a seasonal catalog.
+
+The same product photos can feed AI Photo Studio, packshots and video. For example, a buyer might want to see how a jacket opens over a shirt. Tellos lets the team describe that movement and generate a clip from a still. Its shoppable video tools let a customer buy from the clip on a Shopify product or collection page.
+
+## How Astria Lynx corrects a hallucinated label {#the-differences-that-matter-most}
+
+In this Astria shoot for the fictional Tidal Index collection, look at the cream trousers on the left. The label takes up a tiny fraction of the frame. Even so, a buyer can read it when they zoom in.
+
+<figure style={{margin: '1.5rem 0'}} data-source-reference="/articles/img/lynx/tidal-index/signal-hoodie.webp /articles/img/lynx/tidal-index/signal-cargo.webp /articles/img/lynx/tidal-index/current-sweatshirt.webp /articles/img/lynx/tidal-index/current-trousers.webp /articles/img/lynx/tidal-index/breakwater-tee.webp /articles/img/lynx/tidal-index/breakwater-jeans.webp">
+  <img loading="lazy" src="/articles/img/lynx/tidal-index/sofa-after.webp" width="2400" height="1792" style={{display: 'block', width: '100%', height: 'auto'}} alt="Three models on a leather sofa. The model at left wears cream cargo trousers with a rust label on the thigh pocket." />
+  <figcaption>Astria generated this group shot from six garment references. The crops below show the same pocket before and after Lynx.</figcaption>
+</figure>
+
+<ImageModelComparison
+  title="The lettering on the cargo pocket"
+  description="Compare the two lines of type and the wave on the reference with the angled label in the finished shot."
+  aspectRatio="6 / 7"
+  reference={{label: 'Garment reference', src: '/articles/img/lynx/tidal-index/source-cargo.webp', alt: 'Rust label reading COAST UNIT and STUDY 027 above a double wave'}}
+  items={[
+    {label: 'Before Lynx', src: '/articles/img/lynx/tidal-index/sofa-cargo-before.webp', alt: 'The generated pocket has garbled white text on the label'},
+    {label: 'After Lynx', src: '/articles/img/lynx/tidal-index/sofa-cargo-after.webp', alt: 'The angled label reads COAST UNIT and STUDY 027 with the wave beneath'},
+  ]}
+/>
+
+The first image has the right pocket and a convincing patch, but the AI invented the lettering. [Astria Lynx](./lynx-product-details.md) used the product reference to restore **COAST UNIT** and **STUDY 027** along with the wave underneath. Both crops come from one Astria generation.
+
+Enable Lynx in Advanced options before generating. Give it a clear view of the label, logo or print. Check the spelling, placement and stitching against the original at delivery size. If the reference hides the mark, get a better angle first.
+
+## Face inpainting for natural skin and consistent casting
+
+A model can look right in the full spread and have unnaturally smooth skin in a portrait crop. Astria’s [Inpaint Faces](./inpaint-faces.md) adds a separate post-processing pass. Use **Normal** for natural facial detail, **Strong** for more pronounced texture or **Identity** when the face has drifted from the supplied person reference.
+
+For a close-up, have the photographer compare the eyes, mouth and jawline with the casting reference. Check that the skin still fits the lighting and that the expression works alongside the other looks.
+
+## How a teammate adds the next colorway {#where-the-creative-decision-lives--winner-astria}
+
+The photographer saves the camera angle and lighting in a [lookbook template](./create-lookbook-template-astria.md). The creative director chooses the crop and styling. In Astria’s [collaborative workspace](./collaborative-ai-studio.md), the team can keep the product photos, template and selected images together, review them on the Board and discuss changes in a shared Agent chat.
+
+When the olive trousers arrive, a teammate can give the **native Astria Agent** a brief like this.
+
+> Use the approved seated look and the olive cargo references. Keep the cast, framing and light. Show me one proof with the pocket label visible. Wait for my approval before making the other views.
+
+Astria’s **ecommerce and fashion Skills** give the agent reusable instructions. Start with **Create Lookbook** to organize the shoot. Once the team agrees on a process, [save a brand Skill](./create-reusable-astria-skill.md) that asks for a label close-up, checks the shot list and pauses for review. The template records how the shot should look. The Skill tells the agent how to run the job.
+
+Teams working in [Codex](./create-lookbooks-with-codex.md) or [Claude Code](./create-lookbooks-with-claude-code.md) can connect to Astria through the [Model Context Protocol (MCP)](https://www.astria.ai/mcp). That lets an assistant use Astria tools while the producer works from local product folders.
+
+## Choosing image and video models for the same shoot {#compounding-production-value--winner-astria}
+
+Both platforms bring several AI models together. Tellos describes how it combines image and video engines in its studio. Astria lets the team choose across its model catalog in the same workspace.
+
+For example, try **Nano Banana 3** and **GPT Image 2.6** on the same garment references and brief. Pick the still that best preserves the label and drape, then use it as the starting frame for motion with **Seedance** or **WAN**. Check the lettering again as the leg turns. Video can introduce new errors even when the first frame is accurate. Available models and supported inputs change over time.
+
+## Which platform fits your next lookbook? {#the-bottom-line}
+
+Choose **Astria** when your team needs to correct fine product details, refine portraits and hand an approved shoot to the next person. Shortlist **Tellos** when the priority is generating on-model catalog imagery in batches and bringing product clips directly into the shopping experience.
+
+For a fair pilot, give both teams the same garment photos, label close-up and casting brief. Request a full look, detail crop and short clip. Then ask a second person to add a colorway with the first operator away. Count the wrong details, minutes spent on corrections and shots that need a new brief. Those numbers will tell you how much work the next drop will take.
+
+<aside className="astria-article-cta" aria-label="Try Astria with your collection">
+  <p className="astria-article-cta__eyebrow">Fashion lookbooks</p>
+  <h2 className="astria-article-cta__title">Try the two-colorway test in Astria</h2>
+  <p className="astria-article-cta__copy">Bring a garment photo and a close-up of the detail that has to be right.</p>
   <div className="astria-article-cta__actions">
-    <a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts">
-      <span>Generate</span><span aria-hidden="true">→</span>
-    </a>
-    <a className="astria-article-cta__button astria-article-cta__button--secondary" href="/gallery/workspaces">
-      <span>Templates gallery</span><span aria-hidden="true">→</span>
-    </a>
+    <a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts">Create a look</a>
+    <a className="astria-article-cta__button astria-article-cta__button--secondary" href="/gallery/workspaces">Browse templates</a>
   </div>
 </aside>
 
-<ArticleEvidence profile="comparisonFashion" />
-
-## How we evaluated Astria and Tellos
-
-We used six B2B buying questions: how creative direction is specified and reused, motion and format coverage, casting and asset depth, collaboration and review, what it takes to run a whole collection, and how the commercial model behaves as volume grows.
-
-## Quick verdict: Astria vs Tellos
-
-| Decision factor | Tellos | Astria | Winner |
-| --- | --- | --- | --- |
-| Professional fashion production | Photo and video assets generated per product for store and social | Brand-directed production across ecommerce, lookbook, campaign, and social | **Astria** |
-| Creative direction | Brand-trained private models plus per-generation choices | Build and reuse casting, styling, scene, crop, lighting, and format as one approved treatment | **Astria** |
-| Casting and assets | Model swap across AI models supplied by the platform | Models across ages and body types, locations, poses, and reusable brand references | **Astria** |
-| Category coverage | Ecommerce apparel and product content, with beauty examples | Fashion-specific templates for apparel, beauty, jewelry, footwear, sports, luxury, and editorial | **Astria** |
-| Natural-looking people | Fabric movement and fit emphasized in generated output | Face-inpainting and refinement layer inside the production workflow | **Astria** |
-| Motion | Video-first: clips for product pages, ads, and campaigns | Multiple current video options animate stills the brand already approved | **Astria** |
-| Team production | Not publicly detailed in the material reviewed | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
-| Collection scale | Bulk runs turn a catalog into clips, asset by asset | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | Monthly generation balance for studio; storefront video priced by traffic tier | Brand pricing scoped to usage — pay for what you create | **Astria** |
-| Best fit | Ecommerce teams adding product video to a Shopify storefront and social feeds | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
-| Overall | The fastest route to storefront and social video | The stronger platform for professional fashion production | **Astria** |
-
-Reviewed December 3, 2026; no controlled image-quality benchmark was run.
-
-## Tellos: video-first content for the storefront
-
-Tellos positions itself as an AI fashion video and photo studio for ecommerce brands, with a blunt promise: no studios, no models, no production chaos. Upload flat-lay or mannequin shots, generate on-model images and video, and publish. Output is aimed at product pages, ads, and campaigns, and the Shopify integration is a few clicks rather than an engineering task.
-
-Two capabilities stand out. Tellos advertises private AI models trained on a brand's style, fits, and visual language, which is a serious answer to consistency rather than a menu of presets. And its heritage in shoppable video shows: the company sells a storefront video layer priced by monthly traffic, separate from its generation studio.
-
-That heritage also produces its best evidence. Tellos publishes a customer story with Inglot reporting a 17% conversion-rate uplift and an 11% increase in average order value from shoppable video on the storefront. It is vendor-written and specific to that brand's implementation, but it is a commerce outcome rather than a production-speed claim, which makes it more useful than most case studies in this category.
-
-## Astria: a professional fashion-production environment
-
-Astria's unit of work is the treatment rather than the asset. Products, casting, references, templates, and outputs live together in a brand workspace, so an approved look becomes something the team runs repeatedly instead of something one operator recreates each time.
-
-That shows up in coverage. Templates span beauty, jewelry, footwear, sports, luxury, and editorial work, not only standard apparel PDPs. Brand references keep results anchored to the brand rather than a generic AI aesthetic, and Astria's Describe tool can extract usable creative direction from a rights-cleared reference while accounting for the products and models already loaded. Motion is an extension of the same workspace: a still the brand has already approved can be animated with a choice of current video options, so the campaign's casting and styling survive into the clip.
-
-## Public proof: commerce outcomes versus production adoption
-
-Tellos names brands including INGLOT, Crocs, Sereia, and Strongful, and its Inglot story quantifies storefront impact. This is first-party evidence, and it is strongest where Tellos is strongest: content that lives on a product page and moves a conversion metric.
-
-Astria's public materials show a production base among brands and the professionals who create for them, including Ronny Kobo, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work. Also vendor-published, and also an adoption signal rather than a quality proof. The two point at different rooms in the same building: Tellos at the storefront, Astria at the studio that feeds it.
-
-## A realistic workflow comparison: a footwear drop with motion
-
-Consider a footwear brand launching 40 styles. Each needs PDP stills, a detail shot, a short clip for the product page, paid-social cutdowns, and a campaign image for the seasonal landing page. Two colorways arrive late.
-
-With Tellos, the team uploads product shots and generates on-model stills and clips, then pushes them to the Shopify storefront and into ads. For the video job specifically this is efficient, and the storefront layer means the clips are not just assets but merchandising. What the workflow does not carry is the creative decision. The campaign image, the lookbook treatment, and the late colorways each start again from generation choices, and the brand's visual language lives in a trained model plus whatever the operator remembers.
-
-With Astria, the team establishes casting, styling, lighting, crop, and format once and approves it. The 40 styles run against that treatment; the late colorways inherit it; the campaign image and the social crops are extensions of the same direction rather than separate jobs. When the clip is generated, it animates a still the brand already signed off, which is why the motion looks like the campaign instead of adjacent to it.
-
-## Shoppable video and consistent campaign imagery {#the-differences-that-matter-most}
-
-### Saving an approved look for the next product — winner: Astria {#where-the-creative-decision-lives--winner-astria}
-
-Tellos's brand-trained models are a genuine consistency mechanism, and they deserve more credit than a preset menu. But a trained model captures a look, not a process. It cannot tell the next operator that this brand crops footwear tight at the ankle, casts older than the category, and never shoots on a white sweep. Astria encodes those decisions as a reusable treatment, which is what makes an approved direction survive a new hire, a new agency, or a new season.
-
-### Shoppable storefront video — winner: Tellos
-
-This is Tellos's genuine edge and the one concession that matters here. A video layer that installs on Shopify, plays on the product page, and comes with a published conversion outcome is a merchandising capability, not just an asset pipeline. Astria produces the video; it does not sell the storefront surface that plays it. Brands whose actual goal is on-site video merchandising should evaluate Tellos on that basis—and note that it is priced by traffic tier, which is a different commercial shape from paying for production.
-
-### Motion that matches the campaign — winner: Astria
-
-Both products make fashion video, and Tellos makes it faster to publish. The question is what the clip is derived from. In Tellos the video is generated as its own asset; in Astria it animates a still that already passed creative review, using a choice of current video options inside the same workspace. For a PDP loop that distinction rarely matters. For a campaign where the film and the stills must read as one shoot, it decides whether the work holds together.
-
-### Collaboration, review, and handoff — winner: Astria
-
-We could not verify multiplayer review, shared brand workspaces, or role-based approvals in Tellos's public material reviewed for this article. Astria combines private brand workspaces with a multiplayer Board: named cursors, live voice over the actual canvas, and review that happens on the looks instead of in an email thread. When merchandising, art direction, and an outside agency need to agree, that is the difference between resolving a look and circulating a file.
-
-### Collection scale and commercial fit — winner: Astria
-
-Tellos can turn a catalog into clips in bulk, but each asset is still an independent generation, and the commercial model reflects that: a monthly generation balance for the studio, and a separate storefront product priced by how much traffic the site receives. Neither meter tracks the thing a brand is actually buying, which is a finished collection. Astria treats the collection as the unit of work—the SKU set imports from Shopify or Google Drive and runs against the approved setup—and brand pricing is scoped to usage: pay for what you create. A monthly balance is not a production budget; model a full collection, including rework, before comparing costs.
-
-### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
-
-In Astria, products, avatars, templates, approvals, and outputs accumulate across the season, and the photographer, the in-house studio, and the social agency work from the same source of truth. With Tellos, what accumulates is a library of published assets and a trained model. Both are useful. Only one of them is a workflow another person can pick up.
-
-## Choose Tellos if...
-
-- Shoppable video on a Shopify storefront is the outcome you are buying.
-- Product video for ads and social is the bulk of your content need.
-- You want product video on your Shopify storefront without a separate editing step.
-- A conversion metric on the product page matters more than a campaign that reads as one shoot.
-
-## Choose Astria if...
-
-- One approved creative direction must carry across a collection and its channels.
-- A creative director, photographer, or studio needs to install a workflow other people can reuse.
-- Casting, styling, and scene decisions must survive team changes, colorways, and late additions.
-- Review should happen on a shared canvas with voice, not through exported files.
-- Stills, campaign, editorial, and motion should all come from the same approved treatment.
-
-## When to choose Astria or Tellos {#the-bottom-line}
-
-For professional fashion brands, Astria is the stronger choice: it turns art direction into a system that produces the collection and everything downstream of it. Tellos is a well-aimed product for a narrower job—getting convincing video onto the storefront and the feed, with commerce evidence to back it.
-
-Do not decide from a single product clip. Test the second colorway, the campaign frame, and whether a teammate can reproduce the approved look without help.
-
-## What to test before choosing either platform
-
-Run five representative styles through both products, including one with a difficult material—patent, mesh, or a layered upper. Require PDP stills, a detail crop, a product clip, and one campaign frame, then add a colorway after approval. Check whether the clip and the stills read as the same shoot. Have a senior creative review outputs blind for product fidelity, movement, anatomy, styling, and brand fit. Finally, ask a second operator to reproduce the approved direction from scratch.
-
 ## Frequently asked questions
 
-### Is Tellos an Astria alternative?
+### Can Tellos make a fashion lookbook from flat lays?
 
-Yes, for AI fashion photo and video generation. They diverge on what happens around the asset: Tellos optimizes publishing video to the storefront and social, while Astria runs a brand's creative direction across a collection and every format it needs.
+Yes. Tellos can generate on-model images from flat lays, mannequin shots or hanger photos. Choose consistent casting and backgrounds, select the best images and arrange them in the final layout.
 
-### Which is better for AI fashion video?
+### Can Astria fix an AI-generated logo automatically?
 
-Tellos is built video-first, integrates with Shopify, and aims its clips at product pages, ads, and campaigns. Astria carries an already-approved still into motion using a choice of current video options, so the campaign's casting and styling survive into the clip.
+Lynx can correct lettering, logos and prints visible in a product reference. Enable it before generation and compare the result with the original. Small lettering and partially hidden details still need human review.
 
-### Do brand-trained AI models solve consistency?
+### Do I need an external assistant to use Astria Skills?
 
-They help with look, not with process. A trained model reproduces a visual style; it does not carry the casting, styling, crop, format, approvals, and handoff that keep a collection consistent across contributors and channels.
-
-### How do Astria and Tellos pricing models compare?
-
-Tellos sells a monthly generation balance for its studio and prices shoppable video by storefront traffic tier. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.
-
-### Is Astria better than Tellos for fashion brands?
-
-For brands producing on-brand imagery and motion across a collection and its channels, yes. Brands whose main goal is adding shoppable video to a Shopify storefront should evaluate Tellos for that specific job.
-
-For adjacent decisions, see how Astria compares with [Botika](./astria-vs-botika-fashion-ai.md), [Caimera](./astria-vs-caimera-fashion-ai.md), [Ayna](./astria-vs-ayna-fashion-ai.md), [Rawshot](./astria-vs-rawshot-fashion-ai.md), and [FASHN](./astria-vs-fashn-fashion-ai.md).
-
-Still narrowing the field? The category map is in [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md), and how production actually runs is in the [AI fashion photoshoot guide](./ai-fashion-photoshoot-guide.md).
+No. You can start with Astria Agent inside the workspace. MCP is an additional way to give a compatible assistant access to Astria tools.
 
 ## Sources and methodology
 
-This article compares public product information available on December 3, 2026. Key sources include Tellos's homepage and product pages, its pricing page covering studio balances and traffic-tiered storefront plans, and its Inglot brand story, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+We reviewed Tellos’s AI Lookbook Generator, AI Photo Studio, packshot and video generators, shoppable video offering, and guides to lookbook layout, shoot extensions and realism. We checked Astria’s product updates, live model catalog and the workflow guides linked above. The pocket example illustrates one Astria result. The two-colorway pilot is a suggested evaluation.
 
-Pricing, plan limits, model libraries, and workflow support can change. Confirm current terms and test representative products before making a production decision.
-
-[Explore Astria for fashion and ecommerce](https://www.astria.ai/ecommerce).
-
-For current Astria rates and billing terms, see [Astria pricing](https://www.astria.ai/pricing).
+See the [fashion photography platform shortlist](./best-ai-fashion-photography-platforms.md) or [create your first Astria lookbook](./create-first-ai-lookbook-astria.md).

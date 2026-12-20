@@ -1,0 +1,46 @@
+{
+  "release": "seedance-muse-20261220-6560d29b045c",
+  "previous_release": "genera-20261217-85f1552be3cc",
+  "source_commit": "e6b38ad7d165d95da97a588d2caeaf2153da44f4+7e5899538f87+85f1552be3cc+6560d29b045c",
+  "build_steps": [
+    "Check out e6b38ad7d165d95da97a588d2caeaf2153da44f4 (branch codex/tellos-20261217).",
+    "Copy the files listed in fashion-guides-release-2026-12-17.json, then those in genera-publication-2026-12-17.json.",
+    "Apply commit 6560d29b045c; add its two CONTENT-LEDGER.md rows at the top of the first table."
+  ],
+  "source_sha256": {
+    "CONTENT-LEDGER.md": "f18786ff9ef392372f235e1a824941d1cb58ba5f17cef62e028ad551d7cef4f9",
+    "blog/muse-image-model-review.md": "9b9fff1c453063ce93ba4058d3621a90a5c4680d8793aa3d7f87ec251b6b4395",
+    "blog/muse-video-2-muse-image-2-fashion.md": "37f553c9fd1fba16dec783fd62ca6dec2051a58bc7c1d3e194320001ebb2fbdb",
+    "blog/seedance-2-6-fashion-video.md": "0b58e1c8968e573112511d72e47aa450279e1f214d88f97721055469b35ebd71",
+    "editorial-notes/seedance-2-6-muse-2-2026-12-19.md": "46e0f5306b065f5780c7b05335eb094d0ff869c0445cae0c2719b5b30b8688bb",
+    "static/img/muse-2/gpt-image-2-6-atelier.webp": "18e784f49affcfa8d55b76127884d37c4efc0654b9ebffd9378ca6ae57c89be6",
+    "static/img/muse-2/gpt-image-2-6-bag-detail.webp": "039fd8edf35f54605b1d12e1cd2424ab40cc19c93ba87fe5d37ff8ccbd62ea82",
+    "static/img/muse-2/happywan-atelier.jpg": "807edad89f0ca0202eb028ca572aff5cc07e153312ea154f062d31a38da51473",
+    "static/img/muse-2/muse-image-2-atelier.webp": "103d44cfbafc6e01b90114adba635d48e28956550ec505393a47140313b628e0",
+    "static/img/muse-2/muse-image-2-bag-detail.webp": "f250396069102779cfb8e00c40bc5f3131093d6e8edf16802cb6af65ac870d58",
+    "static/img/muse-2/muse-still-to-film.jpg": "10f6ec6f50409130f320c03dc3cf5a5ed3a1951735826ea09674184e028242c0",
+    "static/img/muse-2/muse-video-2-atelier.jpg": "dc0a756d024c85ff9698b9b5d4fe2047224b1396319d86de650b6a36f4e7f1fc",
+    "static/img/muse-2/nano-banana-3-atelier.webp": "a2591ef47f607b8316a872a3a659c15bb7f52d5303d0eee6d410ab3fda770e68",
+    "static/img/muse-2/nano-banana-3-bag-detail.webp": "47608a1fc0f80bebc76a7659e942da8d963bac9cb8e51f7946882c7e3c26a11d",
+    "static/img/muse-2/reference-bag.webp": "bd38dfa1b492b651c2c43b8c7d7c267f33e9df42b8123230504a901320d97906",
+    "static/img/muse-2/reference-cast.webp": "ad8555c22809df1357243cd615805f9f1d71385588af59fc9d0a729c46a4e5aa",
+    "static/img/muse-2/reference-jacket.webp": "a444929dca4814d57d0496522bbba09e77ec29aafb5ca6359f8cbf959d978c5b",
+    "static/img/muse-2/seedance-2-6-atelier.jpg": "0009c6af91df9d57344050c25e22b379fe35bc0304d0c008a35f0c88db721b8f",
+    "static/img/seedance-2-6/day-to-night-relight.jpg": "fe8a3f1b6e536288050a0b121bfc1406a0594e72c79ed7a46bdbc3e4efcfa1c4",
+    "static/img/seedance-2-6/happywan-plaza.jpg": "4d179d75aa487566d7a67c3b08c4f8bf23dc2674ec2db71e485d3950c85741b4",
+    "static/img/seedance-2-6/muse-video-2-plaza.jpg": "9ce18ce6ccda793f27255d9e58f3d2c5a014ac8bcf9c7fe413816a38a313202c",
+    "static/img/seedance-2-6/seedance-2-6-plaza.jpg": "e074e66f9be435d0d4109e817fcf97bbae9d8d2407c538a898c79c7d3fdad87d",
+    "static/video/muse-2/happywan-atelier.mp4": "eb866740b03c171a556c34d4c80d0e7bf37f6fd0911e11c140f07d9fc8e7de8e",
+    "static/video/muse-2/muse-still-to-film.mp4": "8a7c4c9869d11d7969e43b41e0504c007299d4538b7e8db14f3b76cbac1140b0",
+    "static/video/muse-2/muse-video-2-atelier.mp4": "ebde5cb7b5d0489be7a2de3e6621f2f1d4b5fc6cf3b1d165f1f71fd0b97a1eb9",
+    "static/video/muse-2/seedance-2-6-atelier.mp4": "dc84a453cf8d24d55bb287de74712a3b845a66e7a099bc7cc3f89197684d4af1",
+    "static/video/seedance-2-6/day-to-night-relight.mp4": "d09a02544ea7b66a34121bf79f182e64e94e56c512ab2e9508c9600fb95dfa91",
+    "static/video/seedance-2-6/happywan-plaza.mp4": "4abc000dd18dbe78858e6486e040f60ecbefe38a38c19d753eb9bf51f157c6c8",
+    "static/video/seedance-2-6/muse-video-2-plaza.mp4": "1695a9e0ab33ce4c6391b59bce435661cd36ba5c84c26d7be6053cc0aa3a6478",
+    "static/video/seedance-2-6/seedance-2-6-plaza.mp4": "0be808aa84b46605ae7cfea7abf381288f01ce64b298f95d5d080b35fd3b9205"
+  },
+  "urls": [
+    "https://www.astria.ai/articles/seedance-2-6-fashion-video/",
+    "https://www.astria.ai/articles/muse-video-2-muse-image-2-fashion/"
+  ]
+}

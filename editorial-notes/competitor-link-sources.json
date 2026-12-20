@@ -15,6 +15,8 @@
     "fermat.app",
     "figma.com",
     "flora.ai",
+    "genera.space",
+    "generaspace.ai",
     "getayna.com",
     "gopackshot.com",
     "gotolstoy.com",
@@ -55,6 +57,9 @@
     "https://www.youtube.com/@pouyaeti"
   ],
   "sourcesByArticle": {
+    "blog/wan-4-0-happywan-fashion-video.md": [
+      "https://wavespeed.ai/blog/ai-news/happywan-alibaba-video-model-what-we-know/"
+    ],
     "blog/ai-fashion-ecommerce-tools-2027.md": [
       "https://botika.com/",
       "https://claid.ai/",
@@ -63,6 +68,9 @@
       "https://lumoo.com/iris",
       "https://modelia.ai/",
       "https://www.caimera.ai/",
+      "https://www.jointellos.com/",
+      "https://www.jointellos.com/lookbook-ai-generator",
+      "https://www.jointellos.com/video-ai-generator",
       "https://www.linkedin.com/posts/nataliedegrootla_aifashion-creativedirection-lumoo-ugcPost-7435770051452088320-OarC/",
       "https://www.photoroom.com/api/claude"
     ],
@@ -176,6 +184,17 @@
       "https://flora.ai/pricing",
       "https://flora.ai/solution-fashion"
     ],
+    "blog/astria-vs-genera-fashion-ai.md": [
+      "https://genera.space/",
+      "https://generaspace.ai/",
+      "https://generaspace.ai/workshop/pdp-lookbook",
+      "https://generaspace.ai/guide",
+      "https://generaspace.ai/guide/pdp/pose-presets",
+      "https://generaspace.ai/guide/edit-tool/change-an-item",
+      "https://generaspace.ai/guide/edit-tool/review-approval",
+      "https://generaspace.ai/guide/claude/set-up",
+      "https://generaspace.ai/guide/campaign/creation"
+    ],
     "blog/astria-vs-graswald-fashion-ai.md": [
       "https://www.graswald.ai/case-study/puma-uses-graswald-ai-to-localise-product-imagery-in-the-us-driving-relevance-and-conversion",
       "https://www.graswald.ai/case-study/vaude-produces-on-model-imagery-in-hours",
@@ -263,8 +282,17 @@
       "https://www.stytrix.com/pricing"
     ],
     "blog/astria-vs-tellos-fashion-ai.md": [
+      "https://www.jointellos.com/",
+      "https://www.jointellos.com/blog/ai-lookbook-prompts-fashion-lookbook-prompt-templates",
+      "https://www.jointellos.com/blog/fashion-lookbook-layout-design-ai-complete-guide",
+      "https://www.jointellos.com/blog/how-to-extend-fashion-photoshoot-with-ai",
+      "https://www.jointellos.com/blog/how-to-make-ai-fashion-models-look-authentic",
       "https://www.jointellos.com/brand-stories/inglot",
-      "https://www.jointellos.com/pricing"
+      "https://www.jointellos.com/lookbook-ai-generator",
+      "https://www.jointellos.com/packshot-ai-generator",
+      "https://www.jointellos.com/pricing",
+      "https://www.jointellos.com/product/ai-photo-studio",
+      "https://www.jointellos.com/video-ai-generator"
     ],
     "blog/astria-vs-the-new-black-fashion-ai.md": [
       "https://help.thenewblack.ai/create-ai-fashion-model-images-in-bulk",
@@ -310,6 +338,13 @@
       "https://www.photorobot.com/gallery",
       "https://www.photorobot.com/ghost-mannequins",
       "https://www.vntana.com/products/3d-commerce/"
+    ],
+    "blog/best-ai-fashion-photography-platforms.md": [
+      "https://generaspace.ai/guide/pdp/pose-presets",
+      "https://generaspace.ai/guide/edit-tool/review-approval",
+      "https://www.jointellos.com/",
+      "https://www.jointellos.com/lookbook-ai-generator",
+      "https://www.jointellos.com/product/ai-photo-studio"
     ],
     "blog/best-nano-banana-photoshop-plugins.md": [
       "https://aescripts.com/creator-max/",

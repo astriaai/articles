@@ -136,6 +136,10 @@ For brands producing collections. The distinguishing question: can an approved c
 
 **Astria — our recommendation for collection-scale production.** A brand workspace holds products, casting, references, templates, and outputs, with the approved treatment — casting, styling, scene, crop, lighting, format — stored and reused rather than rebuilt per shoot. Category templates cover apparel, beauty, jewelry, footwear, sports, luxury, and editorial; casting spans ages and body types including children and extended sizes; the same direction extends into campaign frames, social crops, and motion. A multiplayer canvas with named cursors and live voice means the stylist, founder, ecommerce lead, and agency review the same work. Photographers and studios use it to install workflows for brands and keep the client relationship. **Trade-off:** it expects a setup investment. For a single listing image today, that is the wrong purchase.
 
+**Tellos** turns flat lays and mannequin shots into lookbooks, catalog images and video. Its custom brand models and batch generation make it a candidate for seasonal collections, especially if you also want shoppable clips. See [Astria vs Tellos](./astria-vs-tellos-fashion-ai.md) for an example of Lynx correcting a pocket label and a test for handing the next colorway to a teammate. Tellos reviewed December 17, 2026.
+
+**Genera.space** lets a studio save angles by garment category, repair logos with a reference brush and approve individual edits. [Astria vs Genera.space](./astria-vs-genera-fashion-ai.md) follows a denim lookbook from a missing pocket tab to a second wash. Genera.space reviewed December 17, 2026.
+
 **Rawshot** — a dedicated AI fashion studio with substantial model, camera, and background libraries. Strong on breadth of presets. [Full comparison](./astria-vs-rawshot-fashion-ai.md).
 
 **Modelia** — outfit assembly, pose variations, accessory tools and a published Shopify workflow for fashion images and video. Test each SKU and the reuse of an approved look on your next outfit. [Astria vs Modelia](./astria-vs-modelia-fashion-ai.md) (reviewed October 26, 2026).
@@ -205,8 +209,6 @@ These are frequently mistaken for production tools. They are upstream or sideway
 **Fermat** — a fashion design toolbox that also covers photography and shared-workspace production, with enterprise options. [Fermat pricing and review](./astria-vs-fermat-fashion-ai.md).
 
 **Pletor** — an ad-production engine for marketing teams. [Full comparison](./astria-vs-pletor-fashion-ai.md).
-
-**Tellos** — AI fashion video and shoppable storefront content. [Full comparison](./astria-vs-tellos-fashion-ai.md).
 
 **Tolstoy** — a bundled commerce platform with an AI content module. [Full comparison](./astria-vs-tolstoy-fashion-ai.md).
 

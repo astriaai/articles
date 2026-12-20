@@ -140,6 +140,19 @@ Give each planned image a job before booking production. Here is a sample for th
 
 Add colourway, sample readiness, orientation, and approval owner as columns in your working sheet. A missing back view is easy to request here and expensive to discover during layout.
 
+### Shot lists by collection
+
+Choose the example closest to your brief. Each includes an editable sheet for the production team.
+
+| Collection | What to plan before the shoot |
+| --- | --- |
+| [Swimwear](./ai-swimwear-photography.md) | Trace the straps and tie from both sides. |
+| [Activewear](./ai-activewear-photography.md) | Pair a standing view with a movement that reveals another detail. |
+| [Footwear](./footwear-lookbook-shot-list.md) | Show the heel and sole when the styling hides them. |
+| [Plus-size fashion](./plus-size-fashion-photography.md) | Record the physical sample behind each fit claim. |
+| [Jewelry and accessories](./jewelry-accessories-lookbook.md) | Give each piece in a shared portrait a separate buying view. |
+| [Kidswear](./kidswear-photography-without-model.md) | Photograph the waistband and cuffs before layering the outfit. |
+
 ## Stage 4 — Casting, location, styling
 
 The three decisions that determine whether the result looks like anything.

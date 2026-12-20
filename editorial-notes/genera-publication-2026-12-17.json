@@ -1,0 +1,12 @@
+{
+  "release": "genera-20261217-85f1552be3cc",
+  "previous_release": "fashion-guides-20261217-e6b38ad7-7e5899538f87",
+  "source_commit": "e6b38ad7d165d95da97a588d2caeaf2153da44f4+7e5899538f87+85f1552be3cc",
+  "source_sha256": {
+    "blog/astria-vs-genera-fashion-ai.md": "da0d98830f6ab841997dfb71322d7c811c961e6915c77eb3daa5b64f8b0527ca",
+    "blog/best-ai-fashion-photography-platforms.md": "621b34d7a26d2d0592180e8768ec3409ad4a4776acc58efb30bec898dbc2ae58",
+    "CONTENT-LEDGER.md": "c1c48df4c4e326b6229815aac6059a3d822ea4fcd12eba6931fb3f0f6e59a0e6",
+    "editorial-notes/competitor-link-sources.json": "38d7b6997870a7ec012c9ab64d6dd7b55e0efe011a0f69a75684f20a5f05289e"
+  },
+  "url": "https://www.astria.ai/articles/astria-vs-genera-fashion-ai/"
+}

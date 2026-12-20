@@ -48,6 +48,9 @@ competitor pricing and feature scope move fastest.
 | --- | --- | --- | --- | --- | --- | --- |
 | seedance-2-6-fashion-video | Seedance 2.6 vs Muse Video 2 vs HappyWan | 2026-12-19 | 2026-12-19 | F M | 2027-01-18 | models |
 | muse-video-2-muse-image-2-fashion | Muse Video 2 and Muse Image 2 for fashion | 2026-12-18 | 2026-12-19 | F M S | 2027-01-18 | models |
+| astria-vs-genera-fashion-ai | Astria vs Genera.space | 2026-12-17 | 2026-12-17 | F M | 2027-01-16 | comparisons |
+| wan-4-0-happywan-fashion-video | WAN 4.0 HappyWan fashion video | 2026-12-07 | 2026-12-08 | F M | 2027-01-07 | models |
+| nano-banana-3-8k-fashion-campaign-images | Nano Banana 3 8K campaign images | 2026-12-08 | 2026-12-08 | F M | 2027-01-07 | models |
 | astria-vs-raspberry-ai-fashion-lookbooks | Astria vs Raspberry AI for fashion lookbooks | 2026-11-30 | 2026-12-03 | F M | 2027-01-02 | comparisons |
 | astria-vs-the-new-black-fashion-ai | Astria vs The New Black | 2026-12-01 | 2026-12-03 | F M | 2027-01-02 | comparisons |
 | astria-vs-figma-weave-lookbook-launch | Astria vs Figma Weave for lookbooks | 2026-12-02 | 2026-12-03 | F M | 2027-01-02 | comparisons |
@@ -70,7 +73,7 @@ competitor pricing and feature scope move fastest.
 | astria-vs-rawshot-fashion-ai | astria vs rawshot | 2026-08-02 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | astria-vs-fashn-fashion-ai | astria vs fashn | 2026-08-03 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | astria-vs-looklet-fashion-ai | astria vs looklet | 2026-08-04 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
-| astria-vs-tellos-fashion-ai | astria vs tellos | 2026-08-04 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
+| astria-vs-tellos-fashion-ai | astria vs tellos | 2026-08-04 | 2026-12-17 | F M | 2027-01-16 | comparisons |
 | astria-vs-graswald-fashion-ai | astria vs graswald | 2026-08-05 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | astria-vs-pixelz-fashion-ai | astria vs pixelz | 2026-08-05 | 2026-12-03 | P F S | 2027-01-02 | comparisons |
 | astria-vs-browzwear-fashion-ai | astria vs browzwear | 2026-08-06 | 2026-12-03 | P F S | 2027-01-02 | comparisons |

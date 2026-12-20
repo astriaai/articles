@@ -1,6 +1,6 @@
 ---
 title: "AI Tools for Fashion and Ecommerce: A 2027 Buying Guide"
-description: "Compare Astria, Lumoo, FASHN, Botika, Caimera, Modelia, Photoroom and Higgsfield for brand consistency, product accuracy, lookbooks, finishing and video."
+description: "Compare Astria, Tellos, Lumoo, FASHN, Botika, Caimera, Modelia, Photoroom and Higgsfield for product accuracy, lookbooks, finishing and video."
 slug: ai-fashion-ecommerce-tools-2027
 date: 2026-11-11
 hide_table_of_contents: true
@@ -30,6 +30,7 @@ Use the final column to turn a feature list into a practical evaluation. These a
 | Tool | Consider it for | Relevant documented capabilities | Ask it to demonstrate |
 | --- | --- | --- | --- |
 | **Astria** | A repeatable fashion workflow from brand direction through finishing | Agent workspace, reusable templates, Lynx, Darkroom and assistant integrations. [Product updates](https://www.astria.ai/updates). | Approve one treatment, replace the SKU, correct a detail, match color and deliver the reviewed set. |
+| **[Tellos](./astria-vs-tellos-fashion-ai.md)** | Lookbooks and shoppable video from the same product photos | Custom brand models, batch on-model imagery and still-to-video generation. Reviewed December 17, 2026. | Check a label in a group shot, then follow it through a turn in the video. |
 | **Lumoo** | Fashion teams evaluating an agent with shared creative context | Iris advertises research, scheduled workflows and visual creation, and is listed as live. | Carry an approved brief into a new product and a teammate's session. |
 | **FASHN** | Fashion-specific agent interaction and on-model production | Product-to-model, try-on, packshots, editing, video, shared workspaces and API; the site also describes brand learning. | Keep the same garment and cast across new views, then correct a difficult product detail. |
 | **Botika** | On-model catalog production and editorial imagery | Flatlay and ghost-mannequin inputs, on-model images and fashion video. | Produce a coherent collection with your required crops, poses and product details. |
