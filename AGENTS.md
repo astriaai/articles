@@ -33,6 +33,7 @@
 - Every image and video sample must look like a fashion campaign or an ecommerce product page (PDP). This includes model tests and comparisons.
 - Give campaign samples a posh, Vogue-level fashion direction in the casting, styling, location, light and poses. A model walking through a plaza is an acceptable setting, but it needs that level of fashion direction to be publishable.
 - Do not show a model or designer explaining the garment, its dyeing or how it was made. That is not a common fashion campaign format.
+- Never use the orange crane-embroidered jacket (reference `5851059` and its copies, such as `6093878`), or a similar orange jacket or vest, in a new sample. Choose garments with more style, at the level of a Vogue editorial.
 
 # Article image generation
 
