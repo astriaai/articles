@@ -28,6 +28,12 @@
 - Keep budgeting guidance qualitative or formula-based, using current pricing-page rates as inputs rather than fixed monetary examples.
 - These rules cover Astria's own prices. A market survey of what third-party studios or agencies charge for creative work may cite typical ranges, without naming the studio or its clients; allowlist it in `marketPriceSurveys` in `tests/article-policy.test.cjs`.
 
+# Article sample direction
+
+- Every image and video sample must look like a fashion campaign or an ecommerce product page (PDP). This includes model tests and comparisons.
+- Give campaign samples a posh, Vogue-level fashion direction in the casting, styling, location, light and poses. A model walking through a plaza is an acceptable setting, but it needs that level of fashion direction to be publishable.
+- Do not show a model or designer explaining the garment, its dyeing or how it was made. That is not a common fashion campaign format.
+
 # Article image generation
 
 - Use Astria workspace `896` (`Articles`) for every new article image, prompt example, and image-model comparison. Do not scatter article generations across customer or test workspaces.
