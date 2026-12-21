@@ -1,6 +1,6 @@
 ---
 title: "Seedance 2.6 for Fashion Films: Tested Against Muse and HappyWan"
-description: "Seedance 2.6 on two four-shot fashion films, a couture dinner and a rain-soaked plaza, next to Muse Video 2 and HappyWan with the same references and brief."
+description: "Seedance 2.6 on two four-shot couture films, a palazzo dinner and a Roman plaza at dawn, next to Muse Video 2 and HappyWan with the same references and brief."
 slug: seedance-2-6-fashion-video
 date: 2026-12-19
 draft: false
@@ -31,17 +31,17 @@ keywords:
 
 <video controls playsInline preload="none" width={1280} height={720} style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} poster="/articles/img/long-table/happywan-first-take.jpg" src="/articles/video/long-table/happywan-first-take.mp4" aria-label="The Long Table, HappyWan first take. The two women walk along the top of the table in near darkness, and the brunette comes into focus behind the redhead." />
 
-**The plaza film · Seedance 2.6, then Muse Video 2, then HappyWan · 36 seconds · sound on**
+**The Morning After · Seedance 2.6, then Muse Video 2, then HappyWan · 36 seconds · sound on**
 
-<video controls playsInline preload="none" width={1280} height={720} style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} poster="/articles/img/seedance-2-6/plaza-three-models.jpg" src="/articles/video/seedance-2-6/plaza-three-models.mp4" aria-label="Three films from one plaza brief, labelled Seedance 2.6, Muse Video 2 and HappyWan. A woman crosses a wet plaza at dusk, sets down a burgundy handbag and turns to the camera. Only the Seedance version keeps the jacket buttoned." />
+<video controls playsInline preload="none" width={1280} height={720} style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} poster="/articles/img/morning-after/three-models.jpg" src="/articles/video/morning-after/three-models.mp4" aria-label="Three films from one brief, labelled Seedance 2.6, Muse Video 2 and HappyWan. A dark-haired woman in a floor-length midnight-blue coat crosses a wet colonnade at dawn, sets down a burgundy handbag and turns to look over her shoulder." />
 
-**Choose Seedance 2.6 for crisp product close-ups, clear and even light, and delivery above 720p.** In our couture film it gave the sharpest close-up of the handbag. In an earlier plaza film it was the only one of three models to keep a jacket buttoned from cut to cut. It follows staging less closely: two women were meant to open the film walking on top of a banquet table, and Seedance put them behind the chairs.
+**Choose Seedance 2.6 for crisp product close-ups, structured garments and delivery above 720p.** In our couture dinner film it gave the sharpest close-up of the handbag. In a second film, at dawn in a Roman plaza, it was the only one of three models to keep the coat, gloves, shoes and handbag right in every shot. It follows staging less closely: two women were meant to open the first film walking on top of a banquet table, and Seedance put them behind the chairs.
 
 <!-- truncate -->
 
 ByteDance announced Seedance 2.6 on December 16, 2026, the same day Meta released [Muse Video 2 and Muse Image 2](./muse-video-2-muse-image-2-fashion.md). Both are in Astria beside [WAN 4.0, also called HappyWan](https://www.astria.ai/articles/wan-4-0-happywan-fashion-video/). We gave all three video models the same references and the same words, and kept the first output from each.
 
-The film that opens this page is a second Muse take with a reworked brief. We chose it as the campaign cut, and it is not part of the comparison. [See what changed between the two Muse takes](./muse-video-2-muse-image-2-fashion.md).
+The film that opens this page is a second Muse take with a reworked brief. We chose it as the campaign cut, and it is not part of the comparison. What changed between the two Muse takes is covered below. For talking creator videos, see [the same three models on one spoken script](./muse-video-2-muse-image-2-fashion.md).
 
 ## The Long Table: two models, two gowns and one handbag
 
@@ -104,50 +104,88 @@ Muse Video 2 had the strongest light and styling. HappyWan followed the staging 
 
 No model swapped the two women or their gowns. This is one output per model, and a second run could change any single row, so treat the table as a guide to what to check.
 
-## Seedance 2.6 kept a jacket buttoned through four shots
+## What one retake fixed in Muse Video 2
 
-The plaza film was an earlier test with a different cast member and an embroidered jacket. It asked for a fast walk across wet paving, a windy front view, the same handbag set down on stone, and a turn to the camera with a slight smile. The jacket was to stay buttoned.
+We changed the words, kept every reference and ran Muse once more:
+
+- **Scale:** "a normal small handbag, about 30 cm wide, no higher than a woman's knee when it stands beside her feet".
+- **Distance:** the women begin "at the far opposite ends of the table" and are "still well apart when the shot ends".
+- **Framing:** the second shot stays "at shoulder height".
+- **Likeness:** "pale freckled skin, strong square jaw, full lips" for Maya.
+- **Sound:** "one continuous unbroken soundtrack running across all the cuts".
+
+| | First take | Second take |
+| --- | --- | --- |
+| Handbag in the opening | Oversized | Believable beside their feet |
+| The walk | They start close together | Further apart, though not at the far ends |
+| Maya's face | Softened | Much closer to her portrait |
+| Hands on the bag | Both there, partly hidden | One long glove from each woman, easy to read |
+| Shots delivered | Four, as asked | Three. The view from behind Maya is gone |
+| Sound | Drops at the cuts | Runs across the cuts, then stops about two seconds early |
+| Time to finish | 12 min 37 s | 6 min 34 s |
+
+The second take is the better film, and it still needs an editor. Maya's hem and the women's feet smear for a moment after the first cut, the bag's lettering slips in some frames, and more than one candle goes out. Because its brief is different, it is not part of the three-model comparison above.
+
+**If a shot matters, generate it on its own.** Muse dropped the one view that showed the gown's buttons. Separate shots can be joined in [Astria Darkroom](./darkroom-video-editing.md).
+
+## The Morning After: one coat, six buttons, four shots
+
+It picks up at dawn. Veronica left the dinner with the handbag, and now she crosses an empty Roman plaza alone.
+
+The coat is the test. It is floor-length midnight-blue wool with a high funnel collar and six domed gold buttons, and the brief asked for it to stay fully closed in every shot. We supplied a reference for everything she wears or carries, including the back of the coat.
 
 <div className="benchmark-grid benchmark-grid--three">
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/muse-2/reference-cast.webp" alt="Synthetic cast portrait supplied as the identity reference" /><figcaption><strong>Cast</strong>A synthetic person made in Astria. The portrait already shows the jacket.</figcaption></figure>
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/muse-2/reference-jacket.webp" alt="Orange satin jacket with four teal cranes, brass buttons and a scalloped hem" /><figcaption><strong>Jacket</strong>Four teal cranes, brass buttons, scalloped hem.</figcaption></figure>
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/muse-2/reference-bag.webp" alt="Burgundy leather handbag with small brass VELUNE lettering under a crescent mark" /><figcaption><strong>Handbag</strong>Brass VELUNE lettering under a crescent. A fictional label.</figcaption></figure>
+  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/morning-after/reference-coat.webp" alt="Floor-length midnight-blue wool coat with a high funnel collar and six gold buttons" /><figcaption><strong>Coat</strong>Six domed gold buttons, two rows of three. We also supplied the back view.</figcaption></figure>
+  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/morning-after/reference-gloves.webp" alt="Short ivory leather gloves with three stitched lines and a covered button at the wrist" /><figcaption><strong>Gloves</strong>Short ivory leather, one covered button.</figcaption></figure>
+  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/dinner-in-ten/reference-pumps.webp" alt="Black leather pumps with a long pointed toe and a slim heel" /><figcaption><strong>Pumps</strong>Black leather, long pointed toe.</figcaption></figure>
 </div>
 
 <details>
-<summary>Read the full plaza brief</summary>
+<summary>Read the full Morning After brief</summary>
 
-> A 12-second fashion campaign film, 16:9, exactly four shots joined by hard cuts. The same adult woman appears throughout, wearing the same jacket buttoned over a plain white tee with straight ecru trousers and flat black shoes, and carrying the same handbag. A wide concrete plaza after rain, early evening, deep blue sky, warm light spilling from a glass lobby. Wet paving with clear reflections. No titles, captions or added lettering.
+> A 12-second couture campaign film, 16:9, exactly four shots joined by hard cuts. One adult woman and nobody else.
 >
-> Shot 1, 0-3s: Wide tracking shot from the side. She walks fast from left to right, full body in frame, the bag swinging naturally in her right hand. Water lifts from a shallow puddle under her step.
+> The same adult woman throughout, black hair pulled back tight in a low ponytail, pale skin, blue eyes, last night's wine lipstick. She wears the floor-length midnight-blue coat, fully closed with all six domed gold buttons fastened in every shot, the short ivory leather gloves and the pointed black shoes. She carries the oxblood handbag, a normal small handbag about 30 cm wide. Severe, composed, unhurried.
 >
-> Shot 2, 3-6s: Medium shot from the front, camera moving backwards with her. A gust of wind catches her hair and the scalloped hem of the jacket. The teal embroidered cranes on the orange satin stay clear as she moves.
+> Set: an empty travertine plaza in Rome at dawn, the stone still wet from the night. A long colonnade of tall plain arches runs behind her and reflects in the water. Cold blue air, and one low band of gold sunlight entering from camera right. Deep shadows, fine film grain. Vogue couture editorial. No titles, captions or added lettering.
 >
-> Shot 3, 6-9s: Close-up at the level of a wet stone ledge. Her hand sets the handbag down, the two leather handles fall to either side, and the small brass letters on the front face the camera. Raindrops sit on the leather.
+> Shot 1, 0-3s: Extreme wide, low and symmetrical. She is small at the centre of the plaza and walks straight towards the camera, her coat sweeping the wet stone, the bag in her left hand. Locked camera.
 >
-> Shot 4, 9-12s: Medium close-up. She turns from profile to face past the camera, catches her breath and smiles slightly. The camera pushes in slowly and stops.
+> Shot 2, 3-6s: Full length, the camera moving backwards ahead of her at waist height. Wind pulls the skirt of the coat and a strand of hair. All six buttons stay closed.
 >
-> Sound: footsteps on wet concrete, one splash, wind, distant traffic, the soft knock of the bag on stone. No music, no dialogue.
+> Shot 3, 6-9s: Low and close. She sets the handbag down on a wet stone step, its front to camera. Her ivory-gloved fingers open and leave the handle. The hem of the blue coat rests behind it.
+>
+> Shot 4, 9-12s: Head and shoulders, from behind. She turns her face over her shoulder to the lens as the sunlight reaches her, chin raised, with the trace of a smile. The coat collar stays closed. She holds the look.
+>
+> Sound: one pair of heels on wet stone, wind through the arches, one distant church bell on the last shot. No speech, no music.
 
 </details>
 
 | What we checked | Seedance 2.6 | Muse Video 2 | HappyWan |
 | --- | --- | --- | --- |
-| Jacket stays buttoned | Yes, in every shot | No. The front opens, then closes again | No. Worn open throughout |
-| Cranes, buttons and hem | Match the reference across cuts | Match, partly hidden when the jacket opens | Match, partly hidden when the jacket opens |
-| VELUNE lettering on the bag | Readable | Readable and sharp | Readable and sharp |
-| Bag handles fall to the sides | No, they stay upright | Partly. The front one folds down | Yes |
-| Closing smile | Barely there | Clear | Clear |
-| Same plaza across shots | Yes | Yes | Less so. The background goes dark after the first shot |
-| Time to finish | 4 min 15 s | 3 min 06 s | 5 min 31 s |
+| Four shots, as asked | Yes | Yes | Yes |
+| All six buttons fastened | Yes | Yes | Yes |
+| Coat length | To the ankle | To the ankle | Shorter, about mid-calf |
+| Skirt of the coat in the wind | Lifts, no leg shown | Opens and shows a leg | Opens and shows a leg |
+| Handbag color | Oxblood in every shot | Oxblood up close, but bleached by the sun in shot 1 and nearly black in shadow in shot 2 | Oxblood in every shot |
+| VELUNE lettering in the close-up | Sharp | Missing | Sharp |
+| Ivory gloves and black pumps | Match | Match | Match |
+| Same plaza across shots | Yes, with straight columns instead of arches | Similar arches throughout | No. It changes after the first shot |
+| Wine lipstick | Slightly redder | Yes | Turns pink |
+| Trace of a smile at the end | Barely there | Clear | Clear |
+| Time to finish | 6 min 34 s | 4 min 06 s | 7 min 35 s |
 
-**Here Seedance 2.6 made the most usable film**, because the jacket is right in every shot and the plaza reads as one place. It skipped small instructions, as it did at the table: the bag handles never fell, and the smile hardly registers. The sleeves also look a little wider and shorter than on the reference jacket.
+**Seedance 2.6 made the film a brand could use.** The coat, gloves, shoes and bag match their references in every shot, and the turn over the shoulder lands as the light reaches her face. It replaced the arches we asked for with straight columns, and the smile barely registers.
 
-Muse Video 2 and HappyWan acted out the brief more fully. If your film is about a gesture, either is a fair first choice. If it is about a garment, check it in every shot, whichever model you use: Seedance held the jacket here and changed the bow at the table.
+Muse Video 2 had the richest shadows and the best final look. But that light hides the product. The sun bleaches one side of the handbag in the first shot, shadow turns it almost black in the second, and the lettering is missing in the close-up made to show it. HappyWan got the bag right and gave the warmest ending, with a shorter coat and a plaza that does not match its own opening.
+
+This was our second run. In the first, the gloves and shoes were only described, and Seedance returned black boots and yellowish gloves. References fixed both. **Supply one for every piece the camera will notice**, repeat the state of the garment in each shot, and check each piece in every shot, whichever model you use.
 
 ## Relighting and spoken lines
 
 We also tested relighting on a five-second day-to-night clip. Seedance 2.6 stayed closest to the pose and gestures of the source clip. It kept the spoken words but regenerated the sound. Muse Video 2 returned the original soundtrack untouched, and HappyWan replaced the line with a new one.
+
+Generating speech from a script is a different task. In our 20-second creator video, [all three models spoke the full script](./muse-video-2-muse-image-2-fashion.md), and Muse Video 2 gave the most natural performance.
 
 That source clip was itself made with Seedance 2.6, which may favor the model. Try a few seconds of your own footage before planning a scene around it.
 
@@ -176,18 +214,18 @@ We searched X with Grok and opened each post below. The model is only days old a
 
 - **Light and acting improved, modestly.** [SodaLens](https://x.com/SodaLenss/status/2133952285701292345) sees finer lighting, more natural dialogue and steadier backgrounds between cuts, but calls the step up from 2.5 small and misses 480p for tests.
 - **Filmmakers lean toward it over Muse.** [Vincentotito](https://x.com/Vincentotito/status/2134294422141497712) prefers 2.6 for filmmaking, at a much higher cost, and gives Muse the edge on a Nigerian accent.
-- **Not everyone agrees.** [Rick Lamers](https://x.com/ricklamers/status/2133959818633248836) ranked Muse above both Seedance 2.6 and HappyWan, and found HappyWan added music it was told to leave out. In our plaza brief, which asked for no music, HappyWan left it out.
+- **Not everyone agrees.** [Rick Lamers](https://x.com/ricklamers/status/2133959818633248836) ranked Muse above both Seedance 2.6 and HappyWan, and found HappyWan added music it was told to leave out.
 
 Arena's public voting boards had not listed Seedance 2.6 or HappyWan when we checked the December 16 rankings, so there is no independent score for this match-up yet.
 
 ## When to choose Seedance 2.6, Muse Video 2 or HappyWan
 
 - **Seedance 2.6** for product close-ups, multi-shot films with a structured garment, and 1080p or 4K delivery.
-- **Muse Video 2** for dramatic light, exact beauty styling and portraits. It stops at 720p, and its speed varied widely in our tests.
+- **Muse Video 2** for dramatic light, exact beauty styling, portraits and talking creator videos. It stops at 720p, and its speed varied widely in our tests.
 - **HappyWan** for staging that has to follow the brief, single takes beyond 30 seconds and handling a product. Its 480p setting is useful for rough tests.
 
 A sensible order for a fashion film is to test the idea in Muse Video 2 or HappyWan, render the approved shots in Seedance 2.6, and finish the cut in [Astria Darkroom](./darkroom-video-editing.md). The same references work in all three models.
 
 [Try Seedance 2.6 in Astria](https://www.astria.ai/prompts?prompt%5Bvideo_model%5D=seedance26) · [Try Muse Video 2 in Astria](https://www.astria.ai/prompts?prompt%5Bvideo_model%5D=muse_video_2) · [Try HappyWan in Astria](https://www.astria.ai/prompts?prompt%5Bvideo_model%5D=happywan) · [See current pricing](https://www.astria.ai/pricing)
 
-*The plaza film and the relight test: December 19, 2026. The Long Table: December 20, 2026. Made in Astria at 720p with generated sound. One output per model, plus the one Muse retake labelled above, all compressed for the web. The plaza films are joined into one player with labels added.*
+*The relight test: December 19, 2026. The Long Table: December 20, 2026. The Morning After: December 21, 2026. Made in Astria at 720p with generated sound. One output per model, plus the one Muse retake labelled above, all compressed for the web. The Morning After films are joined into one player with labels added.*

@@ -1,157 +1,160 @@
 ---
-title: "Muse Video 2 and Muse Image 2 for Fashion, Tested"
-description: "Meta's Muse Video 2 on a couture campaign film, next to Seedance 2.6 and HappyWan, and Muse Image 2 on campaign stills next to Nano Banana 3 and GPT Image 2.6."
+title: "Muse Video 2 for Fashion Creator Videos, Tested"
+description: "One 20-second talking creator video on Muse Video 2, Seedance 2.6 and HappyWan, with the same script, model and handbag. Plus Muse Image 2 on campaign stills."
 slug: muse-video-2-muse-image-2-fashion
 date: 2026-12-18
 draft: false
-image: /img/long-table/muse-video-2-retake.jpg
+image: /img/dinner-in-ten/cover.jpg
 authors: [astria]
 tags: [models, comparisons]
 keywords:
   - Muse Video 2
   - Muse Image 2
+  - Muse Video 2 UGC
+  - AI UGC video for fashion
+  - AI creator video
   - Muse Video 2 vs Seedance 2.6
   - Muse Video 2 vs HappyWan
-  - Meta Muse video model
-  - AI fashion video
 ---
 
-**The Long Table · Muse Video 2, second take with a refined brief · 12 seconds · 720p · sound on**
+**Dinner in Ten · Muse Video 2 · 20 seconds · 720p · sound on**
 
-<video controls playsInline preload="none" width={1280} height={720} style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} poster="/articles/img/long-table/muse-video-2-retake.jpg" src="/articles/video/long-table/muse-video-2-retake.mp4" aria-label="The Long Table, Muse Video 2 second take. Two women in couture gowns walk along a black banquet table towards a burgundy handbag, each takes a handle, and both turn to the camera as the candles go out." />
+<video controls playsInline preload="none" width={720} height={1280} style={{display: 'block', width: '100%', maxWidth: 400, height: 'auto', aspectRatio: '9 / 16', margin: '0 auto'}} poster="/articles/img/dinner-in-ten/muse-video-2.jpg" src="/articles/video/dinner-in-ten/muse-video-2.mp4" aria-label="Muse Video 2 creator video. A red-haired woman in a black dress talks to her phone in a hotel suite, holds a burgundy handbag up beside her face, walks to the door and points at the lens." />
 
-**Muse Video 2 · first take, shared brief · sound on**
+*AI-generated creator video for a fictional label. Not a customer review.*
 
-<video controls playsInline preload="none" width={1280} height={720} style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} poster="/articles/img/long-table/muse-video-2-first-take.jpg" src="/articles/video/long-table/muse-video-2-first-take.mp4" aria-label="The Long Table, Muse Video 2 first take. The two women meet over an oversized handbag in a glossy teal dining room, then hold it between them in a closing portrait." />
+**Seedance 2.6 · same brief · sound on**
 
-**Seedance 2.6 · first take, shared brief · sound on**
+<video controls playsInline preload="none" width={720} height={1280} style={{display: 'block', width: '100%', maxWidth: 400, height: 'auto', aspectRatio: '9 / 16', margin: '0 auto'}} poster="/articles/img/dinner-in-ten/seedance-2-6.jpg" src="/articles/video/dinner-in-ten/seedance-2-6.mp4" aria-label="Seedance 2.6 creator video. The same woman talks to her phone into a gilt-framed room mirror, phone in one hand and a burgundy handbag in the other." />
 
-<video controls playsInline preload="none" width={1280} height={720} style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} poster="/articles/img/long-table/seedance-2-6-first-take.jpg" src="/articles/video/long-table/seedance-2-6-first-take.mp4" aria-label="The Long Table, Seedance 2.6 first take. The two women approach along the sides of the table, two hems settle beside the handbag and a gloved hand from each side takes the handle." />
+*AI-generated creator video for a fictional label. Not a customer review.*
 
-**WAN 4.0 (HappyWan) · first take, shared brief · sound on**
+**WAN 4.0 (HappyWan) · same brief · sound on**
 
-<video controls playsInline preload="none" width={1280} height={720} style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} poster="/articles/img/long-table/happywan-first-take.jpg" src="/articles/video/long-table/happywan-first-take.mp4" aria-label="The Long Table, HappyWan first take. The two women walk along the top of the table in near darkness, and the brunette comes into focus behind the redhead." />
+<video controls playsInline preload="none" width={720} height={1280} style={{display: 'block', width: '100%', maxWidth: 400, height: 'auto', aspectRatio: '9 / 16', margin: '0 auto'}} poster="/articles/img/dinner-in-ten/happywan.jpg" src="/articles/video/dinner-in-ten/happywan.mp4" aria-label="HappyWan creator video. The same woman in the same black dress talks to her phone and holds a burgundy handbag by its handles." />
 
-**Muse Image 2 still animated by Muse Video 2 · 8 seconds · 720p · near-silent**
+*AI-generated creator video for a fictional label. Not a customer review.*
 
-<video controls playsInline preload="none" width={960} height={720} style={{width: '100%', height: 'auto', aspectRatio: '4 / 3'}} poster="/articles/img/muse-2/muse-still-to-film.jpg" src="/articles/video/muse-2/muse-still-to-film.mp4" aria-label="A Muse Image 2 campaign still set in motion by Muse Video 2. The woman looks to the window, then lifts the handbag by both handles while the poster behind stays still." />
-
-**Try Muse Video 2 first when a campaign film depends on light, styling and a strong final portrait.** On the same couture brief it built the richest room of three video models and followed the beauty and glove styling most closely. Its weak spots were the scale of the handbag and clothing details seen from behind or across cuts. One retake fixed the scale and cost us a shot. Muse Image 2 makes the matching stills, and the two work well as a pair.
+**Try Muse Video 2 first for a talking creator video.** On one 20-second script it gave the most natural performance of three models. She talks straight to the phone, holds the handbag as a person would and opens the door when her car arrives. All three models spoke the whole script and kept the dress we supplied, so the difference is in the framing, the hands and the acting. For the matching stills, Muse Image 2 followed the pose, and Nano Banana 3 was more exact on the jewelry.
 
 <!-- truncate -->
 
-Meta released both models on December 16, 2026, and both are in Astria. We gave Muse Video 2 the same references and the same words as [Seedance 2.6](./seedance-2-6-fashion-video.md) and [HappyWan](https://www.astria.ai/articles/wan-4-0-happywan-fashion-video/), and kept the first output from each. Then we refined the brief and gave Muse a second take, which opens this page.
+Meta released Muse Video 2 and Muse Image 2 on December 16, 2026, and both are in Astria. We gave Muse Video 2 the same references and the same words as [Seedance 2.6](./seedance-2-6-fashion-video.md) and [HappyWan](https://www.astria.ai/articles/wan-4-0-happywan-fashion-video/), and kept the first output each one made from the final brief.
 
-## The Long Table: two models, two gowns and one handbag
+## Dinner in Ten: one phone, one handbag, 51 words
 
-Dinner is over and the guests have gone. Two women walk the same banquet table from opposite ends, with one handbag standing between them. Neither lets go of it.
+The car is almost here and she has changed her shoes four times. The bag was never in question. It is the tone of a voice note to a friend, filmed in a room that belongs in a campaign.
 
 <div className="benchmark-grid benchmark-grid--three">
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/long-table/reference-maya.webp" alt="Portrait of Maya, a model with long red-blonde hair and freckles" /><figcaption><strong>Maya</strong>From the Astria Models workspace. Wears the bone-white gown and the necklace.</figcaption></figure>
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/long-table/reference-veronica.webp" alt="Portrait of Veronica, a model with black hair pulled back and blue eyes" /><figcaption><strong>Veronica</strong>From the Astria Models workspace. Wears the black gown and no jewelry.</figcaption></figure>
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/long-table/reference-necklace.webp" alt="Necklace with nine green stones on a fine chain" /><figcaption><strong>Necklace</strong>Nine green stones. Maya only.</figcaption></figure>
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/long-table/reference-ivory-gown.webp" alt="Bone-white satin column gown with one sculpted fold across the bust" /><figcaption><strong>Bone-white gown</strong>Duchesse satin with one sculpted fold. We also supplied the back view.</figcaption></figure>
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/long-table/reference-velvet-gown.webp" alt="Black velvet column gown with an ivory satin band off the shoulders" /><figcaption><strong>Black velvet gown</strong>Ivory satin band off the shoulders. The back view shows a flat bow.</figcaption></figure>
+  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/long-table/reference-maya.webp" alt="Portrait of Maya, a model with long red-blonde hair and freckles" /><figcaption><strong>Maya</strong>From the Astria Models workspace. Used in the videos and the stills.</figcaption></figure>
   <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/muse-2/reference-bag.webp" alt="Burgundy leather handbag with small brass VELUNE lettering under a crescent mark" /><figcaption><strong>Handbag</strong>Brass VELUNE lettering under a crescent. A fictional label.</figcaption></figure>
+  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/dinner-in-ten/reference-black-dress.webp" alt="Black silk-crepe column dress with a square neckline and long sleeves with covered buttons at the cuffs" /><figcaption><strong>Dress</strong>Square neckline, five covered buttons at each cuff. We also supplied the back view. Videos only.</figcaption></figure>
+  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/dinner-in-ten/reference-pumps.webp" alt="Black leather pumps with a long pointed toe and a slim heel" /><figcaption><strong>Pumps</strong>One of the pairs left on the carpet.</figcaption></figure>
+  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/long-table/reference-necklace.webp" alt="Necklace with nine green stones on a fine chain" /><figcaption><strong>Necklace</strong>Nine green stones. Stills only.</figcaption></figure>
 </div>
 
-The brief asked for 12 seconds in four shots: a wide view of the walk, a close view from behind Maya, two gloved hands closing on the bag, and a portrait in which both women turn to the camera as a candle goes out. You can [read the full brief in the Seedance 2.6 article](./seedance-2-6-fashion-video.md).
+The room and the light came from words alone. The brief asked for one continuous take at arm's length, with the bag lifted beside her face, a glance at the dress, a look at the door and a finger pointed at the lens on the last line.
 
-## Muse Video 2 had the best light, and lost the back of the gown
+<details>
+<summary>Read the full creator video brief</summary>
 
-This table compares the three first takes only.
+> A 20-second vertical creator video, 9:16, filmed by the woman herself on a phone in one continuous take with no cuts. She talks quickly and warmly to the lens, like a voice note to her best friend. It feels spontaneous, but the styling, the room and the light are luxurious.
+>
+> The same adult woman throughout, long red-blonde hair loosely tucked behind one ear, natural freckles, real skin texture, wine lipstick. She wears the long-sleeved black silk-crepe dress with its square neckline, the same dress from the first second to the last. Bare neck, no earrings. Nobody else is in the room.
+>
+> Set: a grand Roman hotel suite just before dinner. Behind her, tall ivory panelled walls, a gilt mirror, an unmade bed with ivory linen and, scattered on the carpet, the pointed black shoes among several other pairs of evening shoes. Warm lamplight on one side of her face, blue dusk through a tall window on the other.
+>
+> She holds the phone at arm's length in one hand, framed from the waist up, eyes on the lens. The phone moves slightly with her arm. The oxblood handbag is a normal small handbag, about 30 cm wide.
+>
+> 0-5s: She leans in to the lens, talking, amused and slightly out of breath.
+>
+> 5-11s: With her free hand she lifts the handbag by its handles into frame beside her face, its front to the camera, and holds it still.
+>
+> 11-16s: She lowers the bag to her side, glances down at her dress, then back to the lens.
+>
+> 16-20s: She looks towards the door, looks back, points at the lens on the last line and smiles.
+>
+> She says exactly this in natural English, with small breaths and no added words:
+>
+> "Okay, dinner's in ten minutes and I've changed my shoes four times. The bag? Never in question. Look at this red. It's basically wine. So: black dress, bare neck, no earrings, and let her do the talking. Okay, the car's here. Do not let me go back for the other shoes."
+>
+> Sound: her voice close to the phone, soft room tone, distant evening traffic. No music. No captions, titles, app interface or added lettering.
+
+</details>
+
+## Muse Video 2 handled the bag and the script like a person
 
 | What we checked | Muse Video 2 | Seedance 2.6 | HappyWan |
 | --- | --- | --- | --- |
-| Room and light | Glossy teal lacquer, hard shadows, warm candles | Clear teal room, flatter light | Almost black, with the teal mostly lost |
-| Walk along the tabletop in the opening | Yes, but they start close together | No. They walk beside the table | Yes, from the two ends |
-| Long satin gloves | Yes | Yes | Short leather gloves instead |
-| Wine lipstick on both women | Yes | Veronica only | Veronica only |
-| Likeness to the portraits | Veronica close, Maya softened | Both close | Both close |
-| Maya's gown from behind | The fold wraps across her back | The fold wraps across half her back | Closest to the reference |
-| Veronica's flat bow | Not shown | Becomes a long train | Gains long tails |
-| VELUNE lettering | Readable in the closing portrait | Sharp in the close-up, soft in the portrait | Readable |
-| Time to finish | 12 min 37 s | 5 min 44 s | 6 min 55 s |
+| Script | All 51 words, in order | All 51 words, in order | All 51 words, in order |
+| One take, no cuts | Yes | Yes | Yes |
+| Dress against the reference | Matches, down to the cuff buttons | Matches, down to the cuff buttons | Matches, with fuller shoulders |
+| Filmed at arm's length, as asked | Yes | No. She films a mirror, phone in shot | Yes |
+| Grip on the bag | Fingers around the handles | Fingers around the handles | Fingers around the handles |
+| VELUNE lettering, bag held still | Readable | Reversed by the mirror | Readable |
+| Wine lipstick | Yes | Slightly redder | Closer to pink |
+| "The car's here" | She opens the door | She looks away, then back | A door comes into view, but she keeps looking at the lens |
+| Pointing at the lens on the last line | Yes | Yes | Briefly, low in the frame |
+| Time to finish | 3 min 51 s | 8 min 44 s | 12 min 44 s |
 
-No model swapped the two women, their hair or their gowns between shots. Muse gave the picture we would put on a campaign page. Its handbag was far too large in the opening, though, and its second shot drifted down to Maya's hips.
+We checked the words with an automatic transcript and the picture from still frames.
 
-Times are for this one job, submitted to all three models within a second of each other, and will vary with load.
+**Muse made the video we would post.** The skin keeps its freckles and texture, the dress is the one we supplied, and she moves through the room as she talks. Its main slip is the hair, which falls over one shoulder instead of being tucked behind her ear.
 
-## What one retake fixed in Muse Video 2
+Seedance 2.6 matched the dress just as well, then turned the shot into a mirror selfie. The phone covers part of her face, and the brand name on the bag reads backwards. HappyWan kept the framing and the bag, but the bag arrives late and the final gesture nearly leaves the frame.
 
-We changed the words, kept every reference and ran Muse once more:
+This is one output per model, and a second run could change any row. Times are for this one job, submitted to all three within two seconds, and will vary with load.
 
-- **Scale:** "a normal small handbag, about 30 cm wide, no higher than a woman's knee when it stands beside her feet".
-- **Distance:** the women begin "at the far opposite ends of the table" and are "still well apart when the shot ends".
-- **Framing:** the second shot stays "at shoulder height".
-- **Likeness:** "pale freckled skin, strong square jaw, full lips" for Maya.
-- **Sound:** "one continuous unbroken soundtrack running across all the cuts".
+## The dress needed a reference of its own
 
-| | First take | Second take |
-| --- | --- | --- |
-| Handbag in the opening | Oversized | Believable beside their feet |
-| The walk | They start close together | Further apart, though not at the far ends |
-| Maya's face | Softened | Much closer to her portrait |
-| Hands on the bag | Both there, partly hidden | One long glove from each woman, easy to read |
-| Shots delivered | Four, as asked | Three. The view from behind Maya is gone |
-| Sound | Drops at the cuts | Runs across the cuts, then stops about two seconds early |
-| Time to finish | 12 min 37 s | 6 min 34 s |
+Our first run described the dress in words and supplied only the model and the handbag. We got three different dresses: a matte one, a shiny satin one and one with thin straps and no sleeves. She says "black dress" in the script, so the dress is part of the story.
 
-The second take is the better film, and it still needs an editor. Maya's hem and the women's feet smear for a moment after the first cut, the bag's lettering slips in some frames, and more than one candle goes out. Because its brief is different, it is not part of the three-model comparison above.
+We made a product image of the dress, front and back, added the pumps, and ran the same script again. All three models then wore the same dress. **If the audience will notice a piece, give it a reference:** the dress, the shoes, the bag, the jewelry, the glasses and the model.
 
-**If a shot matters, generate it on its own.** Muse dropped the one view that showed the gown's buttons. Separate shots can be joined in [Astria Darkroom](./darkroom-video-editing.md).
+## How to brief a fashion creator video
 
-## Muse Video 2 also let a jacket change between cuts
+- **Write the way people talk.** Short sentences, one opinion and a reason to stop talking. Ours is 51 words for 20 seconds.
+- **Direct the free hand.** Say which hand holds the phone, how the bag is held and when it leaves the frame.
+- **Give the bag a real size.** "About 30 cm wide" kept it believable in all three videos.
+- **Say where the camera is.** Add "no mirror, the phone is never visible" if you want her to look straight at the viewer.
+- **Keep the luxury in the room and the light.** The camera can be a phone. The casting, styling and location still have to look like your brand.
+- **Do not script a customer.** A generated person has not bought, worn or tested anything. Keep the lines to styling talk, and label the video as AI-generated.
 
-The gown was not a one-off. An earlier 12-second film had four shots in a wet plaza: a walk, a windy front view, the same handbag set down on stone, and a turn to the camera.
+## Relighting a clip that already has a voice
 
-Muse followed the action closely. The wind moves the hair, the bag's front handle folds down, raindrops sit on the leather and the closing smile arrives. But the brief called for a buttoned jacket. Muse let the lower front blow open in the second shot, showed the jacket hanging open in the third and had it closed again in the fourth. An editor would notice, and so would the brand.
+Editing a spoken clip is a different job from generating one. When we asked each model to relight one spoken clip, Muse returned the original soundtrack untouched. Seedance 2.6 kept the words but regenerated the sound, and HappyWan replaced the line with a new one. If the voice is already approved, listen to the whole result before you use it.
 
-Seedance 2.6 kept the jacket buttoned through every cut. HappyWan showed it open throughout. You can [watch all three plaza films in the Seedance 2.6 article](./seedance-2-6-fashion-video.md).
+## Muse Video 2 on a couture film
 
-**For multi-shot Muse work**, repeat the state of the garment in every shot ("jacket buttoned, all four buttons closed") or generate the shots one at a time.
+We also ran all three models on two campaign films without dialogue. In The Long Table, Muse built the richest room and followed the beauty styling most closely, but its first take made the handbag far too large. A second take fixed the scale and lost a shot. In The Morning After, it kept all six coat buttons fastened, but the hard light hid the color of the handbag in two shots, and the close-up lost its lettering. You can [watch both films in the Seedance 2.6 article](./seedance-2-6-fashion-video.md).
 
-## Spoken lines and approved voices
+**For multi-shot Muse work**, repeat the product and the state of the garment in every shot ("the same oxblood handbag, VELUNE lettering visible, coat closed, all six buttons fastened") or generate the shots one at a time and join them in [Astria Darkroom](./darkroom-video-editing.md).
 
-The Long Table has no dialogue, so it says nothing about speech. In a separate 10-second test, all three models spoke a scripted English line word for word.
+## Muse Image 2 on lettering, jewelry and hands
 
-Editing a clip that already has a voice is different. When we asked each model to relight one spoken clip, Muse returned the original soundtrack untouched. Seedance 2.6 kept the words but regenerated the sound, and HappyWan replaced the line with a new one. If the voice is already approved, listen to the whole result before you use it.
-
-## Muse Image 2 on lettering, embroidery and hands
-
-For stills we used a different cast member and an embroidered jacket, which is a harder test of fine detail.
+For stills we kept Maya, the handbag and the hotel suite, and added a necklace with nine stones. The brief asked for both hands on the handles, and a cream card reading "DINNER AT NINE" above a smaller line, "The car leaves at ten to".
 
 <div className="benchmark-grid benchmark-grid--three">
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/muse-2/reference-cast.webp" alt="Synthetic cast portrait supplied as the identity reference" /><figcaption><strong>Cast</strong>A synthetic person made in Astria. The portrait already shows the jacket.</figcaption></figure>
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/muse-2/reference-jacket.webp" alt="Orange satin jacket with four teal cranes, brass buttons and a scalloped hem" /><figcaption><strong>Jacket</strong>Four teal cranes, brass buttons, scalloped hem.</figcaption></figure>
-  <figure className="benchmark-card benchmark-card--source"><img loading="lazy" src="/articles/img/muse-2/reference-bag.webp" alt="Burgundy leather handbag with small brass VELUNE lettering under a crescent mark" /><figcaption><strong>Handbag</strong>The same bag as in The Long Table.</figcaption></figure>
+  <figure className="benchmark-card" data-source-reference="/articles/img/long-table/reference-maya.webp /articles/img/long-table/reference-necklace.webp /articles/img/muse-2/reference-bag.webp"><a href="/articles/img/ten-minutes/muse-image-2.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/ten-minutes/muse-image-2.webp" alt="Muse Image 2 campaign still of a red-haired woman in a black dress and green necklace, holding a burgundy handbag by both handles beside a dinner card" /></a><figcaption><strong>Muse Image 2</strong>2048 × 1536. Both hands on the handles, as asked.</figcaption></figure>
+  <figure className="benchmark-card" data-source-reference="/articles/img/long-table/reference-maya.webp /articles/img/long-table/reference-necklace.webp /articles/img/muse-2/reference-bag.webp"><a href="/articles/img/ten-minutes/nano-banana-3.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/ten-minutes/nano-banana-3.webp" alt="Nano Banana 3 campaign still of the same woman with one hand on the handles and one on the side of the handbag" /></a><figcaption><strong>Nano Banana 3</strong>2336 × 1752. One hand rests on the bag, not on a handle.</figcaption></figure>
+  <figure className="benchmark-card" data-source-reference="/articles/img/long-table/reference-maya.webp /articles/img/long-table/reference-necklace.webp /articles/img/muse-2/reference-bag.webp"><a href="/articles/img/ten-minutes/gpt-image-2-6.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/ten-minutes/gpt-image-2-6.webp" alt="GPT Image 2.6 Sunburst campaign still of the same woman holding the handbag by both handles, with the top of her head close to the frame edge" /></a><figcaption><strong>GPT Image 2.6 Sunburst</strong>2304 × 1792. Pose right, top of the head cropped.</figcaption></figure>
 </div>
 
-The brief asked for the person in the jacket, holding the bag by both handles, with a framed poster reading "TWELFTH ORANGE" and a smaller line, "Atelier open 9 to 5".
+All three spelled both lines of the card and the handbag's lettering correctly. The necklace separates them.
 
 <div className="benchmark-grid benchmark-grid--three">
-  <figure className="benchmark-card" data-source-reference="/articles/img/muse-2/reference-cast.webp /articles/img/muse-2/reference-jacket.webp /articles/img/muse-2/reference-bag.webp"><a href="/articles/img/muse-2/muse-image-2-atelier.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/muse-2/muse-image-2-atelier.webp" alt="Muse Image 2 campaign still of a woman in an orange crane jacket holding a burgundy handbag by both handles" /></a><figcaption><strong>Muse Image 2</strong>2048 × 1536. Both hands on the handles, as asked.</figcaption></figure>
-  <figure className="benchmark-card" data-source-reference="/articles/img/muse-2/reference-cast.webp /articles/img/muse-2/reference-jacket.webp /articles/img/muse-2/reference-bag.webp"><a href="/articles/img/muse-2/nano-banana-3-atelier.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/muse-2/nano-banana-3-atelier.webp" alt="Nano Banana 3 campaign still of the same woman and jacket with the handbag on one forearm" /></a><figcaption><strong>Nano Banana 3</strong>2336 × 1752. The bag hangs from one forearm.</figcaption></figure>
-  <figure className="benchmark-card" data-source-reference="/articles/img/muse-2/reference-cast.webp /articles/img/muse-2/reference-jacket.webp /articles/img/muse-2/reference-bag.webp"><a href="/articles/img/muse-2/gpt-image-2-6-atelier.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/muse-2/gpt-image-2-6-atelier.webp" alt="GPT Image 2.6 Sunburst campaign still with an added orange branch drawing on the poster" /></a><figcaption><strong>GPT Image 2.6 Sunburst</strong>2304 × 1792. Adds a drawing to the poster.</figcaption></figure>
+  <figure className="benchmark-card" data-source-reference="/articles/img/long-table/reference-necklace.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/ten-minutes/muse-image-2-necklace.webp" alt="Close crop of the green stone necklace from Muse Image 2" /><figcaption><strong>Muse Image 2</strong>Ten stones instead of nine.</figcaption></figure>
+  <figure className="benchmark-card" data-source-reference="/articles/img/long-table/reference-necklace.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/ten-minutes/nano-banana-3-necklace.webp" alt="Close crop of the green stone necklace from Nano Banana 3" /><figcaption><strong>Nano Banana 3</strong>Nine stones, including the two blue-green ones.</figcaption></figure>
+  <figure className="benchmark-card" data-source-reference="/articles/img/long-table/reference-necklace.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/ten-minutes/gpt-image-2-6-necklace.webp" alt="Close crop of the green stone necklace from GPT Image 2.6 Sunburst" /><figcaption><strong>GPT Image 2.6 Sunburst</strong>Five stones left of the center instead of four.</figcaption></figure>
 </div>
 
-All three kept the four cranes, the brass buttons and the scalloped hem, and all three spelled both poster lines correctly. The handbag's lettering separates them.
-
-<div className="benchmark-grid benchmark-grid--three">
-  <figure className="benchmark-card" data-source-reference="/articles/img/muse-2/reference-bag.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/muse-2/muse-image-2-bag-detail.webp" alt="Close crop of the handbag lettering from Muse Image 2" /><figcaption><strong>Muse Image 2</strong>VELUNE is clean and complete.</figcaption></figure>
-  <figure className="benchmark-card" data-source-reference="/articles/img/muse-2/reference-bag.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/muse-2/nano-banana-3-bag-detail.webp" alt="Close crop of the handbag lettering from Nano Banana 3" /><figcaption><strong>Nano Banana 3</strong>The crispest letters and leather grain.</figcaption></figure>
-  <figure className="benchmark-card" data-source-reference="/articles/img/muse-2/reference-bag.webp"><img loading="lazy" style={{aspectRatio: '4 / 3'}} src="/articles/img/muse-2/gpt-image-2-6-bag-detail.webp" alt="Close crop of the handbag lettering from GPT Image 2.6 Sunburst" /><figcaption><strong>GPT Image 2.6 Sunburst</strong>Soft and hard to read at this size.</figcaption></figure>
-</div>
-
-Muse Image 2 followed the pose best. [Nano Banana 3](https://www.astria.ai/articles/nano-banana-3-8k-fashion-campaign-images/) had the finest product detail. For a hero packshot we would still start there; for a still that will become a film, we would start with Muse.
+Muse Image 2 gave the most atmospheric picture and followed the pose. [Nano Banana 3](https://www.astria.ai/articles/nano-banana-3-8k-fashion-campaign-images/) was the only one to get the necklace right. For jewelry or a hero packshot we would start there. For a mood-led campaign still, we would start with Muse and count the stones.
 
 ## From a Muse Image 2 still to a Muse Video 2 shot
 
-The last clip at the top of this page starts from the Muse Image 2 still, used as the first frame. The camera stays locked, both poster lines stay readable, and all four cranes hold their places while the person looks to the window and lifts the bag.
+Meta suggests using Muse Image 2 for character sheets, locations and opening frames, then handing them to Muse Video 2. [Muse Image documentation](https://dev.meta.ai/docs/muse-image) It is a practical order of work, because you can approve the styling on a still before spending time on motion.
 
-Meta describes the same workflow: use Muse Image 2 for character sheets, locations and opening frames, then hand them to Muse Video 2. [Muse Image documentation](https://dev.meta.ai/docs/muse-image) It also solves a practical problem. You can approve the styling on a still before spending time on motion.
-
-One thing to plan for is sound. We asked for birdsong and a rustle of satin, and got a track so quiet that it plays as silence.
+We tried it on the still above. The necklace, the card and the dress all held for eight seconds. But the camera moved although we had asked for it to stay locked, her head left the frame as she stood up, and the sound was close to silent. We left that clip out. Keep the first movement small, such as a turn of the head, and check the sound before you plan around it.
 
 ## Muse Video 2, Seedance 2.6 and HappyWan specifications
 
@@ -174,7 +177,7 @@ We searched X with Grok and opened each post below. The models are days old, and
 
 - **Performance is the most common compliment.** [Justine Moore](https://x.com/venturetwins/status/2133332794365620602) rates its spatial awareness, realism and acting. [Jason Zada](https://x.com/jasonzada/status/2133697300182741116) calls it a favorite for emotion and faces, and discloses early access as an invited Meta partner.
 - **Lip sync holds over a long clip.** [karatademada](https://x.com/karatademada/status/2133477863781179811) ran a 30-second scene and found the sync and the characters steady.
-- **Speed can be an advantage.** [edward](https://x.com/thekhoma/status/2133625845172601244) timed a 30-second clip at just over 4 minutes on Muse and 27 on HappyWan, but saw Muse fall apart with many reference images. Our own 12-second Muse jobs took anywhere from 3 to almost 13 minutes, so do not plan a deadline around it.
+- **Speed can be an advantage.** [edward](https://x.com/thekhoma/status/2133625845172601244) timed a 30-second clip at just over 4 minutes on Muse and 27 on HappyWan, but saw Muse fall apart with many reference images. Our own Muse jobs took anywhere from 3 to almost 13 minutes for 12 seconds, so do not plan a deadline around it.
 - **Count the retakes.** [Alex](https://x.com/Alex_TCTR/status/2134340962298069210) kept about 30% of takes on a 24-scene music video.
 - **Rewrite your prompts.** [BelvedereMaker](https://x.com/BelvedereMaker/status/2133430096232898648) says prompts tuned for Seedance and HappyWan do not carry straight over to Muse.
 
@@ -184,11 +187,11 @@ Public voting points the same way. On December 16, Muse Video 2 ranked first on 
 
 ## When to choose Muse, Seedance 2.6 or HappyWan
 
-- **Muse Video 2** for a campaign film led by light, styling and faces, and for edits that must keep an approved voice. Allow for a retake.
+- **Muse Video 2** for talking creator videos, for films led by light, styling and faces, and for edits that must keep an approved voice. Allow for a retake.
 - **Seedance 2.6** for crisp product close-ups, for a relight that stays close to the source, and for 1080p or 4K delivery.
-- **HappyWan** for staging that has to follow the brief, for takes longer than 30 seconds, and for handling a product.
-- **Muse Image 2** for opening frames, posed campaign stills and layouts with clean headlines.
+- **HappyWan** for staging that has to follow the brief, and for takes longer than 30 seconds.
+- **Muse Image 2** for opening frames, posed campaign stills and layouts with clean lettering.
 
 [Try Muse Video 2 in Astria](https://www.astria.ai/prompts?prompt%5Bvideo_model%5D=muse_video_2) · [Try Seedance 2.6 in Astria](https://www.astria.ai/prompts?prompt%5Bvideo_model%5D=seedance26) · [Try HappyWan in Astria](https://www.astria.ai/prompts?prompt%5Bvideo_model%5D=happywan) · [See current pricing](https://www.astria.ai/pricing)
 
-*Stills, the plaza film and the speech and relight tests: December 19, 2026. The Long Table: December 20, 2026. Made in Astria at 720p for video and 2K for stills. One output per model, plus the one Muse retake labelled above, all compressed for the web.*
+*The relight test: December 19, 2026. The Long Table: December 20, 2026. Dinner in Ten, The Morning After and the stills: December 21, 2026. Made in Astria at 720p for video and 2K for stills. One output per model on this page, all compressed for the web. The creator videos are the second run, made after we added references for the dress and pumps.*
