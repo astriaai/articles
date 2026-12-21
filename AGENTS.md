@@ -18,8 +18,9 @@
 # Article narration
 
 - Generate every published article voice-over locally with Phonon (the `phonon-tts` package in `~/git/sdbooth`). Run `editorial-notes/barcode-scanner-lookbook/narrate-phonon.mjs` with the final spoken script and a named voice. Use the same voice across chapters.
-- Never publish Apple `say`, another operating-system voice, or a temporary narration track. If Phonon generation fails, resolve it before publishing.
-- Time screen actions and captions in every language to the finished Phonon audio. Check the exported video against that audio and script before publishing, and record the Phonon package version, model and voice revisions, and voice for each clip in the editorial notes.
+- Exception: Phonon does not support Hebrew. Generate Hebrew voice-overs with Astria’s `generate_music` tool in workspace `896` (Articles). Select the current Gemini Flash TTS model from `list_models(type="music")`, pass the final spoken script in `text`, and set `voice` and `voice_style` separately.
+- Never publish Apple `say`, another operating-system voice, or a temporary narration track. If generation fails, resolve it before publishing.
+- Time screen actions and captions in every language to the finished audio. Check the exported video against that audio and script before publishing, and record the Phonon package version, model and voice revisions, and voice for each clip in the editorial notes. For Hebrew clips, record the workspace, model, voice and Astria prompt ID.
 
 # Article pricing
 
