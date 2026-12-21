@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const {test} = require('node:test');
 const fs = require('node:fs');
 const path = require('node:path');
-const {competitorDomains, externalListings} = require('../editorial-notes/competitor-link-sources.json');
+const {competitorDomains, externalListings, competitorAccounts} = require('../editorial-notes/competitor-link-sources.json');
 
 const blogDir = path.resolve(__dirname, '..', 'blog');
 const articles = fs.readdirSync(blogDir)
@@ -31,7 +31,9 @@ test('public article sources and components keep competitor URLs in editorial no
         const competitor = competitorDomains.some(domain =>
           url.hostname === domain || url.hostname.endsWith('.' + domain));
         const listing = (url.origin + url.pathname).replace(/\/$/, '');
-        if (competitor || externalListings.some(item => item.replace(/\/$/, '') === listing)) {
+        const profile = (url.hostname.replace(/^(?:www\.|mobile\.)/, '').replace(/^twitter\.com$/, 'x.com') + url.pathname + '/').toLowerCase();
+        const account = competitorAccounts.some(item => profile.startsWith(item.toLowerCase() + '/'));
+        if (competitor || account || externalListings.some(item => item.replace(/\/$/, '') === listing)) {
           violations.push(dir + '/' + file + ': ' + raw);
         }
       }

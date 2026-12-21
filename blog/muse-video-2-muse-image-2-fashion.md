@@ -175,7 +175,6 @@ We searched X with Grok and opened each post below. The models are days old, and
 - **Performance is the most common compliment.** [Justine Moore](https://x.com/venturetwins/status/2133332794365620602) rates its spatial awareness, realism and acting. [Jason Zada](https://x.com/jasonzada/status/2133697300182741116) calls it a favorite for emotion and faces, and discloses early access as an invited Meta partner.
 - **Lip sync holds over a long clip.** [karatademada](https://x.com/karatademada/status/2133477863781179811) ran a 30-second scene and found the sync and the characters steady.
 - **Speed can be an advantage.** [edward](https://x.com/thekhoma/status/2133625845172601244) timed a 30-second clip at just over 4 minutes on Muse and 27 on HappyWan, but saw Muse fall apart with many reference images. Our own 12-second Muse jobs took anywhere from 3 to almost 13 minutes, so do not plan a deadline around it.
-- **Complex handling is harder.** [Ferdinand Terme](https://x.com/FerdinandTerme/status/2133873682300768545) compared 15 videos and found Muse excellent with people and weaker on scenes such as handing over a product.
 - **Count the retakes.** [Alex](https://x.com/Alex_TCTR/status/2134340962298069210) kept about 30% of takes on a 24-scene music video.
 - **Rewrite your prompts.** [BelvedereMaker](https://x.com/BelvedereMaker/status/2133430096232898648) says prompts tuned for Seedance and HappyWan do not carry straight over to Muse.
 

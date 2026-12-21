@@ -147,7 +147,7 @@ Muse Video 2 and HappyWan acted out the brief more fully. If your film is about 
 
 ## Relighting and spoken lines
 
-Relighting is the Seedance 2.6 strength creators mention most. In a separate five-second day-to-night test it stayed closest to the pose and gestures of the source clip. It kept the spoken words but regenerated the sound. Muse Video 2 returned the original soundtrack untouched, and HappyWan replaced the line with a new one.
+We also tested relighting on a five-second day-to-night clip. Seedance 2.6 stayed closest to the pose and gestures of the source clip. It kept the spoken words but regenerated the sound. Muse Video 2 returned the original soundtrack untouched, and HappyWan replaced the line with a new one.
 
 That source clip was itself made with Seedance 2.6, which may favor the model. Try a few seconds of your own footage before planning a scene around it.
 
@@ -174,11 +174,9 @@ Seedance 2.6 is the only one of the three that renders at 4K. Our clips were all
 
 We searched X with Grok and opened each post below. The model is only days old and views are mixed.
 
-- **Relighting and motion transfer get the strongest praise.** [Kyle Salazar](https://x.com/eattheethos/status/2134052708479025531) finds relighting works well from neutral footage and poorly from footage that already has hard, directional light. Complex action is hit or miss.
 - **Light and acting improved, modestly.** [SodaLens](https://x.com/SodaLenss/status/2133952285701292345) sees finer lighting, more natural dialogue and steadier backgrounds between cuts, but calls the step up from 2.5 small and misses 480p for tests.
 - **Filmmakers lean toward it over Muse.** [Vincentotito](https://x.com/Vincentotito/status/2134294422141497712) prefers 2.6 for filmmaking, at a much higher cost, and gives Muse the edge on a Nigerian accent.
 - **Not everyone agrees.** [Rick Lamers](https://x.com/ricklamers/status/2133959818633248836) ranked Muse above both Seedance 2.6 and HappyWan, and found HappyWan added music it was told to leave out. In our plaza brief, which asked for no music, HappyWan left it out.
-- **HappyWan's case is duration.** [Alla Aisling](https://x.com/AllaAisling/status/2134357674175152323) shows 45-second takes that hold their references, in a post marked as a paid partnership.
 
 Arena's public voting boards had not listed Seedance 2.6 or HappyWan when we checked the December 16 rankings, so there is no independent score for this match-up yet.
 

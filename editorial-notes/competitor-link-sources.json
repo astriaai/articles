@@ -56,6 +56,14 @@
     "https://www.linkedin.com/posts/nataliedegrootla_aifashion-creativedirection-lumoo-ugcPost-7435770051452088320-OarC/",
     "https://www.youtube.com/@pouyaeti"
   ],
+  "competitorAccounts": [
+    "x.com/FerdinandTerme",
+    "x.com/eattheethos",
+    "x.com/AllaAisling",
+    "x.com/pletor_ai",
+    "x.com/previewio",
+    "x.com/dreamina_ai"
+  ],
   "sourcesByArticle": {
     "blog/wan-4-0-happywan-fashion-video.md": [
       "https://wavespeed.ai/blog/ai-news/happywan-alibaba-video-model-what-we-know/"
@@ -390,6 +398,13 @@
       "https://www.stytrix.com/",
       "https://www.stytrix.com/pricing",
       "https://www.stytrix.com/tools"
+    ],
+    "blog/muse-video-2-muse-image-2-fashion.md": [
+      "https://x.com/FerdinandTerme/status/2133873682300768545"
+    ],
+    "blog/seedance-2-6-fashion-video.md": [
+      "https://x.com/eattheethos/status/2134052708479025531",
+      "https://x.com/AllaAisling/status/2134357674175152323"
     ]
   }
 }
