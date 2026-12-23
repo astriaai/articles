@@ -14,6 +14,18 @@
 - **SKU.** WooCommerce and Magento match by SKU. Shopify uses the saved product link.
 - **Magnific credit expiry.** Its pricing page says one year; an internal note quotes its help docs saying monthly credits expire at refresh. Omitted.
 
+## Own tools (section 5, widened at Alon's request)
+
+Checked in the app code on December 23, 2026. All are open to regular users. Pose Studio and Garment Studio are public Skills.
+
+- **Background** recolors the backdrop toward a chosen hex value. The result keeps its light falloff, so the page doesn't promise an exact color. Remove background is separate.
+- **Subject spacing** adds space above and below the subject on a finished image, without generating it again. It treats the values as minimums and never removes space, so the page says it adds room.
+- **Reference sheets** merge up to six related references. For video this happens only when the references exceed the model's image limit. The benefit is that every reference reaches the model; no test shows better likeness, so the page doesn't claim it.
+- **Pose Studio** sizes run from Petite to 8XL. **Garment Studio** draws editable flats.
+- **Barcode scanner** (section 4) names the item with the scanned code.
+
+The page doesn't say competitors lack these tools. That wasn't checked.
+
 ## Not verified
 
 Magnific's API, AI docs, fair-use and support pages refused automated fetches. The Magnific column uses its pricing page and developer docs. "None in its public docs" means none in those pages. The 1K limit comes from the Relax list on its pricing page.
@@ -25,7 +37,7 @@ Magnific's API, AI docs, fair-use and support pages refused automated fetches. T
 
 ## Media
 
-Silent loops in `static/video/higgsfield-magnific`, posters in `static/img/higgsfield-magnific`. No new generations.
+Silent loops in `static/video/higgsfield-magnific`, posters in `static/img/higgsfield-magnific`. One new still, for subject spacing.
 
 | File | Source |
 | --- | --- |
@@ -37,5 +49,10 @@ Silent loops in `static/video/higgsfield-magnific`, posters in `static/img/higgs
 | campaign-film | Day in a Life Skill preview, prompt 47585081, cropped to 9:16 |
 | making-of | Making Of Skill preview, prompt 47730689 |
 | in-the-bag | In the Bag Skill preview, prompt 47667822 |
+| barcode | `barcode-scanner-lookbook/scan-to-campaign.mp4`, 18.6 to 31 s, cropped, sped up 1.6x |
+| background-before, background-after | Prompt 47760786, workspace 896: source layer and final image. A face pass ran too |
+| spacing-before, spacing-after | Workspace 896, Nano Banana 3, 2K. Before: prompt 48125356, about 8% above and 6% below. After: 48125434, the app's Apply spacing tool at 17.9% and 12.1% on that image. References 5279019, 6101064, 6101066, 5929780. Unused tries: 48125378, 48125405, 48125419 |
+| reference-sheet | References 5279019, 6101064 and 5929780, laid out with the app's own rules (`reference_collage.rb`). Not taken from a video run |
+| pose-mannequin, pose-result | Pose Studio Skill preview, prompt 47897819 |
 
-The product films use person and garment references. Avatar creates a new face from text by design. Lynx, Inpaint Faces, Shopify and Instagram images are reused from their own guides. The cover crops `create-lookbook-agent/collection-results.webp`.
+The product films use person and garment references. Avatar creates a new face from text by design. Lynx, Inpaint Faces, Garment Studio, Shopify and Instagram images are reused from their own guides. The cover crops `create-lookbook-agent/collection-results.webp`.

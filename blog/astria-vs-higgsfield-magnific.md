@@ -1,6 +1,6 @@
 ---
 title: "Astria vs Higgsfield vs Magnific: 6 Differences for Fashion"
-description: "How Astria differs from Higgsfield and Magnific for fashion and ecommerce: one agent, fashion Skills, live teamwork, store sync, Lynx and pay as you go."
+description: "How Astria differs from Higgsfield and Magnific for fashion and ecommerce: one agent, fashion Skills, live teamwork, store sync, its own tools and pay as you go."
 slug: astria-vs-higgsfield-magnific
 date: 2026-12-23
 hide_table_of_contents: true
@@ -28,7 +28,7 @@ Higgsfield and Magnific are broad creative suites. Astria does one job: product,
 | **Teamwork** | Live cursors, follow a teammate, voice chat | Shared workspace, priced per seat | Shared canvas |
 | **Your store** | Shopify, WooCommerce and Magento, both ways | Its catalog guide points to CSV, JSON, product feeds or a PIM | None listed in the public docs we read |
 | **Instagram** | Post and schedule | Post and schedule through its agent | None listed in the public docs we read |
-| **Logos and prints** | Lynx corrects them from your product photo | Its catalog guide says to check them by hand | Retouch a masked area |
+| **Fixing details** | Own tools for logos, faces, backdrops, spacing and poses | Its catalog guide says to check logos and prints by hand | Retouch a masked area |
 | **Payment** | Pay as you go | Subscription | Subscription |
 
 <Difference proof="agent">
@@ -72,20 +72,17 @@ Invite the CMO, creative director, photographer, freelancers and social media ma
 
 Import products from [Shopify](./shopify-integration.md), WooCommerce or [Magento](./magento-integration.md). Upload finished images to the same products, with no shared folders to sort.
 
+- [Scan a barcode](./barcode-scanner-lookbook.md) with your phone to add a sample under its SKU.
 - WooCommerce and Magento match images by SKU. Shopify uses the product link saved at import.
 - [Schedule a week of Instagram posts](./schedule-instagram-week-astria.md) from the same workspace.
 
 </Difference>
 
-<Difference proof="details">
+<Difference proof="tools" stacked>
 
-## 5. Lynx fixes logos, prints and lettering
+## 5. Our own tools for fashion details
 
-The crest on this sweatshirt came out garbled. [Lynx](./lynx-product-details.md), Astria’s own model, corrected it from the product photo.
-
-[Inpaint Faces](./inpaint-faces.md) does a similar job for people. It brings the face closer to your reference photo.
-
-Check both against the original before you publish.
+AI images often get the last details wrong: a garbled logo, a face that drifts, uneven margins. We built tools to fix them, plus two studios for posing models and drawing garments. Check each result against the original before you publish.
 
 </Difference>
 
