@@ -100,15 +100,18 @@ This campaign photo came back from a cloud image model with a strange black hook
 
 **Good for:** a weekly style podcast, product videos and store announcements.
 
-Phonon turns text into speech. Each clip has one voice, so for a conversation you make one clip per line and join them in order. Our two hosts, Harper and Hugh, spend 41 seconds on three ways to wear the bag.
+Phonon turns text into speech. Each clip has one voice, so for a conversation you make one clip per line and join them in order. Here it hosts a podcast about the bag, and reads a product line for a video.
 
 <figure className="benchmark-card--source">
-  <AudioPlayer src="/articles/video/free-ai-models-in-your-browser/podcast.mp3" title="Front Row Notes" detail="Podcast, two voices · Phonon" peaks={[73, 54, 55, 62, 15, 35, 65, 20, 39, 61, 58, 28, 74, 26, 53, 66, 28, 45, 39, 74, 40, 64, 65, 69, 63, 34, 12, 76, 53, 14, 60, 59, 45, 31, 60, 60, 33, 66, 51, 38, 65, 46, 55, 32, 48, 51, 100, 28, 46, 44, 74, 26, 74, 42, 75, 19]} />
-  <figcaption>“Front Row Notes”: ten lines, two voices, joined into one episode.</figcaption>
+  <AudioPair>
+    <AudioPlayer src="/articles/video/free-ai-models-in-your-browser/podcast.mp3" title="Front Row Notes" detail="Podcast, two voices · Phonon" peaks={[73, 54, 55, 62, 15, 35, 65, 20, 39, 61, 58, 28, 74, 26, 53, 66, 28, 45, 39, 74, 40, 64, 65, 69, 63, 34, 12, 76, 53, 14, 60, 59, 45, 31, 60, 60, 33, 66, 51, 38, 65, 46, 55, 32, 48, 51, 100, 28, 46, 44, 74, 26, 74, 42, 75, 19]} />
+    <AudioPlayer src="/articles/video/free-ai-models-in-your-browser/voice-over.mp3" title="The Gold Disc bag" detail="Voice-over · Phonon" peaks={[12, 12, 94, 83, 76, 41, 13, 31, 59, 44, 37, 31, 23, 19, 12, 12, 12, 12, 12, 61, 23, 100, 54, 47, 64, 32, 21, 27, 17, 18, 16, 12, 12, 12, 12, 29, 98, 75, 26, 38, 13, 32, 28, 14, 12, 12, 28, 44, 32, 17, 12, 12, 12, 12, 12, 12]} />
+  </AudioPair>
+  <figcaption>The podcast: Harper and Hugh on three ways to wear the bag. The voice-over: “Some bags carry your things. This one carries the evening. The Gold Disc bag. New in.”</figcaption>
 </figure>
 
 <details>
-<summary>Read the script</summary>
+<summary>Read the podcast script</summary>
 
 **Harper:** Welcome to Front Row Notes, the podcast about what to wear next. I'm Harper.<br />
 **Hugh:** And I'm Hugh. Today, one bag, and three ways to wear it.<br />
@@ -122,13 +125,6 @@ Phonon turns text into speech. Each clip has one voice, so for a conversation yo
 **Hugh:** See you next week.
 
 </details>
-
-The same model reads a product line for a video:
-
-<figure className="benchmark-card--source">
-  <AudioPlayer src="/articles/video/free-ai-models-in-your-browser/voice-over.mp3" title="The Gold Disc bag" detail="Voice-over · Phonon" peaks={[12, 12, 94, 83, 76, 41, 13, 31, 59, 44, 37, 31, 23, 19, 12, 12, 12, 12, 12, 61, 23, 100, 54, 47, 64, 32, 21, 27, 17, 18, 16, 12, 12, 12, 12, 29, 98, 75, 26, 38, 13, 32, 28, 14, 12, 12, 28, 44, 32, 17, 12, 12, 12, 12, 12, 12]} />
-  <figcaption>“Some bags carry your things. This one carries the evening. The Gold Disc bag. New in.” Voice: Imogen.</figcaption>
-</figure>
 
 **English only** for now.
 
