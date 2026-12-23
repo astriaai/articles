@@ -70,4 +70,9 @@ The import line says SKUs and product IDs are preserved. Checked in the app code
 
 Alon replaced "When to choose the others" with "What should I choose?", which recommends Astria for fashion and ecommerce. The page no longer says when Higgsfield or Magnific is the better choice.
 
-The table was then cut to a word or two per cell at Alon's request, so the quotes above are the longer versions. "None listed" means not found in the public docs we read. "Files, feeds" stands for CSV, JSON, product feeds or a PIM. "Fixing details" became "Fashion fixes", because Magnific's masked retouching is a general tool.
+The table was then cut to a word or two per cell at Alon's request, so the quotes above are the longer versions. "Files, feeds" stands for CSV, JSON, product feeds or a PIM. "Fixing details" became "Fashion fixes", because Magnific's masked retouching is a general tool.
+
+Alon also set these cells:
+
+- Built for: "Businesses" for Astria and "Consumers (B2C)" for both others. Research found Higgsfield sells per-seat team workspaces and an Enterprise plan.
+- Stores and Instagram, Magnific: "No". Research found neither in Magnific's public docs, which doesn't prove they don't exist.
