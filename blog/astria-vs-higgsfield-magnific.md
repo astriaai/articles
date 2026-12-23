@@ -61,7 +61,7 @@ Start with a public Skill or [save your own](./create-reusable-astria-skill.md).
 
 <Difference proof="team">
 
-## 3. The whole team in one workspace
+## 3. Collaborative workspace
 
 Invite the CMO, creative director, photographer, freelancers and social media manager. Everyone works with the same products, avatars, prompts and chats.
 
