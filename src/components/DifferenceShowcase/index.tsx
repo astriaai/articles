@@ -142,14 +142,11 @@ const proofs = {
           {src: '/articles/img/higgsfield-magnific/background-after.webp', alt: 'The same photo on a light grey backdrop', width: 720, height: 960},
         ]} />
       </Tile>
-      <Tile title="Subject spacing" note="Adds room above and below a tight shot, without generating it again">
+      <Tile title="Consistent subject spacing" note="Post-processing to maintain consistent subject spacing for catalogs">
         <Pair ratio="3 / 4" images={[
           {src: '/articles/img/higgsfield-magnific/spacing-before.webp', alt: 'Model in a black dress with a burgundy handbag, close to the top and bottom of the frame', width: 720, height: 960},
           {src: '/articles/img/higgsfield-magnific/spacing-after.webp', alt: 'The same photo with more backdrop above the head and below the shoes', width: 720, height: 960},
         ]} />
-      </Tile>
-      <Tile title="Reference sheets" note="Group the model and outfit on one image when a video model limits references">
-        <img src="/articles/img/higgsfield-magnific/reference-sheet.webp" alt="One sheet showing a model’s face, a black dress from front and back, and a burgundy handbag" width="1400" height="605" loading="lazy" />
       </Tile>
       <Tile title="Pose Studio" note="Pose a 3D mannequin, in sizes from Petite to 8XL">
         <Pair ratio="8 / 7" labels={['Mannequin', 'Photo']} images={[
@@ -157,7 +154,7 @@ const proofs = {
           {src: '/articles/img/higgsfield-magnific/pose-result.webp', alt: 'Generated photo of a woman with the same build and stance in an olive top and trousers', width: 640, height: 567},
         ]} />
       </Tile>
-      <Tile wide title={<Link to="/design-capsule-collection-fashion-flats/">Garment Studio</Link>} note="Draw an editable fashion flat, then see it on a model">
+      <Tile title={<Link to="/design-capsule-collection-fashion-flats/">Garment Studio</Link>} note="Draw an editable fashion flat, then see it on a model">
         <img src="/articles/img/garment-studio/salt-index-collection.webp" alt="Flat drawings of a striped tee, navy trousers and red hoodie beside two photos of a model wearing them" width="2400" height="1110" loading="lazy" />
       </Tile>
     </ClipGrid>

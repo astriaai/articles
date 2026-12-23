@@ -19,8 +19,8 @@
 Checked in the app code on December 23, 2026. All are open to regular users. Pose Studio and Garment Studio are public Skills.
 
 - **Background** recolors the backdrop toward a chosen hex value. The result keeps its light falloff, so the page doesn't promise an exact color. Remove background is separate.
-- **Subject spacing** adds space above and below the subject on a finished image, without generating it again. It treats the values as minimums and never removes space, so the page says it adds room.
-- **Reference sheets** merge up to six related references. For video this happens only when the references exceed the model's image limit. The benefit is that every reference reaches the model; no test shows better likeness, so the page doesn't claim it.
+- **Subject spacing** adds space above and below the subject on a finished image, without generating it again. It treats the values as minimums and never removes space, so a shot already looser than the target stays loose. Alon chose the tile text, "Post-processing to maintain consistent subject spacing for catalogs".
+- **Reference sheets** merge up to six related references. For video this happens only when the references exceed the model's image limit. The benefit is that every reference reaches the model; no test shows better likeness, so the page doesn't claim it. Alon took this tile off the page for now on December 23, 2026. The image file stays in the repo.
 - **Pose Studio** sizes run from Petite to 8XL. **Garment Studio** draws editable flats.
 - **Barcode scanner** (section 4) names the item with the scanned code.
 
