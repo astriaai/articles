@@ -1,6 +1,6 @@
 ---
-title: "Run TTS, Image Editing and Text-to-Image for FREE in Your Browser"
-description: "Campaign images, cutouts, photo fixes, podcasts and campaign soundtracks: six free AI models that run on your own computer, with a real result from each."
+title: "Run Local TTS, Image Editing and Text-to-Image for FREE in Your Browser"
+description: "Campaign images, cutouts, photo fixes, podcasts and campaign soundtracks: six free local AI models that run on your own computer, with a real result from each."
 slug: free-ai-models-in-your-browser
 date: 2026-12-23
 hide_table_of_contents: false
