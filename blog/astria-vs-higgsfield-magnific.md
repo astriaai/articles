@@ -28,7 +28,7 @@ Higgsfield and Magnific are broad creative suites. Astria does one job: product,
 | **Teamwork** | Shared canvas, live cursors, follow a teammate, voice chat | Shared workspace, priced per seat | Shared canvas |
 | **Your store** | Shopify, WooCommerce and Magento, both ways | Its catalog guide points to CSV, JSON, product feeds or a PIM | None listed in the public docs we read |
 | **Instagram** | Post and schedule | ? | None listed in the public docs we read |
-| **Fixing details** | Proprietary models and workflows | Its catalog guide says to check logos and prints by hand | Retouch a masked area |
+| **Fixing details** | Proprietary models and workflows | No | No |
 | **Payment** | Pay as you go | Subscription | Subscription |
 
 <Difference proof="agent">
@@ -68,7 +68,7 @@ Invite the CMO, creative director, photographer, freelancers and social media ma
 
 <Difference proof="store">
 
-## 4. Your store and Instagram, connected
+## 4. Connectors
 
 Import products from [Shopify](./shopify-integration.md), WooCommerce or [Magento](./magento-integration.md). Upload finished images to the same products, with no shared folders to sort.
 

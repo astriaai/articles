@@ -56,3 +56,11 @@ Silent loops in `static/video/higgsfield-magnific`, posters in `static/img/higgs
 | pose-mannequin, pose-result | Pose Studio Skill preview, prompt 47897819 |
 
 The product films use person and garment references. Avatar creates a new face from text by design. Lynx, Inpaint Faces, Garment Studio, Shopify and Instagram images are reused from their own guides. The cover crops `create-lookbook-agent/collection-results.webp`.
+
+## Table wording set by Alon (December 23, 2026)
+
+Alon chose these cells after publication. They differ from what the research found, so check them first if a vendor disputes the page:
+
+- Where you start, Higgsfield: "Confusing separate apps, disparate experience". This is opinion. Research found separate studios and apps, plus an agent.
+- Instagram, Higgsfield: "?". Research found posting and scheduling through its agent.
+- Fixing details, Higgsfield and Magnific: "No", next to Astria's "Proprietary models and workflows". Research found that Higgsfield has its own models and its catalog guide says to check logos and prints by hand. Magnific can retouch a masked area.
