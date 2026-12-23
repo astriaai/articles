@@ -18,6 +18,7 @@ keywords:
 ---
 
 import {PhoneToComputer, ChatRunsTheBatch} from '@site/src/components/OnDeviceDiagrams';
+import {AudioPair, AudioPlayer} from '@site/src/components/AudioPlayer';
 
 <!-- truncate -->
 
@@ -36,8 +37,7 @@ To show what each one is good for, we prepared the launch of one gold evening ba
 | [Remove a background](#background) | ORMBG |
 | [Fix a bad photo](#fix) | FLUX.2 Klein |
 | [Text to speech](#speech) | Phonon |
-| [Create a soundtrack for a campaign](#soundtrack) | ACE-Step |
-| [Create a short soundtrack for a teaser](#soundtrack) | MiniMax-Music3 |
+| [Generate high quality music](#music) | ACE-Step or MiniMax-Music3 |
 
 ## How to start
 
@@ -103,7 +103,7 @@ This campaign photo came back from a cloud image model with a strange black hook
 Phonon turns text into speech. Each clip has one voice, so for a conversation you make one clip per line and join them in order. Our two hosts, Harper and Hugh, spend 41 seconds on three ways to wear the bag.
 
 <figure className="benchmark-card--source">
-  <audio controls preload="metadata" src="/articles/video/free-ai-models-in-your-browser/podcast.mp3" aria-label="Front Row Notes, a two-host podcast about the gold disc bag" style={{width: '100%'}} />
+  <AudioPlayer src="/articles/video/free-ai-models-in-your-browser/podcast.mp3" title="Front Row Notes" detail="Podcast, two voices · Phonon" peaks={[73, 54, 55, 62, 15, 35, 65, 20, 39, 61, 58, 28, 74, 26, 53, 66, 28, 45, 39, 74, 40, 64, 65, 69, 63, 34, 12, 76, 53, 14, 60, 59, 45, 31, 60, 60, 33, 66, 51, 38, 65, 46, 55, 32, 48, 51, 100, 28, 46, 44, 74, 26, 74, 42, 75, 19]} />
   <figcaption>“Front Row Notes”: ten lines, two voices, joined into one episode.</figcaption>
 </figure>
 
@@ -126,37 +126,33 @@ Phonon turns text into speech. Each clip has one voice, so for a conversation yo
 The same model reads a product line for a video:
 
 <figure className="benchmark-card--source">
-  <audio controls preload="metadata" src="/articles/video/free-ai-models-in-your-browser/voice-over.mp3" aria-label="Product voice-over for the gold disc bag" style={{width: '100%'}} />
+  <AudioPlayer src="/articles/video/free-ai-models-in-your-browser/voice-over.mp3" title="The Gold Disc bag" detail="Voice-over · Phonon" peaks={[12, 12, 94, 83, 76, 41, 13, 31, 59, 44, 37, 31, 23, 19, 12, 12, 12, 12, 12, 61, 23, 100, 54, 47, 64, 32, 21, 27, 17, 18, 16, 12, 12, 12, 12, 29, 98, 75, 26, 38, 13, 32, 28, 14, 12, 12, 28, 44, 32, 17, 12, 12, 12, 12, 12, 12]} />
   <figcaption>“Some bags carry your things. This one carries the evening. The Gold Disc bag. New in.” Voice: Imogen.</figcaption>
 </figure>
 
 **English only** for now.
 
-## Create a soundtrack for your campaign {#soundtrack}
+## Generate high quality music {#music}
 
 **Good for:** campaign films, lookbook videos and store playlists.
 
-Describe the place, the mood and the instruments. ACE-Step makes tracks up to three minutes long.
+Describe the place, the mood and the instruments. ACE-Step makes full tracks, up to three minutes long. MiniMax-Music3 makes clips of up to 30 seconds, which suits a teaser or a Reel. We gave both the same description:
 
 <figure className="benchmark-card--source">
-  <audio controls preload="metadata" src="/articles/video/free-ai-models-in-your-browser/campaign-soundtrack.mp3" aria-label="One-minute instrumental campaign soundtrack" style={{width: '100%'}} />
-  <figcaption>One minute of nu-disco and deep house for the bag film, made with ACE-Step.</figcaption>
+  <AudioPair>
+    <AudioPlayer src="/articles/video/free-ai-models-in-your-browser/campaign-soundtrack.mp3" title="Campaign soundtrack" detail="One minute · ACE-Step" peaks={[66, 67, 57, 65, 63, 56, 65, 65, 65, 59, 64, 57, 64, 57, 80, 81, 74, 73, 71, 74, 72, 78, 81, 76, 70, 71, 72, 71, 79, 85, 81, 98, 95, 90, 84, 89, 83, 81, 92, 100, 83, 80, 81, 80, 97, 83, 76, 74, 67, 76, 67, 77, 26, 12, 12, 12]} />
+    <AudioPlayer src="/articles/video/free-ai-models-in-your-browser/teaser-soundtrack.mp3" title="Teaser soundtrack" detail="Twenty seconds · MiniMax-Music3" peaks={[49, 95, 67, 71, 89, 26, 16, 12, 41, 47, 58, 45, 38, 26, 41, 96, 59, 86, 38, 48, 41, 48, 55, 75, 79, 84, 100, 76, 44, 29, 73, 71, 69, 68, 41, 23, 20, 54, 80, 95, 87, 62, 42, 34, 84, 71, 87, 50, 66, 90, 86, 83, 83, 93, 93, 80]} />
+  </AudioPair>
+  <figcaption>The same request, played by two free models.</figcaption>
 </figure>
 
 > Instrumental soundtrack for a luxury evening handbag campaign film. Late-night cocktail bar, confident and seductive. Nu-disco and deep house at 112 BPM, round analog bassline, dry tight drums, shimmering metallic percussion like small gold discs touching, muted funk guitar, warm Rhodes chords. Starts sparse, full groove after eight seconds. Polished, modern, fashion runway.
 
-Here is part of the track under a short film of the bag. The film itself comes from a cloud video model, because the free models on this page do not make video.
+Here is part of the ACE-Step track under a short film of the bag. The film itself comes from a cloud video model, because the free models on this page do not make video.
 
 <figure className="benchmark-card--source" style={{maxWidth: '360px', margin: '1.5rem auto'}}>
   <video controls playsInline preload="metadata" poster="/articles/img/free-ai-models-in-your-browser/bag-film-poster.webp" src="/articles/video/free-ai-models-in-your-browser/bag-film.mp4" aria-label="A hand lowers the gold disc bag and a yellow dress into a shopping bag, with the campaign soundtrack" style={{display: 'block', width: '100%', borderRadius: '12px'}} />
   <figcaption>Film: cloud video model. Music: ACE-Step, on our computer.</figcaption>
-</figure>
-
-**Need only a few seconds?** MiniMax-Music3 makes clips of up to 30 seconds, which suits a teaser or a Reel. We gave it the same description:
-
-<figure className="benchmark-card--source">
-  <audio controls preload="metadata" src="/articles/video/free-ai-models-in-your-browser/teaser-soundtrack.mp3" aria-label="Twenty-second instrumental teaser soundtrack" style={{width: '100%'}} />
-  <figcaption>Twenty seconds for a teaser, made with MiniMax-Music3.</figcaption>
 </figure>
 
 ## The finished launch kit {#launch-kit}
@@ -168,7 +164,7 @@ Stickers for the box, a cutout for the product page, a clean campaign photo, a p
   <figcaption>One bag, one launch, one computer. The original bag and campaign photos came first; the free models did the rest.</figcaption>
 </figure>
 
-## Use your phone. Let your computer do the work. {#phone}
+## Generate on your desktop or MacBook from your phone {#phone}
 
 These models need a computer’s power. Leave Astria open on yours, then press **Generate** on your phone. The job runs on the computer, and the result appears on your phone.
 
@@ -182,16 +178,10 @@ Connect Astria to a chat assistant such as ChatGPT or Claude. Ask for “12 stic
 
 **A real example:** we asked ChatGPT to turn a social feed into a two-host news podcast. It read the posts, wrote the script, and sent each line to our computer as a separate voice clip. The stickers and the bag podcast on this page were made the same way, from a chat.
 
-## When to use a cloud model instead
-
-Choose a [cloud model](https://www.astria.ai/) when you need an exact logo or print, several reference photos in one picture, or final campaign images at 2K and above.
-
 ## Questions
 
 **Is it really free?** Yes. Your computer does the work, so generating with these models costs nothing. Cloud models are paid: see [pricing](https://www.astria.ai/pricing).
 
 **Do my files stay on my computer?** The model runs on your computer, but the result is saved to your Astria account like any other, so you can open it anywhere.
-
-**How much space do I need?** Your browser keeps only the models you use. The voice model is tiny. The music models are the largest, so leave some free space for those.
 
 **Why is the first time slow?** That is the download. It happens once per browser.
