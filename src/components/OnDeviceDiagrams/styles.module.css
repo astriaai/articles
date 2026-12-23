@@ -1,0 +1,115 @@
+.figure {
+  margin: 1.5rem 0;
+}
+
+.flow {
+  display: flex;
+  gap: 0;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  flex: 1 1 0;
+  align-items: stretch;
+  margin: 0;
+}
+
+.item:last-child {
+  flex: 0.72 1 0;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 1.5rem 0.75rem 1.1rem;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--ifm-color-primary) 7%, var(--ifm-background-surface-color));
+  text-align: center;
+  line-height: 1.3;
+}
+
+.number {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.7rem;
+  display: grid;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--ifm-color-primary);
+  color: var(--ifm-background-color);
+  font-size: 0.85rem;
+  font-weight: 700;
+  place-items: center;
+}
+
+.icon {
+  width: 7rem;
+  height: 5.25rem;
+}
+
+.accent {
+  fill: var(--ifm-color-primary);
+  stroke: var(--ifm-color-primary);
+}
+
+.accentStroke {
+  stroke: var(--ifm-color-primary);
+}
+
+.onAccent {
+  stroke: var(--ifm-background-color);
+}
+
+.text {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+
+.arrow {
+  display: flex;
+  flex: 0 0 6rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--ifm-color-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.arrow::after {
+  content: '→';
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+@media (max-width: 720px) {
+  .flow {
+    flex-direction: column;
+  }
+
+  .item,
+  .item:last-child {
+    flex: none;
+    flex-direction: column;
+  }
+
+  .arrow {
+    flex: none;
+    flex-direction: row;
+    gap: 0.4rem;
+    padding: 0.5rem 0;
+  }
+
+  .arrow::after {
+    content: '↓';
+  }
+}
