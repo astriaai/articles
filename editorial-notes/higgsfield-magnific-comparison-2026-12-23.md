@@ -32,7 +32,7 @@ Magnific's API, AI docs, fair-use and support pages refused automated fetches. T
 
 ## Recheck
 
-- Astria has an internal proposal (December 20, 2026) for an optional monthly plan alongside pay as you go. "No subscription needed" stays true if it ships; the Payment row would need an edit.
+- Astria sells an optional subscription alongside pay as you go. Alon confirmed on December 23, 2026 that it is on sale, and the Payment row says so. "No subscription needed" stays true because the plan is optional.
 - Competitor plans, Unlimited terms, and store and Instagram connectors.
 
 ## Media
