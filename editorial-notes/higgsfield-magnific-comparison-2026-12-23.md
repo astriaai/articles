@@ -98,4 +98,4 @@ Alon also set these cells:
 - The quotes from Higgsfield's and Magnific's terms are our own translation, and the page says so.
 - The clips have no sound. Text inside them stays in English because it is the app's own screen.
 - TL;DR, point 1: Alon replaced "works with Claude and ChatGPT" with "Claude/ChatGPT-centric experience".
-- Sending visitors in Israel to the Hebrew page by default needs `yarn worker:deploy`, because the Worker bundles `article-locales.json`. Not done.
+- Visitors in Israel get the Hebrew page by default. Worker version `971b359d-2df4-479a-b60a-25093ee3dd53`, deployed December 23, 2026 (previous: `2fedee5e-5f81-443b-a13e-ee32013e2297`). The Worker bundles `article-locales.json`, so each new translation needs `yarn worker:deploy`.
