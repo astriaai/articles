@@ -46,6 +46,7 @@ competitor pricing and feature scope move fastest.
 
 | Article | Primary query | Published | Last fact check | Volatile | Next review | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
+| astria-vs-higgsfield-magnific | Astria vs Higgsfield vs Magnific | 2026-12-23 | 2026-12-23 | P F | 2027-01-22 | comparisons |
 | seedance-2-6-fashion-video | Seedance 2.6 vs Muse Video 2 vs HappyWan | 2026-12-19 | 2026-12-19 | F M | 2027-01-18 | models |
 | muse-video-2-muse-image-2-fashion | Muse Video 2 and Muse Image 2 for fashion | 2026-12-18 | 2026-12-19 | F M S | 2027-01-18 | models |
 | astria-vs-genera-fashion-ai | Astria vs Genera.space | 2026-12-17 | 2026-12-17 | F M | 2027-01-16 | comparisons |

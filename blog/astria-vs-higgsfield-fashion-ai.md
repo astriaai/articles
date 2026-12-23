@@ -242,7 +242,7 @@ Higgsfield combines subscriptions, credits, optional credit packs, and selected 
 
 For a brand producing a full collection across ecommerce, lookbook, campaign, and social, Astria is our recommendation. For a filmmaker, agency, or performance-marketing team that values a large model catalog, cinematic controls, VFX, UGC formats, and editing integrations more than a fashion-specific operating model, Higgsfield may be the better purchase.
 
-For adjacent decisions, see how Astria compares with [Pletor](./astria-vs-pletor-fashion-ai.md), [FLORA](./astria-vs-flora-fashion-ai.md), and [Figma Weave](./astria-vs-figma-weave-fashion-ai.md).
+For a short visual version, see [Astria vs Higgsfield vs Magnific](./astria-vs-higgsfield-magnific.md). For adjacent decisions, see how Astria compares with [Pletor](./astria-vs-pletor-fashion-ai.md), [FLORA](./astria-vs-flora-fashion-ai.md), and [Figma Weave](./astria-vs-figma-weave-fashion-ai.md).
 
 Still narrowing the field? The category map is in [best AI fashion photography platforms](./best-ai-fashion-photography-platforms.md), and the motion workflow is covered in the [AI fashion film guide](./ai-fashion-film-guide.md).
 
