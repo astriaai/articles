@@ -80,7 +80,7 @@ The import line says SKUs and product IDs are preserved. Checked in the app code
 
 Alon replaced "When to choose the others" with "What should I choose?", which recommends Astria for fashion and ecommerce. The page no longer says when Higgsfield or Magnific is the better choice.
 
-The table was then cut to a word or two per cell at Alon's request, so the quotes above are the longer versions. "Files, feeds" stands for CSV, JSON, product feeds or a PIM. "Fixing details" became "Fashion fixes", because Magnific's masked retouching is a general tool.
+The table was then cut to a word or two per cell at Alon's request, so the quotes above are the longer versions. Stores, Higgsfield, was first "Files, feeds" (CSV, JSON, product feeds or a PIM, from its catalog guide). Alon changed it to "No", meaning no direct store connection. "Fixing details" became "Fashion fixes", because Magnific's masked retouching is a general tool.
 
 Alon also set these cells:
 

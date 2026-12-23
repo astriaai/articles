@@ -26,7 +26,7 @@ Higgsfield and Magnific are broad creative suites. Astria does one job: product,
 | **Experience** | Agentic | Confusing disparate apps | Separate tools |
 | **Built for** | Businesses | Consumers (B2C) | Consumers (B2C) |
 | **Teamwork** | Shared canvas, live cursors, voice | Shared workspace | Shared canvas |
-| **Stores** | Shopify, WooCommerce, Magento | Files, feeds | No |
+| **Stores** | Shopify, WooCommerce, Magento | No | No |
 | **Instagram** | Scheduling | ? | No |
 | **Fashion fixes** | Proprietary models | No | No |
 | **Payment** | Pay as you go or subscription | Subscription | Subscription |
