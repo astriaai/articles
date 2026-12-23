@@ -33,20 +33,20 @@ Higgsfield and Magnific are broad creative suites. Astria does one job: product,
 
 <Difference proof="agent">
 
-## 1. Tell the agent what you want
+## 1. Agentic
 
-Paste a product link and ask for a lookbook. The agent asks what it needs, then shows you the shots.
+Tell the agent what you need. It works with your references, products and avatars, and helps you direct and create with built-in Skills while you stay in control.
 
 - **Ask** mode waits for your approval before each generation. **Auto** runs without stopping.
 - Prefer your own assistant? [Connect Claude or ChatGPT](https://www.astria.ai/mcp) and work from there.
 
-Higgsfield and Magnific also connect to Claude and ChatGPT. In Astria, the agent is the main way to work.
+In Higgsfield and Magnific, you usually open an image or video app, write the prompt by hand and start from the beginning each time.
 
 </Difference>
 
 <Difference proof="skills">
 
-## 2. Skills made for fashion
+## 2. Skills
 
 A Skill is a ready-made recipe for one kind of content. Pick one, add your products and run it.
 

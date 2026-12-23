@@ -76,3 +76,4 @@ Alon also set these cells:
 
 - Built for: "Businesses" for Astria and "Consumers (B2C)" for both others. Research found Higgsfield sells per-seat team workspaces and an Enterprise plan.
 - Stores and Instagram, Magnific: "No". Research found neither in Magnific's public docs, which doesn't prove they don't exist.
+- Section 1, the line on Higgsfield and Magnific: Alon asked for "use an app, write prompts by hand, start over each time". The page says "usually", because research found Higgsfield has an agent, Magnific has an assistant, and both connect to Claude and ChatGPT.
