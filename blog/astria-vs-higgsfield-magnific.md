@@ -114,10 +114,9 @@ A subscription charges you for the month, however much you generate. “Unlimite
 
 Higgsfield’s unused plan credits don’t roll over to the next month.
 
-## When to choose the others
+## What should I choose?
 
-- **Higgsfield** if you make films and need detailed camera control and effects.
-- **Magnific** if you need a stock library and upscaling in the same place.
+For fashion and ecommerce, use Astria. It takes a product from your store to finished images, video and Instagram posts in one workspace.
 
 <aside className="astria-article-cta" aria-label="Try Astria with one product">
   <p className="astria-article-cta__eyebrow">Fashion and ecommerce</p>

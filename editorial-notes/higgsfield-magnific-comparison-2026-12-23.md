@@ -67,3 +67,5 @@ Alon chose these cells after publication. They differ from what the research fou
 - Section 5 heading: "Proprietary models". The section also covers tools and studios that aren't models.
 
 The import line says SKUs and product IDs are preserved. Checked in the app code: the Shopify, WooCommerce and Magento imports each save the store's product ID and every selected variant's SKU with the reference.
+
+Alon replaced "When to choose the others" with "What should I choose?", which recommends Astria for fashion and ecommerce. The page no longer says when Higgsfield or Magnific is the better choice.
