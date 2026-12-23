@@ -20,9 +20,14 @@ import Tldr from '@site/src/components/Tldr';
 
 <Tldr>
 
-- **Astria** is an agent for fashion and ecommerce teams. It works with your brand, products and avatars, from store import to finished images, videos and Instagram posts.
-- **Higgsfield and Magnific** are broad creative suites. You usually pick an app, write the prompt and start over each time.
-- **“Unlimited” plans** are made for individuals. API work costs credits on both.
+The main differences:
+
+1. **Agent:** works with Claude and ChatGPT.
+2. **Skills:** use public Skills, save your own and build on them over time.
+3. **Collaborative workspace:** multiplayer, so your team works together live.
+4. **Connectors:** ecommerce stores and Instagram.
+5. **Lynx:** fixes AI slop in logos, prints and lettering.
+6. **Bulk:** run big jobs in one go.
 
 </Tldr>
 

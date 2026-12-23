@@ -13,8 +13,10 @@
   margin: 0 0 0.6rem;
 }
 
-.card ul { margin: 0; padding-left: 1.1rem; }
-.card li + li { margin-top: 0.5rem; }
+.card > p { margin-bottom: 0.6rem; }
+.card ul,
+.card ol { margin: 0; padding-left: 1.3rem; }
+.card li + li { margin-top: 0.35rem; }
 
 [data-theme='dark'] .card { background: rgba(184, 205, 255, 0.1); }
 [data-theme='dark'] .label { color: var(--ifm-color-primary); }
