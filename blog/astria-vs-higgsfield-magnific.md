@@ -102,7 +102,7 @@ See [current pricing](https://www.astria.ai/pricing).
 
 ## What subscription leaves out
 
-A subscription charges you for the month, however much you generate. “Unlimited” offers also have limits that matter for bulk work:
+Higgsfield and Magnific subscriptions have limits that matter for bulk work:
 
 | | Higgsfield | Magnific |
 | --- | --- | --- |
