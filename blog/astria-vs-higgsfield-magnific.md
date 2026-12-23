@@ -105,19 +105,21 @@ See [current pricing](https://www.astria.ai/pricing).
 
 </Difference>
 
-## What subscription leaves out
+## “Unlimited” is a B2C game
 
-Higgsfield and Magnific subscriptions have limits that matter for bulk work:
+Higgsfield’s Unlimited and Magnific’s free Relax mode are made for one person clicking by hand, not for a business producing a catalog. Their own terms say so:
 
-| | Higgsfield | Magnific |
+| The catch | Higgsfield | Magnific |
 | --- | --- | --- |
-| **Where it applies** | Manual use on its website | Its web app |
-| **Where you still spend credits** | MCP, command line, Canvas and its agent | API |
-| **Speed** | Standard queue. Fewer jobs may run at once when it is busy | Relax mode, with a cap on parallel jobs |
-| **Automated use** | Not allowed on Unlimited | API calls use credits |
-| **Resolution** | Check the setting listed for each model | Some models are listed at 1K |
+| **Who it’s for** | “Personal, human use only” | “Individual use” |
+| **API and MCP** | Always cost credits | API always costs credits |
+| **Bulk** | Newest models: 1 or 2 at a time. Automation is banned | One at a time after your priority allowance |
+| **Resolution** | Newest video capped at 720p, free tries are 480p drafts | Some image models only at 1K |
+| **Speed** | Standard queue. Credits skip it | Varies with demand. Credits keep it steady |
 
-Higgsfield’s unused plan credits don’t roll over to the next month.
+So once you automate or need volume, you’re paying in credits anyway. On Higgsfield’s individual plans, the credits you don’t use expire at each reset, and you’ve already paid for them.
+
+With Astria’s pay as you go, one balance covers the app, MCP and API.
 
 ## What should I choose?
 

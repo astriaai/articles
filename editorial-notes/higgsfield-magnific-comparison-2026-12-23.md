@@ -14,6 +14,16 @@
 - **SKU.** WooCommerce and Magento match by SKU. Shopify uses the saved product link.
 - **Magnific credit expiry.** Its pricing page says one year; an internal note quotes its help docs saying monthly credits expire at refresh. Omitted.
 
+## “Unlimited” is a B2C game
+
+Rewritten on December 23, 2026 because Alon found the old section unclear. He asked for shady subscriptions that count on 50% use. The page states the terms and leaves out intent, for which there is no source. Read the same day:
+
+- **Higgsfield pricing page:** Unlimited is "designed for personal, human use only" and automation tools are prohibited. The newest models run 1 or 2 at a time per member, for 7 to 30 days. The newest video model is capped at 720p, and one model's free tries are 480p drafts. Unlimited runs in the standard queue and credits in the priority queue.
+- **Higgsfield help center:** MCP, CLI, Canvas and Supercomputer always deduct credits. Unused credits expire at reset on individual plans.
+- **Magnific pricing page and its embedded FAQ:** Relax mode is "intended for individual use". After its priority usage runs out, generations run one at a time and speed varies. Some image models are listed at 1K only.
+- **Magnific developer docs:** Unlimited covers the web app only, and API calls always use credits. MCP isn't mentioned there, so the page says API only.
+- **Magnific credit expiry** is still left out. Its pricing card says one year with no monthly resets, and its FAQ says monthly credits reset.
+
 ## Own tools (section 5, widened at Alon's request)
 
 Checked in the app code on December 23, 2026. All are open to regular users. Pose Studio and Garment Studio are public Skills.
