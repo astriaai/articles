@@ -48,9 +48,14 @@ In Higgsfield and Magnific, you usually open an image or video app, write the pr
 
 ## 2. Skills
 
-A Skill is a ready-made recipe for one kind of content. Pick one, add your products and run it.
+A Skill teaches the agent what you want and the context behind it, so your work stays consistent. It can hold:
 
-Public Skills cover lookbooks, packshots, talking creator videos, try-ons, avatars, banners and campaign films. You can also [save your own](./create-reusable-astria-skill.md).
+- **Brand:** your brand DNA, mood and atmosphere.
+- **Audience:** your target market and who you speak to.
+- **Products:** the ones you want to focus on.
+- **Formats:** UGC, teasers, banners or high-end fashion campaigns.
+
+Start with a public Skill or [save your own](./create-reusable-astria-skill.md).
 
 </Difference>
 
