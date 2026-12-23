@@ -89,6 +89,38 @@ export function PhoneToComputer(): ReactNode {
   );
 }
 
+const palazzo = '/articles/img/free-ai-models-in-your-browser/bonsai-palazzo.webp';
+
+/** A ChatGPT message on a phone runs a free model on the computer at home. */
+export function ChatGptOnPhone(): ReactNode {
+  return (
+    <figure className={`benchmark-card--source ${styles.figure}`}>
+      <div className={styles.remote}>
+        <div className={styles.device}>
+          <div className={styles.phone}>
+            <span className={styles.phoneTitle}>ChatGPT</span>
+            <p className={styles.ask}>@Astria Use the free Bonsai model on my computer. Two women in silk gowns on a palazzo staircase.</p>
+            <p className={styles.reply}>Made on your MacBook:</p>
+            <img src={palazzo} alt="Two women in silk gowns on a palazzo staircase, shown in a phone chat" width={896} height={1152} loading="lazy" />
+          </div>
+          <strong>On your phone, anywhere</strong>
+        </div>
+        <div className={styles.link}><span>message out</span><span>image back</span></div>
+        <div className={styles.device}>
+          <div className={styles.laptop}>
+            <div className={styles.screen}>
+              <img src={palazzo} alt="" width={896} height={1152} loading="lazy" />
+              <span><b>Bonsai</b>Running on your GPU<i>Free</i></span>
+            </div>
+          </div>
+          <strong>Your computer, at home</strong>
+        </div>
+      </div>
+      <figcaption>Illustration. The image is a real Bonsai result.</figcaption>
+    </figure>
+  );
+}
+
 /** One message to a chat assistant becomes a list of jobs the computer works through. */
 export function ChatRunsTheBatch(): ReactNode {
   return (

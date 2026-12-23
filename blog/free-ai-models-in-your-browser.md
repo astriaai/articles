@@ -14,10 +14,13 @@ keywords:
   - run AI models locally
   - free background removal
   - free AI podcast generator
+  - use MacBook as remote AI server
+  - use workstation as remote server from phone
+  - generate images free with ChatGPT on phone
   - AI soundtrack for fashion campaign
 ---
 
-import {PhoneToComputer, ChatRunsTheBatch} from '@site/src/components/OnDeviceDiagrams';
+import {PhoneToComputer, ChatGptOnPhone, ChatRunsTheBatch} from '@site/src/components/OnDeviceDiagrams';
 import {AudioPair, AudioPlayer} from '@site/src/components/AudioPlayer';
 
 <!-- truncate -->
@@ -38,6 +41,8 @@ To show what each one is good for, we gave each a real fashion job: a resort cam
 | [Local image editing](#editing) | FLUX.2 Klein |
 | [Text to speech](#speech) | Phonon |
 | [Generate high quality music](#music) | ACE-Step or MiniMax-Music3 |
+| [Use my MacBook as a remote server](#phone) | Any of them, from your phone |
+| [Generate from ChatGPT on my phone](#chatgpt) | Any of them, with the Astria plugin |
 
 ## How to start
 
@@ -163,9 +168,31 @@ Stickers for the box, a cutout for the product page, a clean campaign photo, a p
 
 ## Generate on your desktop or MacBook from your phone {#phone}
 
-These models need a computer’s power. Leave Astria open on yours, then press **Generate** on your phone. The job runs on the computer, and the result appears on your phone.
+**Use your workstation or MacBook as a remote server.** These models need a computer’s power, and your phone can borrow it. It works like your own AI server, with nothing to set up and no server to rent.
+
+1. Leave Astria open in Chrome on your computer, and keep the computer awake.
+2. Open Astria on your phone and sign in to the same account.
+3. Pick a free model and press **Generate**. The job runs on the computer, and the result appears on your phone.
 
 <PhoneToComputer />
+
+**Good for:** a desktop in the studio while you are on set, or a MacBook at home while you are on the train.
+
+## Use ChatGPT on your phone to generate remotely, for free {#chatgpt}
+
+**Send a message in ChatGPT. Your computer at home makes the image.** ChatGPT writes the prompt, your MacBook or workstation runs the model, and the picture lands back in Astria. No Astria credits are used.
+
+<ChatGptOnPhone />
+
+1. **Once:** add the [Astria plugin to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac690fa51a88191959b2f3594c3cec3) and sign in to Astria.
+2. **On your computer:** leave Astria open in Chrome.
+3. **On your phone:** open ChatGPT, type **@Astria**, and ask for a free model by name.
+
+Copy this to try it:
+
+> @Astria Use the free Bonsai model on my computer. Two women in silk evening gowns on a palazzo staircase, luxury resort campaign, warm afternoon light.
+
+It works for voice-overs with Phonon and music with ACE-Step too. **Say “free” or name the model,** because Astria also has paid cloud models. Plugin access depends on your ChatGPT plan and region.
 
 ## Ask once. Get the whole batch. {#chat}
 
