@@ -1,0 +1,24 @@
+.card {
+  background: rgba(82, 81, 246, 0.08);
+  border-radius: 16px;
+  margin: 0 0 1.75rem;
+  padding: 1.25rem 1.5rem;
+}
+
+.label {
+  color: var(--ifm-color-primary-darker);
+  font-size: 0.8rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.6rem;
+}
+
+.card ul { margin: 0; padding-left: 1.1rem; }
+.card li + li { margin-top: 0.5rem; }
+
+[data-theme='dark'] .card { background: rgba(184, 205, 255, 0.1); }
+[data-theme='dark'] .label { color: var(--ifm-color-primary); }
+
+@media (max-width: 600px) {
+  .card { padding: 1.1rem 1.15rem; }
+}

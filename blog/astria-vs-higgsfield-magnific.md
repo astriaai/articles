@@ -16,12 +16,15 @@ keywords:
 ---
 
 import Difference from '@site/src/components/DifferenceShowcase';
+import Tldr from '@site/src/components/Tldr';
 
-**TL;DR**
+<Tldr>
 
 - **Astria** is an agent for fashion and ecommerce teams. It works with your brand, products and avatars, from store import to finished images, videos and Instagram posts.
 - **Higgsfield and Magnific** are broad creative suites. You usually pick an app, write the prompt and start over each time.
 - **“Unlimited” plans** are made for individuals. API work costs credits on both.
+
+</Tldr>
 
 <!-- truncate -->
 
