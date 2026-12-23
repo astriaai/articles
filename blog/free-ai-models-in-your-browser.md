@@ -35,7 +35,7 @@ To show what each one is good for, we prepared the launch of one gold evening ba
 | --- | --- |
 | [Generate an image](#image) | Bonsai |
 | [Remove a background](#background) | ORMBG |
-| [Fix a bad photo](#fix) | FLUX.2 Klein |
+| [Local image editing](#editing) | FLUX.2 Klein |
 | [Text to speech](#speech) | Phonon |
 | [Generate high quality music](#music) | ACE-Step or MiniMax-Music3 |
 
@@ -80,7 +80,7 @@ ORMBG needs no prompt. Give it a photo and it returns the product on a transpare
 
 **Use it on photos.** On our drawn stickers it erased parts of the white borders. On the bag it kept a faint floor shadow, so check the edges on a dark color.
 
-## Fix a bad photo {#fix}
+## Local image editing {#editing}
 
 **Good for:** saving an almost-perfect shot instead of making a new one.
 
