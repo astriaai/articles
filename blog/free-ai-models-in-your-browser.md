@@ -12,7 +12,6 @@ keywords:
   - free text to speech in browser
   - free AI image editing
   - run AI models locally
-  - WebGPU AI models
   - free background removal
   - free AI podcast generator
   - AI soundtrack for fashion campaign
@@ -27,18 +26,18 @@ import {PhoneToComputer, ChatRunsTheBatch} from '@site/src/components/OnDeviceDi
   <figcaption>How to pick a free model, in 28 seconds. The stickers on screen were made earlier with Bonsai.</figcaption>
 </figure>
 
-**Astria can now run AI models on your own computer, inside the browser, for free.** There is nothing to install. The first time you use a model, your browser downloads it. After that, it is ready to go.
+**Astria can now run AI models on your own computer, inside the browser, for free.** There is nothing to install. The first time you use a model takes longer, because your browser has to download it. After that, it is ready to go.
 
 To show what each one is good for, we prepared the launch of one gold evening bag. Every section below is one job from that launch.
 
-| I want to… | Use | First download |
-| --- | --- | --- |
-| [Make a batch of stickers](#stickers) | Bonsai | 3.3 GB |
-| [Remove a background](#background) | ORMBG | 88 MB |
-| [Fix a bad photo](#fix) | FLUX.2 Klein | 6.6 GB |
-| [Create a podcast or voice-over](#podcast) | Phonon | 65 MB |
-| [Create a soundtrack for a campaign](#soundtrack) | ACE-Step | 11.1 GB |
-| [Create a short soundtrack for a teaser](#soundtrack) | MiniMax-Music3 | 8.5 GB |
+| I want to… | Use |
+| --- | --- |
+| [Generate an image](#image) | Bonsai |
+| [Remove a background](#background) | ORMBG |
+| [Fix a bad photo](#fix) | FLUX.2 Klein |
+| [Text to speech](#speech) | Phonon |
+| [Create a soundtrack for a campaign](#soundtrack) | ACE-Step |
+| [Create a short soundtrack for a teaser](#soundtrack) | MiniMax-Music3 |
 
 ## How to start
 
@@ -46,13 +45,13 @@ To show what each one is good for, we prepared the launch of one gold evening ba
 2. Open the model list and find **On your device · Free**.
 3. Pick a model, write what you want, and press **Generate**.
 
-Keep the tab open while it works. The times below are from an Apple M4 Max with 64 GB of memory. A smaller computer will be slower, and may not have room for the largest models.
+Keep the tab open while it works. A newer, more powerful computer is faster. Older ones may struggle with the largest models.
 
-## Make a batch of stickers {#stickers}
+## Generate an image {#image}
 
 **Good for:** packaging seals, story stickers, thank-you cards and freebies in the box.
 
-We queued a set of prompts, one per sticker, and let Bonsai work through them. Each took about 25 seconds.
+Describe the picture you want and Bonsai draws it. We asked for a batch of stickers, one prompt for each.
 
 <figure className="benchmark-card--source">
   <img src="/articles/img/free-ai-models-in-your-browser/bonsai-stickers.webp" alt="Twelve gold and butter yellow stickers: evening bag, martini, lipstick, sunglasses, disco ball, sandal, perfume, sale badge, hand mirror, gold disc, moon and gift box" width="1920" height="1440" loading="lazy" style={{width: '100%', height: 'auto'}} />
@@ -69,7 +68,7 @@ We queued a set of prompts, one per sticker, and let Bonsai work through them. E
 
 **Good for:** product pages, marketplaces, and placing a product on your brand color.
 
-ORMBG needs no prompt. Give it a photo and it returns the product on a transparent background. The bag took about 4 seconds, including the gaps between the discs and inside the strap.
+ORMBG needs no prompt. Give it a photo and it returns the product on a transparent background. It cleared everything around the bag, including the gaps between the discs and inside the strap.
 
 <figure className="benchmark-card--source">
   <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem'}}>
@@ -85,7 +84,7 @@ ORMBG needs no prompt. Give it a photo and it returns the product on a transpare
 
 **Good for:** saving an almost-perfect shot instead of making a new one.
 
-This campaign photo came back from a cloud image model with a strange black hook on the bar. We told FLUX.2 Klein what to remove and what to keep. It took about a minute and a half.
+This campaign photo came back from a cloud image model with a strange black hook on the bar. We told FLUX.2 Klein what to remove and what to keep.
 
 <figure className="benchmark-card--source">
   <img src="/articles/img/free-ai-models-in-your-browser/fix-before.webp" alt="Campaign photo with a stray black hook-shaped shadow on the wooden bar" width="1376" height="768" loading="lazy" style={{width: '100%', height: 'auto'}} />
@@ -97,11 +96,11 @@ This campaign photo came back from a cloud image model with a strange black hook
 
 **Always compare with the original.** Large objects near the problem can go too. When we asked it to remove a broken piece of chain from another photo, it removed the bag as well.
 
-## Create a podcast or voice-over {#podcast}
+## Text to speech {#speech}
 
 **Good for:** a weekly style podcast, product videos and store announcements.
 
-Phonon turns text into speech. Each clip has one voice, so for a conversation you make one clip per line and join them in order. Our two hosts, Harper and Hugh, spend 41 seconds on three ways to wear the bag. Each line took a few seconds to make.
+Phonon turns text into speech. Each clip has one voice, so for a conversation you make one clip per line and join them in order. Our two hosts, Harper and Hugh, spend 41 seconds on three ways to wear the bag.
 
 <figure className="benchmark-card--source">
   <audio controls preload="metadata" src="/articles/video/free-ai-models-in-your-browser/podcast.mp3" aria-label="Front Row Notes, a two-host podcast about the gold disc bag" style={{width: '100%'}} />
@@ -137,7 +136,7 @@ The same model reads a product line for a video:
 
 **Good for:** campaign films, lookbook videos and store playlists.
 
-Describe the place, the mood and the instruments. ACE-Step makes tracks up to three minutes long. The first run took 9 minutes, including its 11 GB download.
+Describe the place, the mood and the instruments. ACE-Step makes tracks up to three minutes long.
 
 <figure className="benchmark-card--source">
   <audio controls preload="metadata" src="/articles/video/free-ai-models-in-your-browser/campaign-soundtrack.mp3" aria-label="One-minute instrumental campaign soundtrack" style={{width: '100%'}} />
@@ -157,7 +156,7 @@ Here is part of the track under a short film of the bag. The film itself comes f
 
 <figure className="benchmark-card--source">
   <audio controls preload="metadata" src="/articles/video/free-ai-models-in-your-browser/teaser-soundtrack.mp3" aria-label="Twenty-second instrumental teaser soundtrack" style={{width: '100%'}} />
-  <figcaption>Twenty seconds for a teaser, made with MiniMax-Music3. The first run took 13 minutes, including its 8.5 GB download.</figcaption>
+  <figcaption>Twenty seconds for a teaser, made with MiniMax-Music3.</figcaption>
 </figure>
 
 ## The finished launch kit {#launch-kit}
@@ -193,6 +192,6 @@ Choose a [cloud model](https://www.astria.ai/) when you need an exact logo or pr
 
 **Do my files stay on my computer?** The model runs on your computer, but the result is saved to your Astria account like any other, so you can open it anywhere.
 
-**How much space do I need?** Only what you use. The voice model is 65 MB; the largest music model is 11.1 GB.
+**How much space do I need?** Your browser keeps only the models you use. The voice model is tiny. The music models are the largest, so leave some free space for those.
 
 **Why is the first time slow?** That is the download. It happens once per browser.
