@@ -25,10 +25,10 @@ Higgsfield and Magnific are broad creative suites. Astria does one job: product,
 | --- | --- | --- | --- |
 | **Where you start** | Agent centric | Confusing separate apps, disparate experience | Separate tools and a node canvas, plus an assistant |
 | **Built for** | Fashion and ecommerce | Film, ads and social in any category | Design, stock and upscaling in any category |
-| **Teamwork** | Live cursors, follow a teammate, voice chat | Shared workspace, priced per seat | Shared canvas |
+| **Teamwork** | Shared canvas, live cursors, follow a teammate, voice chat | Shared workspace, priced per seat | Shared canvas |
 | **Your store** | Shopify, WooCommerce and Magento, both ways | Its catalog guide points to CSV, JSON, product feeds or a PIM | None listed in the public docs we read |
-| **Instagram** | Post and schedule | Post and schedule through its agent | None listed in the public docs we read |
-| **Fixing details** | Own tools for logos, faces, backdrops, spacing and poses | Its catalog guide says to check logos and prints by hand | Retouch a masked area |
+| **Instagram** | Post and schedule | ? | None listed in the public docs we read |
+| **Fixing details** | Proprietary models and workflows | Its catalog guide says to check logos and prints by hand | Retouch a masked area |
 | **Payment** | Pay as you go | Subscription | Subscription |
 
 <Difference proof="agent">
