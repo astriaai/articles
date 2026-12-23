@@ -75,10 +75,10 @@ Invite the CMO, creative director, photographer, freelancers and social media ma
 
 ## 4. Connectors
 
-Import products from [Shopify](./shopify-integration.md), WooCommerce or [Magento](./magento-integration.md) while preserving SKUs and product IDs. Upload finished images to the same products, with no shared folders to sort.
+Connect your store and Instagram. Finished images go back to the same products, with no shared folders to sort.
 
+- Import from and export to [Shopify](./shopify-integration.md), WooCommerce and [Magento](./magento-integration.md) while keeping each product’s SKU and product ID.
 - [Scan a barcode](./barcode-scanner-lookbook.md) with your phone to add a sample under its SKU.
-- WooCommerce and Magento match images by SKU. Shopify uses the product link saved at import.
 - [Schedule a week of Instagram posts](./schedule-instagram-week-astria.md) from the same workspace.
 
 </Difference>
