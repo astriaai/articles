@@ -94,13 +94,16 @@ AI images often get the last details wrong: a garbled logo, a face that drifts, 
 
 ## 6. Pay as you go and run in bulk
 
-Put the whole collection in one table. Run one look, approve it, then click **Run all**.
+Ask for one image or a whole season of content:
 
-- Change the model, shoes, poses or brief on any row.
-- Pay for what you generate. No subscription needed.
-- Use the same balance in the app, through MCP and through the API.
+- Brainstorm six campaign ideas.
+- Plan a week of Instagram content in an hour.
+- Create seven virtual try-on UGC videos for each popular item in your next collection.
+- Create UGC for the entire collection.
 
-See [current pricing](https://www.astria.ai/pricing).
+For big jobs, the agent can put the work in a table. Run one row, approve it, then click **Run all**.
+
+Pay for what you generate, no subscription needed. See [current pricing](https://www.astria.ai/pricing).
 
 </Difference>
 

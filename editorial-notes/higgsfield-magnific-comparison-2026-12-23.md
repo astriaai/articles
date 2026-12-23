@@ -36,6 +36,10 @@ Checked in the app code on December 23, 2026. All are open to regular users. Pos
 
 The page doesn't say competitors lack these tools. That wasn't checked.
 
+## Bulk jobs (section 6)
+
+Examples are Alon's. Checked in the app code: any Skill can write a table that runs row by row (`MarkdownTableRun.tsx`), so bulk isn't limited to lookbooks. `ugc-try-on` and `ugc` are public Skills. "In an hour" for a week of Instagram content is Alon's figure and hasn't been timed.
+
 ## Not verified
 
 Magnific's API, AI docs, fair-use and support pages refused automated fetches. The Magnific column uses its pricing page and developer docs. "None in its public docs" means none in those pages. The 1K limit comes from the Relax list on its pricing page.

@@ -160,7 +160,9 @@ const proofs = {
     </ClipGrid>
   ),
   bulk: (
-    <Clip src="/articles/video/higgsfield-magnific/bulk.mp4" poster="/articles/img/higgsfield-magnific/bulk.webp" width={1152} height={720} label="Editing one row of a lookbook table, running that row, then running all rows" />
+    <Tile title="Run in bulk" note="A lookbook in this example. Run one row or all of them">
+      <Clip src="/articles/video/higgsfield-magnific/bulk.mp4" poster="/articles/img/higgsfield-magnific/bulk.webp" width={1152} height={720} label="Editing one row of a lookbook table, running that row, then running all rows" />
+    </Tile>
   ),
 };
 
