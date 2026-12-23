@@ -15,6 +15,17 @@
 - Put embedded article videos at the top, below the title and any language switcher and before the introduction, screenshots, and written steps. Group multiple clips there in viewing order.
 - Frame lookbook comparisons around producing lookbooks. Describe photographers and creative directors as creative partners using their roles. Keep storefront integrations secondary to the lookbook decision.
 
+# Fashion and ecommerce comparisons
+
+Show how Astria handles six parts of a real production brief. Use a concrete garment, a correction and a teammate handoff. Credit documented overlap with the competitor.
+
+- Astria’s proprietary Lynx model uses product references to correct AI hallucinations in logos, lettering and prints. Check the result against the original.
+- Dedicated post-processing includes face inpainting for natural detail or reference-based likeness.
+- The native Astria Agent works in the workspace. MCP connects compatible external assistants to Astria tools.
+- Ecommerce and fashion Skills such as Create Lookbook make the production steps reusable. A template stores the shot setup.
+- A collaborative workspace keeps references, templates, shared chats and Board review together.
+- Astria aggregates image, video and audio models. Check the live model catalog before naming examples. Describe access to the supported catalog without promising every model on the market or every input on each model.
+
 # Article narration
 
 - Generate every published article voice-over locally with Phonon (the `phonon-tts` package in `~/git/sdbooth`). Run `editorial-notes/barcode-scanner-lookbook/narrate-phonon.mjs` with the final spoken script and a named voice. Use the same voice across chapters.
@@ -37,6 +48,7 @@
 - A polished creator video, filmed as if by the model on a phone, is allowed when the casting, styling, room and light meet the same Vogue-level standard. Keep the lines to styling talk, never a customer claim, and label it "AI-generated creator video for a fictional label. Not a customer review."
 - Supply a reference for every model and for every garment or accessory prominent enough to notice: dresses, coats, handbags, shoes, gloves, glasses, earrings, bracelets, necklaces. This is fashion, so a prompt description alone is not enough. If a piece is named in the script, seen close up or on screen for most of a clip, it counts as prominent. Create the product reference first when none exists, use the same references for every model in a comparison, and check each piece against its reference in every shot.
 - Never use the orange crane-embroidered jacket (reference `5851059` and its copies, such as `6093878`), or a similar orange jacket or vest, in a new sample. Choose garments with more style, at the level of a Vogue editorial.
+- Select only Caucasian models for new samples, from the Astria Models workspace.
 
 # Article image generation
 
