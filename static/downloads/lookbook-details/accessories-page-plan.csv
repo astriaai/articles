@@ -1,0 +1,11 @@
+page,style_code,role,view,source_needed,check_before_approval,verified_measurement,product_url,approved_file,owner,status
+1,N01,featured,Shoulder portrait,Necklace reference,Confirm sale status and first caption,,,,Merchandiser,planned
+1,B01,featured,Shoulder portrait,Bag reference,Confirm pattern and second caption,,,,Merchandiser,planned
+2,N01,lead,Collarbone,Necklace on person,Enter actual necklace length,,,,Photographer,planned
+3,R01,lead,Hand,Ring worn on hand,Round end on left and wave visible,,,,Stylist,planned
+4,R01,lead,Macro,Original ring detail,Match orientation and enter band dimensions,,,,Photographer,planned
+5,B01,lead,Front,Original bag front,Check clasp and strap drop,,,,Merchandiser,planned
+6,B01,lead,Open,Original bag interior,Check frame and actual dimensions,,,,Merchandiser,planned
+6,N01,index,Index,Approved line sheet,Test necklace link,,,,Designer,planned
+6,R01,index,Index,Approved line sheet,Test ring finish link,,,,Designer,planned
+6,B01,index,Index,Approved line sheet,Test bag colorway link,,,,Designer,planned

@@ -1,5 +1,5 @@
 ---
-title: "How to Choose and Organize Templates by Garment Category"
+title: "2.5: How to Choose and Organize Templates by Garment Category"
 description: "Choose Astria templates by garment category, matching the poses, framing and styling instructions to shirts, dresses and jackets."
 slug: organize-templates-garment-category
 date: 2026-10-14
@@ -7,7 +7,7 @@ unlisted: false
 hide_table_of_contents: false
 image: /img/workshops/organize-templates-garment-category/02-category-catalog.webp
 authors: [astria]
-tags: [guides]
+tags: [course]
 keywords:
   - Astria garment category templates
   - AI fashion photography shot templates
@@ -18,7 +18,7 @@ keywords:
 
 Create a designated template for each garment category you regularly photograph. Start each product from poses, framing and prompts suited to the clothes.
 
-Follow [workshop 2.5](https://www.astria.ai/academy/watch/academy-2-5/). The screenshots show its recorded steps, cropped to keep the relevant controls readable. Keyframe times are relative to the named scene. Click any image to enlarge it.
+Follow workshop 2.5. The screenshots show its recorded steps, cropped to keep the relevant controls readable. Keyframe times are relative to the named scene. Click any image to enlarge it.
 
 <!-- truncate -->
 

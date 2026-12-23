@@ -1,0 +1,7 @@
+sku,colorway,pose,feature,source_view,visibility,observation,placement,decision,reviewer,revision
+example-crew,blue,standing,chest band,front,visible,Black white black sequence,product gallery,accept,,
+example-crew,blue,crouched,shoulder stripes,front,visible,Stripes follow the shoulder,collection,accept,,
+example-crew,blue,crouched,full chest band,front,obscured,Knee covers center,product detail,use standing view,,
+example-crew,blue,turned,back panel,back,,Confirm plain back,product gallery,pending,,
+example-legging,,short step,pocket opening,side,,,product gallery,pending,,
+example-jacket,,reach,zipper path,front,,,product gallery,pending,,

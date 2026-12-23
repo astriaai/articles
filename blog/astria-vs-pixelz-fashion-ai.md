@@ -39,7 +39,7 @@ export const faqSchema = {
       name: "Which is more predictable to budget?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Pixelz publishes per-image rates, but the total stacks a monthly platform subscription, per-image charges, optional module fees, and onboarding services. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.",
+        text: "Pixelz publishes per-image rates, but the total stacks a monthly platform subscription, per-image charges, optional add-on fees, and custom services. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.",
       },
     },
     {
@@ -108,20 +108,20 @@ We used six B2B buying questions: where the creative direction lives, what a cha
 | Motion | Video post-production and image-to-video as services | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Team production | Review, markup, and order tracking on the vendor's platform | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
 | Collection scale | Daily throughput bounded by plan and the production queue | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | Monthly platform subscription plus per-image charges, module fees, and onboarding services | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Commercial model for brands | Monthly platform subscription plus per-image charges, add-on fees, and custom services | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | What you own afterwards | The finished files | The finished files plus the reusable creative recipe | **Astria** |
 | Best fit | Retailers outsourcing high-volume finishing with no internal production team | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A mature outsourced finishing operation | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 5, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Pixelz: outsourced finishing, industrialised
 
 Pixelz describes itself as one place to scale ecommerce content, and the offering is broad: PDP image retouching, editorial and campaign retouching, video post-production, image-to-video, AI-generated content, and AI models and digital twins. What holds it together is the delivery model. Pixelz's own terms describe the standard service as human-assisted hybrid editing—expert retouchers combined with automated AI-driven steps—which is an honest description of a service rather than a product.
 
-The operational apparatus is real and mature. Customers get a cloud platform for review, markup, order tracking, and dashboards; the Professional plan publishes next-morning turnaround with a three-hour expedite option and plan-dependent capacity; the Enterprise plan offers turnaround from three hours with custom capacity. Editorial work is quoted at 48 hours standard, video at 24. Brand logos on the site include large retailers such as Zalando, Mango, ASICS, and Bestseller.
+The operational apparatus is real and mature. Customers get a cloud platform for review, markup, order tracking, and dashboards; the Professional plan publishes next-morning turnaround with a three-hour expedite option and guaranteed daily capacity; the Enterprise plan offers turnaround from three hours with custom SLAs and higher guaranteed capacity. Brand logos on the site include large retailers such as Zalando, Mango, ASICS, and Bestseller.
 
-Check [Pixelz pricing](https://www.pixelz.com/pricing/) for current subscription, per-image, add-on, and service terms. Use [Astria pricing](https://www.astria.ai/pricing) for Astria rates. Include every required service in the production budget.
+Check Pixelz pricing for current subscription, per-image, add-on, and service terms. Use [Astria pricing](https://www.astria.ai/pricing) for Astria rates. Include every required service in the production budget.
 
 ## Astria: a professional fashion-production environment
 
@@ -143,13 +143,13 @@ With a managed service, this is a commercial event. The specification is revised
 
 With Astria, the change is an edit. The approved treatment is updated once, the affected SKUs re-run against it, and the same change automatically applies to everything still to come—including the campaign frames and social crops derived from the same direction. The cost is generation, not re-procurement, and the correction happens in the room where the decision was made.
 
-## The differences that matter most
+## Retouching, creative direction and team review {#the-differences-that-matter-most}
 
 ### Expert human retouching on a guaranteed turnaround — winner: Pixelz
 
 This is Pixelz's genuine edge and the one concession that matters here. Skilled retouchers working to a documented specification with a contractual delivery time is a service Astria does not offer. For brands with complex finishing standards, legacy imagery to correct, or no internal production capacity at all, that is a real answer, and the published SLAs and expedite options make it a dependable one. It is a service-delivery advantage rather than a production-capability verdict—you are buying finished files, and that remains true after the hundredth order.
 
-### Where the creative direction lives — winner: Astria
+### How brands save and reuse their creative direction — winner: Astria {#where-the-creative-direction-lives--winner-astria}
 
 With a service, the brand's visual standard becomes a specification the supplier maintains. It works well, and it is not portable: leaving means rebuilding it, and changing it means renegotiating scope. In Astria the standard is a template in the brand's own workspace, editable by the brand's own people, and it carries into every channel that starts from it.
 
@@ -167,9 +167,9 @@ Pixelz's scale is throughput through a production queue, bounded by plan capacit
 
 ### Commercial model for brands — winner: Astria
 
-Pixelz's per-image rate is transparent, and it is only one component: the monthly platform subscription, module add-ons, and onboarding services stack on top, and every revision is billable volume. Astria's brand pricing is scoped to usage—pay for what you create, sized to the production engagement. This article makes no claim that Astria is cheaper; the point is that a per-image rate plus a subscription plus onboarding is not a production budget. Model a full collection, including the mid-season change, before comparing costs.
+Pixelz's per-image rate is transparent, and it is only one component: the monthly platform subscription, add-on fees, and custom services stack on top, and a direction change re-runs as billable volume. Astria's brand pricing is scoped to usage—pay for what you create, sized to the production engagement. This article makes no claim that Astria is cheaper; the point is that a per-image rate plus a subscription plus add-ons is not a production budget. Model a full collection, including the mid-season change, before comparing costs.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 This is the whole argument in one line. After a year with a managed service, a brand has a large archive of finished images and a supplier relationship. After a year with Astria, it has the images plus the casting, references, templates, and approvals that produced them—and the next season starts from those rather than from a purchase order.
 
@@ -188,7 +188,7 @@ This is the whole argument in one line. After a year with a managed service, a b
 - A creative director, photographer, or agency needs to install a workflow other people can reuse.
 - Review should happen on a shared canvas with voice, not on returned files.
 
-## The bottom line
+## When to choose Astria or Pixelz {#the-bottom-line}
 
 For fashion brands, Astria is the stronger choice: it converts art direction into infrastructure the brand owns, and it makes the next season cheaper in effort rather than in invoices. Pixelz is a mature, well-run outsourced finishing operation—and the right answer when buying finished files, rather than building capability, is genuinely the goal.
 
@@ -196,7 +196,7 @@ The honest test is not image quality. It is what you have at the end of the year
 
 ## What to test before choosing either platform
 
-Take five representative SKUs and run them through both paths, then deliberately change the creative direction after approval. Measure what the change costs in each: money, elapsed time, and your own team's hours. Price the full commercial picture for the service option—subscription, per-image charges, add-on modules, onboarding—not just the headline rate. Have a senior creative review outputs blind for garment fidelity, drape, anatomy, styling, and brand fit. Finally, ask what you would keep if you switched vendors tomorrow.
+Take five representative SKUs and run them through both paths, then deliberately change the creative direction after approval. Measure what the change costs in each: money, elapsed time, and your own team's hours. Price the full commercial picture for the service option—subscription, per-image charges, add-on fees, custom services—not just the headline rate. Have a senior creative review outputs blind for garment fidelity, drape, anatomy, styling, and brand fit. Finally, ask what you would keep if you switched vendors tomorrow.
 
 ## Frequently asked questions
 
@@ -210,7 +210,7 @@ Its core business is post-production on images you supply, though it also offers
 
 ### Which is more predictable to budget?
 
-Pixelz publishes per-image rates, but the total stacks a monthly platform subscription, per-image charges, optional module fees, and onboarding services. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.
+Pixelz publishes per-image rates, but the total stacks a monthly platform subscription, per-image charges, optional add-on fees, and custom services. Astria's brand pricing is scoped to usage. Model a full collection, including rework, before comparing costs.
 
 ### What happens when the creative direction changes mid-season?
 
@@ -226,7 +226,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 5, 2026. Key sources include Pixelz's homepage and services overview, its [pricing page](https://www.pixelz.com/pricing/) covering plan subscriptions, per-image rates, turnaround times, add-on modules, and professional services, and its published customer material, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include Pixelz's homepage and services overview, its pricing page covering plan subscriptions, per-image rates, turnaround times, capacity, add-on fees, and enterprise services, its service terms, and its published customer material, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, service scope, and turnaround commitments can change. Confirm current terms and test representative garments before making a production decision.
 

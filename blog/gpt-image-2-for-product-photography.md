@@ -21,7 +21,9 @@ This review now uses the same visible inputs and one-output rule as the rest of 
 
 <!-- truncate -->
 
-<aside className="astria-article-cta" aria-label="Generate with GPT Image 2"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Matched 4K reference test</p><h2 className="astria-article-cta__title">Test GPT Image 2 with the full look</h2><p className="astria-article-cta__copy">Use the same identity, garment, accessory, prompt, ratio, and output count as your comparison model.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/gpt-image-2-5-review"><span>See GPT Image 2.5</span><span aria-hidden="true">→</span></a></div></aside>
+<aside className="astria-article-cta" aria-label="Generate with GPT Image 2.6"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Matched 4K reference test</p><h2 className="astria-article-cta__title">Test GPT Image 2.6 with the full look</h2><p className="astria-article-cta__copy">GPT Image 2 is no longer in Astria's model list. Use the same identity, garment, accessory, prompt, ratio, and output count with GPT Image 2.6.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/gpt-image-2-6-product-details"><span>See GPT Image 2.6</span><span aria-hidden="true">→</span></a></div></aside>
+
+**Update, December 3, 2026:** GPT Image 2 (Astria model `4665564`) and the GPT Image 2.5 variants are no longer listed in Astria's live model catalog. The current OpenAI options in Astria are **GPT Image 2.6 Sunburst** and **GPT Image 2.6 Flare**; see the [GPT Image 2.6 product-detail test](./gpt-image-2-6-product-details.md). The GPT Image 2 result below is a dated September 2026 finding and was not re-run on 2.6.
 
 ## The complete input reference set
 
@@ -53,7 +55,7 @@ The result still interprets rather than reproduces. Pleats and belt geometry shi
 
 ## GPT Image 2 or GPT Image 2.5?
 
-In this shared brief, GPT Image 2 remains competitive. GPT Image 2.5 Sunburst pushes the diagonal composition harder, while Flare gives the accessory more room. The useful workflow is to keep the same source set and run the compatible variants side by side rather than infer an upgrade from the name alone.
+This comparison reflects the September 2026 catalog; both are now superseded in Astria by GPT Image 2.6. In this shared brief, GPT Image 2 remains competitive. GPT Image 2.5 Sunburst pushes the diagonal composition harder, while Flare gives the accessory more room. The useful workflow is to keep the same source set and run the compatible variants side by side rather than infer an upgrade from the name alone.
 
 ## Bottom line
 

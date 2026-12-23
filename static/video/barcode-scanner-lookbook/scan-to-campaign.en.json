@@ -1,0 +1,137 @@
+[
+  {
+    "start": 0.1,
+    "end": 3.69,
+    "text": "Open the Astria chat, and tap the plus button."
+  },
+  {
+    "start": 4.0,
+    "end": 6.31,
+    "text": "Choose Packshot scanner."
+  },
+  {
+    "start": 6.97,
+    "end": 10.64,
+    "text": "Frame the whole product, then tap the white shutter button."
+  },
+  {
+    "start": 10.93,
+    "end": 15.64,
+    "text": "The photo lands in an item card, and Astria fills in its name and type."
+  },
+  {
+    "start": 15.93,
+    "end": 20.8,
+    "text": "Move in close, and take a second photo of any detail that must stay accurate."
+  },
+  {
+    "start": 21.37,
+    "end": 27.04,
+    "text": "Now point the camera at the barcode. The scanner reads it live, so there is nothing to tap."
+  },
+  {
+    "start": 27.3,
+    "end": 32.17,
+    "text": "The code becomes the item's name, and replaces the one Astria filled in."
+  },
+  {
+    "start": 32.47,
+    "end": 36.7,
+    "text": "More products to scan? The plus button starts a new item."
+  },
+  {
+    "start": 36.93,
+    "end": 39.56,
+    "text": "When you are done, tap the X."
+  },
+  {
+    "start": 39.9,
+    "end": 43.81,
+    "text": "You are back in the chat, with the hat attached as a reference."
+  },
+  {
+    "start": 44.1,
+    "end": 50.41,
+    "text": "Say what you want. Create a campaign for this hat, using Astria models. Make one image."
+  },
+  {
+    "start": 50.6,
+    "end": 52.51,
+    "text": "Then tap send."
+  },
+  {
+    "start": 53.07,
+    "end": 57.86,
+    "text": "The agent writes the full prompt around your scanned photos, and starts the image."
+  },
+  {
+    "start": 58.17,
+    "end": 60.4,
+    "text": "Tap the result to open it."
+  },
+  {
+    "start": 60.63,
+    "end": 65.5,
+    "text": "Then compare it with your scan. Look at the patch, the lettering and the stitching."
+  },
+  {
+    "start": 66.17,
+    "end": 71.76,
+    "text": "To cast a model, type Add. Then tap plus, and choose References."
+  },
+  {
+    "start": 72.0,
+    "end": 75.43,
+    "text": "Open Workspaces, and pick Astria Models."
+  },
+  {
+    "start": 75.87,
+    "end": 79.78,
+    "text": "Filter by man, then tap a face. This is Liam."
+  },
+  {
+    "start": 80.13,
+    "end": 82.84,
+    "text": "Send that, then ask for the image."
+  },
+  {
+    "start": 83.53,
+    "end": 86.64,
+    "text": "The new prompt pairs Liam with the scanned hat."
+  },
+  {
+    "start": 87.03,
+    "end": 88.94,
+    "text": "Here is the first look."
+  },
+  {
+    "start": 90.0,
+    "end": 95.51,
+    "text": "For another one, keep chatting. Ask for a campaign editorial for the hat with Liam."
+  },
+  {
+    "start": 96.2,
+    "end": 99.15,
+    "text": "Same model, same hat, new light."
+  },
+  {
+    "start": 100.2,
+    "end": 104.35,
+    "text": "For a film, type slash story, and pick Storyboard."
+  },
+  {
+    "start": 104.7,
+    "end": 107.73,
+    "text": "Send it, and the agent writes the shot list."
+  },
+  {
+    "start": 108.07,
+    "end": 110.94,
+    "text": "Tap the camera button to render the video."
+  },
+  {
+    "start": 111.4,
+    "end": 114.51,
+    "text": "And the product you scanned is now a campaign."
+  }
+]

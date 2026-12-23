@@ -32,7 +32,7 @@ export const faqSchema = {
       name: "Which models can decompose an image into layers?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ByteDance documents layer decomposition for Seedream 5.0 Pro and 5.0 Flash, producing one base image plus up to 16 transparent PNG layers with placement metadata, at up to 2K. Alibaba's open-weights Qwen-Image-Layered also decomposes images into RGBA layers. Google's Gemini image models and OpenAI's GPT Image do not document layered output.",
+        text: "ByteDance documents layer decomposition for Seedream 5.0 Pro and 5.0 Flash, producing one base image plus up to 16 transparent PNG layers with placement metadata, at up to 2K, and now for Seedream 5.5 with up to 99 layers. Alibaba's open-weights Qwen-Image-Layered also decomposes images into RGBA layers. Google's Gemini image models and OpenAI's GPT Image do not document layered output.",
       },
     },
     {
@@ -40,7 +40,7 @@ export const faqSchema = {
       name: "Can I get layered output through any image API?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Only where the integration passes the parameter through. In our October 15, 2026 test the Astria endpoints did not return layered output, with or without the documented flag, so the practical route today is extracting one element per request and assembling those returns as layers in Photoshop.",
+        text: "Only where the integration passes the parameter through. In our October 15, 2026 test the Astria endpoints did not return layered output, with or without the documented flag, so the practical route through a plain endpoint is extracting one element per request and assembling those returns as layers in Photoshop. Separately, the Astria Photoshop plugin V2 has a dedicated layer separation model that returns positioned cutout Smart Objects in a masked group; our test did not cover it.",
       },
     },
     {
@@ -48,7 +48,7 @@ export const faqSchema = {
       name: "Does Photoshop separate a flat image into layers?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Not yet. Adobe announced Layered Image Editing, automatic separation of objects onto layers, at MAX in October 2025 and still lists it as in development. No current Photoshop or Firefly feature list documents the capability. Affinity shipped an AI-assisted Scene Decomposition feature in September 2026, behind a Canva premium plan.",
+        text: "Not yet. Adobe announced Layered Image Editing, automatic separation of objects onto layers, at MAX in October 2025, and as of December 3, 2026 it has not shipped. Photoshop 28.0's release notes and Firefly's feature list do not document it; the closest new tool, Convert to Text Layers (beta), turns text in a flattened image into editable type only. Affinity shipped an AI-assisted Scene Decomposition feature in September 2026, behind a Canva premium plan.",
       },
     },
     {
@@ -70,6 +70,8 @@ A flattened design is a dead end. The export looks finished, the working file is
 
 That route is slower than the promise. It is also good enough to rebuild a poster as an editable document, which is what we did below, failures included.
 
+**Update, December 3, 2026:** separately from the endpoint test below, the [V2 Astria Photoshop plugin](./nano-banana-photoshop-v2.md) offers a dedicated layer separation model. Select an area, choose that model, and the parts return as positioned cutout Smart Objects above a base, inside one masked group. This article's test did not cover that model; it covers the Seedream flag and element-by-element extraction.
+
 <!-- truncate -->
 
 ## What the model can do natively
@@ -81,6 +83,8 @@ Worth knowing before you judge any workflow against it. ByteDance's image genera
 - a single input image only, at **1K, 1.5K or 2K**, with no 4K path in this mode
 - an optional prompt that targets specific elements, or no prompt at all to let the model pick them
 - no partial success: if one layer fails, the whole request fails
+
+BytePlus's documentation now lists the same flag for Seedream 5.5, with a configurable cap of up to 99 layers and an optional text-recognition setting.
 
 ByteDance's launch material also describes the background behind a removed subject being reconstructed. That claim appears in its product blog rather than the API specification, so treat it as the vendor's description.
 
@@ -158,13 +162,13 @@ Be honest with yourself about what this is before you promise it to a client.
 
 Useful context, because this capability is moving quickly and the marketing runs ahead of the shipping.
 
-**Photoshop does not do this yet.** Adobe announced Layered Image Editing, described as automatically separating objects in an image onto different layers, at MAX in October 2025, and still labels it in development. No current Photoshop or Firefly feature list documents the capability. Generative Fill is a different tool: it writes a generated result for the selection you made, rather than taking a finished composition apart.
+**Photoshop does not do this yet.** Adobe announced Layered Image Editing, described as automatically separating objects in an image onto different layers, at MAX in October 2025, and it had not shipped as of December 3, 2026. Photoshop 28.0, released at MAX 2026, does not list it; its Convert to Text Layers beta recovers editable type from a flattened image, not object layers. Generative Fill is a different tool: it writes a generated result for the selection you made, rather than taking a finished composition apart.
 
 **Affinity shipped it first among the big editors.** Canva announced AI-assisted Scene Decomposition for Affinity in September 2026, described as splitting a flattened image back into editable layers, unlocked with a Canva premium plan.
 
 **Seedream is not the only model that can do it.** Alibaba's Qwen-Image-Layered, released as open weights in December 2025, decomposes an image into RGBA layers with the layer count set by the prompt.
 
-**Plugins are ahead of hosts.** Higgsfield's Photoshop plugin has carried a Layer Decompose tool since June 2026, offering 1K to 2K output and an adjustable layer count. Its own pages describe its web Layers editor as powered by Seedream 5.0, while the plugin documentation names no engine.
+**Plugins are ahead of hosts.** Higgsfield's Photoshop plugin has carried a Layer Decompose tool since June 2026; its own pages describe its web Layers editor as powered by Seedream 5.0, while the plugin page names no engine. The [V2 Astria Photoshop plugin](./nano-banana-photoshop-v2.md) adds a dedicated layer separation model that places parts as Smart Objects, and Creator MAX added a Layerize tool in December 2026 that splits a selection into named layers.
 
 The direction is clear even if the dates are not. Treat any single result, including ours, as a snapshot.
 
@@ -193,15 +197,15 @@ Taking a finished, flattened design and recovering its parts as separate editabl
 
 ### Which models can decompose an image into layers?
 
-ByteDance documents layer decomposition for Seedream 5.0 Pro and 5.0 Flash, producing one base image plus up to 16 transparent PNG layers with placement metadata, at up to 2K. Alibaba's open-weights Qwen-Image-Layered also decomposes images into RGBA layers. Google's Gemini image models and OpenAI's GPT Image do not document layered output.
+ByteDance documents layer decomposition for Seedream 5.0 Pro and 5.0 Flash, producing one base image plus up to 16 transparent PNG layers with placement metadata, at up to 2K, and now for Seedream 5.5 with up to 99 layers. Alibaba's open-weights Qwen-Image-Layered also decomposes images into RGBA layers. Google's Gemini image models and OpenAI's GPT Image do not document layered output.
 
 ### Can I get layered output through any image API?
 
-Only where the integration passes the parameter through. In our October 15, 2026 test the Astria endpoints did not return layered output, with or without the documented flag, so the practical route today is extracting one element per request and assembling those returns as layers in Photoshop.
+Only where the integration passes the parameter through. In our October 15, 2026 test the Astria endpoints did not return layered output, with or without the documented flag, so the practical route through a plain endpoint is extracting one element per request and assembling those returns as layers in Photoshop. Separately, the Astria Photoshop plugin V2 has a dedicated layer separation model that returns positioned cutout Smart Objects in a masked group; our test did not cover it.
 
 ### Does Photoshop separate a flat image into layers?
 
-Not yet. Adobe announced Layered Image Editing, automatic separation of objects onto layers, at MAX in October 2025 and still lists it as in development. No current Photoshop or Firefly feature list documents the capability. Affinity shipped an AI-assisted Scene Decomposition feature in September 2026, behind a Canva premium plan.
+Not yet. Adobe announced Layered Image Editing, automatic separation of objects onto layers, at MAX in October 2025, and as of December 3, 2026 it has not shipped. Photoshop 28.0's release notes and Firefly's feature list do not document it; the closest new tool, Convert to Text Layers (beta), turns text in a flattened image into editable type only. Affinity shipped an AI-assisted Scene Decomposition feature in September 2026, behind a Canva premium plan.
 
 ### What is layer separation actually useful for?
 
@@ -213,7 +217,7 @@ All generations ran through Astria on October 15, 2026, in the Articles workspac
 
 This is one design, run once per request. It shows what the endpoints we called do with a dense, text-bearing layout. It is not a success-rate measurement, and a different composition may behave differently.
 
-Capability descriptions for layer decomposition come from ByteDance's image generation API documentation and its Seedream 5.0 Pro launch post. Adobe's Layered Image Editing announcement is from its October 2025 MAX coverage, with the absence of a shipping feature checked against Adobe's current Photoshop and Firefly feature lists. The Affinity capability is from Canva's September 2026 announcement. Qwen-Image-Layered is Alibaba's December 2025 open-weights release. Higgsfield details come from its own plugin and changelog pages. A provider documenting a capability describes that provider's own surface and does not guarantee identical behaviour through every integration, which is exactly what our first test row shows. Model behaviour and output formats change; re-test before building a process on any single result.
+Capability descriptions for layer decomposition come from ByteDance's image generation API documentation and its Seedream 5.0 Pro launch post. Adobe's Layered Image Editing announcement is from its October 2025 MAX coverage, with the absence of a shipping feature checked against Adobe's current Photoshop and Firefly feature lists. The Affinity capability is from Canva's September 2026 announcement. Qwen-Image-Layered is Alibaba's December 2025 open-weights release. Higgsfield details come from its own plugin and Layers pages, re-checked December 3, 2026. The Seedream 5.5 capability is from BytePlus's ModelArk documentation, Adobe's status from the Photoshop release notes and MAX 2026 announcement, and the Creator MAX tool from its aescripts version history, all read December 3, 2026. A provider documenting a capability describes that provider's own surface and does not guarantee identical behaviour through every integration, which is exactly what our first test row shows. Model behaviour and output formats change; re-test before building a process on any single result.
 
 For how the panel fits a wider production workflow, see the [Nano Banana Photoshop guide](./nano-banana-photoshop-guide.md) and the [plugin shortlist](./best-nano-banana-photoshop-plugins.md).
 

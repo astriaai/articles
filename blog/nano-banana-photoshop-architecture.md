@@ -5,7 +5,7 @@ slug: nano-banana-photoshop-architecture
 date: 2026-10-14
 image: /img/photoshop-video-guides/architecture-daylight-canvas.webp
 authors: [astria]
-tags: [photoshop]
+tags: [guides, photoshop]
 keywords:
   - "Nano Banana architecture Photoshop"
   - "AI architectural visualization"
@@ -63,21 +63,9 @@ export const faqSchema = {
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, "\\u003c")}} />
 
-An architect needs to explain a facade option. An interior designer needs to compare finishes in the same room. A development manager needs an image that makes a proposed project understandable to stakeholders. Each needs a visual of a specific change, with the existing design still legible.
-
-The **Astria Nano Banana Photoshop plugin** lets you start with a sketch, a photograph or an exported model view, describe the change, and review the result in a layered Photoshop document. Use it to explore materials, atmosphere and presentation while keeping the underlying design in your modeling application.
-
 <!-- truncate -->
 
 ## Watch a sketch become a realistic concept
-
-The architecture demonstration starts with a line drawing of a modern house and pool. It creates a daylight interpretation, then explores night lighting, blue pool illumination, outdoor dining and a different viewpoint. The source is already an image in Photoshop.
-
-<VideoEditComparison
-  before={{"src": "/articles/img/photoshop-video-guides/architecture-source-canvas.webp", "alt": "Before: line drawing of a modern house and pool", "caption": "00:00 — The source sketch establishes the house, pool and camera view.", "width": 946, "height": 630}}
-  after={{"src": "/articles/img/photoshop-video-guides/architecture-daylight-canvas.webp", "alt": "After: daylight architectural concept from the same house and pool sketch", "caption": "00:12 — The generated daylight interpretation adds materials, glazing, planting and reflections.", "width": 946, "height": 630}}
-  layers={{"src": "/articles/img/photoshop-video-guides/architecture-layers.webp", "alt": "Recorded Photoshop Layers panel with a generated image and mask above the source sketch", "caption": "00:12 — The generated image and its mask sit above the original sketch on Layer 0. This is the actual panel from the recording.", "width": 270, "height": 285}}
-/>
 
 <iframe
   src="https://www.youtube-nocookie.com/embed/92LGIUy9VK0?rel=0"
@@ -89,6 +77,18 @@ The architecture demonstration starts with a line drawing of a modern house and 
 />
 
 Watch the [original Astria demonstration](https://www.youtube.com/watch?v=92LGIUy9VK0). The recording shows an earlier plugin interface; use the current panel for the selection, reference-image and returned-layer workflow. Illustrations are stills from that recording.
+
+An architect needs to explain a facade option. An interior designer needs to compare finishes in the same room. A development manager needs an image that makes a proposed project understandable to stakeholders. Each needs a visual of a specific change, with the existing design still legible.
+
+The **Astria Nano Banana Photoshop plugin** lets you start with a sketch, a photograph or an exported model view, describe the change, and review the result in a layered Photoshop document. Use it to explore materials, atmosphere and presentation while keeping the underlying design in your modeling application.
+
+The architecture demonstration starts with a line drawing of a modern house and pool. It creates a daylight interpretation, then explores night lighting, blue pool illumination, outdoor dining and a different viewpoint. The source is already an image in Photoshop.
+
+<VideoEditComparison
+  before={{"src": "/articles/img/photoshop-video-guides/architecture-source-canvas.webp", "alt": "Before: line drawing of a modern house and pool", "caption": "00:00 — The source sketch establishes the house, pool and camera view.", "width": 946, "height": 630}}
+  after={{"src": "/articles/img/photoshop-video-guides/architecture-daylight-canvas.webp", "alt": "After: daylight architectural concept from the same house and pool sketch", "caption": "00:12 — The generated daylight interpretation adds materials, glazing, planting and reflections.", "width": 946, "height": 630}}
+  layers={{"src": "/articles/img/photoshop-video-guides/architecture-layers.webp", "alt": "Recorded Photoshop Layers panel with a generated image and mask above the source sketch", "caption": "00:12 — The generated image and its mask sit above the original sketch on Layer 0. This is the actual panel from the recording.", "width": 270, "height": 285}}
+/>
 
 ## Match the image to the project decision
 
@@ -361,7 +361,7 @@ The table below is a **testing plan**, not an architecture benchmark or a rankin
 
 Astria lists these model families on its [Photoshop plugin page](https://www.astria.ai/nano-banana-photoshop). Resolution and reference support vary by model and integration; verify the selected model's controls instead of assuming every model supports the same settings.
 
-Photoshop's native Generative Fill also supports partner models and reference images, as [Adobe documents](https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/use-reference-images-for-consistent-results.html). Evaluate Astria around its actual panel workflow and available models, rather than the outdated claim that Photoshop only offers Adobe models.
+Photoshop's native Generative Fill also supports partner models and reference images, as Adobe documents. Evaluate Astria around its actual panel workflow and available models, rather than the outdated claim that Photoshop only offers Adobe models.
 
 ## Compare models on the same architectural problem
 

@@ -1,0 +1,224 @@
+{
+  "01-start-lookbook": {
+    "id": 47876934,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore",
+    "style": "Neutral Latin American Spanish. Warm, clear, brisk tutorial narration with consistent energy. Give each paragraph a short audible pause, like a new on-screen action. Speak the English interface labels exactly as written, with clear English pronunciation. Keep the pace steady and concise.",
+    "workspace": 896,
+    "text": "Abre un chat nuevo. En Skills, elige Create Lookbook.\n\nPega el enlace del producto o añade fotos del conjunto puesto. Haz clic en Continue.\n\nElige un modelo y sigue los pasos del chat.\n\nCompara las primeras fotos con tu ejemplo. Podrás reutilizarlas para los siguientes looks.",
+    "source": "01-start-lookbook-gemini-20261119.mp4",
+    "source_sha256": "b0b174618ee63873c36d2902b50a74cda765734b6aadd8980c2015fdbfb72361",
+    "generated_narration_sha256": "b8c6e33f01f049a59382101bc1205d470ce516e48dfe2da7019d22f46cb0c634",
+    "output": "01-start-lookbook-gemini-es-20261130.mp4",
+    "output_sha256": "7ca61800aacc637fd260a7a5264ca9e5dffc708c395beea4939b3cfcb4800914",
+    "unchanged_visual_stream": "SHA256=b724cb357303103ce27473173e2987429807714ab3b2f62be5a7371eea6b05b4",
+    "video_duration_s": 22.466667,
+    "audio_duration_s": 22.466,
+    "beats": [
+      {
+        "original_en": "Open a new chat and choose Create Lookbook under Skills.",
+        "spoken_es": "Abre un chat nuevo. En Skills, elige Create Lookbook.",
+        "raw_audio_s": [
+          0,
+          4.256
+        ],
+        "video_s": [
+          0.348,
+          4.604
+        ]
+      },
+      {
+        "original_en": "Paste a product page or add photos of the outfit being worn. Then click Continue.",
+        "spoken_es": "Pega el enlace del producto o añade fotos del conjunto puesto. Haz clic en Continue.",
+        "raw_audio_s": [
+          4.973,
+          10.133
+        ],
+        "video_s": [
+          5.119,
+          10.279
+        ]
+      },
+      {
+        "original_en": "Choose a model and follow the options in chat.",
+        "spoken_es": "Elige un modelo y sigue los pasos del chat.",
+        "raw_audio_s": [
+          10.708,
+          13.151
+        ],
+        "video_s": [
+          11.652,
+          14.095
+        ]
+      },
+      {
+        "original_en": "Check the first photos against your example. The agent can reuse these shots for the next outfits.",
+        "spoken_es": "Compara las primeras fotos con tu ejemplo. Podrás reutilizarlas para los siguientes looks.",
+        "raw_audio_s": [
+          13.793,
+          18.16
+        ],
+        "video_s": [
+          16.137,
+          20.504
+        ]
+      }
+    ]
+  },
+  "02-attach-collection": {
+    "id": 47876935,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore",
+    "style": "Neutral Latin American Spanish. Warm, clear, brisk tutorial narration with consistent energy. Give each paragraph a short audible pause, like a new on-screen action. Speak the English interface labels exactly as written, with clear English pronunciation. Keep the pace steady and concise.",
+    "workspace": 896,
+    "text": "En el mismo espacio de trabajo, abre un chat nuevo. Haz clic en el signo más.\n\nElige Local files.\n\nHaz clic en Connect a folder. Elige la carpeta de la colección y concede el acceso.\n\nGuarda cada conjunto en su propia subcarpeta. Haz clic en Add this folder para adjuntar toda la colección.\n\nComprueba que aparezca el nombre de la carpeta. Escribe run lookbook y envía el mensaje.",
+    "source": "02-attach-collection-run-lookbook-gemini-20261119.mp4",
+    "source_sha256": "afe69530d1f62b828807e8ee27f2a5f0a686fc9cebd54e0de446c3dd4b2109c2",
+    "generated_narration_sha256": "bff05f24ce1b4f68e8b36c1f1984e476bda0cf0bb480b070fbc5cd423f695dac",
+    "output": "02-attach-collection-gemini-es-20261130.mp4",
+    "output_sha256": "223a9d3a7867a1456d4840c6084e03f9acd5edf5cb5037c6e7c530286924f96b",
+    "unchanged_visual_stream": "SHA256=e00a6ee2dd1f67e53481efdc7721a61e51287c022ff8a5bf2ef341d76c797ed9",
+    "video_duration_s": 33.666667,
+    "audio_duration_s": 33.666,
+    "beats": [
+      {
+        "original_en": "In the same workspace, open a new chat. Click the plus by the message box.",
+        "spoken_es": "En el mismo espacio de trabajo, abre un chat nuevo. Haz clic en el signo más.",
+        "raw_audio_s": [
+          0,
+          4.5
+        ],
+        "video_s": [
+          0.414,
+          4.914
+        ]
+      },
+      {
+        "original_en": "Choose Local files.",
+        "spoken_es": "Elige Local files.",
+        "raw_audio_s": [
+          5.492,
+          7.161
+        ],
+        "video_s": [
+          7.589,
+          9.258
+        ]
+      },
+      {
+        "original_en": "Click Connect a folder. Pick your collection folder and allow access when asked.",
+        "spoken_es": "Haz clic en Connect a folder. Elige la carpeta de la colección y concede el acceso.",
+        "raw_audio_s": [
+          8.081,
+          14.046
+        ],
+        "video_s": [
+          10.458,
+          16.423
+        ]
+      },
+      {
+        "original_en": "Keep each outfit in its own subfolder. Click Add this folder to attach the whole collection.",
+        "spoken_es": "Guarda cada conjunto en su propia subcarpeta. Haz clic en Add this folder para adjuntar toda la colección.",
+        "raw_audio_s": [
+          14.634,
+          22.041
+        ],
+        "video_s": [
+          17.842,
+          25.249
+        ]
+      },
+      {
+        "original_en": "Check that the folder name is in the message box. Type “run lookbook” and click Send.",
+        "spoken_es": "Comprueba que aparezca el nombre de la carpeta. Escribe run lookbook y envía el mensaje.",
+        "raw_audio_s": [
+          23.218,
+          28.817
+        ],
+        "video_s": [
+          26.516,
+          32.115
+        ]
+      }
+    ]
+  },
+  "03-edit-run-table": {
+    "id": 47876936,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore",
+    "style": "Neutral Latin American Spanish. Warm, clear, brisk tutorial narration with consistent energy. Give each paragraph a short audible pause, like a new on-screen action. Speak the English interface labels exactly as written, with clear English pronunciation. Keep the pace steady and concise.",
+    "workspace": 896,
+    "text": "Cada fila corresponde a un conjunto. Revisa las fotos de producto, las referencias guardadas y los ángulos previstos.\n\nEscribe tu indicación en Brief. Aquí pedimos que la camisa quede por fuera del pantalón. Los cambios se guardan automáticamente.\n\nMarca un círculo a la izquierda. Haz clic en Run one row para generar las fotos de ese look.\n\nSelecciona más filas para generar varios looks o usa Run all para toda la colección.\n\nCuando aparezcan las fotos en el chat, ábrelas y revisa los detalles de las prendas.",
+    "source": "03-edit-run-table-gemini-20261119.mp4",
+    "source_sha256": "d36455eea8aa82a30ad11c46d7ab95e744de212ef7210853345f73ce3b56d23f",
+    "generated_narration_sha256": "44ca4f75b15f0182011ea3a36d39c0b20f743d0785d219890cc1f59e94929532",
+    "output": "03-edit-run-table-gemini-es-20261130.mp4",
+    "output_sha256": "79d7b02522714c16a995e00b2caabc3ebf00eab60067b7185dd8167230c2abb9",
+    "unchanged_visual_stream": "SHA256=c1d578255e472df65645b0748e3658e0b505bf45732344363a31d11963df4a2b",
+    "video_duration_s": 38.3,
+    "audio_duration_s": 38.3,
+    "beats": [
+      {
+        "original_en": "Each row is one outfit. Check the product photos, the saved references, and the planned views.",
+        "spoken_es": "Cada fila corresponde a un conjunto. Revisa las fotos de producto, las referencias guardadas y los ángulos previstos.",
+        "raw_audio_s": [
+          0,
+          7.147
+        ],
+        "video_s": [
+          0.361,
+          7.508
+        ]
+      },
+      {
+        "original_en": "Click Brief and type your direction. Here we ask to keep the shirt untucked. Changes save automatically.",
+        "spoken_es": "Escribe tu indicación en Brief. Aquí pedimos que la camisa quede por fuera del pantalón. Los cambios se guardan automáticamente.",
+        "raw_audio_s": [
+          8.218,
+          15.779
+        ],
+        "video_s": [
+          9.115,
+          16.676
+        ]
+      },
+      {
+        "original_en": "Tick one circle at the left. Click Run one row to start just that outfit.",
+        "spoken_es": "Marca un círculo a la izquierda. Haz clic en Run one row para generar las fotos de ese look.",
+        "raw_audio_s": [
+          16.739,
+          22.637
+        ],
+        "video_s": [
+          18.394,
+          24.292
+        ]
+      },
+      {
+        "original_en": "Select more rows for a few outfits, or use Run all for the whole collection.",
+        "spoken_es": "Selecciona más filas para generar varios looks o usa Run all para toda la colección.",
+        "raw_audio_s": [
+          23.554,
+          28.831
+        ],
+        "video_s": [
+          24.585,
+          29.862
+        ]
+      },
+      {
+        "original_en": "When your photos appear in chat, open them and check the garment details.",
+        "spoken_es": "Cuando aparezcan las fotos en el chat, ábrelas y revisa los detalles de las prendas.",
+        "raw_audio_s": [
+          29.614,
+          34.076
+        ],
+        "video_s": [
+          30.32,
+          34.782
+        ]
+      }
+    ]
+  }
+}

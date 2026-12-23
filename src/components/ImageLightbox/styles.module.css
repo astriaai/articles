@@ -176,6 +176,39 @@
   cursor: grab;
 }
 
+.viewport.isWaiting {
+  cursor: default;
+}
+
+.imageStatus {
+  align-items: center;
+  color: var(--viewer-white);
+  display: flex;
+  flex-direction: column;
+  font-size: 0.875rem;
+  gap: 14px;
+  max-width: 320px;
+  padding: 24px;
+  pointer-events: none;
+  position: relative;
+  text-align: center;
+}
+
+.spinner {
+  animation: viewerSpin 900ms linear infinite;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  border-top-color: var(--viewer-white);
+  height: 32px;
+  width: 32px;
+}
+
+@keyframes viewerSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 .viewport:active.isZoomed {
   cursor: grabbing;
 }
@@ -251,6 +284,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+
   .viewport img {
     transition: none;
   }

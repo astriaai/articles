@@ -1,5 +1,5 @@
 ---
-title: "How to Generate Multiple Styled Looks with Astria Templates"
+title: "2.4: How to Generate Multiple Styled Looks with Astria Templates"
 description: "Prepare two styled outfits in separate Astria template rows, choose each look’s clothing and model, generate together, and review against product photos."
 slug: generate-multiple-styled-looks-astria
 date: 2026-10-13
@@ -7,7 +7,7 @@ unlisted: false
 hide_table_of_contents: false
 image: /img/workshops/generate-multiple-styled-looks-astria/02-two-rows.webp
 authors: [astria]
-tags: [guides]
+tags: [course]
 keywords:
   - generate multiple AI fashion looks
   - Astria template rows tutorial
@@ -18,7 +18,7 @@ keywords:
 
 Prepare two outfits individually, then generate their lookbook images together. This workshop uses two shirts, with a separate model and outfit selection for each look.
 
-Follow [workshop 2.4](https://www.astria.ai/academy/watch/academy-2-4/). The screenshots show its recorded steps, cropped to keep the relevant controls readable. Keyframe times are relative to the named scene. Click any image to enlarge it.
+Follow workshop 2.4. The screenshots show its recorded steps, cropped to keep the relevant controls readable. Keyframe times are relative to the named scene. Click any image to enlarge it.
 
 <!-- truncate -->
 

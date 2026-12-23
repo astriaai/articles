@@ -31,7 +31,7 @@ export const faqSchema = {
       name: "How do Astria and Ayna pricing models differ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Ayna publishes per-seat plans with yearly image allowances and per-image credits, so the real budget tracks generation volume and regenerations. Astria's brand pricing is scoped to usage—model a full collection before comparing costs.",
+        text: "Ayna publishes tiered plans with image and video allowances and per-operation credits, so the real budget tracks generation volume and regenerations. Astria's brand pricing is scoped to usage—model a full collection before comparing costs.",
       },
     },
     {
@@ -99,7 +99,7 @@ We used six B2B buying questions: product fidelity on real garments, fashion-spe
 
 | Decision factor | Ayna | Astria | Winner |
 | --- | --- | --- | --- |
-| Professional fashion production | Standardized marketplace and catalog listings generated from flat-lays | Brand-directed production across ecommerce, lookbook, campaign, and social | **Astria** |
+| Professional fashion production | Marketplace and catalog listings generated from flat-lays, plus preset-led lookbook and social sets | Brand-directed production across ecommerce, lookbook, campaign, and social | **Astria** |
 | Creative direction | Menus of AI models, scene presets, poses, and accessories per shot | Build and reuse casting, styling, scene, crop, lighting, and format direction | **Astria** |
 | Casting and assets | Attribute-built AI models; custom models on higher plans | Models across ages and body types, locations, poses, and reusable references | **Astria** |
 | Template breadth | Scene presets and marketplace export presets for apparel listings | Fashion-specific categories including apparel, beauty, jewelry, footwear, sports, luxury, and editorial | **Astria** |
@@ -107,17 +107,17 @@ We used six B2B buying questions: product fidelity on real garments, fashion-spe
 | Motion | 10-second catalog videos, metered per second of generation | Multiple current video options animate approved stills in the same workflow | **Astria** |
 | Team production | Team access depends on plan | Private workspaces and a multiplayer canvas with named cursors and live voice | **Astria** |
 | Collection scale | Bulk runs output marketplace variations, listing by listing | The full SKU set imports from Shopify or Google Drive and runs against one approved setup | **Astria** |
-| Commercial model for brands | [See current Ayna pricing](https://www.getayna.com/pricing) | Brand pricing scoped to usage — pay for what you create | **Astria** |
+| Commercial model for brands | See current Ayna pricing | Brand pricing scoped to usage — pay for what you create | **Astria** |
 | Best fit | Marketplace sellers and catalog teams automating routine listing imagery and copy | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | The fast lane for routine marketplace listings | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 1, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Ayna: listing automation from a single flat-lay
 
-Ayna positions itself as an AI photoshoot platform for fashion ecommerce brands. Upload a flat-lay, mannequin, or existing on-model photo, pick a model from an attribute-built library, choose a background, pose, and accessories, and Ayna generates the on-model shot—then rounds out the listing with a short product video, AI-written titles and descriptions, and a direct push to Shopify. Marketplace tooling is a real strength: compliant crops, ghost mannequins, platform-specific ratios, and bulk runs across large SKU batches.
+Ayna positions itself as an AI photoshoot platform for fashion ecommerce brands. Upload a flat-lay, mannequin, or existing on-model photo, pick a model from an attribute-built library, choose a background, pose, and accessories, and Ayna generates the on-model shot—then rounds out the listing with a short product video, AI-written titles and descriptions, and a direct push to Shopify. Marketplace tooling is a real strength: compliant crops, ghost mannequins, platform-specific ratios, and bulk runs across large SKU batches. Ayna has also moved beyond listings into lookbook and social sets built from a library of scene presets, and into pre-production sampling that previews designs on AI models before manufacturing.
 
-Ayna's own materials are candid about the job it does: it replaces the studio, the videographer, and the copywriter for routine catalog and marketplace work. That is a precise description of both the value and the boundary. The model library is deep—Ayna advertises over 1,000 attribute-built AI models, with brand-locked custom models on higher plans—and the categories skew toward marketplace-driven segments such as kidswear, ethnic wear, and plus-size.
+Ayna's own materials are candid about the job it does: it replaces the studio, the videographer, and the copywriter for routine catalog and marketplace work. That is a precise description of both the value and the boundary. The model library is deep—Ayna advertises 1,000+ AI models across sizes and skin tones, with custom model creation on higher plans—and its category pages include kidswear, lingerie and swimwear, plus-size, seniors, teens, ethnic wear, and western wear.
 
 ## Astria: a professional fashion-production environment
 
@@ -127,7 +127,7 @@ Templates cover fashion-specific categories beyond standard apparel PDPs—beaut
 
 ## Public proof: marketplace throughput versus professional production
 
-Ayna's case-study library is genuine adoption evidence, concentrated in marketplace-first fashion: [customer stories](https://www.getayna.com/resources/case-studies) describe Zucchini scaling catalog throughput on Myntra, Aditya Birla Fashion cutting per-SKU photoshoot spend, and D2C labels launching without a physical shoot. Ayna also reports 3,000+ brands and over a million images generated as self-reported platform data. These are vendor-written accounts rather than independent benchmarks, but they show real listing-volume adoption, including at enterprise brand houses.
+Ayna's case-study library is genuine adoption evidence, concentrated in marketplace-first fashion: customer stories describe Zucchini scaling catalog throughput, Aditya Birla Fashion cutting per-SKU photoshoot spend, Crossroads speeding catalog launches, and D2C labels such as Saree Haveli and Sport Canvas launching without a physical shoot. Ayna also says it is trusted by 3,000+ fashion brands, as self-reported platform data. These are vendor-written accounts rather than independent benchmarks, but they show real listing-volume adoption, including at enterprise brand houses.
 
 Astria's public materials show a professional production base: recognizable brands including Ronny Kobo, Nununu, Gant, Lee Cooper, and Nine West, alongside studios and photographers running client work on the platform. This is also vendor-published evidence, but the signal points toward brand-directed production—lookbooks, campaigns, and social—rather than listing automation alone.
 
@@ -135,11 +135,11 @@ Astria's public materials show a professional production base: recognizable bran
 
 Imagine a brand launching 60 garments needing four PDP images per SKU, a small lookbook, paid-social variations, and a late colorway addition.
 
-With Ayna, the team uploads flat-lays, picks models and scene presets, and generates listings quickly—including marketplace variations and AI-written copy pushed straight to the store. Use [Ayna pricing](https://www.getayna.com/pricing) to budget for the full shot list and additional attempts. Each listing is also an independent generation: the lookbook, the social variants, and the late colorway each start from menu choices again, and image corrections route through an edit queue measured in working days.
+With Ayna, the team uploads flat-lays, picks models and scene presets, and generates listings quickly—including marketplace variations and AI-written copy pushed straight to the store. Use Ayna pricing to budget for the full shot list and additional attempts. Each listing is also an independent generation: the lookbook, the social variants, and the late colorway each start from menu choices again, and image corrections route through an edit queue measured in working days.
 
 With Astria, the team defines casting, styling, lighting, and format once, approves the treatment, and runs the collection against it. The late colorway inherits the approved setup automatically. Campaign crops and video extend the same direction instead of restarting it, and reviewers work on the same board rather than trading screenshots.
 
-## The differences that matter most
+## Marketplace listings, product photos and reusable styling {#the-differences-that-matter-most}
 
 ### Creative direction and repeatability — winner: Astria
 
@@ -147,7 +147,7 @@ Ayna's menus—models, scenes, poses, accessories—make each listing fast, and 
 
 ### Natural-looking people and corrections — winner: Astria
 
-Ayna advertises fashion-grade realism and photoreal models, and its marketplace acceptance evidence suggests the routine case works. Its correction workflow, however, is metered: plans include one to three regenerations per image, and photoshoot edits carry a one-to-three-working-day turnaround depending on tier. Astria treats refinement as part of the workflow: a dedicated face-inpainting and refinement pass improves facial detail, skin, hair, and texture inside the production loop, without consuming a capped correction budget or waiting on a queue.
+Ayna advertises fashion-grade realism and photoreal models, and its marketplace acceptance evidence suggests the routine case works. Its correction workflow, however, is metered: each plan caps regenerations per image, and quality-control edits carry a turnaround measured in working days that varies by tier. Astria treats refinement as part of the workflow: a dedicated face-inpainting and refinement pass improves facial detail, skin, hair, and texture inside the production loop, without consuming a capped correction budget or waiting on a queue.
 
 ### Stills, motion, and formats — winner: Astria
 
@@ -159,16 +159,16 @@ This is Ayna's genuine edge, and the one concession that matters: no other tool 
 
 ### Collection scale and commercial fit — winner: Astria
 
-Ayna's bulk runs produce marketplace variations at volume, but the commercial model meters the work: yearly image allowances, per-image credits, capped regenerations, and seat limits by plan. At collection scale the bill and the caps track every SKU, colorway, channel, and retry. Astria treats the collection as the unit of work—the SKU set imports from Shopify or Google Drive, the approved setup runs across it—and brand pricing is scoped to usage: pay for what you create, sized to the production engagement. A per-image allowance is not a production budget; model a full collection, including rework, before comparing costs.
+Ayna's bulk runs produce marketplace variations at volume, but the commercial model meters the work: tiered image and video allowances, per-operation credits, capped regenerations, and seat limits by plan. At collection scale the bill and the caps track every SKU, colorway, channel, and retry. Astria treats the collection as the unit of work—the SKU set imports from Shopify or Google Drive, the approved setup runs across it—and brand pricing is scoped to usage: pay for what you create, sized to the production engagement. A per-image allowance is not a production budget; model a full collection, including rework, before comparing costs.
 
 ### Collaborative production and compounding value — winner: Astria
 
-Ayna offers team seats—one on the entry plan, up to ten on the highest published tier. Astria combines private brand workspaces with a multiplayer Board: teammates see named cursors, talk over the actual canvas with live voice, and resolve looks together. And the work accumulates: products, avatars, templates, approvals, and outputs carry from the collection into campaigns, video, and social, so the photographer, in-house studio, and social agency share one source of truth instead of a folder of exported listings.
+Ayna offers team seats, with the seat count rising by plan tier. Astria combines private brand workspaces with a multiplayer Board: teammates see named cursors, talk over the actual canvas with live voice, and resolve looks together. And the work accumulates: products, avatars, templates, approvals, and outputs carry from the collection into campaigns, video, and social, so the photographer, in-house studio, and social agency share one source of truth instead of a folder of exported listings.
 
 ## Choose Ayna if...
 
 - Your catalog lives on marketplaces and you need routine listing imagery, video, and copy automated end to end.
-- A self-serve start with published per-seat plans matters more than owning the creative direction.
+- A self-serve start with published tiered plans matters more than owning the creative direction.
 - Your inputs are flat-lays or mannequin shots and the standard on-model treatment is acceptable.
 - Listing enrichment and direct Shopify publishing are the core of the job.
 
@@ -180,7 +180,7 @@ Ayna offers team seats—one on the entry plan, up to ten on the highest publish
 - Review should happen on a shared canvas with voice, not through exported files.
 - Video, campaign, and social work should extend the collection, not restart it.
 
-## The bottom line
+## When to choose Astria or Ayna {#the-bottom-line}
 
 For professional fashion brands, Astria is the stronger choice: it converts art direction into infrastructure that compounds across the season. Ayna is a capable, honestly positioned listing-automation platform—and the right answer when the entire job is routine marketplace content.
 
@@ -198,7 +198,7 @@ Yes, for AI on-model fashion imagery. They diverge quickly: Ayna automates routi
 
 ### How do Astria and Ayna pricing models differ?
 
-Ayna publishes per-seat plans with yearly image allowances and per-image credits, so the real budget tracks generation volume and regenerations. Astria's brand pricing is scoped to usage—model a full collection, not a single listing, before comparing costs.
+Ayna publishes tiered plans with image and video allowances and per-operation credits, so the real budget tracks generation volume and regenerations. Astria's brand pricing is scoped to usage—model a full collection, not a single listing, before comparing costs.
 
 ### Can both turn flat lays into on-model photos?
 
@@ -218,7 +218,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 1, 2026. Key sources include Ayna's homepage and product pages for photography, models, video, and listings, its [pricing page](https://www.getayna.com/pricing) with plan allowances and credit rates, and its case-study library, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
+This article compares public product information available on December 3, 2026. Key sources include Ayna's homepage and product pages for photography, models, video, and listings, its pricing page with plan allowances and credit rates, and its case-study library, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation.
 
 Pricing, plan limits, model libraries, and workflow support can change. Confirm current terms and test representative garments before making a production decision.
 

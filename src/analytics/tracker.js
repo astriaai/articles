@@ -44,6 +44,7 @@ const DESTINATIONS = new Map([
   ['/gallery/workspaces', ['templates', null]],
   ['/w/3d-packshots', ['packshots', 'article_packshots_click']],
   ['/nano-banana-photoshop', ['photoshop_plugin', 'article_plugin_click']],
+  ['/skills/in-the-bag', ['in_the_bag', null]],
   ['/gallery', ['gallery', null]],
   ['/gallery/tunes', ['models', null]],
   ['/creators', ['creator_program', null]],

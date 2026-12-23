@@ -5,7 +5,7 @@ slug: nano-banana-photoshop-wedding-retouching
 date: 2026-10-15
 image: /img/photoshop-video-guides/bridal-retouch-canvas.webp
 authors: [astria]
-tags: [photoshop]
+tags: [guides, photoshop]
 keywords:
   - "AI wedding photo editing Photoshop"
   - "Nano Banana wedding retouching"
@@ -61,20 +61,9 @@ export const faqSchema = {
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, "\\u003c")}} />
 
-A guest raises a phone into the frame. A hand covers part of the bride's hair. The best expression arrives in a photograph with a distracting background. These are specific editing problems inside an otherwise useful wedding photograph.
-
-The **Astria Nano Banana Photoshop plugin** lets a photographer select the affected region, describe a correction, and refine the result on a separate layer. Keep the couple's identity, the dress and the character of the event central to every decision.
-
 <!-- truncate -->
 
 ## Watch distraction removal and bridal refinements
-
-The demonstration includes ground cleanup, warm lighting, dress-train changes, hand and phone removal, hair refinement, makeup, and creative pose or setting changes. Those edits serve different purposes: cleaning an obstruction preserves the intended photograph, while changing the dress or setting creates a new interpretation for the client's review.
-
-<VideoEditComparison
-  before={{"src": "/articles/img/photoshop-video-guides/bridal-source-canvas.webp", "alt": "Before: bridal profile with hands covering the hair and shoulder", "caption": "01:38 — Hands interrupt the bridal profile and hair detail.", "width": 1156, "height": 768}}
-  after={{"src": "/articles/img/photoshop-video-guides/bridal-retouch-canvas.webp", "alt": "After: same bridal profile with the obstructing hands removed", "caption": "02:05 — The hands are removed, revealing a cleaner profile. Compare the hair, earring and neckline.", "width": 1156, "height": 768}}
-/>
 
 <iframe
   src="https://www.youtube-nocookie.com/embed/vqCrHL6c1e8?rel=0"
@@ -86,6 +75,17 @@ The demonstration includes ground cleanup, warm lighting, dress-train changes, h
 />
 
 Watch the [original Astria demonstration](https://www.youtube.com/watch?v=vqCrHL6c1e8). The recording shows an earlier plugin interface; use the current panel for the selection, reference-image and returned-layer workflow. Illustrations are stills from that recording.
+
+A guest raises a phone into the frame. A hand covers part of the bride's hair. The best expression arrives in a photograph with a distracting background. These are specific editing problems inside an otherwise useful wedding photograph.
+
+The **Astria Nano Banana Photoshop plugin** lets a photographer select the affected region, describe a correction, and refine the result on a separate layer. Keep the couple's identity, the dress and the character of the event central to every decision.
+
+The demonstration includes ground cleanup, warm lighting, dress-train changes, hand and phone removal, hair refinement, makeup, and creative pose or setting changes. Those edits serve different purposes: cleaning an obstruction preserves the intended photograph, while changing the dress or setting creates a new interpretation for the client's review.
+
+<VideoEditComparison
+  before={{"src": "/articles/img/photoshop-video-guides/bridal-source-canvas.webp", "alt": "Before: bridal profile with hands covering the hair and shoulder", "caption": "01:38 — Hands interrupt the bridal profile and hair detail.", "width": 1156, "height": 768}}
+  after={{"src": "/articles/img/photoshop-video-guides/bridal-retouch-canvas.webp", "alt": "After: same bridal profile with the obstructing hands removed", "caption": "02:05 — The hands are removed, revealing a cleaner profile. Compare the hair, earring and neckline.", "width": 1156, "height": 768}}
+/>
 
 ## Start with one distraction
 

@@ -1,0 +1,5 @@
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/02-add-one-look-01.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/02-add-one-look-02.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/02-add-one-look-03.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/02-add-one-look-04.wav'
+file '/Users/burg/git/articles/editorial-notes/create-lookbook-agent-2026-11-13/audio/02-add-one-look-05.wav'

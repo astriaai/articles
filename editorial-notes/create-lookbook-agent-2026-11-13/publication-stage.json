@@ -1,0 +1,10 @@
+{
+  "base_release": "lookbook-ios-color-check-20261114",
+  "article": "https://www.astria.ai/articles/create-lookbook-agent-local-folders/",
+  "staging": "/private/tmp/lookbook-article-release",
+  "preserved_entry_pages": [
+    "index.html",
+    "404.html"
+  ],
+  "scope": "one new article, its media and required build assets; sitemap adds this article"
+}

@@ -1,0 +1,213 @@
+{
+  "01-create-lookbook": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "Start in your brand workspace and click Create Lookbook."
+    },
+    {
+      "start": 4.64,
+      "end": 7.92,
+      "text": "Paste a product page here."
+    },
+    {
+      "start": 7.92,
+      "end": 11.2,
+      "text": "We're using this Bobo Choses shirt."
+    },
+    {
+      "start": 11.2,
+      "end": 14.48,
+      "text": "You can also add your own photos of the outfit being worn."
+    },
+    {
+      "start": 14.48,
+      "end": 17.76,
+      "text": "Include front, back and side views, then click Continue."
+    },
+    {
+      "start": 17.76,
+      "end": 23.66,
+      "text": "Choose a model, or add your own model photos."
+    },
+    {
+      "start": 23.66,
+      "end": 29.56,
+      "text": "Here we're using two Bobo Choses model photos from the original course, and saving both so we can alternate them later."
+    },
+    {
+      "start": 29.56,
+      "end": 34.8,
+      "text": "The agent recreates the photography with your chosen model."
+    },
+    {
+      "start": 34.8,
+      "end": 40.04,
+      "text": "Check the clothes, shoes, pose and crop against your reference photos."
+    },
+    {
+      "start": 40.04,
+      "end": 44.12,
+      "text": "If something needs changing, tap the shot and say what you want."
+    },
+    {
+      "start": 44.12,
+      "end": 48.2,
+      "text": "When you're happy, lock the lookbook and keep the image settings."
+    },
+    {
+      "start": 48.2,
+      "end": 52.28,
+      "text": "You're ready to try another outfit."
+    }
+  ],
+  "02-add-one-look": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": "Try one new look before adding a whole collection."
+    },
+    {
+      "start": 3.68,
+      "end": 7.36,
+      "text": "Drag your product photos into the chat."
+    },
+    {
+      "start": 7.36,
+      "end": 10.787,
+      "text": "Use photos of the clothes on their own."
+    },
+    {
+      "start": 10.787,
+      "end": 14.213,
+      "text": "Include the back and side when you have them."
+    },
+    {
+      "start": 14.213,
+      "end": 17.64,
+      "text": "You can add a shirt by itself, or a shirt and trousers together."
+    },
+    {
+      "start": 17.64,
+      "end": 23.24,
+      "text": "Ask the agent to use your approved look and show a preview before running."
+    },
+    {
+      "start": 23.24,
+      "end": 25.98,
+      "text": "Check the clothes and the views in the preview."
+    },
+    {
+      "start": 25.98,
+      "end": 28.72,
+      "text": "Approve it when everything is right."
+    },
+    {
+      "start": 28.72,
+      "end": 32.787,
+      "text": "Here are the new images."
+    },
+    {
+      "start": 32.787,
+      "end": 36.853,
+      "text": "Look closely at the colour, collar, hem and shoes."
+    },
+    {
+      "start": 36.853,
+      "end": 40.92,
+      "text": "This small first run helps you check the direction before moving on."
+    }
+  ],
+  "03-folder-feedback": [
+    {
+      "start": 0.0,
+      "end": 2.97,
+      "text": "For a collection, put each look in its own folder."
+    },
+    {
+      "start": 2.97,
+      "end": 5.94,
+      "text": "One folder can hold a shirt."
+    },
+    {
+      "start": 5.94,
+      "end": 8.91,
+      "text": "Another can hold a shirt and trousers."
+    },
+    {
+      "start": 8.91,
+      "end": 11.88,
+      "text": "Keep all their photos together."
+    },
+    {
+      "start": 11.88,
+      "end": 16.187,
+      "text": "Open Connectors to find the local folder option."
+    },
+    {
+      "start": 16.187,
+      "end": 20.493,
+      "text": "You can also drag your collection folder straight into the chat."
+    },
+    {
+      "start": 20.493,
+      "end": 24.8,
+      "text": "When the folder appears as connected, keep this tab open while the agent works."
+    },
+    {
+      "start": 24.8,
+      "end": 29.587,
+      "text": "Ask for a lookbook table for every folder."
+    },
+    {
+      "start": 29.587,
+      "end": 34.373,
+      "text": "Tell the agent to alternate your saved models, keep the same model within each look, and match the shoes to the outfit."
+    },
+    {
+      "start": 34.373,
+      "end": 39.16,
+      "text": "Ask to see the preview before running."
+    },
+    {
+      "start": 39.16,
+      "end": 44.92,
+      "text": "Check each row."
+    },
+    {
+      "start": 44.92,
+      "end": 50.68,
+      "text": "Are the right clothes together? Are you happy with the model, shoes and planned views? Make any changes here, then approve the run."
+    },
+    {
+      "start": 53.68,
+      "end": 57.427,
+      "text": "When the images are ready, give specific feedback."
+    },
+    {
+      "start": 57.427,
+      "end": 61.173,
+      "text": "For example: crop the red-shirt front view closer, so we can see the embroidery."
+    },
+    {
+      "start": 61.173,
+      "end": 64.92,
+      "text": "Keep everything else the same."
+    },
+    {
+      "start": 64.92,
+      "end": 68.387,
+      "text": "Run that shot again."
+    },
+    {
+      "start": 68.387,
+      "end": 71.853,
+      "text": "Compare the correction with your product photos, then keep the version you're happy with."
+    },
+    {
+      "start": 71.853,
+      "end": 75.32,
+      "text": "You can repeat this process for the next collection."
+    }
+  ]
+}

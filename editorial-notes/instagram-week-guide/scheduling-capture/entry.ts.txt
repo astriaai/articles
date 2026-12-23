@@ -1,0 +1,4 @@
+import { openInstagramPost } from '/Users/burg/git/sdbooth/app/javascript/shared/InstagramPostDialog'
+// An isolated, read-only recording harness. No Rails routes or OAuth session.
+window.fetch = async () => { throw new Error('Screenshot demo: publishing is disabled.') }
+openInstagramPost([47679957,47679953,47679952,47679951,47679956,47679955,47679948].map((id,index)=>({promptId:id,blobId:index+1,kind:'image' as const,thumbnailUrl:`/image-${id}.jpg`})))

@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-15",
+  "release": "reusable-skill-he-20261115",
+  "translation": "Full Hebrew article, example prompts, alt text, video descriptions and source-download descriptions. Media and English source ZIPs unchanged.",
+  "localization": "Existing ArticleLanguages component, RTL page wrapper and locale map; reciprocal en/he/x-default links and self canonicals in HTML and sitemap.",
+  "validation": {
+    "typecheck": "passed",
+    "build": "passed",
+    "search_audit": "passed",
+    "tests": "52/53 passed; unchanged missing ledger row for ai-fashion-ecommerce-tools-2027",
+    "browser": "1280px and 390px layouts reviewed; no overflow; cover loaded; four video players; English switch works",
+    "live_sha256": {
+      "create-reusable-astria-skill/index.html": "8978ef46d06479999bf28da76207f583952422a9b26fcf7602f5ee9db982de41",
+      "he/create-reusable-astria-skill/index.html": "e40418b17dd1f4c953b445837d30d365f4d986f7d7ab0cfbeffe9fff316c6363",
+      "sitemap.xml": "d6e521fb82397a07f38fbedbf2f8aa8a148e8bf5a1058c3aa6bc9e4dfdbfb460"
+    }
+  },
+  "worker_status": "Deployed and verified via curl HEAD from TLV: default EN route returns 302 to HE; ?lang=en returns 200 with content-language en; HE returns 200 with content-language he.",
+  "worker_version": "3e4868ab-2a34-4fc4-8aca-e53609962bf4",
+  "authorization": "User explicitly approved renewal. Used reduced seven-scope consent: user:read, account:read, workers:write, workers_scripts:write, workers_routes:write, zone:read, offline_access. Broad 30-scope consent was rejected and not used."
+}

@@ -1,0 +1,522 @@
+{
+  "date": "2026-11-05",
+  "workspace_id": 896,
+  "catalog": {
+    "default": "nano-banana-2",
+    "model_selection_guidance": "Use the catalog default image model unless the user explicitly requests another model or a specialized skill requires one. Avoid legacy Flux.1 for image generation and editing unless the user explicitly requests it. A reference base model, previous generation, or inherited composer setting is not an explicit model selection.",
+    "models": {
+      "nano-banana-pro": {
+        "tune_id": 3618064,
+        "title": "Nano Banana Pro (Gemini 3)",
+        "resolutions": [
+          "1K",
+          "2K",
+          "4K"
+        ]
+      },
+      "nano-banana-2": {
+        "tune_id": 4180298,
+        "title": "Nano Banana 2 Pro (Gemini 3.1)",
+        "resolutions": [
+          "1K",
+          "2K",
+          "4K"
+        ],
+        "default": true
+      },
+      "nano-banana": {
+        "tune_id": 3159068,
+        "title": "Nano Banana (Gemini 2.5)"
+      },
+      "seedream": {
+        "tune_id": 3691308,
+        "title": "Seedream 4.5"
+      },
+      "seedream5": {
+        "tune_id": 4160332,
+        "title": "Seedream 5.0 Lite"
+      },
+      "seedream5pro": {
+        "tune_id": 5236038,
+        "title": "Seedream 5.0 Pro",
+        "resolutions": [
+          "1K",
+          "2K"
+        ],
+        "default_resolution": "2K"
+      },
+      "flux2pro": {
+        "tune_id": 3672206,
+        "title": "Flux 2 Pro",
+        "resolutions": [
+          "1K",
+          "2K"
+        ]
+      },
+      "gpt-image-2": {
+        "tune_id": 4665564,
+        "title": "GPT Image 2",
+        "resolutions": [
+          "1K",
+          "2K",
+          "4K"
+        ]
+      },
+      "gpt-image-2.6-sunburst": {
+        "tune_id": 6012599,
+        "title": "GPT Image 2.6 Sunburst",
+        "resolutions": [
+          "1K",
+          "2K",
+          "4K"
+        ],
+        "qualities": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_resolution": "1K"
+      },
+      "gpt-image-2.6-flare": {
+        "tune_id": 6012600,
+        "title": "GPT Image 2.6 Flare",
+        "resolutions": [
+          "1K",
+          "2K",
+          "4K"
+        ],
+        "qualities": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_resolution": "1K"
+      },
+      "gpt-image-2.5-sunburst": {
+        "tune_id": 5634510,
+        "title": "GPT Image 2.5 Sunburst",
+        "resolutions": [
+          "1K",
+          "2K",
+          "4K"
+        ],
+        "qualities": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_resolution": "1K"
+      },
+      "gpt-image-2.5-flare": {
+        "tune_id": 5634511,
+        "title": "GPT Image 2.5 Flare",
+        "resolutions": [
+          "1K",
+          "2K",
+          "4K"
+        ],
+        "qualities": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_resolution": "1K"
+      },
+      "muse-image": {
+        "tune_id": 5605622,
+        "title": "Muse Image"
+      },
+      "recraft-4-1": {
+        "tune_id": 4906493,
+        "title": "Recraft V4.1"
+      },
+      "ideogram-v4": {
+        "tune_id": 5195670,
+        "title": "Ideogram V4",
+        "resolutions": [
+          "1K",
+          "2K"
+        ],
+        "default_resolution": "2K",
+        "qualities": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "wan-2-7": {
+        "tune_id": 4495283,
+        "title": "WAN 2.7"
+      },
+      "wan-2-7-pro": {
+        "tune_id": 4495299,
+        "title": "WAN 2.7 Pro"
+      },
+      "nano-banana-2-lite": {
+        "tune_id": 5205178,
+        "title": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite)"
+      },
+      "ideogram-v4.5": {
+        "tune_id": 5879476,
+        "title": "Ideogram V4.5",
+        "resolutions": [
+          "1K",
+          "2K"
+        ],
+        "default_resolution": "2K",
+        "qualities": [
+          "low",
+          "medium",
+          "high"
+        ]
+      }
+    },
+    "note": "this is the curated set of popular models only — any --model also accepts a raw tune id directly. Browse every model and its tune id at astria.ai/gallery/tunes (or run `astria tunes list --gallery`).",
+    "source": "server"
+  },
+  "submissions": {
+    "shirt": {
+      "args": {
+        "text": "Use the supplied original product-design image as the exact garment and printed artwork reference. Create an exceptionally polished photorealistic fashion product still-life: the BACK of this ivory oversized heavyweight cotton T-shirt hanging from a simple walnut hanger on a slender dark bronze rail, in a warm minimalist studio. The shirt fills most of the frame, full garment visible, near-frontal camera, natural weight and very subtle soft folds that do not hide any print. Preserve the exact teal graphic geometry, all lettering and tiny sentences, their ordering, relative scale and placement from the supplied image. Interpret the drawn garment as real premium cotton jersey with ribbed collar and double needle hems. Soft directional afternoon light from left, a faint botanical shadow on the warm plaster background away from the shirt. Editorial realism, fine fabric detail, calm muted palette. One shirt, no people, no inset, no added text outside the printed garment.",
+        "input_image": "https://mp.astria.ai/hiakjte7hppkojvzilkkz70k7iz4",
+        "model": "gpt-image-2.6-sunburst",
+        "resolution": "4K",
+        "aspect_ratio": "3:4",
+        "num_images": "1",
+        "workspace": "896",
+        "lynx": false,
+        "inpaint_faces": false,
+        "film_grain": false,
+        "idempotency_key": "articles-gpt26-shirt-20261105-original-v1"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":47588766,\"creation_source\":\"mcp\",\"callback\":null,\"trained_at\":null,\"started_training_at\":null,\"failed_at\":null,\"created_at\":\"2026-11-05T17:08:04.871Z\",\"updated_at\":\"2026-11-05T17:08:04.909Z\",\"tune_id\":6012599,\"prompt_likes_count\":0,\"base_pack_id\":null,\"order_id\":null,\"user_id\":2,\"workspace_id\":896,\"is_video\":false,\"user_error\":null,\"cost_mc\":66000,\"num_images\":1,\"input_image\":\"https://mp.astria.ai/hiakjte7hppkojvzilkkz70k7iz4\",\"input_video\":null,\"mask_image\":null,\"video_first_frame\":null,\"video_last_frame\":null,\"audio_reference\":null,\"image_references\":[],\"video_references\":[],\"audio_references\":[],\"video_prompt\":null,\"video_model\":null,\"video_duration\":null,\"skill_name\":null,\"text\":\"Use the supplied original product-design image as the exact garment and printed artwork reference. Create an exceptionally polished photorealistic fashion product still-life: the BACK of this ivory oversized heavyweight cotton T-shirt hanging from a simple walnut hanger on a slender dark bronze rail, in a warm minimalist studio. The shirt fills most of the frame, full garment visible, near-frontal camera, natural weight and very subtle soft folds that do not hide any print. Preserve the exact teal graphic geometry, all lettering and tiny sentences, their ordering, relative scale and placement from the supplied image. Interpret the drawn garment as real premium cotton jersey with ribbed collar and double needle hems. Soft directional afternoon light from left, a faint botanical shadow on the warm plaster background away from the shirt. Editorial realism, fine fabric detail, calm muted palette. One shirt, no people, no inset, no added text outside the printed garment.\",\"negative_prompt\":\"\",\"cfg_scale\":null,\"steps\":null,\"super_resolution\":false,\"resolution\":\"4K\",\"ar\":\"1:1\",\"seed\":null,\"controlnet\":null,\"controlnet_conditioning_scale\":null,\"controlnet_txt2img\":false,\"denoising_strength\":null,\"style\":null,\"color_grading\":null,\"film_grain\":false,\"hires_fix\":false,\"inpaint_faces\":false,\"face_correct\":false,\"face_swap\":false,\"backend_version\":null,\"scheduler\":\"euler_a\",\"use_lpw\":false,\"w\":null,\"h\":null,\"aspect_ratio\":\"3:4\",\"progress_timing_seconds\":120,\"progress_elapsed_seconds\":0,\"url\":\"https://api.astria.ai/tunes/6012599/prompts/47588766.json?ws=896\",\"images\":[],\"filenames\":[],\"content_types\":[],\"blob_ids\":[],\"liked\":false,\"tune\":{\"id\":6012599,\"title\":\"GPT Image 2.6 Sunburst\",\"model_type\":null,\"name\":null},\"tunes\":[],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          },
+          {
+            "type": "text",
+            "text": "Astria generation #47588766: queued\n\n[Open result in Astria](https://www.astria.ai/prompts/47588766)\n\nGeneration is queued. Call get_prompt with {\"id\":\"47588766\"} to retrieve its status and completed media. Do not claim the results are ready until get_prompt reports completion."
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 47588766,
+            "creation_source": "mcp",
+            "callback": null,
+            "trained_at": null,
+            "started_training_at": null,
+            "failed_at": null,
+            "created_at": "2026-11-05T17:08:04.871Z",
+            "updated_at": "2026-11-05T17:08:04.909Z",
+            "tune_id": 6012599,
+            "prompt_likes_count": 0,
+            "base_pack_id": null,
+            "order_id": null,
+            "user_id": 2,
+            "workspace_id": 896,
+            "is_video": false,
+            "user_error": null,
+            "cost_mc": 66000,
+            "num_images": 1,
+            "input_image": "https://mp.astria.ai/hiakjte7hppkojvzilkkz70k7iz4",
+            "input_video": null,
+            "mask_image": null,
+            "video_first_frame": null,
+            "video_last_frame": null,
+            "audio_reference": null,
+            "image_references": [],
+            "video_references": [],
+            "audio_references": [],
+            "video_prompt": null,
+            "video_model": null,
+            "video_duration": null,
+            "skill_name": null,
+            "text": "Use the supplied original product-design image as the exact garment and printed artwork reference. Create an exceptionally polished photorealistic fashion product still-life: the BACK of this ivory oversized heavyweight cotton T-shirt hanging from a simple walnut hanger on a slender dark bronze rail, in a warm minimalist studio. The shirt fills most of the frame, full garment visible, near-frontal camera, natural weight and very subtle soft folds that do not hide any print. Preserve the exact teal graphic geometry, all lettering and tiny sentences, their ordering, relative scale and placement from the supplied image. Interpret the drawn garment as real premium cotton jersey with ribbed collar and double needle hems. Soft directional afternoon light from left, a faint botanical shadow on the warm plaster background away from the shirt. Editorial realism, fine fabric detail, calm muted palette. One shirt, no people, no inset, no added text outside the printed garment.",
+            "negative_prompt": "",
+            "cfg_scale": null,
+            "steps": null,
+            "super_resolution": false,
+            "resolution": "4K",
+            "ar": "1:1",
+            "seed": null,
+            "controlnet": null,
+            "controlnet_conditioning_scale": null,
+            "controlnet_txt2img": false,
+            "denoising_strength": null,
+            "style": null,
+            "color_grading": null,
+            "film_grain": false,
+            "hires_fix": false,
+            "inpaint_faces": false,
+            "face_correct": false,
+            "face_swap": false,
+            "backend_version": null,
+            "scheduler": "euler_a",
+            "use_lpw": false,
+            "w": null,
+            "h": null,
+            "aspect_ratio": "3:4",
+            "progress_timing_seconds": 120,
+            "progress_elapsed_seconds": 0,
+            "url": "https://api.astria.ai/tunes/6012599/prompts/47588766.json?ws=896",
+            "images": [],
+            "filenames": [],
+            "content_types": [],
+            "blob_ids": [],
+            "liked": false,
+            "tune": {
+              "id": 6012599,
+              "title": "GPT Image 2.6 Sunburst",
+              "model_type": null,
+              "name": null
+            },
+            "tunes": [],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    "perfume": {
+      "args": {
+        "text": "Use the supplied original product-design image as the exact bottle and label reference. Render a luxurious photorealistic perfume still-life. This same perfume bottle stands upright on a pale travertine ledge, with an out-of-focus olive-green wall and one small neroli blossom beside it. Close product composition, full bottle visible, mostly straight-on view with a very slight three-quarter angle. Real thick transparent glass containing pale golden liquid, dark forest-green satin-finish cap, polished silver neck. Preserve bottle silhouette and proportions, cream rectangular label with thin dark green border, all original wording and smaller volume line exactly as in the input, without adding lettering. Directional window sunlight from upper left creates elegant glass caustics and a long soft shadow; large soft bounce keeps label clear. High-end fragrance campaign photography. One bottle, no inset, no graphic overlays.",
+        "input_image": "https://mp.astria.ai/jwculsojh4mtx73ft0dtkgwji5o7",
+        "model": "gpt-image-2.6-sunburst",
+        "resolution": "4K",
+        "aspect_ratio": "3:4",
+        "num_images": "1",
+        "workspace": "896",
+        "lynx": false,
+        "inpaint_faces": false,
+        "film_grain": false,
+        "idempotency_key": "articles-gpt26-perfume-20261105-original-v1"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":47588767,\"creation_source\":\"mcp\",\"callback\":null,\"trained_at\":null,\"started_training_at\":null,\"failed_at\":null,\"created_at\":\"2026-11-05T17:08:07.015Z\",\"updated_at\":\"2026-11-05T17:08:07.044Z\",\"tune_id\":6012599,\"prompt_likes_count\":0,\"base_pack_id\":null,\"order_id\":null,\"user_id\":2,\"workspace_id\":896,\"is_video\":false,\"user_error\":null,\"cost_mc\":66000,\"num_images\":1,\"input_image\":\"https://mp.astria.ai/jwculsojh4mtx73ft0dtkgwji5o7\",\"input_video\":null,\"mask_image\":null,\"video_first_frame\":null,\"video_last_frame\":null,\"audio_reference\":null,\"image_references\":[],\"video_references\":[],\"audio_references\":[],\"video_prompt\":null,\"video_model\":null,\"video_duration\":null,\"skill_name\":null,\"text\":\"Use the supplied original product-design image as the exact bottle and label reference. Render a luxurious photorealistic perfume still-life. This same perfume bottle stands upright on a pale travertine ledge, with an out-of-focus olive-green wall and one small neroli blossom beside it. Close product composition, full bottle visible, mostly straight-on view with a very slight three-quarter angle. Real thick transparent glass containing pale golden liquid, dark forest-green satin-finish cap, polished silver neck. Preserve bottle silhouette and proportions, cream rectangular label with thin dark green border, all original wording and smaller volume line exactly as in the input, without adding lettering. Directional window sunlight from upper left creates elegant glass caustics and a long soft shadow; large soft bounce keeps label clear. High-end fragrance campaign photography. One bottle, no inset, no graphic overlays.\",\"negative_prompt\":\"\",\"cfg_scale\":null,\"steps\":null,\"super_resolution\":false,\"resolution\":\"4K\",\"ar\":\"1:1\",\"seed\":null,\"controlnet\":null,\"controlnet_conditioning_scale\":null,\"controlnet_txt2img\":false,\"denoising_strength\":null,\"style\":null,\"color_grading\":null,\"film_grain\":false,\"hires_fix\":false,\"inpaint_faces\":false,\"face_correct\":false,\"face_swap\":false,\"backend_version\":null,\"scheduler\":\"euler_a\",\"use_lpw\":false,\"w\":null,\"h\":null,\"aspect_ratio\":\"3:4\",\"progress_timing_seconds\":120,\"progress_elapsed_seconds\":0,\"url\":\"https://api.astria.ai/tunes/6012599/prompts/47588767.json?ws=896\",\"images\":[],\"filenames\":[],\"content_types\":[],\"blob_ids\":[],\"liked\":false,\"tune\":{\"id\":6012599,\"title\":\"GPT Image 2.6 Sunburst\",\"model_type\":null,\"name\":null},\"tunes\":[],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          },
+          {
+            "type": "text",
+            "text": "Astria generation #47588767: queued\n\n[Open result in Astria](https://www.astria.ai/prompts/47588767)\n\nGeneration is queued. Call get_prompt with {\"id\":\"47588767\"} to retrieve its status and completed media. Do not claim the results are ready until get_prompt reports completion."
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 47588767,
+            "creation_source": "mcp",
+            "callback": null,
+            "trained_at": null,
+            "started_training_at": null,
+            "failed_at": null,
+            "created_at": "2026-11-05T17:08:07.015Z",
+            "updated_at": "2026-11-05T17:08:07.044Z",
+            "tune_id": 6012599,
+            "prompt_likes_count": 0,
+            "base_pack_id": null,
+            "order_id": null,
+            "user_id": 2,
+            "workspace_id": 896,
+            "is_video": false,
+            "user_error": null,
+            "cost_mc": 66000,
+            "num_images": 1,
+            "input_image": "https://mp.astria.ai/jwculsojh4mtx73ft0dtkgwji5o7",
+            "input_video": null,
+            "mask_image": null,
+            "video_first_frame": null,
+            "video_last_frame": null,
+            "audio_reference": null,
+            "image_references": [],
+            "video_references": [],
+            "audio_references": [],
+            "video_prompt": null,
+            "video_model": null,
+            "video_duration": null,
+            "skill_name": null,
+            "text": "Use the supplied original product-design image as the exact bottle and label reference. Render a luxurious photorealistic perfume still-life. This same perfume bottle stands upright on a pale travertine ledge, with an out-of-focus olive-green wall and one small neroli blossom beside it. Close product composition, full bottle visible, mostly straight-on view with a very slight three-quarter angle. Real thick transparent glass containing pale golden liquid, dark forest-green satin-finish cap, polished silver neck. Preserve bottle silhouette and proportions, cream rectangular label with thin dark green border, all original wording and smaller volume line exactly as in the input, without adding lettering. Directional window sunlight from upper left creates elegant glass caustics and a long soft shadow; large soft bounce keeps label clear. High-end fragrance campaign photography. One bottle, no inset, no graphic overlays.",
+            "negative_prompt": "",
+            "cfg_scale": null,
+            "steps": null,
+            "super_resolution": false,
+            "resolution": "4K",
+            "ar": "1:1",
+            "seed": null,
+            "controlnet": null,
+            "controlnet_conditioning_scale": null,
+            "controlnet_txt2img": false,
+            "denoising_strength": null,
+            "style": null,
+            "color_grading": null,
+            "film_grain": false,
+            "hires_fix": false,
+            "inpaint_faces": false,
+            "face_correct": false,
+            "face_swap": false,
+            "backend_version": null,
+            "scheduler": "euler_a",
+            "use_lpw": false,
+            "w": null,
+            "h": null,
+            "aspect_ratio": "3:4",
+            "progress_timing_seconds": 120,
+            "progress_elapsed_seconds": 0,
+            "url": "https://api.astria.ai/tunes/6012599/prompts/47588767.json?ws=896",
+            "images": [],
+            "filenames": [],
+            "content_types": [],
+            "blob_ids": [],
+            "liked": false,
+            "tune": {
+              "id": 6012599,
+              "title": "GPT Image 2.6 Sunburst",
+              "model_type": null,
+              "name": null
+            },
+            "tunes": [],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    "watch": {
+      "args": {
+        "text": "Use the supplied original product-design image as the exact watch reference. Create a luxurious photorealistic watch still-life on a dark charcoal slate block, with subtle warm dawn light and a softly blurred cool grey background. Full watch and forest-green leather strap visible, strap naturally curved around the low block. The cream dial faces camera nearly square-on with only a slight tilt, watch filling about three quarters of the frame height. Faithfully preserve all twelve Arabic numerals in their original positions, all minute indices, the four text lines, dark teal hour and minute hands at the reference positions, slim rust-red seconds hand, steel round case, right-side crown and matching green strap with light stitching. Interpret the drawing as a real finely made watch, polished and brushed steel with precise edge highlights, tactile leather grain, flat ivory dial. All dial lettering must follow the supplied image. Understated premium product photography, one watch, no inset, no extra logos or graphic text.",
+        "input_image": "https://mp.astria.ai/vlulo68bbe4hr26mgcds0xue01bu",
+        "model": "gpt-image-2.6-sunburst",
+        "resolution": "4K",
+        "aspect_ratio": "3:4",
+        "num_images": "1",
+        "workspace": "896",
+        "lynx": false,
+        "inpaint_faces": false,
+        "film_grain": false,
+        "idempotency_key": "articles-gpt26-watch-20261105-original-v1"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"id\":47588768,\"creation_source\":\"mcp\",\"callback\":null,\"trained_at\":null,\"started_training_at\":null,\"failed_at\":null,\"created_at\":\"2026-11-05T17:08:09.328Z\",\"updated_at\":\"2026-11-05T17:08:09.355Z\",\"tune_id\":6012599,\"prompt_likes_count\":0,\"base_pack_id\":null,\"order_id\":null,\"user_id\":2,\"workspace_id\":896,\"is_video\":false,\"user_error\":null,\"cost_mc\":66000,\"num_images\":1,\"input_image\":\"https://mp.astria.ai/vlulo68bbe4hr26mgcds0xue01bu\",\"input_video\":null,\"mask_image\":null,\"video_first_frame\":null,\"video_last_frame\":null,\"audio_reference\":null,\"image_references\":[],\"video_references\":[],\"audio_references\":[],\"video_prompt\":null,\"video_model\":null,\"video_duration\":null,\"skill_name\":null,\"text\":\"Use the supplied original product-design image as the exact watch reference. Create a luxurious photorealistic watch still-life on a dark charcoal slate block, with subtle warm dawn light and a softly blurred cool grey background. Full watch and forest-green leather strap visible, strap naturally curved around the low block. The cream dial faces camera nearly square-on with only a slight tilt, watch filling about three quarters of the frame height. Faithfully preserve all twelve Arabic numerals in their original positions, all minute indices, the four text lines, dark teal hour and minute hands at the reference positions, slim rust-red seconds hand, steel round case, right-side crown and matching green strap with light stitching. Interpret the drawing as a real finely made watch, polished and brushed steel with precise edge highlights, tactile leather grain, flat ivory dial. All dial lettering must follow the supplied image. Understated premium product photography, one watch, no inset, no extra logos or graphic text.\",\"negative_prompt\":\"\",\"cfg_scale\":null,\"steps\":null,\"super_resolution\":false,\"resolution\":\"4K\",\"ar\":\"1:1\",\"seed\":null,\"controlnet\":null,\"controlnet_conditioning_scale\":null,\"controlnet_txt2img\":false,\"denoising_strength\":null,\"style\":null,\"color_grading\":null,\"film_grain\":false,\"hires_fix\":false,\"inpaint_faces\":false,\"face_correct\":false,\"face_swap\":false,\"backend_version\":null,\"scheduler\":\"euler_a\",\"use_lpw\":false,\"w\":null,\"h\":null,\"aspect_ratio\":\"3:4\",\"progress_timing_seconds\":120,\"progress_elapsed_seconds\":0,\"url\":\"https://api.astria.ai/tunes/6012599/prompts/47588768.json?ws=896\",\"images\":[],\"filenames\":[],\"content_types\":[],\"blob_ids\":[],\"liked\":false,\"tune\":{\"id\":6012599,\"title\":\"GPT Image 2.6 Sunburst\",\"model_type\":null,\"name\":null},\"tunes\":[],\"creation_client\":{\"type\":\"external\",\"name\":\"Codex\"}}"
+          },
+          {
+            "type": "text",
+            "text": "Astria generation #47588768: queued\n\n[Open result in Astria](https://www.astria.ai/prompts/47588768)\n\nGeneration is queued. Call get_prompt with {\"id\":\"47588768\"} to retrieve its status and completed media. Do not claim the results are ready until get_prompt reports completion."
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "id": 47588768,
+            "creation_source": "mcp",
+            "callback": null,
+            "trained_at": null,
+            "started_training_at": null,
+            "failed_at": null,
+            "created_at": "2026-11-05T17:08:09.328Z",
+            "updated_at": "2026-11-05T17:08:09.355Z",
+            "tune_id": 6012599,
+            "prompt_likes_count": 0,
+            "base_pack_id": null,
+            "order_id": null,
+            "user_id": 2,
+            "workspace_id": 896,
+            "is_video": false,
+            "user_error": null,
+            "cost_mc": 66000,
+            "num_images": 1,
+            "input_image": "https://mp.astria.ai/vlulo68bbe4hr26mgcds0xue01bu",
+            "input_video": null,
+            "mask_image": null,
+            "video_first_frame": null,
+            "video_last_frame": null,
+            "audio_reference": null,
+            "image_references": [],
+            "video_references": [],
+            "audio_references": [],
+            "video_prompt": null,
+            "video_model": null,
+            "video_duration": null,
+            "skill_name": null,
+            "text": "Use the supplied original product-design image as the exact watch reference. Create a luxurious photorealistic watch still-life on a dark charcoal slate block, with subtle warm dawn light and a softly blurred cool grey background. Full watch and forest-green leather strap visible, strap naturally curved around the low block. The cream dial faces camera nearly square-on with only a slight tilt, watch filling about three quarters of the frame height. Faithfully preserve all twelve Arabic numerals in their original positions, all minute indices, the four text lines, dark teal hour and minute hands at the reference positions, slim rust-red seconds hand, steel round case, right-side crown and matching green strap with light stitching. Interpret the drawing as a real finely made watch, polished and brushed steel with precise edge highlights, tactile leather grain, flat ivory dial. All dial lettering must follow the supplied image. Understated premium product photography, one watch, no inset, no extra logos or graphic text.",
+            "negative_prompt": "",
+            "cfg_scale": null,
+            "steps": null,
+            "super_resolution": false,
+            "resolution": "4K",
+            "ar": "1:1",
+            "seed": null,
+            "controlnet": null,
+            "controlnet_conditioning_scale": null,
+            "controlnet_txt2img": false,
+            "denoising_strength": null,
+            "style": null,
+            "color_grading": null,
+            "film_grain": false,
+            "hires_fix": false,
+            "inpaint_faces": false,
+            "face_correct": false,
+            "face_swap": false,
+            "backend_version": null,
+            "scheduler": "euler_a",
+            "use_lpw": false,
+            "w": null,
+            "h": null,
+            "aspect_ratio": "3:4",
+            "progress_timing_seconds": 120,
+            "progress_elapsed_seconds": 0,
+            "url": "https://api.astria.ai/tunes/6012599/prompts/47588768.json?ws=896",
+            "images": [],
+            "filenames": [],
+            "content_types": [],
+            "blob_ids": [],
+            "liked": false,
+            "tune": {
+              "id": 6012599,
+              "title": "GPT Image 2.6 Sunburst",
+              "model_type": null,
+              "name": null
+            },
+            "tunes": [],
+            "creation_client": {
+              "type": "external",
+              "name": "Codex"
+            }
+          }
+        },
+        "isError": false
+      }
+    }
+  },
+  "references": [
+    {
+      "path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/perfume-source.png",
+      "url": "https://mp.astria.ai/jwculsojh4mtx73ft0dtkgwji5o7"
+    },
+    {
+      "path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/watch-source.png",
+      "url": "https://mp.astria.ai/vlulo68bbe4hr26mgcds0xue01bu"
+    },
+    {
+      "path": "/Users/burg/git/articles/editorial-notes/gpt-image-2-6/assets/shirt-source.png",
+      "url": "https://mp.astria.ai/hiakjte7hppkojvzilkkz70k7iz4"
+    }
+  ]
+}

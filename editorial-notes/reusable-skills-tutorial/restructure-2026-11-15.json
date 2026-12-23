@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-15",
+  "scope": "Restructure around making and iterating one match-cut example before extracting a skill, then testing fresh inputs. Retain the four existing videos and source downloads.",
+  "validation": {
+    "tool_contract": "sdbooth/app/services/astria_mcp/skills.rb: create_skill and update_skill; private scope and globally unique names checked.",
+    "tests": "52 of 53 existing tests passed; pre-existing content-ledger failure for unrelated ai-fashion-ecommerce-tools-2027. Typecheck passed.",
+    "build": "Passed",
+    "search_audit": "Passed",
+    "browser": "Verified intro, full screenshot cover, five workflow sections and four retained videos in local browser."
+  },
+  "unused_generated_cover": {
+    "workspace": 896,
+    "prompt_id": 47708828,
+    "model_id": 4180298,
+    "model_title": "Nano Banana 2.1",
+    "input_image": "https://mp.astria.ai/jwculsojh4mtx73ft0dtkgwji5o7",
+    "reference_provenance": "Original fictional Astria perfume artwork, locally authored at 2400 x 3200 for the GPT Image 2.6 article; reviewed before generation.",
+    "prompt": "Create a cinematic editorial cover for an article about turning a match-cut creative workflow into a reusable AI skill. A wide triptych of three adjacent photographic movie stills with slim cream dividers. In every panel the exact perfume bottle from the supplied reference is held upright by a human hand at the same scale, position and angle, creating a visual match cut across three environments: warm sunlit limestone, deep teal studio, and a soft green garden. Only hands and wrists are visible, no faces or clothing. The reaching gesture continues left to right across the panels. Preserve the bottle's rounded rectangular shape, pale golden liquid, dark green rectangular cap, silver neck and cream label with all its original lettering. Sophisticated tactile luxury product photography, cinematic natural light and subtle grain. Bottle fully visible and large enough to read, consistent framing across panels. No added title, interface, arrows, logo or text outside the original product label. Landscape 16:9.",
+    "requested_resolution": "4K",
+    "output_dimensions": [
+      5504,
+      3072
+    ],
+    "published_dimensions": [
+      2400,
+      1340
+    ],
+    "output_url": "https://mp.astria.ai/davx71zy6w53qyi9edl7z34sldaz",
+    "file": "editorial-notes/reusable-skills-tutorial/unused-generated-cover.webp",
+    "selection": "Reviewed source and output visually. Matched bottle shape, green cap, golden liquid, cream label and hand framing across three settings illustrate match-cut composition. Illustrative cover, not a precision label benchmark or proof of motion continuity."
+  },
+  "cover": {
+    "source": "User-supplied Skills gallery screenshot, explicitly selected as cover",
+    "file": "static/img/reusable-skills/skills-gallery-cover.png",
+    "dimensions": [
+      1860,
+      2574
+    ],
+    "modifications": "None; original PNG copied byte for byte"
+  },
+  "publication": {
+    "release": "reusable-skill-example-first-20261115",
+    "previous_release": "x-attribution-20261115",
+    "live_verified": true,
+    "sha256": {
+      "create-reusable-astria-skill/index.html": "cfd5036db4f2b2a1d8a691291adb0a6bd9de40f1b16a0ec63144e5deb752c678",
+      "img/reusable-skills/skills-gallery-cover.png": "c02702dfd755087d232df64cb53e2cacd86ec409941b5c0540ffd30c01fd14ba"
+    },
+    "scope": "Only the article HTML, supplied cover and required immutable build assets; other live HTML preserved."
+  }
+}

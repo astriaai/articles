@@ -1,5 +1,5 @@
 ---
-title: "How to Review Your Reusable AI Lookbook Workflow"
+title: "2.6: How to Review Your Reusable AI Lookbook Workflow"
 description: "Review your Astria template workflow: save prompts, replace product references, adjust one run, style multiple rows, and check garment accuracy."
 slug: review-reusable-ai-lookbook-workflow
 date: 2026-10-15
@@ -7,7 +7,7 @@ unlisted: false
 hide_table_of_contents: false
 image: /img/workshops/review-reusable-ai-lookbook-workflow/03-saved-shirt-template.webp
 authors: [astria]
-tags: [guides]
+tags: [course]
 keywords:
   - reusable AI lookbook workflow
   - Astria template tutorial recap
@@ -18,7 +18,7 @@ keywords:
 
 Review the workflow you built in Series 2: save the prompts behind a chosen look, reuse them for new products, and keep checking that the images represent the real clothes.
 
-Follow [workshop 2.6](https://www.astria.ai/academy/watch/academy-2-6/). The screenshots show its recorded steps, cropped to keep the relevant controls readable. Keyframe times are relative to the named scene. Click any image to enlarge it.
+Follow workshop 2.6. The screenshots show its recorded steps, cropped to keep the relevant controls readable. Keyframe times are relative to the named scene. Click any image to enlarge it.
 
 <!-- truncate -->
 

@@ -1,0 +1,72 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.625,
+    "label": "Open the photo with the pale trousers. Click Darkroom."
+  },
+  {
+    "start": 3.625,
+    "end": 6.25,
+    "label": "Scroll down the editing panel to Color match."
+  },
+  {
+    "start": 6.25,
+    "end": 8.75,
+    "label": "Expand Color match."
+  },
+  {
+    "start": 8.75,
+    "end": 12.0,
+    "label": "Click Add area to open the photo and its product references."
+  },
+  {
+    "start": 12.0,
+    "end": 15.75,
+    "label": "In Photo, click the pale denim on the left thigh."
+  },
+  {
+    "start": 15.75,
+    "end": 19.75,
+    "label": "In Reference, click the indigo denim to set the target color."
+  },
+  {
+    "start": 19.75,
+    "end": 23.25,
+    "label": "Check the blue across both legs, then click Done."
+  },
+  {
+    "start": 23.25,
+    "end": 26.25,
+    "label": "Try Amount 50 for a softer correction."
+  },
+  {
+    "start": 26.25,
+    "end": 29.0,
+    "label": "Return Amount to 100 for the full correction."
+  },
+  {
+    "start": 29.0,
+    "end": 32.25,
+    "label": "Set Tone to 0 to keep the lightness of the original trousers."
+  },
+  {
+    "start": 32.25,
+    "end": 35.25,
+    "label": "Return Tone to 100 to match the darker indigo reference."
+  },
+  {
+    "start": 35.25,
+    "end": 37.5,
+    "label": "Scroll down to compare the result."
+  },
+  {
+    "start": 37.5,
+    "end": 44.5,
+    "label": "Hold Before to see the pale denim. Release to see the indigo."
+  },
+  {
+    "start": 44.5,
+    "end": 48.125,
+    "label": "Click PNG to download the corrected photo."
+  }
+]

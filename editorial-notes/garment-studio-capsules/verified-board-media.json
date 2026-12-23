@@ -1,0 +1,53 @@
+{
+  "night-petal": {
+    "id": 47802352,
+    "workspace": 1161,
+    "title": "Night Petal",
+    "images": [
+      "https://mp.astria.ai/9dyv5m4f1e2ui7dxowywbec0r8lo",
+      "https://mp.astria.ai/wlt64njvo57xsxbyg5bnvy3zk6yn"
+    ],
+    "filenames": [
+      "garment-board.png",
+      "garment-board.png-231102687.webp"
+    ],
+    "blob_ids": [
+      231102200,
+      231102687
+    ]
+  },
+  "salt-index": {
+    "id": 47802348,
+    "workspace": 1161,
+    "title": "Salt Index",
+    "images": [
+      "https://mp.astria.ai/gpcbdoyhec17rtd4e61a1d19cmaa",
+      "https://mp.astria.ai/q0bp4ksr38lebrb0re47l06t0q3e"
+    ],
+    "filenames": [
+      "garment-board.png",
+      "garment-board.png-231102688.webp"
+    ],
+    "blob_ids": [
+      231102322,
+      231102688
+    ]
+  },
+  "clay-shift": {
+    "id": 47802351,
+    "workspace": 1161,
+    "title": "Clay Shift",
+    "images": [
+      "https://mp.astria.ai/b9w44d4miajh0f055ti180ajikjb",
+      "https://mp.astria.ai/u6idr6s1mico8kltkp14wbnv35xk"
+    ],
+    "filenames": [
+      "garment-board.png",
+      "garment-board.png-231102686.webp"
+    ],
+    "blob_ids": [
+      231102126,
+      231102686
+    ]
+  }
+}

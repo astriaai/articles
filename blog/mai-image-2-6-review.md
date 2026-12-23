@@ -21,7 +21,9 @@ This replaces the earlier non-comparable qualifier. The public evidence below is
 
 <!-- truncate -->
 
-<aside className="astria-article-cta" aria-label="Try MAI Image in Astria"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Matched reference test</p><h2 className="astria-article-cta__title">Compare MAI flagship and Flash on your references</h2><p className="astria-article-cta__copy">Keep the source set and brief fixed, then judge product accuracy separately from visual style.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/best-ai-image-models-fashion"><span>Compare models</span><span aria-hidden="true">→</span></a></div></aside>
+<aside className="astria-article-cta" aria-label="Compare image models in Astria"><div className="astria-article-cta__mark"><img src="/articles/img/logo@2x.webp" alt="" /></div><p className="astria-article-cta__eyebrow">Matched reference test</p><h2 className="astria-article-cta__title">Compare current models on your references</h2><p className="astria-article-cta__copy">Keep the source set and brief fixed, then judge product accuracy separately from visual style.</p><div className="astria-article-cta__actions"><a className="astria-article-cta__button astria-article-cta__button--primary" href="/prompts"><span>Generate</span><span aria-hidden="true">→</span></a><a className="astria-article-cta__button astria-article-cta__button--secondary" href="/articles/best-ai-image-models-fashion"><span>Compare models</span><span aria-hidden="true">→</span></a></div></aside>
+
+**Update, December 3, 2026:** MAI-Image-2.6 (Astria model `5605362`) and MAI-Image-2.6-Flash (`5603706`) are no longer listed in Astria's live model catalog. Microsoft still offers both models through its own channels. The results below are dated September 2026 findings; to run a reference-led fashion brief in Astria today, choose a current model from the [matched comparison](./best-ai-image-models-fashion.md).
 
 ## MAI-Image-2.6 at a glance
 
@@ -67,6 +69,8 @@ The replacement test answers a narrower and more useful question: can both MAI v
 
 ## Production guidance
 
+These notes apply wherever you can still run MAI-Image-2.6, for example through Microsoft's own channels.
+
 - Start with the flagship when garment construction and accessory separation are the approval risk.
 - Use Flash to qualify composition quickly, then check whether simplified detail is acceptable.
 - Keep identity, garment, and accessory references fixed when comparing variants.
@@ -75,4 +79,4 @@ The replacement test answers a narrower and more useful question: can both MAI v
 
 ## Bottom line
 
-MAI-Image-2.6 is now demonstrably compatible with this three-reference Astria workflow. The flagship is the stronger result in this single matched cell; Flash remains useful when its lower-detail interpretation is sufficient. Read the [full reference-matched comparison](./best-ai-image-models-fashion.md) before choosing a default.
+In September 2026, MAI-Image-2.6 was demonstrably compatible with this three-reference Astria workflow. The flagship is the stronger result in this single matched cell; Flash remains useful when its lower-detail interpretation is sufficient. Read the [full reference-matched comparison](./best-ai-image-models-fashion.md) before choosing a default.

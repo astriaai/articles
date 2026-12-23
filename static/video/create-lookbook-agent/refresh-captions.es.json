@@ -1,0 +1,78 @@
+{
+  "01-start-lookbook": [
+    {
+      "start": 0.348,
+      "end": 4.604,
+      "text": "Abre un chat nuevo. En Skills, elige Create Lookbook."
+    },
+    {
+      "start": 5.119,
+      "end": 10.279,
+      "text": "Pega el enlace del producto o añade fotos del conjunto puesto. Haz clic en Continue."
+    },
+    {
+      "start": 11.652,
+      "end": 14.095,
+      "text": "Elige un modelo y sigue los pasos del chat."
+    },
+    {
+      "start": 16.137,
+      "end": 20.504,
+      "text": "Compara las primeras fotos con tu ejemplo. Podrás reutilizarlas para los siguientes looks."
+    }
+  ],
+  "02-attach-collection": [
+    {
+      "start": 0.414,
+      "end": 4.914,
+      "text": "En el mismo espacio de trabajo, abre un chat nuevo. Haz clic en el signo más."
+    },
+    {
+      "start": 7.589,
+      "end": 9.258,
+      "text": "Elige Local files."
+    },
+    {
+      "start": 10.458,
+      "end": 16.423,
+      "text": "Haz clic en Connect a folder. Elige la carpeta de la colección y concede el acceso."
+    },
+    {
+      "start": 17.842,
+      "end": 25.249,
+      "text": "Guarda cada conjunto en su propia subcarpeta. Haz clic en Add this folder para adjuntar toda la colección."
+    },
+    {
+      "start": 26.516,
+      "end": 32.115,
+      "text": "Comprueba que aparezca el nombre de la carpeta. Escribe «run lookbook» y envía el mensaje."
+    }
+  ],
+  "03-edit-run-table": [
+    {
+      "start": 0.361,
+      "end": 7.508,
+      "text": "Cada fila corresponde a un conjunto. Revisa las fotos de producto, las referencias guardadas y los ángulos previstos."
+    },
+    {
+      "start": 9.115,
+      "end": 16.676,
+      "text": "Escribe tu indicación en Brief. Aquí pedimos que la camisa quede por fuera del pantalón. Los cambios se guardan automáticamente."
+    },
+    {
+      "start": 18.394,
+      "end": 24.292,
+      "text": "Marca un círculo a la izquierda. Haz clic en Run 1 row para generar las fotos de ese look."
+    },
+    {
+      "start": 24.585,
+      "end": 29.862,
+      "text": "Selecciona más filas para generar varios looks o usa Run all para toda la colección."
+    },
+    {
+      "start": 30.32,
+      "end": 34.782,
+      "text": "Cuando aparezcan las fotos en el chat, ábrelas y revisa los detalles de las prendas."
+    }
+  ]
+}

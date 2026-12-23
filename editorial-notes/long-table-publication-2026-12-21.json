@@ -1,0 +1,13 @@
+{
+  "release": "long-table-20261221-aa38c761abd7",
+  "previous_release": "seedance-muse-20261220-6560d29b045c",
+  "source_commit": "aa38c761abd76a58bb46a8bf2ebe093aeea1ceb9",
+  "build_steps": [
+    "Check out aa38c761abd76a58bb46a8bf2ebe093aeea1ceb9.",
+    "yarn build, then scripts/publish-r2.py --site build."
+  ],
+  "urls": [
+    "https://www.astria.ai/articles/muse-video-2-muse-image-2-fashion/",
+    "https://www.astria.ai/articles/seedance-2-6-fashion-video/"
+  ]
+}

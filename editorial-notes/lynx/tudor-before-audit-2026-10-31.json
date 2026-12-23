@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-31",
+  "prompt_id": 47505243,
+  "user_report": "The before lynx is incorrect",
+  "status": "Source association verified; clarification pending on intended before frame or demonstration strength. Commit, push and publication held.",
+  "checks": [
+    {
+      "role": "before",
+      "url": "https://mp.astria.ai/xw5n2c1okjhgpo1z144z4wk1tkds",
+      "sha256": "79ea99f6f0eaa6d4d4d9454ebe2139c7e0a4f0b2cd38b4e050812b425b51fdf5",
+      "original_matches_recorded_hash": true,
+      "article_crop_matches_fresh_encoding": true,
+      "built_crop_matches_article_asset": true
+    },
+    {
+      "role": "after",
+      "url": "https://mp.astria.ai/xxiaq5hqxtr7ovfy7whkfuibljc9",
+      "sha256": "104298ff66b925ac6d74398dd8c4fea2e60783aa23cedce0f233a5291ef9374b",
+      "original_matches_recorded_hash": true,
+      "article_crop_matches_fresh_encoding": true,
+      "built_crop_matches_article_asset": true
+    }
+  ]
+}

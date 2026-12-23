@@ -1,0 +1,44 @@
+{
+  "forbidden": [],
+  "url": "http://localhost:3092/articles/create-lookbook-agent-local-folders/",
+  "title": "Create a Lookbook with Astria Agent: From One Look to a Collection",
+  "headings": [
+    "1. Click Create Lookbook​",
+    "2. Add a product page or reference photos​",
+    "3. Review your first lookbook​",
+    "4. Add one new look by hand​",
+    "5. Connect a folder of looks​",
+    "6. Run the looks and give feedback​",
+    "7. Run the corrected shots again​"
+  ],
+  "videos": [
+    {
+      "duration": 52.336,
+      "width": 1152,
+      "height": 720,
+      "time": 0.560286,
+      "captions": 12,
+      "source": "http://localhost:3092/articles/video/create-lookbook-agent/01-create-lookbook-compatible.mp4"
+    },
+    {
+      "duration": 41.045,
+      "width": 1152,
+      "height": 720,
+      "time": 0.563423,
+      "captions": 11,
+      "source": "http://localhost:3092/articles/video/create-lookbook-agent/02-add-one-look-compatible.mp4"
+    },
+    {
+      "duration": 75.417,
+      "width": 1152,
+      "height": 720,
+      "time": 0.560113,
+      "captions": 18,
+      "source": "http://localhost:3092/articles/video/create-lookbook-agent/03-folder-feedback-compatible.mp4"
+    }
+  ],
+  "broken": [],
+  "errors": [],
+  "failures": [],
+  "mobileOverflow": false
+}

@@ -5,7 +5,7 @@ slug: nano-banana-photoshop-portrait-brand-editing
 date: 2026-10-15
 image: /img/photoshop-video-guides/portrait-office-canvas.webp
 authors: [astria]
-tags: [photoshop]
+tags: [guides, photoshop]
 keywords:
   - "AI portrait editing Photoshop"
   - "Nano Banana portrait editing"
@@ -61,20 +61,9 @@ export const faqSchema = {
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, "\\u003c")}} />
 
-A brand designer needs a portrait that fits a new setting. A photographer wants to explore a wardrobe or hair variation. A communications team needs an approved image that works in a specific layout.
-
-The **Astria Nano Banana Photoshop plugin** lets an editor adapt an existing photograph, retain the source for comparison, and refine individual changes through Photoshop layers and masks. Begin with a photograph the subject or brand has approved.
-
 <!-- truncate -->
 
 ## Watch styling and setting changes
-
-The editing reel demonstrates pose changes, apparel colors, a reference garment, hair color, a beach setting, an office background, furniture and accessories. Each is a useful local or contextual editing task when the person and intended purpose remain clear.
-
-<VideoEditComparison
-  before={{"src": "/articles/img/photoshop-video-guides/portrait-source-canvas.webp", "alt": "Before: brunette woman seated in a cream outfit against a light curtain", "caption": "00:29 — Original seated portrait against a light curtain.", "width": 562, "height": 796}}
-  after={{"src": "/articles/img/photoshop-video-guides/portrait-office-canvas.webp", "alt": "After: same seated portrait with blonde hair and an office background", "caption": "00:35 — The sequence lightens the hair and replaces the curtain with an office. This is the same portrait and pose.", "width": 562, "height": 796}}
-/>
 
 <iframe
   src="https://www.youtube-nocookie.com/embed/QEyWRuBgVno?rel=0"
@@ -86,6 +75,17 @@ The editing reel demonstrates pose changes, apparel colors, a reference garment,
 />
 
 Watch the [original Astria demonstration](https://www.youtube.com/watch?v=QEyWRuBgVno). The recording shows an earlier plugin interface; use the current panel for the selection, reference-image and returned-layer workflow. Illustrations are stills from that recording.
+
+A brand designer needs a portrait that fits a new setting. A photographer wants to explore a wardrobe or hair variation. A communications team needs an approved image that works in a specific layout.
+
+The **Astria Nano Banana Photoshop plugin** lets an editor adapt an existing photograph, retain the source for comparison, and refine individual changes through Photoshop layers and masks. Begin with a photograph the subject or brand has approved.
+
+The editing reel demonstrates pose changes, apparel colors, a reference garment, hair color, a beach setting, an office background, furniture and accessories. Each is a useful local or contextual editing task when the person and intended purpose remain clear.
+
+<VideoEditComparison
+  before={{"src": "/articles/img/photoshop-video-guides/portrait-source-canvas.webp", "alt": "Before: brunette woman seated in a cream outfit against a light curtain", "caption": "00:29 — Original seated portrait against a light curtain.", "width": 562, "height": 796}}
+  after={{"src": "/articles/img/photoshop-video-guides/portrait-office-canvas.webp", "alt": "After: same seated portrait with blonde hair and an office background", "caption": "00:35 — The sequence lightens the hair and replaces the curtain with an office. This is the same portrait and pose.", "width": 562, "height": 796}}
+/>
 
 ## Choose the change that serves the brief
 

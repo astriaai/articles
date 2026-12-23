@@ -1,0 +1,6 @@
+{
+  "text": "Choose a model, or add your own model photos. Here we're using two Bobo Choses model photos from the original course, and saving both so we can alternate them later.",
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Kore",
+  "hash": "c9bf3fbf6761ef0af1b2697367fd4281c7e483fbddd17a1f167aeefe4874c1f9"
+}

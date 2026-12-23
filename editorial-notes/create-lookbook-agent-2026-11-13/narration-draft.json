@@ -1,0 +1,33 @@
+[
+  {
+    "name": "01-create-lookbook",
+    "beats": [
+      "Start in your brand workspace and click Create Lookbook.",
+      "Paste a product page here. We're using this Bobo Choses shirt. You can also add your own photos of the outfit being worn. Include front, back and side views, then click Continue.",
+      "Choose the model you want to work with. For this collection, we're saving two models so we can alternate them later.",
+      "The agent recreates the photography with your chosen model. Check the clothes, shoes, pose and crop against your reference photos.",
+      "If something needs changing, tap the shot and say what you want. When you're happy, lock the lookbook and keep the image settings. You're ready to try another outfit."
+    ]
+  },
+  {
+    "name": "02-add-one-look",
+    "beats": [
+      "Try one new look before adding a whole collection. Drag your product photos into the chat.",
+      "Use photos of the clothes on their own. Include the back and side when you have them. You can add a shirt by itself, or a shirt and trousers together.",
+      "Ask the agent to use your approved look and show a preview before running.",
+      "Check the clothes and the views in the preview. Approve it when everything is right.",
+      "Here are the new images. Look closely at the colour, collar, hem and shoes. This small first run helps you check the direction before moving on."
+    ]
+  },
+  {
+    "name": "03-folder-feedback",
+    "beats": [
+      "For a collection, put each look in its own folder. One folder can hold a shirt. Another can hold a shirt and trousers. Keep all their photos together.",
+      "Open Connectors, then Manage connectors. Under Local folders, choose Connect a folder and select your collection. Allow access and keep this tab open while the agent works.",
+      "Ask for a lookbook table for every folder. Tell the agent to alternate your saved models, keep the same model within each look, and match the shoes to the outfit. Ask to see the preview before running.",
+      "Check each row. Are the right clothes together? Are you happy with the model, shoes and planned views? Make any changes here, then approve the run.",
+      "When the images are ready, give specific feedback. For example: leave the red shirt untucked in the front view, and keep everything else the same.",
+      "Run that shot again. Compare the correction with your product photos, then keep the version you're happy with. You can repeat this process for the next collection."
+    ]
+  }
+]

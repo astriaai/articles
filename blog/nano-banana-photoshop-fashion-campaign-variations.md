@@ -5,7 +5,7 @@ slug: nano-banana-photoshop-fashion-campaign-variations
 date: 2026-10-15
 image: /img/photoshop-video-guides/campaign-day-canvas.webp
 authors: [astria]
-tags: [photoshop]
+tags: [guides, photoshop]
 keywords:
   - "fashion campaign variations Photoshop"
   - "AI fashion campaign backgrounds"
@@ -61,21 +61,9 @@ export const faqSchema = {
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, "\\u003c")}} />
 
-A creative director wants to compare a rooftop with a beach. A campaign designer needs a full-body composition as well as a closer portrait. A marketing team wants alternatives that change one creative decision at a time.
-
-The **Astria Nano Banana Photoshop plugin** lets the team explore those directions from an existing image and keep the options in the same document. Organize the work around setting, styling, lighting and composition so every option answers a clear question.
-
 <!-- truncate -->
 
 ## Watch a fashion concept change setting and framing
-
-The fashion workflow demonstration revises trousers, reveals more of the model through wider framing, adds and removes sunglasses, changes the setting and time of day, and explores a running pose. The panel contains several model choices; use the model and controls available in your installed version for your own brief.
-
-<VideoEditComparison
-  before={{"src": "/articles/img/photoshop-video-guides/campaign-wide-canvas.webp", "alt": "Before: full-body model in a burgundy track jacket standing on a rooftop", "caption": "00:14 — Rooftop composition before the beach, pose and close-up changes.", "width": 394, "height": 470}}
-  after={{"src": "/articles/img/photoshop-video-guides/campaign-day-canvas.webp", "alt": "After: daylight beach close-up of the model with blonde hair and sunglasses", "caption": "01:12 — Daylight beach close-up after the sequence changes location, pose, hair and sunglasses.", "width": 394, "height": 470}}
-  layers={{"src": "/articles/img/photoshop-video-guides/campaign-layers.webp", "alt": "Recorded Photoshop Layers panel with successive campaign image layers and white masks", "caption": "01:12 — Successive campaign results and their masks remain in the layer stack. Layer names are truncated in this recording.", "width": 182, "height": 214}}
-/>
 
 <iframe
   src="https://www.youtube-nocookie.com/embed/Q82FDj2Ub2w?rel=0"
@@ -87,6 +75,18 @@ The fashion workflow demonstration revises trousers, reveals more of the model t
 />
 
 Watch the [original Astria demonstration](https://www.youtube.com/watch?v=Q82FDj2Ub2w). The recording shows an earlier plugin interface; use the current panel for the selection, reference-image and returned-layer workflow. Illustrations are stills from that recording.
+
+A creative director wants to compare a rooftop with a beach. A campaign designer needs a full-body composition as well as a closer portrait. A marketing team wants alternatives that change one creative decision at a time.
+
+The **Astria Nano Banana Photoshop plugin** lets the team explore those directions from an existing image and keep the options in the same document. Organize the work around setting, styling, lighting and composition so every option answers a clear question.
+
+The fashion workflow demonstration revises trousers, reveals more of the model through wider framing, adds and removes sunglasses, changes the setting and time of day, and explores a running pose. The panel contains several model choices; use the model and controls available in your installed version for your own brief.
+
+<VideoEditComparison
+  before={{"src": "/articles/img/photoshop-video-guides/campaign-wide-canvas.webp", "alt": "Before: full-body model in a burgundy track jacket standing on a rooftop", "caption": "00:14 — Rooftop composition before the beach, pose and close-up changes.", "width": 394, "height": 470}}
+  after={{"src": "/articles/img/photoshop-video-guides/campaign-day-canvas.webp", "alt": "After: daylight beach close-up of the model with blonde hair and sunglasses", "caption": "01:12 — Daylight beach close-up after the sequence changes location, pose, hair and sunglasses.", "width": 394, "height": 470}}
+  layers={{"src": "/articles/img/photoshop-video-guides/campaign-layers.webp", "alt": "Recorded Photoshop Layers panel with successive campaign image layers and white masks", "caption": "01:12 — Successive campaign results and their masks remain in the layer stack. Layer names are truncated in this recording.", "width": 182, "height": 214}}
+/>
 
 ## Separate the creative variables
 

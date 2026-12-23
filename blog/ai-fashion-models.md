@@ -97,7 +97,7 @@ In fashion production, an **AI fashion model** is a digitally generated or AI-tr
 
 The face can be invented or based on a real person. The clothing can come from actual product references or be imagined along with the scene. Only the former gives a brand a product reference against which to review the result; even then, accuracy needs checking.
 
-Creating the person and dressing the person are separate operations. For example, FASHN's documentation distinguishes model creation, product-to-model generation, model swapping, and virtual try-on. A tool that makes an excellent portrait has not thereby demonstrated that it can reproduce your jacket. [FASHN documentation](https://docs.fashn.ai/).
+Creating the person and dressing the person are separate operations. For example, FASHN's documentation distinguishes model creation, product-to-model generation, model swapping, and virtual try-on. A tool that makes an excellent portrait has not thereby demonstrated that it can reproduce your jacket.
 
 A virtual influencer adds a different job: an ongoing public persona with a voice, audience, and content programme. A catalog cast member does not need a biography or social account. Decide whether you need someone to *show the product* or a character through whom the brand will speak.
 

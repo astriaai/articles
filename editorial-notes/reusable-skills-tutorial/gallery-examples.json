@@ -1,0 +1,225 @@
+{
+  "verified_at": "2026-11-05",
+  "examples": [
+    {
+      "skill": "music-duo",
+      "prompt_id": 47576443,
+      "workspace": 6,
+      "model": "seedance25_draft",
+      "video_url": "https://mp.astria.ai/qzo6sv0oomp4rczc60q2opeg6w8j",
+      "thumbnail_url": "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/weuiwld9mfspk71s4ysa5iw33l6o",
+      "duration": 15,
+      "reference_ids": [
+        3915579,
+        3913004,
+        3912992,
+        3912990,
+        3904080,
+        3884849,
+        3884789,
+        3884748,
+        3858056
+      ],
+      "input_video": null,
+      "source": "Existing public Astria skill catalog preview; user requested embedding.",
+      "resolution": {
+        "width": 480,
+        "height": 854
+      },
+      "review": "Reviewed existing gallery poster, five sampled video frames and saved person/product reference images. Selected as a compact format example, not a quality benchmark or proof of a tutorial-skill run."
+    },
+    {
+      "skill": "song",
+      "prompt_id": 47574168,
+      "workspace": 6,
+      "model": "seedance25_draft",
+      "video_url": "https://mp.astria.ai/xnhvskc215fo2vm9vv4z2xg5ao7s",
+      "thumbnail_url": "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/sut68xouao8q0rxyo9utnoa2011g",
+      "duration": 15,
+      "reference_ids": [
+        3994563,
+        3915579,
+        3913004,
+        3912992,
+        3912990,
+        3907553,
+        3907382,
+        3884849,
+        3884789,
+        3884748,
+        3858039
+      ],
+      "input_video": null,
+      "source": "Existing public Astria skill catalog preview; user requested embedding.",
+      "resolution": {
+        "width": 480,
+        "height": 854
+      },
+      "review": "Reviewed existing gallery poster, five sampled video frames and saved person/product reference images. Selected as a compact format example, not a quality benchmark or proof of a tutorial-skill run."
+    },
+    {
+      "skill": "match-cut",
+      "prompt_id": 47570066,
+      "workspace": 1161,
+      "model": "seedance25_draft",
+      "video_url": "https://mp.astria.ai/f9pbm7l1n2e3q7b446a52m7k96h2",
+      "thumbnail_url": "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/lxfthniwjmo4itw9ar8x3517o2v9",
+      "duration": 12,
+      "reference_ids": [
+        3915579,
+        3913004,
+        3912992,
+        3912990,
+        3907553,
+        3907382,
+        3904080,
+        3884849,
+        3884789,
+        3884748,
+        3858039
+      ],
+      "input_video": "https://mp.astria.ai/897g26cuclza6jdy0b9hrb92hu20",
+      "source": "Existing public Astria skill catalog preview; user requested embedding.",
+      "resolution": {
+        "width": 560,
+        "height": 752
+      },
+      "review": "Reviewed existing gallery poster, five sampled video frames and saved person/product reference images. Selected as a compact format example, not a quality benchmark or proof of a tutorial-skill run."
+    },
+    {
+      "skill": "ugc-try-on",
+      "prompt_id": 47575687,
+      "workspace": 1161,
+      "model": "seedance25_draft",
+      "video_url": "https://mp.astria.ai/viwn46914j62izbu9u3yph0x7iug",
+      "thumbnail_url": "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/hkj4j3bsdysnoki0gqw2yjpv1drf",
+      "duration": 20,
+      "reference_ids": [
+        6010419,
+        3915579,
+        3913004,
+        3912992,
+        3912990,
+        3907553,
+        3907382,
+        3904080,
+        3884849,
+        3884789,
+        3884748,
+        3858039
+      ],
+      "input_video": null,
+      "source": "Existing public Astria skill catalog preview; user requested embedding.",
+      "resolution": {
+        "width": 560,
+        "height": 752
+      },
+      "review": "Reviewed existing gallery poster, five sampled video frames and saved person/product reference images. Selected as a compact format example, not a quality benchmark or proof of a tutorial-skill run."
+    }
+  ],
+  "references": [
+    {
+      "id": 3915579,
+      "name": "shoes",
+      "images": [
+        "https://mp.astria.ai/z6w7ak1gqfmo0j4u98hq11p03ty4"
+      ]
+    },
+    {
+      "id": 3913004,
+      "name": "socks",
+      "images": [
+        "https://mp.astria.ai/0xf29crobjdjg8nm7jnq7mnsar99"
+      ]
+    },
+    {
+      "id": 3912992,
+      "name": "pants",
+      "images": [
+        "https://mp.astria.ai/d9lld7ucno2iuofmsl9s0kwyv7q8",
+        "https://mp.astria.ai/cl13o2iwgoa2ghoolpuj7w0fz8ls"
+      ]
+    },
+    {
+      "id": 3912990,
+      "name": "shirt",
+      "images": [
+        "https://mp.astria.ai/hjjyx249fcen9upbb2rqjtwahiuw",
+        "https://mp.astria.ai/5mxey4r8thbex5fzld1j9rie7u9j"
+      ]
+    },
+    {
+      "id": 3904080,
+      "name": "woman",
+      "images": [
+        "https://mp.astria.ai/i65ilegn20zq1dlyhw85haiv7nvs"
+      ]
+    },
+    {
+      "id": 3884849,
+      "name": "shirt",
+      "images": [
+        "https://mp.astria.ai/9q4vdndkl6itknyrxerdsnron4i7"
+      ]
+    },
+    {
+      "id": 3884789,
+      "name": "shoes",
+      "images": [
+        "https://mp.astria.ai/cfntmi81sco2qma4g4xbg23it2c7"
+      ]
+    },
+    {
+      "id": 3884748,
+      "name": "pants",
+      "images": [
+        "https://mp.astria.ai/5au7qd1836twkhodtc7b6y8977az",
+        "https://mp.astria.ai/ocpgphewvh4zz7ne0l8dalc5cj0x"
+      ]
+    },
+    {
+      "id": 3858056,
+      "name": "woman",
+      "images": [
+        "https://mp.astria.ai/y18ldo85cjfy4mt2rvo1nf60o283"
+      ]
+    },
+    {
+      "id": 3994563,
+      "name": "woman",
+      "images": [
+        "https://mp.astria.ai/k7zi2pvl9js7yly6hsz0471ti0jq"
+      ]
+    },
+    {
+      "id": 3907553,
+      "name": "dress",
+      "images": [
+        "https://mp.astria.ai/h8irgzp0a4r8ancy73t1fe7aphd0",
+        "https://mp.astria.ai/y4y1wosxxepyvgmc9fwjy72rsnnr"
+      ]
+    },
+    {
+      "id": 3907382,
+      "name": "shoes",
+      "images": [
+        "https://mp.astria.ai/ewhl6060d389ctial5avgtnu7gxz"
+      ]
+    },
+    {
+      "id": 3858039,
+      "name": "jeans",
+      "images": [
+        "https://mp.astria.ai/er4mtd0ry84gjc2vgy9lee83j6ok"
+      ]
+    },
+    {
+      "id": 6010419,
+      "name": "background",
+      "images": [
+        "https://mp.astria.ai/i2jip4gigk7jjqa13aqi967ffmii"
+      ]
+    }
+  ],
+  "publication_scope": "User explicitly requested these existing public videos and thumbnails. Embedded original CDN URLs, no new generation or image upscaling; original workspaces retained for provenance. Future new generations remain workspace 896."
+}

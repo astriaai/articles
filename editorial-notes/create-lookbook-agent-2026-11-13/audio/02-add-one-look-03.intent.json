@@ -1,0 +1,6 @@
+{
+  "text": "Ask the agent to use your approved look and show a preview before running.",
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Kore",
+  "hash": "34105d73d7cbc7bacaea39b859311a343b6bd010460a75c30ed0cb3a97d9ee24"
+}

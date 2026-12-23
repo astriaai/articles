@@ -1,0 +1,6 @@
+metric,definition,target,actual,owner,decision
+sku_coverage,required_approved_slots/required_slots,SET_BEFORE_RUN,,ecommerce,
+first_pass_acceptance,approved_without_correction/reviewed_outputs,SET_BEFORE_RUN,,product_reviewer,
+review_minutes,review_and_correction_minutes/approved_assets,SET_BEFORE_RUN,,producer,
+brand_consistency,creative_approval_against_written_treatment,SET_BEFORE_RUN,,creative_director,
+elapsed_delivery,brief_ready_to_accepted_handoff,SET_BEFORE_RUN,,producer,

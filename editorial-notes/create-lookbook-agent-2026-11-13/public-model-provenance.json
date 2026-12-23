@@ -1,0 +1,30 @@
+[
+  {
+    "local": "/private/tmp/Bobo Choses models/Auburn model.jpg",
+    "url": "https://bobochoses.com/cdn/shop/files/B226AD035_7.jpg",
+    "page": "https://bobochoses.com/products/b226ad035-lace-ending-poplin-shirt",
+    "status": 200,
+    "localSha256": "31e4a94e3ed8e67cacbe7b20085143e27fe8136db243c100a85b999371a041ac",
+    "publicSha256": "ce457aacf9bd48dd0db058f7e02f16c812714ea4f110a42ceabac332cb5199ee",
+    "exactPublicMatch": false,
+    "publicDimensions": [
+      3000,
+      4000
+    ],
+    "meanPixelDifference": 1.7981770833333333
+  },
+  {
+    "local": "/private/tmp/Bobo Choses models/Brunette model.jpg",
+    "url": "https://bobochoses.com/cdn/shop/files/B226AD037_7.jpg",
+    "page": "https://bobochoses.com/products/b226ad037-triple-stripes-all-over-poplin-shirt",
+    "status": 200,
+    "localSha256": "020f2458bb81a6f9eabfb558edda4b0ec792eb3c37c0a573fba4f092ccc3c649",
+    "publicSha256": "f0cc43154b67aea7cc96a7a8f2e93edf18caf016177ab5f56cb319d7a6ac09fe",
+    "exactPublicMatch": false,
+    "publicDimensions": [
+      3000,
+      4000
+    ],
+    "meanPixelDifference": 0.10078938802083333
+  }
+]

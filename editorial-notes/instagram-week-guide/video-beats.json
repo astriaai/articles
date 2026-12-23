@@ -1,0 +1,64 @@
+[
+  {
+    "id": "connect",
+    "text": "Start in your brand workspace with your finished videos. Open Download and export, then Connect Instagram. The workspace owner does this once.",
+    "shot": "10-connect"
+  },
+  {
+    "id": "authorize",
+    "text": "Sign in to the brand's Instagram Business or Creator account. Review the permissions, then return to Astria. This step is explained here. The demo does not connect a real account."
+  },
+  {
+    "id": "connected",
+    "text": "Open Connectors, then Manage connectors. Check the Instagram username before posting.",
+    "shot": "11-connected"
+  },
+  {
+    "id": "single",
+    "text": "To share one video, select it. Open More download and upload options, then Post to Instagram."
+  },
+  {
+    "id": "caption",
+    "text": "Leave Reel selected. Write your caption, and choose Post now.",
+    "shot": "13-reel"
+  },
+  {
+    "id": "post",
+    "text": "Press the Post now button. Open View Instagram posts. Publishing means it is still being sent. Wait for Published before considering it finished.",
+    "shot": "14-publishing"
+  },
+  {
+    "id": "seven",
+    "text": "For a whole week, select seven finished videos. Click Monday's video first, then Tuesday's, and continue through Sunday. Open the same menu and choose Post to Instagram."
+  },
+  {
+    "id": "separate",
+    "text": "Choose Separate posts. Each video becomes its own Reel. Leaving Carousel selected would put the videos together in one post."
+  },
+  {
+    "id": "shared",
+    "text": "Write one caption that fits all seven videos. For different captions, schedule each video separately."
+  },
+  {
+    "id": "date",
+    "text": "Choose Schedule. Set First post at to your Monday date and time. Astria uses your computer's time zone."
+  },
+  {
+    "id": "interval",
+    "text": "Set Time between posts to one day. Check that the last date is Sunday. These dates are examples; choose your upcoming week.",
+    "shot": "15-week-schedule"
+  },
+  {
+    "id": "submit",
+    "text": "Check the videos, caption and dates. Press Schedule seven posts. This tutorial simulates the confirmation. Nothing is sent to Instagram."
+  },
+  {
+    "id": "check",
+    "text": "Open View Instagram posts. Check for seven Scheduled Reels, one each day. You can close the browser after saving.",
+    "shot": "16-week-ready"
+  },
+  {
+    "id": "finish",
+    "text": "Return through Download and export, then Instagram posts. Cancel stops a scheduled post. Cancel series stops the remaining scheduled posts in that group. Check back after the first posting time."
+  }
+]

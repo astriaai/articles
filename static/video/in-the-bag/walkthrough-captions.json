@@ -1,0 +1,72 @@
+[
+  {
+    "start": 0.54,
+    "end": 2.84,
+    "text": "Start on Astria’s Agent home screen."
+  },
+  {
+    "start": 3.02,
+    "end": 5.19,
+    "text": "If you’re in a chat, click New chat."
+  },
+  {
+    "start": 5.64,
+    "end": 7.86,
+    "text": "Check your brand’s workspace in the sidebar."
+  },
+  {
+    "start": 8.14,
+    "end": 11.28,
+    "text": "Under Skills, click the In The Bag card."
+  },
+  {
+    "start": 15.61,
+    "end": 20.02,
+    "text": "Under Choose references, click the three dots to browse your saved products."
+  },
+  {
+    "start": 21.41,
+    "end": 23.82,
+    "text": "Use the plus on each product to add it."
+  },
+  {
+    "start": 24.21,
+    "end": 25.77,
+    "text": "Four is a good number to start with."
+  },
+  {
+    "start": 28.66,
+    "end": 30.2,
+    "text": "Close the picker when you’re done."
+  },
+  {
+    "start": 33.53,
+    "end": 36.9,
+    "text": "If your workspace already has a logo, Astria uses it."
+  },
+  {
+    "start": 37.05,
+    "end": 40.52,
+    "text": "If it’s missing, upload a clear image of just your logo here."
+  },
+  {
+    "start": 43.79,
+    "end": 45.09,
+    "text": "Click Continue."
+  },
+  {
+    "start": 45.09,
+    "end": 49.17,
+    "text": "If Astria asks you to approve a generation in chat, click Generate."
+  },
+  {
+    "start": 57.69,
+    "end": 60.45,
+    "text": "When the video is ready, check that all four products appear"
+  },
+  {
+    "start": 60.45,
+    "end": 62.26,
+    "text": "and your logo looks right at the end."
+  }
+]

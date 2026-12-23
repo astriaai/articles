@@ -140,6 +140,19 @@ Give each planned image a job before booking production. Here is a sample for th
 
 Add colourway, sample readiness, orientation, and approval owner as columns in your working sheet. A missing back view is easy to request here and expensive to discover during layout.
 
+### Shot lists by collection
+
+Choose the example closest to your brief. Each includes an editable sheet for the production team.
+
+| Collection | What to plan before the shoot |
+| --- | --- |
+| [Swimwear](./ai-swimwear-photography.md) | Trace the straps and tie from both sides. |
+| [Activewear](./ai-activewear-photography.md) | Pair a standing view with a movement that reveals another detail. |
+| [Footwear](./footwear-lookbook-shot-list.md) | Show the heel and sole when the styling hides them. |
+| [Plus-size fashion](./plus-size-fashion-photography.md) | Record the physical sample behind each fit claim. |
+| [Jewelry and accessories](./jewelry-accessories-lookbook.md) | Give each piece in a shared portrait a separate buying view. |
+| [Kidswear](./kidswear-photography-without-model.md) | Photograph the waistband and cuffs before layering the outfit. |
+
 ## Stage 4 — Casting, location, styling
 
 The three decisions that determine whether the result looks like anything.
@@ -223,6 +236,17 @@ These are planning allowances for a small seasonal brief, not measured industry 
 | Formats and delivery | 3–5 days | 1–2 days |
 
 The pattern is worth reading carefully: the creative stages barely move, because they are judgment. The logistical and revision stages compress hard. Any vendor claiming a lookbook in an afternoon is quoting the render time and ignoring the job.
+
+## Hand off generated imagery to lookbook design
+
+**Workflow update October 11, 2026.** A generated collection still needs selection, sequencing, and layout. Before design begins, verify that each selected file maps to the correct SKU, colorway, and approved revision. Supply product names and wholesale information as approved data rather than deriving them from the picture.
+
+- Deliver accepted images separately from candidates and rejected versions.
+- Include the shot coverage matrix, casting and treatment references, and named exceptions.
+- Mark missing product views explicitly; do not let layout hide a coverage gap.
+- Review final crops, product text, reading order, margins, and export quality at delivery size.
+
+Use the [studio handoff template](pathname:///articles/downloads/ai-production-workflows/studio-handoff.md) and [output manifest](pathname:///articles/downloads/ai-production-workflows/output-manifest.csv). The [Codex workflow](./create-lookbooks-with-codex.md) and [Claude Code workflow](./create-lookbooks-with-claude-code.md) show how to coordinate the inputs before the design step.
 
 ## Frequently asked questions
 

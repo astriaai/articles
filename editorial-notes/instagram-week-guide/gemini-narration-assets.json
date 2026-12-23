@@ -1,0 +1,110 @@
+[
+  {
+    "beat": "plan",
+    "prompt_id": 47710098,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/oo7p9ug92sja70gks2gbip5ma9rs",
+    "file": "00-plan.mp3"
+  },
+  {
+    "beat": "create",
+    "prompt_id": 47710099,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/4zqgf13ic8inqqjdmwivipfuq053",
+    "file": "01-create.mp3"
+  },
+  {
+    "beat": "connect",
+    "prompt_id": 47710100,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/eoyur4cpnjsi0gxt0mr2sq788xjw",
+    "file": "02-connect.mp3"
+  },
+  {
+    "beat": "authorize",
+    "prompt_id": 47710103,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/ou00l9a152kg0fqaliipjuf1zk2b",
+    "file": "03-authorize.mp3"
+  },
+  {
+    "beat": "connected",
+    "prompt_id": 47710104,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/kmyzvjhpg683ogfr81w4ientsbad",
+    "file": "04-connected.mp3"
+  },
+  {
+    "beat": "select",
+    "prompt_id": 47710106,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/k16z0xq7nrtw2hr8fb9r64fjy7tv",
+    "file": "05-select.mp3"
+  },
+  {
+    "beat": "type",
+    "prompt_id": 47710107,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/ozre0i1auhi4lbsqoucwv01oeu02",
+    "file": "06-type.mp3"
+  },
+  {
+    "beat": "caption",
+    "prompt_id": 47710108,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/w5mmjsllviigqamcb76fwj157jde",
+    "file": "07-caption.mp3"
+  },
+  {
+    "beat": "schedule",
+    "prompt_id": 47710109,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/fu2nxn61ynqz918nbkwrkd24nazc",
+    "file": "08-schedule.mp3"
+  },
+  {
+    "beat": "submit",
+    "prompt_id": 47710110,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/jejc7tf97bhg1yqyella5y4ut24s",
+    "file": "09-submit.mp3"
+  },
+  {
+    "beat": "check",
+    "prompt_id": 47710113,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/tnwanp1hoy2p7ouinyz80qeackcz",
+    "file": "10-check.mp3"
+  },
+  {
+    "beat": "finish",
+    "prompt_id": 47710118,
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Sulafat",
+    "workspace": 896,
+    "url": "https://mp.astria.ai/t1fv0br0iqce1nm8yrupwa6sfssr",
+    "file": "11-finish.mp3"
+  }
+]

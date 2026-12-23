@@ -1,0 +1,34 @@
+import React from 'react';
+import Head from '@docusaurus/Head';
+import Layout from '@theme/Layout';
+import MDXContent from '@theme/MDXContent';
+import ArticleLanguages from '@site/src/components/ArticleLanguages';
+import Content from '@site/src/content/he/product-page-lookbook-agent.mdx';
+import styles from './product-page-lookbook-agent.module.css';
+
+const title = 'יצירת לוקבוק אופנה מעמוד מוצר עם ChatGPT או Claude Code';
+const description = 'מדריך לסקילים של Astria ליצירת לוקבוק מעמוד מוצר. בוחרים דמות, בודקים צילומי בגדים ונעליים, נועלים תבנית ומפעילים אותה על המוצר הבא.';
+const url = 'https://www.astria.ai/articles/he/product-page-lookbook-agent/';
+
+export default function HebrewLookbookArticle() {
+  return <Layout title={title} description={description}>
+    <Head>
+      <meta property="og:url" content={url} />
+      <meta property="og:locale" content="he_IL" />
+      <meta property="og:image" content="https://www.astria.ai/articles/img/lookbook-agent-course/packshots.webp" />
+      <script type="application/ld+json">{JSON.stringify({
+        '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title,
+        description, url, mainEntityOfPage: url, inLanguage: 'he', datePublished: '2026-11-03',
+        dateModified: '2026-11-15', author: {'@type': 'Organization', name: 'Astria'},
+        image: 'https://www.astria.ai/articles/img/lookbook-agent-course/packshots.webp',
+      })}</script>
+    </Head>
+    <main className={styles.article} dir="rtl" lang="he">
+      <ArticleLanguages slug="product-page-lookbook-agent" language="he" />
+      <article className="markdown">
+        <header><h1>{title}</h1><p><time dateTime="2026-11-03">3 בנובמבר 2026</time> · צוות Astria</p></header>
+        <MDXContent><Content /></MDXContent>
+      </article>
+    </main>
+  </Layout>;
+}

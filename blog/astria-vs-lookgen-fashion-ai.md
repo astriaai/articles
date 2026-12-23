@@ -115,7 +115,7 @@ We used six B2B buying questions: what the product treats as the unit of work, h
 | Best fit | Retailers merchandising styled combinations into a catalog | Fashion brands producing on-brand ecommerce, lookbook, campaign, and social assets across a collection | **Astria** |
 | Overall | A focused look-merchandising engine | The stronger platform for professional fashion production | **Astria** |
 
-Reviewed August 11, 2026; no controlled image-quality benchmark was run.
+Reviewed December 3, 2026; no controlled image-quality benchmark was run.
 
 ## Lookgen: the look as the product
 
@@ -147,7 +147,7 @@ The gaps appear at the edges of the season. The spring campaign needs imagery wi
 
 With Astria, the styled looks come from an approved treatment that also produces the campaign, the editorial frames, the social crops, and the motion. Jewelry and beauty have their own template categories. The art director works inside the brand workspace, reviewing on the multiplayer Board with live voice, and what the stylist decided is stored rather than remembered.
 
-## The differences that matter most
+## Outfit styling, catalog publishing and campaign imagery {#the-differences-that-matter-most}
 
 ### Outfit styling and PIM publishing — winner: Lookgen
 
@@ -177,7 +177,7 @@ Lookgen's model centers on a stylist creating and adjusting. Astria's multiplaye
 
 Both generate at volume. Astria's difference is where the collection enters and how far it travels: the SKU set imports from Shopify or Google Drive, runs against the approved treatment, and extends into every channel. With no published pricing on Lookgen's side, a brand also cannot model a season in advance; Astria's brand pricing is scoped to usage—pay for what you create. This article makes no claim about which is cheaper. Model a full collection, including campaign and social, before comparing.
 
-### Compounding production value — winner: Astria
+### Reusing casting, references and templates next season — winner: Astria {#compounding-production-value--winner-astria}
 
 In Astria, products, avatars, templates, approvals, and outputs accumulate in a workspace the whole production shares. In Lookgen, the durable output is a catalog full of well-styled looks — genuinely useful, and it does not make next season's campaign easier to produce.
 
@@ -196,7 +196,7 @@ In Astria, products, avatars, templates, approvals, and outputs accumulate in a 
 - External art directors, photographers, or agencies should work inside the workspace.
 - You want to validate the workflow on your own products before committing.
 
-## The bottom line
+## When to choose Astria or Lookgen {#the-bottom-line}
 
 For fashion brands producing a full season, Astria is the stronger choice: it stores the brand's direction rather than restyling per look, and it covers the channels a collection actually needs. Lookgen is a well-focused product with a real specialism, and for a retailer merchandising styled combinations into a PIM it may be the more direct answer to that specific job.
 
@@ -232,7 +232,7 @@ Still narrowing the field? The category map is in [best AI fashion photography p
 
 ## Sources and methodology
 
-This article compares public product information available on August 11, 2026. Key sources include Lookgen's homepage describing its three-step flow, virtual models and brand-only avatars, accessory placement, camera angles, PIM and DAM automation, editorial scenery options, and its published customer testimonials, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for Lookgen in this review.
+This article compares public product information reviewed on December 3, 2026. Key sources include Lookgen's homepage describing its three-step flow, virtual models and brand-only avatars, accessory placement, camera angles, PIM and DAM automation, editorial scenery options, and its published customer testimonials, plus Astria's fashion and ecommerce offering, template gallery, workspace documentation, and video documentation. We did not find public pricing for Lookgen in this review.
 
 Product scope, integrations, and commercial terms can change. Confirm current terms and test representative garments before making a production decision.
 

@@ -72,7 +72,7 @@ A physical packshot establishes what the customer will receive. An AI production
 
 **Upfront disclosure:** this article is published by Astria and recommends Astria for controlled derivative production. It does not recommend replacing every physical capture with generated imagery.
 
-**Reviewed September 1, 2026.** GoPackshot is used as the representative managed studio because its public service description spans logistics, physical fashion capture, retouching, QA, and asset delivery. Its operational claims are vendor-reported.
+**Reviewed December 3, 2026.** GoPackshot is used as the representative managed studio because its public service description spans logistics, physical fashion capture, retouching, QA, and asset delivery. Its services page now also lists AI-assisted content production, including packshot-to-model try-on, so some studios offer both halves of the hybrid. Its operational claims are vendor-reported.
 
 <!-- truncate -->
 
@@ -110,7 +110,7 @@ The dividing line is not “real versus fake.” It is **evidence versus interpr
 
 ## What a managed packshot studio actually buys you
 
-A good packshot studio is an operating system around the camera. GoPackshot’s [public services page](https://gopackshot.com/services) describes product logistics, calibrated packshot photography, model and ghost-mannequin work, flat lays, video and 360 content, retouching, quality control, and delivery into client systems.
+A good packshot studio is an operating system around the camera. GoPackshot’s public services page describes product logistics, calibrated packshot photography, model and ghost-mannequin work, flat lays, video and 360 content, retouching, quality control, and delivery into client systems.
 
 That breadth matters. The difficult parts of ecommerce capture often happen before and after the shutter:
 
@@ -120,7 +120,7 @@ That breadth matters. The difficult parts of ecommerce capture often happen befo
 - filenames, crops, aspect ratios, backgrounds, and channel rules must survive export;
 - rejected images need an owner and a correction path.
 
-GoPackshot publishes figures for color tolerances, peak capacity, studio setups, logistics, and integrations. Those are **vendor-reported claims**. A buyer should verify the exact service level for its category and region rather than treating the website as a contract.
+The same page now lists AI-powered content production and a packshot-to-model service alongside physical capture. If a studio offers both, apply the hybrid rules below inside that one contract: ask which deliverables are captured and which are generated. GoPackshot publishes figures for color tolerances, peak capacity, studio setups, logistics, and integrations. Those are **vendor-reported claims**. A buyer should verify the exact service level for its category and region rather than treating the website as a contract.
 
 The core advantage is accountability for physical truth. The weakness is the cost and delay of creating every possible derivative with people, samples, sets, and repeated post-production.
 
@@ -296,7 +296,7 @@ A seller must follow the current requirements for the exact Amazon category and 
 
 ## Sources and methodology
 
-The managed-studio description uses [GoPackshot’s first-party services page](https://gopackshot.com/services). Platform and marketplace boundaries use Shopify’s [product media guidance](https://help.shopify.com/en/manual/products/product-media) and the repository’s separately sourced Amazon apparel guide. Astria workflow statements describe Astria’s own product and are therefore first-party claims. We do not treat vendor capacity, efficiency, or commercial-outcome claims as independent evidence; buyers should validate them with their own products and written service levels.
+The managed-studio description uses GoPackshot’s first-party services page. Platform and marketplace boundaries use Shopify’s [product media guidance](https://help.shopify.com/en/manual/products/product-media) and the repository’s separately sourced Amazon apparel guide. Astria workflow statements describe Astria’s own product and are therefore first-party claims. We do not treat vendor capacity, efficiency, or commercial-outcome claims as independent evidence; buyers should validate them with their own products and written service levels.
 
 [Explore Astria for fashion and ecommerce](https://www.astria.ai/ecommerce).
 

@@ -1,0 +1,3 @@
+sku,colorway,front,back,detail,on_model,hero,missing_evidence,owner
+EXAMPLE-JACKET,orange,required,source_needed,required,required,required,back_view,REPLACE
+EXAMPLE-SHOE,green,required,source_needed,required,optional,required,rear_and_outsole,REPLACE

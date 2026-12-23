@@ -129,10 +129,6 @@ export default function ArticleEvidence({profile}: Props) {
         {evidence.motion ? (
           <>
             <figure>
-              <img src={evidence.motion.still.src} alt={evidence.motion.still.alt} loading="lazy" />
-              <figcaption>{evidence.motion.still.label}</figcaption>
-            </figure>
-            <figure>
               <video
                 src={evidence.motion.src}
                 poster={evidence.motion.still.src}
@@ -144,6 +140,10 @@ export default function ArticleEvidence({profile}: Props) {
                 <a href={evidence.motion.src}>Watch the generated video</a>
               </video>
               <figcaption>{evidence.motion.label}</figcaption>
+            </figure>
+            <figure>
+              <img src={evidence.motion.still.src} alt={evidence.motion.still.alt} loading="lazy" />
+              <figcaption>{evidence.motion.still.label}</figcaption>
             </figure>
           </>
         ) : evidence.images.map((image) => (

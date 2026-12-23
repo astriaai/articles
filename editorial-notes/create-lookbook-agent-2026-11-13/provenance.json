@@ -1,0 +1,346 @@
+{
+  "workspace": {
+    "environment": "localhost:3000",
+    "id": 106,
+    "title": "Bobo Choses \u2014 Lookbook walkthrough",
+    "authorization": "User explicitly requested a fresh localhost workspace for this article walkthrough."
+  },
+  "sourcePage": "https://bobochoses.com/products/b226ad035-lace-ending-poplin-shirt",
+  "originalCourseReferences": "/Users/burg/git/astria-course/webinar-builder/assets/results/academy-1-1/bobo-20261012/src",
+  "references": [
+    {
+      "product": "Cream shirt",
+      "sourceFiles": [
+        "B226AD035_1.jpg",
+        "B226AD035_2.jpg"
+      ],
+      "dimensions": [
+        [
+          1500,
+          2000
+        ],
+        [
+          2000,
+          2667
+        ]
+      ],
+      "selection": "Clean front/back packshots; lace edge, buttons and cropped hem visible."
+    },
+    {
+      "product": "Red embroidered shirt",
+      "sourceFiles": [
+        "B226AD036_1.jpg",
+        "B226AD036_2.jpg"
+      ],
+      "selection": "Clean front/back packshots; embroidery and bright colour make replacement easy to follow."
+    },
+    {
+      "product": "Wave shirt",
+      "sourceFiles": [
+        "B226AD020_1.jpg",
+        "B226AD020_2.jpg"
+      ],
+      "selection": "Front packshot and fabric-detail close-up (not a back view); distinctive wavy pattern provides a fidelity check."
+    },
+    {
+      "product": "Pleated trousers",
+      "sourcePage": "https://bobochoses.com/products/b226ad072-pleated-twill-wide-leg-pants",
+      "sourceURLsFile": "/private/tmp/bobo-trousers-sources.json",
+      "dimensions": [
+        [
+          2000,
+          3000
+        ],
+        [
+          2000,
+          3000
+        ]
+      ],
+      "selection": "Original-resolution front/back images, avoiding the old 750-pixel course copies."
+    }
+  ],
+  "visualReview": "Original shirt gallery and all eight collection images reviewed in contact sheets on 2026-11-13. Cream/red shirt and trousers have front/back; wave-shirt second image is a detail, renamed accordingly. No source upscaling.",
+  "generations": [
+    {
+      "id": 47679938,
+      "tool": "generate_images",
+      "model": "muse-image",
+      "workspace": 106,
+      "resolution": null,
+      "args": {
+        "text": "Single complete pair of wide-leg pleated trousers, laid out flat as a flat lay, smooth, with no creases or folds from being worn, construction, proportions, material, color and branding preserved, no person, no other item, no hanger, plain light grey background",
+        "input_image": "https://bobochoses.com/cdn/shop/files/B226AD035_8_30395837-ef4e-4817-9c12-efbc1d7192d6.jpg?v=1794389864",
+        "model": "muse-image",
+        "num_images": "1",
+        "aspect_ratio": "3:4"
+      }
+    },
+    {
+      "id": 47679937,
+      "tool": "generate_images",
+      "model": "muse-image",
+      "workspace": 106,
+      "resolution": null,
+      "args": {
+        "text": "Single pair of shoes, side by side at a 45 degree front angle, smooth and undeformed, construction, proportions, material, color and branding preserved, no person, no other item, no legs or socks, plain light grey background",
+        "input_image": "https://bobochoses.com/cdn/shop/files/B226AD035_8_30395837-ef4e-4817-9c12-efbc1d7192d6.jpg?v=1794389864",
+        "model": "muse-image",
+        "num_images": "1",
+        "aspect_ratio": "1:1"
+      }
+    },
+    {
+      "id": 47679941,
+      "tool": "generate_lookbook_images",
+      "model": null,
+      "workspace": 106,
+      "resolution": "2K",
+      "args": {
+        "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000002:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, long enough to cover the top of the shoes, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing straight, arms relaxed at her sides, feet slightly apart; looking at the camera with a calm neutral expression, lips closed; wide full-length shot, the whole figure small in the frame with empty space above the head and below the shoes; soft even front light; The entire background is one single flat uniform #e6e6e4 color field from the top edge of the frame to the bottom edge, like an infinity cove lit perfectly evenly; the color behind the head is exactly the same tone as the color around the feet, the feet standing on that same color with only a faint soft contact shadow. Absolutely no horizontal line, no floor edge, no wall-to-floor transition, no paper roll, no horizon, no gradient band and no change of tone anywhere behind or around the figure. --background_color #e6e6e4 --inpaint_preset strong",
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": "1",
+        "background_color": "#e6e6e4",
+        "inpaint_preset": "strong",
+        "skill_name": "create-lookbook"
+      }
+    },
+    {
+      "id": 47679940,
+      "tool": "generate_lookbook_images",
+      "model": null,
+      "workspace": 106,
+      "resolution": "2K",
+      "args": {
+        "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000002:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, long enough to cover the top of the shoes, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing in profile, her right side toward the camera, her right hand on the left of the picture, relaxed at her side; looking ahead with a calm neutral expression, lips closed; wide full-length shot, the whole figure small in the frame with empty space above the head and below the shoes; soft even front light; The entire background is one single flat uniform #e6e6e4 color field from the top edge of the frame to the bottom edge, like an infinity cove lit perfectly evenly; the color behind the head is exactly the same tone as the color around the feet, the feet standing on that same color with only a faint soft contact shadow. Absolutely no horizontal line, no floor edge, no wall-to-floor transition, no paper roll, no horizon, no gradient band and no change of tone anywhere behind or around the figure. --background_color #e6e6e4 --inpaint_preset strong",
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": "1",
+        "background_color": "#e6e6e4",
+        "inpaint_preset": "strong",
+        "skill_name": "create-lookbook"
+      }
+    },
+    {
+      "id": 47679939,
+      "tool": "generate_lookbook_images",
+      "model": null,
+      "workspace": 106,
+      "resolution": "2K",
+      "args": {
+        "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000002:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image; standing with her back to the camera, head turned toward the left of the picture, her right hand in her trouser pocket, on the left of the picture; medium shot from above the head to mid-thigh; soft even light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong --view back",
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "num_images": "1",
+        "background_color": "#e6e6e4",
+        "inpaint_preset": "strong",
+        "skill_name": "create-lookbook"
+      }
+    }
+  ],
+  "status": "Capture in progress; outputs and narration not yet approved for publication.",
+  "firstLookbookReview": "Front, side and back reviewed at full resolution, 1792\u00d72400. Cream shirt collar/hem, burgundy pleats and tan shoe shape are usable at article size; selected for walkthrough. Original course footwear intentionally supplied instead of the extracted black shoe pair.",
+  "collection_generations": [
+    {
+      "id": 47679945,
+      "workspace_id": 106,
+      "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000002:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image; standing with her back to the camera, head turned toward the left of the picture, her right hand in her trouser pocket, on the left of the picture; medium shot from above the head to mid-thigh; soft even light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong --view back",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/ltjw3vlitw36myo72iinzfb9dhb2"
+      ],
+      "trained_at": "2026-11-13T20:38:06.656Z",
+      "user_error": null
+    },
+    {
+      "id": 47679946,
+      "workspace_id": 106,
+      "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, long enough to cover the top of the shoes, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing straight, arms relaxed at her sides, feet slightly apart; looking at the camera with a calm neutral expression, lips closed; wide full-length shot, the whole figure small in the frame with empty space above the head and below the shoes; soft even front light; The entire background is one single flat uniform #e6e6e4 color field from the top edge of the frame to the bottom edge, like an infinity cove lit perfectly evenly; the color behind the head is exactly the same tone as the color around the feet, the feet standing on that same color with only a faint soft contact shadow. Absolutely no horizontal line, no floor edge, no wall-to-floor transition, no paper roll, no horizon, no gradient band and no change of tone anywhere behind or around the figure. --background_color #e6e6e4 --inpaint_preset strong",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/g62htrhihr9kedy7imw3crmpygyv"
+      ],
+      "trained_at": "2026-11-13T20:37:48.374Z",
+      "user_error": null
+    },
+    {
+      "id": 47679947,
+      "workspace_id": 106,
+      "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000002:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, long enough to cover the top of the shoes, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing in profile, her right side toward the camera, her right hand on the left of the picture, relaxed at her side; looking ahead with a calm neutral expression, lips closed; wide full-length shot, the whole figure small in the frame with empty space above the head and below the shoes; soft even front light; The entire background is one single flat uniform #e6e6e4 color field from the top edge of the frame to the bottom edge, like an infinity cove lit perfectly evenly; the color behind the head is exactly the same tone as the color around the feet, the feet standing on that same color with only a faint soft contact shadow. Absolutely no horizontal line, no floor edge, no wall-to-floor transition, no paper roll, no horizon, no gradient band and no change of tone anywhere behind or around the figure. --background_color #e6e6e4 --inpaint_preset strong",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/d0z35ws59xfmvb15xahw7ggvth85"
+      ],
+      "trained_at": "2026-11-13T20:37:55.017Z",
+      "user_error": null
+    },
+    {
+      "id": 47679948,
+      "workspace_id": 106,
+      "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000002:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, long enough to cover the top of the shoes, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing straight, arms relaxed at her sides, feet slightly apart; looking at the camera with a calm neutral expression, lips closed; wide full-length shot, the whole figure small in the frame with empty space above the head and below the shoes; soft even front light; The entire background is one single flat uniform #e6e6e4 color field from the top edge of the frame to the bottom edge, like an infinity cove lit perfectly evenly; the color behind the head is exactly the same tone as the color around the feet, the feet standing on that same color with only a faint soft contact shadow. Absolutely no horizontal line, no floor edge, no wall-to-floor transition, no paper roll, no horizon, no gradient band and no change of tone anywhere behind or around the figure. --background_color #e6e6e4 --inpaint_preset strong",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/yzbs7in864fp2iabfx6ea73yas7i"
+      ],
+      "trained_at": "2026-11-13T20:37:51.083Z",
+      "user_error": null
+    },
+    {
+      "id": 47679949,
+      "workspace_id": 106,
+      "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, long enough to cover the top of the shoes, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing in profile, her right side toward the camera, her right hand on the left of the picture, relaxed at her side; looking ahead with a calm neutral expression, lips closed; wide full-length shot, the whole figure small in the frame with empty space above the head and below the shoes; soft even front light; The entire background is one single flat uniform #e6e6e4 color field from the top edge of the frame to the bottom edge, like an infinity cove lit perfectly evenly; the color behind the head is exactly the same tone as the color around the feet, the feet standing on that same color with only a faint soft contact shadow. Absolutely no horizontal line, no floor edge, no wall-to-floor transition, no paper roll, no horizon, no gradient band and no change of tone anywhere behind or around the figure. --background_color #e6e6e4 --inpaint_preset strong",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/1cannx4po23ujwtuy8b0k53qg3wx"
+      ],
+      "trained_at": "2026-11-13T20:37:54.956Z",
+      "user_error": null
+    },
+    {
+      "id": 47679950,
+      "workspace_id": 106,
+      "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image; standing with her back to the camera, head turned toward the left of the picture, her right hand in her trouser pocket, on the left of the picture; medium shot from above the head to mid-thigh; soft even light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong --view back",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/w5s68pw8xdp7vlw8tl3d1jzm7wkk"
+      ],
+      "trained_at": "2026-11-13T20:38:13.019Z",
+      "user_error": null
+    },
+    {
+      "id": 47679951,
+      "workspace_id": 106,
+      "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000008:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, long enough to cover the top of the shoes, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing straight, arms relaxed at her sides, feet slightly apart; looking at the camera with a calm neutral expression, lips closed; wide full-length shot, the whole figure small in the frame with empty space above the head and below the shoes; soft even front light; The entire background is one single flat uniform #e6e6e4 color field from the top edge of the frame to the bottom edge, like an infinity cove lit perfectly evenly; the color behind the head is exactly the same tone as the color around the feet, the feet standing on that same color with only a faint soft contact shadow. Absolutely no horizontal line, no floor edge, no wall-to-floor transition, no paper roll, no horizon, no gradient band and no change of tone anywhere behind or around the figure. --background_color #e6e6e4 --inpaint_preset strong",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/wqmt6i5jpx8rxm1sg83xw0uwkfys"
+      ],
+      "trained_at": "2026-11-13T20:38:22.227Z",
+      "user_error": null
+    },
+    {
+      "id": 47679952,
+      "workspace_id": 106,
+      "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000008:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image; standing with her back to the camera, head turned toward the left of the picture, her right hand in her trouser pocket, on the left of the picture; medium shot from above the head to mid-thigh; soft even light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong --view back",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/yunzybgszcno1rvzdnz5tydhpmvh"
+      ],
+      "trained_at": "2026-11-13T20:38:21.996Z",
+      "user_error": null
+    },
+    {
+      "id": 47679953,
+      "workspace_id": 106,
+      "text": "<faceid:1000000001:1> woman, long wavy hair with a center part worn loose past the shoulders, wearing <faceid:1000000008:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, long enough to cover the top of the shoes, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing in profile, her right side toward the camera, her right hand on the left of the picture, relaxed at her side; looking ahead with a calm neutral expression, lips closed; wide full-length shot, the whole figure small in the frame with empty space above the head and below the shoes; soft even front light; The entire background is one single flat uniform #e6e6e4 color field from the top edge of the frame to the bottom edge, like an infinity cove lit perfectly evenly; the color behind the head is exactly the same tone as the color around the feet, the feet standing on that same color with only a faint soft contact shadow. Absolutely no horizontal line, no floor edge, no wall-to-floor transition, no paper roll, no horizon, no gradient band and no change of tone anywhere behind or around the figure. --background_color #e6e6e4 --inpaint_preset strong",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/cmkyktvrmq0hmmh0j93nuz0w78dz"
+      ],
+      "trained_at": "2026-11-13T20:38:23.508Z",
+      "user_error": null
+    },
+    {
+      "id": 47679954,
+      "workspace_id": 106,
+      "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing straight, arms relaxed at her sides, feet slightly apart; looking at the camera with a calm neutral expression, lips closed; medium shot from above the head to mid-thigh; soft even front light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong",
+      "resolution": "2K",
+      "aspect_ratio": "3:4",
+      "images": [
+        "https://md.astria.ai/y70cwdqy45o1q4u6rhy052usg2kk"
+      ],
+      "trained_at": "2026-11-13T20:42:14.189Z",
+      "user_error": null
+    }
+  ],
+  "review": {
+    "collection": "All nine results inspected as contact sheet. Three front views selected for public collection gallery; alternate Auburn, Brunette, Auburn. Same tan footwear and burgundy trousers. Wave source has front and detail only; generated back is inferred and not featured as a product-fidelity example.",
+    "revision": "Closer head-to-mid-thigh crop requested for red front; no changes requested to other eight shots.",
+    "model_authorization": "User explicitly approved both public Bobo Choses model photos in this chat. Saved only in the dedicated tutorial workspace."
+  },
+  "selected_revision": {
+    "id": 47679957,
+    "workspace_id": 106,
+    "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, a short boxy cropped fit with its straight hem sitting at the natural waist and the long sleeves extending clearly below the body hem, not tucked in, hanging straight and flat over the waistband, lying smooth with no bunching, blousing or folding at the waist, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image; standing straight, arms relaxed at her sides; looking at the camera with a calm neutral expression, lips closed; tight medium shot from just above the head to mid-thigh, the frame filled with the model and the shirt, very little space above her head, feet and lower legs outside the frame; soft even front light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong",
+    "resolution": "2K",
+    "aspect_ratio": "3:4",
+    "images": [
+      "https://md.astria.ai/51ybntvpvpjmrg7tvxihojal5rwf"
+    ],
+    "trained_at": "2026-11-13T20:48:52.440Z",
+    "review": "Visually inspected against original red product photo: closer framing, short straight untucked hem, long sleeves, red color and floral embroidery retained. Selected after intermediate crop/hem retries; those weaker iterations remain internal only."
+  },
+  "revision_runs": [
+    {
+      "prompt_id": 47679954,
+      "model": "Nano Banana 2.1",
+      "workspace": 106,
+      "arguments": {
+        "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image, and <faceid:1000000004:1> shoes reproduced exactly as in its reference image; standing straight, arms relaxed at her sides, feet slightly apart; looking at the camera with a calm neutral expression, lips closed; medium shot from above the head to mid-thigh; soft even front light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong",
+        "num_images": "1",
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "inpaint_preset": "strong",
+        "skill_name": "create-lookbook"
+      },
+      "selection": false
+    },
+    {
+      "prompt_id": 47679955,
+      "model": "Nano Banana 2.1",
+      "workspace": 106,
+      "arguments": {
+        "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, not tucked in, hanging loose over the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image; standing straight, arms relaxed at her sides; looking at the camera with a calm neutral expression, lips closed; tight medium shot from just above the head to mid-thigh, the frame filled with the model and the shirt, very little space above her head, feet and lower legs outside the frame; soft even front light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong",
+        "num_images": "1",
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "inpaint_preset": "strong",
+        "skill_name": "create-lookbook"
+      },
+      "selection": false
+    },
+    {
+      "prompt_id": 47679956,
+      "model": "Nano Banana 2.1",
+      "workspace": 106,
+      "arguments": {
+        "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, not tucked in, hanging straight and flat down over the waistband, lying smooth with no bunching, blousing or folding at the waist, its hem covering the waistband, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image; standing straight, arms relaxed at her sides; looking at the camera with a calm neutral expression, lips closed; tight medium shot from just above the head to mid-thigh, the frame filled with the model and the shirt, very little space above her head, feet and lower legs outside the frame; soft even front light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong",
+        "num_images": "1",
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "inpaint_preset": "strong",
+        "skill_name": "create-lookbook"
+      },
+      "selection": false
+    },
+    {
+      "prompt_id": 47679957,
+      "model": "Nano Banana 2.1",
+      "workspace": 106,
+      "arguments": {
+        "text": "<faceid:1000000007:1> woman, long straight hair worn loose past the shoulders, wearing <faceid:1000000006:1> shirt reproduced exactly as in its reference image, a short boxy cropped fit with its straight hem sitting at the natural waist and the long sleeves extending clearly below the body hem, not tucked in, hanging straight and flat over the waistband, lying smooth with no bunching, blousing or folding at the waist, hide the label, and <faceid:1000000005:1> trousers reproduced exactly as in its reference image; standing straight, arms relaxed at her sides; looking at the camera with a calm neutral expression, lips closed; tight medium shot from just above the head to mid-thigh, the frame filled with the model and the shirt, very little space above her head, feet and lower legs outside the frame; soft even front light; seamless #e6e6e4 backdrop, no seam, no backdrop roll, no horizon. --background_color #e6e6e4 --inpaint_preset strong",
+        "num_images": "1",
+        "aspect_ratio": "3:4",
+        "resolution": "2K",
+        "inpaint_preset": "strong",
+        "skill_name": "create-lookbook"
+      },
+      "selection": true
+    }
+  ],
+  "revision_review": {
+    "47679954": "Crop remained full-length; excluded.",
+    "47679955": "Crop improved but hem appeared tucked; excluded.",
+    "47679956": "Hem untucked but shirt body too long; excluded.",
+    "47679957": "Selected: short boxy body and long sleeves match the packshot; close crop shows embroidery."
+  }
+}

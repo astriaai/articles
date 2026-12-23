@@ -20,10 +20,6 @@ keywords:
   - Nano Banana text correction
 ---
 
-**Astria’s Mockup Lab applies an artwork file to a surface in an image.** Generate the photograph with a plain product surface, open the finished image in the lightbox, then select **Mockup**. Upload your print, select the object, and adjust its scale, position, wrapping and finish before saving or downloading.
-
-For an apparel brand, that can mean placing a shirt graphic and its small caption on an on-model photograph. For a home-textile brand, it can mean applying the approved fabric repeat to a duvet cover and matching pillowcase while keeping the sheet plain. Those are the two lead examples below; packaging, a cup and a throw follow as secondary applications.
-
 <!-- truncate -->
 
 <figure className="benchmark-card--source" style={{margin: '1.5rem 0'}}>
@@ -33,6 +29,10 @@ For an apparel brand, that can mean placing a shirt graphic and its small captio
   </video>
   <figcaption>2 minutes · English captions included. <a href="https://www.astria.ai/academy/watch/mockup-lab-explainer/">Watch in Astria Academy</a>.</figcaption>
 </figure>
+
+**Astria’s Mockup Lab applies an artwork file to a surface in an image.** Generate the photograph with a plain product surface, open the finished image in the lightbox, then select **Mockup**. Upload your print, select the object, and adjust its scale, position, wrapping and finish before saving or downloading.
+
+For an apparel brand, that can mean placing a shirt graphic and its small caption on an on-model photograph. For a home-textile brand, it can mean applying the approved fabric repeat to a duvet cover and matching pillowcase while keeping the sheet plain. Those are the two lead examples below; packaging, a cup and a throw follow as secondary applications.
 
 ## Start with a shirt print and a bedding collection
 

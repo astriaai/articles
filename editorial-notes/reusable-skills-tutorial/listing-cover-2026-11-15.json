@@ -1,0 +1,20 @@
+{
+  "base_release": "reusable-skill-he-20261115",
+  "card_pages": [
+    "index.html",
+    "tags/guides/index.html"
+  ],
+  "runtime_reference_updates": 41,
+  "new_runtime": "assets/js/runtime~main.18be136d.js",
+  "new_chunk": "assets/js/0c3a1104.0454c634.js",
+  "scope": "Refresh reusable-skill listing card HTML/data and its existing webpack module; all other HTML content preserved.",
+  "release": "reusable-skill-card-cover-20261115",
+  "status": "active",
+  "validation": [
+    "HTML card and embedded listing data verified on main and Guides listing",
+    "Compiled module export and JavaScript syntax checks passed",
+    "Live browser verified loaded cover after hydration, naturalWidth 1860",
+    "All other HTML content preserved; immutable runtime references updated"
+  ],
+  "cause": "Prior scoped article releases published the article body and cover but preserved listing HTML and the old truncated article module without the image frontmatter."
+}

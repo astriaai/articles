@@ -1,0 +1,79 @@
+# Astria vs Higgsfield vs Magnific, December 23, 2026
+
+[Article](../blog/astria-vs-higgsfield-magnific.md). Competitor URLs are in the [source register](competitor-link-sources.json).
+
+## Claims changed or left out
+
+- **Vendor motives.** The brief said Higgsfield counts on subscribers using under half their credits, slows them on purpose and uses "shady" pricing. No source supports intent. The page states the published limits instead: Unlimited covers manual use on the website, runs in the standard queue, excludes MCP, CLI, Canvas and Supercomputer, and doesn't allow automated use. Unused credits don't roll over.
+- **Different MCP rates.** Higgsfield's help center lists standard credit rates for web and MCP. The difference is that Unlimited doesn't carry over.
+- **Instagram.** Higgsfield publishes and schedules through Supercomputer, so this isn't an exclusive.
+- **Claude and ChatGPT.** Both competitors connect to them. The page claims only that the agent is Astria's main way to work.
+- **Screen sharing.** Not in the product. The page says "follow a teammate's view", which is.
+- **Black Friday Skill.** No public Skill has that name. Motion Design is described as sale and launch teasers.
+- **Agent model picker.** Staff only (`agentModelCatalog.ts`), so the page doesn't offer a choice of Claude or GPT inside the agent.
+- **SKU.** WooCommerce and Magento match by SKU. Shopify uses the saved product link.
+- **Magnific credit expiry.** Its pricing page says one year; an internal note quotes its help docs saying monthly credits expire at refresh. Omitted.
+
+## Own tools (section 5, widened at Alon's request)
+
+Checked in the app code on December 23, 2026. All are open to regular users. Pose Studio and Garment Studio are public Skills.
+
+- **Background** recolors the backdrop toward a chosen hex value. The result keeps its light falloff, so the page doesn't promise an exact color. Remove background is separate.
+- **Subject spacing** adds space above and below the subject on a finished image, without generating it again. It treats the values as minimums and never removes space, so a shot already looser than the target stays loose. Alon chose the tile text, "Post-processing to maintain consistent subject spacing for catalogs".
+- **Reference sheets** merge up to six related references. For video this happens only when the references exceed the model's image limit. The benefit is that every reference reaches the model; no test shows better likeness, so the page doesn't claim it. Alon took this tile off the page for now on December 23, 2026. The image file stays in the repo.
+- **Pose Studio** sizes run from Petite to 8XL. **Garment Studio** draws editable flats.
+- **Barcode scanner** (section 4) names the item with the scanned code.
+
+The page doesn't say competitors lack these tools. That wasn't checked.
+
+## Not verified
+
+Magnific's API, AI docs, fair-use and support pages refused automated fetches. The Magnific column uses its pricing page and developer docs. "None in its public docs" means none in those pages. The 1K limit comes from the Relax list on its pricing page.
+
+## Recheck
+
+- Astria sells an optional subscription alongside pay as you go. Alon confirmed on December 23, 2026 that it is on sale, and the Payment row says so. "No subscription needed" stays true because the plan is optional.
+- Competitor plans, Unlimited terms, and store and Instagram connectors.
+
+## Media
+
+Silent loops in `static/video/higgsfield-magnific`, posters in `static/img/higgsfield-magnific`. One new still, for subject spacing.
+
+| File | Source |
+| --- | --- |
+| agent, bulk | `create-lookbook-agent/01-start-lookbook-20261119.mp4` and `03-edit-run-table-20261119.mp4`, sped up 1.5x and 2x |
+| board | astria-course capture `workspaces/05-board.mp4`, cropped to hide the balance |
+| creator | Dinner in Ten, Muse Video 2, workspace 896 ([script and references](muse-ugc-and-plaza-scripts-2026-12-21.md)) |
+| avatar | Avatar Skill preview, prompts 45142839, 45143088, 45143247 |
+| motion-design | Motion Design Skill preview, prompt 47362692 (GAV garment references) |
+| campaign-film | Day in a Life Skill preview, prompt 47585081, cropped to 9:16 |
+| making-of | Making Of Skill preview, prompt 47730689 |
+| in-the-bag | In the Bag Skill preview, prompt 47667822 |
+| barcode | `barcode-scanner-lookbook/scan-to-campaign.mp4`, 18.6 to 31 s, cropped, sped up 1.6x |
+| background-before, background-after | Prompt 47760786, workspace 896: source layer and final image. A face pass ran too |
+| spacing-before, spacing-after | Workspace 896, Nano Banana 3, 2K. Before: prompt 48125356, about 8% above and 6% below. After: 48125434, the app's Apply spacing tool at 17.9% and 12.1% on that image. References 5279019, 6101064, 6101066, 5929780. Unused tries: 48125378, 48125405, 48125419 |
+| reference-sheet | References 5279019, 6101064 and 5929780, laid out with the app's own rules (`reference_collage.rb`). Not taken from a video run |
+| pose-mannequin, pose-result | Pose Studio Skill preview, prompt 47897819 |
+
+The product films use person and garment references. Avatar creates a new face from text by design. Lynx, Inpaint Faces, Garment Studio, Shopify and Instagram images are reused from their own guides. The cover crops `create-lookbook-agent/collection-results.webp`.
+
+## Table wording set by Alon (December 23, 2026)
+
+Alon chose these cells after publication. They differ from what the research found, so check them first if a vendor disputes the page:
+
+- Where you start, Higgsfield: "Confusing separate apps, disparate experience". This is opinion. Research found separate studios and apps, plus an agent.
+- Instagram, Higgsfield: "?". Research found posting and scheduling through its agent.
+- Fixing details, Higgsfield and Magnific: "No", next to Astria's "Proprietary models and workflows". Research found that Higgsfield has its own models and its catalog guide says to check logos and prints by hand. Magnific can retouch a masked area.
+- Section 5 heading: "Proprietary models". The section also covers tools and studios that aren't models.
+
+The import line says SKUs and product IDs are preserved. Checked in the app code: the Shopify, WooCommerce and Magento imports each save the store's product ID and every selected variant's SKU with the reference.
+
+Alon replaced "When to choose the others" with "What should I choose?", which recommends Astria for fashion and ecommerce. The page no longer says when Higgsfield or Magnific is the better choice.
+
+The table was then cut to a word or two per cell at Alon's request, so the quotes above are the longer versions. "Files, feeds" stands for CSV, JSON, product feeds or a PIM. "Fixing details" became "Fashion fixes", because Magnific's masked retouching is a general tool.
+
+Alon also set these cells:
+
+- Built for: "Businesses" for Astria and "Consumers (B2C)" for both others. Research found Higgsfield sells per-seat team workspaces and an Enterprise plan.
+- Stores and Instagram, Magnific: "No". Research found neither in Magnific's public docs, which doesn't prove they don't exist.
+- Section 1, the line on Higgsfield and Magnific: Alon asked for "use an app, write prompts by hand, start over each time". The page says "usually", because research found Higgsfield has an agent, Magnific has an assistant, and both connect to Claude and ChatGPT.

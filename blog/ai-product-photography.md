@@ -293,6 +293,14 @@ Astria's public ecommerce workflow starts with a creative template and product p
 
 The practical starting point is a small proof using your own products. Choose one easy SKU and one difficult SKU, define the invariants, run one approved treatment across both, and measure product accuracy, review time, rejects, and cost per approved output. Browse the public [brand lookbooks gallery](https://www.astria.ai/gallery/workspaces) for finished directions, then judge the workflow on your own reference set.
 
+## Move from a pilot to a catalog batch
+
+**Workflow update October 11, 2026.** Define required slots by SKU, colorway, and shot before scaling. A batch is complete when approved files cover those slots, not when the generator returns a large image count. Keep factual product views tied to actual source evidence.
+
+Use [bulk PDP image production](./bulk-pdp-images-with-ai.md) for category treatments, coverage, filenames, and gallery review. Use [PDP image agents](./automating-pdp-images-with-agents.md) for input validation, status tracking, safe retries, and export records. Start with reference preparation if intake quality is the limiting factor.
+
+For category-specific production, see shoe photography, beauty launch assets, and supplement packaging workflows. Evaluate the pilot with the CMO scorecard before expanding the assortment.
+
 ## Frequently asked questions
 
 ### What is AI product photography?

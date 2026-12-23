@@ -1,0 +1,214 @@
+[
+  {
+    "slug": "sport-shirt-2",
+    "reference": {
+      "id": 3997192,
+      "title": "SKATEBOARDING_VINTAGE_INSPIRED_CREWNECK_SWEATSHIRT_Blue_KD1165_01_laydown",
+      "name": "shirt",
+      "cube_label": "Top",
+      "filter_names": [
+        "shirt",
+        "dress",
+        "sweater",
+        "t-shirt",
+        "hoodie",
+        "tank top",
+        "bra",
+        "swimsuit",
+        "tshirt",
+        "tanktop",
+        "outfit",
+        "clothing",
+        "swimming suit",
+        "bathing suit",
+        "blouse",
+        "vest",
+        "sweatshirt",
+        "sweatshirt",
+        "suit",
+        "uniform",
+        "costume",
+        "robe",
+        "kimono",
+        "tunic",
+        "gown",
+        "overalls",
+        "coveralls",
+        "jumpsuit",
+        "romper",
+        "onesie",
+        "pajamas",
+        "nightgown",
+        "nightshirt",
+        "nightwear",
+        "nightie",
+        "bikini"
+      ],
+      "orig_images": [
+        "https://mp.astria.ai/x9hypq2c6ah182qim4ivuk3veb11",
+        "https://mp.astria.ai/8abfhkvpslmd32xas4doxpo83is1"
+      ],
+      "orig_image_display_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/x9hypq2c6ah182qim4ivuk3veb11",
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/8abfhkvpslmd32xas4doxpo83is1"
+      ],
+      "orig_image_thumbnail_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/x9hypq2c6ah182qim4ivuk3veb11",
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/8abfhkvpslmd32xas4doxpo83is1"
+      ]
+    },
+    "prompts": [
+      {
+        "id": 35958162,
+        "url": "https://mp.astria.ai/jeuumluji6ey8nkp03teqxrwk6j2",
+        "text": "A stylish medium shot photograph of <faceid:3998662:1.0> man wearing the <faceid:3997192:1.0> shirt . His body is slightly turned, but his head is turned to look elegantly off-camera to the side. Thoughtful, high-fashion pose. Minimalist studio background, seamless off-white #F5F5F5. Soft studio lighting.",
+        "model": 4180298,
+        "resolution": "2K"
+      },
+      {
+        "id": 36067347,
+        "url": "https://mp.astria.ai/4se7zd0p34binonx1nh4dcj2trcx",
+        "text": "A medium shot of the <faceid:3998662:1.0> man sitting on the rows of blue plastic stadium seats, similar to the setting in image_2.png. He leans back slightly, looking directly at the camera with a cool, serious expression. He wears the <faceid:3997192:1.0> shirt, <faceid:3995031:1.0> pants, and <faceid:3993937:1.0> shoes. The background shows rows of blue seats stretching out under a soft, natural overcast sky. The colors are rich and clear.",
+        "model": 4180298,
+        "resolution": "2K"
+      },
+      {
+        "id": 35958003,
+        "url": "https://mp.astria.ai/0yeyambdqeq0le0zksknze4lqsl1",
+        "text": "A close-up detail photograph focusing on the collar and shoulder area of the shirt <faceid:3997192:1.0> worn by the man <faceid:3998662:1.0>. Sharp focus on the stitching and fabric texture. Seamless off-white studio background #F5F5F5. Soft, directional lighting to reveal material quality.",
+        "model": 4180298,
+        "resolution": "2K"
+      }
+    ]
+  },
+  {
+    "slug": "sport-jacket",
+    "reference": {
+      "id": 3994813,
+      "title": "adidas_by_Stella_McCartney_Liner_Jacket_Brown_KC2017_HM5 copy",
+      "name": "jacket",
+      "cube_label": "Jacket",
+      "filter_names": [
+        "coat",
+        "parka",
+        "jacket",
+        "buttoned shirt",
+        "pullover"
+      ],
+      "orig_images": [
+        "https://mp.astria.ai/db1hg42p6riwbxmi3jdaav6id3wl",
+        "https://mp.astria.ai/03mh2qk49heaz8bygejpbdwlki40"
+      ],
+      "orig_image_display_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/db1hg42p6riwbxmi3jdaav6id3wl",
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/03mh2qk49heaz8bygejpbdwlki40"
+      ],
+      "orig_image_thumbnail_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/db1hg42p6riwbxmi3jdaav6id3wl",
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/03mh2qk49heaz8bygejpbdwlki40"
+      ]
+    },
+    "prompts": [
+      {
+        "id": 35961852,
+        "url": "https://mp.astria.ai/yd58wu7l7jodmfhhzu7cyafw0j18",
+        "text": "A medium shot from a 45-degree angle of a woman <faceid:3994656:1.0>. She is wearing the hat <faceid:3999229:1.0> tilted slightly, paired with the jacket <faceid:3994813:1.0> and shirt <faceid:3999227:1.0>. The top of the pants <faceid:3999226:1.0> is visible. Seamless off-white studio background #F5F5F5. Soft studio lighting.",
+        "model": 4180298,
+        "resolution": "2K"
+      },
+      {
+        "id": 35961858,
+        "url": "https://mp.astria.ai/wrjrecw6rihtqqp8o0h77qh2sopv",
+        "text": "A detailed close-up shot focusing on the collar, zipper, and shoulder fabric of the jacket <faceid:3994813:1.0> worn by the woman <faceid:3994656:1.0>. Highlighting material quality. Blurred off-white studio background #F5F5F5. Soft studio lighting.",
+        "model": 4180298,
+        "resolution": "2K"
+      },
+      {
+        "id": 36065707,
+        "url": "https://mp.astria.ai/dbvhvsrg2up4nx8jlpx4q6gui0bs",
+        "text": "A full body high-fashion photograph of the <faceid:3994656:1.0> woman standing in an open green field, facing the camera. She stands with her weight shifted to one leg and her arm crossed lightly over her chest. She has a calm, confident expression with a direct gaze . She wears the <faceid:3994813:1.0> jacket , <faceid:3999227:1.0> shirt , <faceid:3999226:1.0> pants , and <faceid:3994822:1.0> shoes . the overcast daylight is soft and diffused.",
+        "model": 4180298,
+        "resolution": "2K"
+      }
+    ]
+  },
+  {
+    "slug": "sport-jumper",
+    "reference": {
+      "id": 3994764,
+      "title": "100295294_001_b copy",
+      "name": "romper",
+      "cube_label": "Top",
+      "filter_names": [
+        "shirt",
+        "dress",
+        "sweater",
+        "t-shirt",
+        "hoodie",
+        "tank top",
+        "bra",
+        "swimsuit",
+        "tshirt",
+        "tanktop",
+        "outfit",
+        "clothing",
+        "swimming suit",
+        "bathing suit",
+        "blouse",
+        "vest",
+        "sweatshirt",
+        "sweatshirt",
+        "suit",
+        "uniform",
+        "costume",
+        "robe",
+        "kimono",
+        "tunic",
+        "gown",
+        "overalls",
+        "coveralls",
+        "jumpsuit",
+        "romper",
+        "onesie",
+        "pajamas",
+        "nightgown",
+        "nightshirt",
+        "nightwear",
+        "nightie",
+        "bikini"
+      ],
+      "orig_images": [
+        "https://mp.astria.ai/lgpshbzeskki3950u2xsgcjctfpo"
+      ],
+      "orig_image_display_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/lgpshbzeskki3950u2xsgcjctfpo"
+      ],
+      "orig_image_thumbnail_urls": [
+        "https://mp.astria.ai/cdn-cgi/image/width=640,fit=scale-down,format=auto,quality=82,metadata=none,onerror=redirect/lgpshbzeskki3950u2xsgcjctfpo"
+      ]
+    },
+    "prompts": [
+      {
+        "id": 36070415,
+        "url": "https://mp.astria.ai/rlae07m6olqb56icl3bgopjmr94l",
+        "text": "A full body photograph of the <faceid:3994656:1.0> model sitting poised on a light-colored stone ledge. She is looking forward with a calm expression. She wears the <faceid:3994764:1.0> romper and <faceid:3994813:1.0> jacket draped over her shoulders. Her hands rest gently on her lap. On her feet, she wears the <faceid:3994822:1.0> shoes . The background is composed of modern neutral-colored stone architecture and some dry bushes. The lighting is soft, even natural daylight.",
+        "model": 4180298,
+        "resolution": "2K"
+      },
+      {
+        "id": 35925410,
+        "url": "https://mp.astria.ai/mdlj1e6lr4xs7aut55xc30o7v58b",
+        "text": "Full body shot of a <faceid:3994656:1.0> woman wearing a <faceid:3994764:1.0> romper and <faceid:3994822:1.0> shoes. She stands straight, arms relaxed by her side, looking at the camera. Minimalist studio background, seamless off-white #F5F5F5. Soft studio lighting.",
+        "model": 4180298,
+        "resolution": "2K"
+      },
+      {
+        "id": 35925668,
+        "url": "https://mp.astria.ai/n9ehnhafwkl7e0c4n3qky0gfhdfx",
+        "text": "Medium shot of a <faceid:3994656:1.0> woman wearing a <faceid:3994764:1.0> romper. She stands facing the camera squarely, both hands confidently placed on her hips, highlighting the waistline structure. Minimalist studio background, seamless off-white #F5F5F5. Soft studio lighting.",
+        "model": 4180298,
+        "resolution": "2K"
+      }
+    ]
+  }
+]

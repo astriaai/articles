@@ -1,0 +1,4 @@
+sku,colorway,shot,reference_file,reference_id,placement,aspect_ratio,resolution,status
+EXAMPLE-JACKET,orange,front,references/jacket-front.jpg,REPLACE,PDP,3:4,4K,needs_reference
+EXAMPLE-JACKET,orange,hero,references/jacket-front.jpg,REPLACE,campaign,16:9,4K,needs_reference
+EXAMPLE-SHOE,green,three-quarter,references/shoe-pair.jpg,REPLACE,PDP,4:5,4K,needs_reference

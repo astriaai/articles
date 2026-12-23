@@ -210,6 +210,12 @@ The cost that does not go away is the creative direction. It should not; it is t
 
 The full production picture, including catalog work, is in the [AI fashion photoshoot guide](./ai-fashion-photoshoot-guide.md), and the process-level walkthrough is in [how to create a lookbook](./how-to-create-a-lookbook.md).
 
+## Coordinate a lookbook with an agent
+
+**Workflow update October 11, 2026.** Use an agent when reference intake, shot tracking, revisions, and file handoff become the coordination bottleneck. Keep the creative treatment and product review criteria in a written brief; rendering completion should enter review rather than count as approval.
+
+The [Codex lookbook guide](./create-lookbooks-with-codex.md) covers local manifests and Astria tool calls. The [Claude Code guide](./create-lookbooks-with-claude-code.md) uses the same collection contract with Claude-specific connection and project instructions. Both end with selected images, an ordered layout, and a delivery manifest. For a shared team, use the collaborative studio workflow.
+
 ## Frequently asked questions
 
 ### What is an AI lookbook generator?

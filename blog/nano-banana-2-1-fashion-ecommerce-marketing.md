@@ -27,11 +27,13 @@ For a fashion brand, a prettier picture with the wrong embroidery is a failed as
 
 **Tested October 7, 2026.** Five original briefs across five models, plus a clean-packshot-to-real-scene brief across six models, one output per cell. We show reviewed selections and report the rejected cells in text; there are no replacement runs in the comparison.
 
+**Reviewed December 3, 2026.** The results below remain October 7 findings. Since then, GPT Image 2.6 Sunburst and Flare (released by OpenAI on November 4, 2026) have succeeded the tested GPT Image 2.5 Sunburst and Flare on Astria, and Seedream 5.5 (released by ByteDance on November 9, 2026) has succeeded Seedream 5 Pro. The tested 2.5 and 5 Pro endpoints are no longer listed in the Astria composer. Nano Banana 2.1, Nano Banana 2.0, and Nano Banana Pro remain available. The Arena table is an October snapshot and has not been rechecked.
+
 ## What Nano Banana 2.1 changes
 
 Google's released model ID is `gemini-nano-banana-2.1`. Its predecessor, called Nano Banana 2 or 2.0 in this comparison, is `gemini-3.1-flash-image`. Nano Banana Pro is a separate model.
 
-Google describes improvements to realism, instruction following, text rendering, and character consistency through successive edits. Outputs support 1K, 2K, and 4K; wide-image tiling fixes target panoramic ratios at higher resolutions. It supports up to 14 reference images, with documented consistency roles for up to four characters and ten objects. These are provider capabilities to qualify on a real brief, rather than proof of exact garment reconstruction. See [Google's model documentation](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1).
+Google describes improvements to realism, instruction following, text rendering, and character consistency through successive edits. Outputs support 1K, 2K, and 4K; wide-image tiling fixes target panoramic ratios at higher resolutions. It supports up to 14 reference images, with documented consistency roles for up to four characters and ten objects. These are provider capabilities to qualify on a real brief, rather than proof of exact garment reconstruction. See [Google's model documentation](https://aistudio.google.com/docs/models/gemini-nano-banana-2.1).
 
 Google Cloud dates the generally available release to October 6, 2026. Its [technical specifications](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/nano-banana-2-1) also rule out provider-level seed and sampling controls. An identical seed is therefore not a fair-control promise for this comparison.
 
@@ -62,7 +64,7 @@ We selected Sunburst and Flare because they lead this specific Arena category, a
 
 The five original cases use the same supplied images, exact semantic prompt, 4:3 requested aspect ratio, 2K requested resolution, and one requested output per model in Astria workspace **896, Articles**. Face inpainting and film grain are disabled. The only returned image is the predetermined comparison candidate; there are no selective reruns.
 
-We use 2K as the common resolution supported by Seedream Pro and the other selected endpoints. Actual dimensions differ between providers. The cover is a separate native 4K render with the supplied portrait and jacket. No source or output was enlarged to meet the resolution gate.
+We use 2K as a common requested resolution across the selected endpoints. Actual dimensions differ between providers. The cover is a separate native 4K render with the supplied portrait and jacket. No source or output was enlarged to meet the resolution gate.
 
 The synthetic jacket and serum references come from our earlier benchmark assets. The jacket source has four teal cranes, four brass buttons, two lower floral motifs, orange leaf-pattern jacquard, a pointed collar, and a scalloped hem. The serum source supplies the bottle, pump, carton, palette, and label design. These are fictional products made for testing, not customer SKUs.
 
@@ -303,9 +305,9 @@ The useful distinction is between **assembling the references** and **preserving
 
 For this cast and garment, **Nano Banana 2.1 is a credible starting point for pose-directed, reference-led fashion portraits**. It maintains the main garment anchors and produces a coherent identity pair. The product-only label miss and uncertain campaign accessory detail mean we would not approve every output automatically.
 
-**Sunburst and Flare deserve the same brief** when close source likeness and editorial material detail matter. In these samples they retain more facial texture, while occasionally retaining the source pose too strongly or choosing a crop the brief did not request. Their Arena lead is relevant shortlist evidence, not a substitute for product review.
+**Sunburst and Flare deserve the same brief** when close source likeness and editorial material detail matter. In these samples they retain more facial texture, while occasionally retaining the source pose too strongly or choosing a crop the brief did not request. Their Arena lead is relevant shortlist evidence, not a substitute for product review. On Astria, run the brief on their GPT Image 2.6 successors; we have not tested those here.
 
-**Nano Banana 2.1, Pro, Sunburst, Flare and Seedream all preserve the 11 measured lines in the clean-packshot-to-real-scene round.** Nano Banana 2.0 misses one small-copy line. **Seedream 5 Pro remains a useful fabric-and-color alternative at 2K.** It keeps the principal jacket features and coherent casting here, but the packaging duplication and campaign crop need correction. **Nano Banana 2.0 remains competitive on these small samples**; we did not measure a consistent upgrade advantage in identity or three-line ad copy.
+**Nano Banana 2.1, Pro, Sunburst, Flare and Seedream all preserve the 11 measured lines in the clean-packshot-to-real-scene round.** Nano Banana 2.0 misses one small-copy line. **Seedream 5 Pro was a useful fabric-and-color alternative in this test.** It keeps the principal jacket features and coherent casting here, but the packaging duplication and campaign crop need correction. **Nano Banana 2.0 remains competitive on these small samples**; we did not measure a consistent upgrade advantage in identity or three-line ad copy.
 
 These are 31 qualification samples, including six packshot-to-real-scene results, not a statistically reliable model ranking. They use provider defaults rather than matched internal inference budgets: Google's 2.1 default thinking is medium, while its predecessor defaults to minimal. Actual delivered ratios also vary slightly. We did not test long editing chains, wider real-product catalogs, wider cast diversity or a matched latency distribution. Keep aesthetic, identity, product and copy approvals separate.
 

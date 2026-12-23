@@ -66,11 +66,13 @@ export const faqSchema = {
   dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}
 />
 
+<!-- truncate -->
+
+<ArticleEvidence profile="video" />
+
 A fashion video ad has to earn attention, identify the product, and give the viewer a reason to visit a matching page. A beautiful campaign cut can do the first job while leaving the other two unfinished.
 
 **Start with one product proposition and two opening hooks.** Keep the evidence, offer, destination, and closing action the same. This gives the production team a small deliverable and the marketing team a question it can actually test.
-
-<!-- truncate -->
 
 <aside className="astria-article-cta" aria-label="Start creating with Astria">
   <div className="astria-article-cta__mark">
@@ -88,8 +90,6 @@ A fashion video ad has to earn attention, identify the product, and give the vie
     </a>
   </div>
 </aside>
-
-<ArticleEvidence profile="video" />
 
 **Reviewed September 5, 2026.** TikTok specifications and testing features were checked against first-party documentation. Timings and creative structures below are suggested briefs, not platform rules or promised performance results.
 

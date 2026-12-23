@@ -1,0 +1,6 @@
+{
+  "text": "Ask for a lookbook table for every folder. Tell the agent to alternate your saved models, keep the same model within each look, and match the shoes to the outfit. Ask to see the preview before running.",
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Kore",
+  "hash": "ca19dea4dd35bef07b6d732141b87fa1d6ca0f620540a0040b1c3f7d4152a0a6"
+}

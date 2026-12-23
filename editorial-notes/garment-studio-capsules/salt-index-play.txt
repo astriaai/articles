@@ -1,0 +1,10 @@
+Create an on-model photo of this outfit with the default image model. Each garment is a flat sketch; use every one as a reference image of that garment: - Wide-leg cropped trousers:"
+  - link "mp.astria.ai/fmm6ecl4pogikdc8otdx49w8ka…":
+    - /url: https://mp.astria.ai/fmm6ecl4pogikdc8otdx49w8kaz8
+  - text: "(Season: Salt Index; Fit: Cropped; Fabric: Cotton twill; Composition: 100% cotton; Weight: 280 gsm; Texture / finish: Dry hand, visible diagonal weave; Colourway: Indigo ink; Trims & hardware: Red signal-flag woven tab at left waistband seam; tonal zip fly and button; Construction: Slant pockets, plain waistband, wide cropped leg; Wash / finish: Garment rinse; Cropped hem clears the bike chain) - Boxy sailor tee:"
+  - link "mp.astria.ai/7xb976f44p3t2tq08r0cma6jrj…":
+    - /url: https://mp.astria.ai/7xb976f44p3t2tq08r0cma6jrj01
+  - text: "(Season: Salt Index; Fit: Oversized; Fabric: Cotton jersey; Composition: 100% cotton; Weight: 200 gsm; Texture / finish: Soft, slightly dry single jersey; Colourway: Ivory / navy narrow stripe; Trims & hardware: Red signal-flag woven tab at left hem; Construction: Boxy body, dropped shoulder, rib crew neck; Wash / finish: Enzyme wash; Stripes engineered to match at side seams) - Zip hoodie:"
+  - link "mp.astria.ai/1e2ukkd2gycmzp2u24lrzb4f5q…":
+    - /url: https://mp.astria.ai/1e2ukkd2gycmzp2u24lrzb4f5qf6
+  - text: "(Season: Salt Index; Fit: Relaxed; Fabric: Cotton loopback; Composition: 100% cotton; Weight: 380 gsm; Texture / finish: Smooth face, open loops inside; Colourway: Tomato red; Trims & hardware: Two-way metal zip, flat drawcord; Construction: Kangaroo pocket, rib cuffs and hem; Wash / finish: Garment dyed; Two-way zip opens over the hips when riding) If we have not already settled in this chat which avatar (model) wears it, ask me which avatar to use before generating. End the image prompt with: realistic fashion rendering

@@ -1,0 +1,106 @@
+{
+  "release": "modelia-20261026-d0d919b9",
+  "source_commit": "d0d919b957579073e33145362633c35e609b08b3",
+  "source_branch": "codex/publish-modelia-2026-10-26",
+  "base_release": "field-studies-centered-20261022-4eb29ffc",
+  "validation": {
+    "tests": 48,
+    "build": "passed",
+    "typecheck": "passed",
+    "search_schema_audit": "passed",
+    "existing_sitemap_urls_retained": 157,
+    "new_article": "astria-vs-modelia-fashion-ai",
+    "new_pagination": "page/12/"
+  },
+  "checks": [
+    {
+      "url": "https://www.astria.ai/articles/astria-vs-modelia-fashion-ai/",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 40255,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": true
+    },
+    {
+      "url": "https://www.astria.ai/articles/best-ai-fashion-photography-platforms/",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 46157,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": true
+    },
+    {
+      "url": "https://www.astria.ai/articles/sitemap.xml",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 25203,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": false
+    },
+    {
+      "url": "https://www.astria.ai/articles/",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 52222,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": true
+    },
+    {
+      "url": "https://www.astria.ai/articles/img/competitor-comparisons-2026-10/fashion-hero.webp",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 560644,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": false
+    },
+    {
+      "url": "https://www.astria.ai/articles/img/competitor-comparisons-2026-10/fashion-opener.webp",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 1316066,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": false
+    },
+    {
+      "url": "https://www.astria.ai/articles/img/competitor-comparisons-2026-10/jacket-reference.webp",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 1006138,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": false
+    },
+    {
+      "url": "https://www.astria.ai/articles/img/competitor-comparisons-2026-10/cast-reference.webp",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 940948,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": false
+    },
+    {
+      "url": "https://www.astria.ai/articles/assets/css/styles.d7640c33.css",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 140370,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": false
+    },
+    {
+      "url": "https://www.astria.ai/articles/assets/js/runtime~main.f5b53a45.js",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 18063,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": false
+    },
+    {
+      "url": "https://www.astria.ai/articles/assets/js/main.e9430027.js",
+      "status": 200,
+      "release": "modelia-20261026-d0d919b9",
+      "bytes": 531942,
+      "content_matches_build": true,
+      "edge_beacon_removed_for_comparison": false
+    }
+  ],
+  "live_verified": true
+}

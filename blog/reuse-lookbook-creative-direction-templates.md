@@ -1,5 +1,5 @@
 ---
-title: "How Astria Templates Reuse Your Lookbook’s Creative Direction"
+title: "2.1: How Astria Templates Reuse Your Lookbook’s Creative Direction"
 description: "Learn how Astria templates save a lookbook’s prompts so you can reuse its poses, backgrounds and lighting with different product photos."
 slug: reuse-lookbook-creative-direction-templates
 date: 2026-10-10
@@ -7,7 +7,7 @@ unlisted: false
 hide_table_of_contents: false
 image: /img/workshops/reuse-lookbook-creative-direction-templates/matching-product-pages.webp
 authors: [astria]
-tags: [guides]
+tags: [course]
 keywords:
   - Astria templates
   - reusable AI lookbook
@@ -18,7 +18,7 @@ keywords:
 
 Reuse the creative direction behind a lookbook you’re happy with. In this workshop, you’ll compare the shots on two product pages, identify the prompts behind a consistent image set, and see how a template applies that direction to another shirt.
 
-Follow [workshop 2.1: Why Templates?](https://www.astria.ai/academy/watch/academy-2-1/). This starts Series 2: turning the lookbook into reusable templates for more products.
+Follow workshop 2.1: Why Templates?. This starts Series 2: turning the lookbook into reusable templates for more products.
 
 <!-- truncate -->
 

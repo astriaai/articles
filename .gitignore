@@ -1,5 +1,7 @@
 # Dependencies
 /node_modules
+/.wrangler
+/.venv-r2
 
 # Production
 /build
@@ -35,3 +37,4 @@ yarn-error.log*
 /research/citation-gaps-*/opening-checks/
 /research/citation-gaps-*/selections/
 /research/citation-gaps-*/selection-errors/
+/.env.github

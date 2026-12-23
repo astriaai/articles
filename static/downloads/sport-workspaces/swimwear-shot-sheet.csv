@@ -1,0 +1,8 @@
+look_id,top_or_one_piece_sku,bottom_sku_if_separate,colorway,required_view,source_file,check,decision,reviewer,revision
+example-01,ONE-01,,orange,front,,Front strap attachments and full waist,pending,,
+example-01,ONE-01,,orange,back,,Three crossings and waist tie,pending,,
+example-01,ONE-01,,orange,detail,,Physical tie and binding photo,pending,,
+example-02,TOP-01,BOTTOM-01,navy,front,,Approved pairing and side width,pending,,
+example-02,TOP-01,BOTTOM-01,navy,back,,Fastening and rear coverage,pending,,
+example-03,TOP-01,BOTTOM-02,navy,front,,Alternate bottom rise and side width,pending,,
+example-03,TOP-01,BOTTOM-02,navy,back,,Alternate bottom rear coverage,pending,,

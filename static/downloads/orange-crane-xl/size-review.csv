@@ -1,0 +1,6 @@
+look_id,style_code,sample_label,garment_measurements_source,view,art_direction_check,physical_sample_check,review_owner,status
+OC-01,J01,,,Opening spread,Title stays off the jacket,Check collar and motif placement against front photograph,Creative director,Pending
+OC-01,J01,,,Full length,Leave space between cuffs and hips,Compare shoulder and hem position with photographed sample,Garment technician,Pending
+OC-01,J01,,,Portrait,Four birds and four buttons visible,Check thread colour and scallops against close-up,Photographer,Pending
+OC-01,J01,,,Seated,Hem and lower buttons visible,Check closure tension on a real seated wearer,Garment technician,Pending
+OC-01,J01,,,Back,Request a separate photograph,Confirm rear construction and seams,Photographer,Missing source

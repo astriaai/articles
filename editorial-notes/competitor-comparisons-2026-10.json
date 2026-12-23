@@ -1,0 +1,189 @@
+{
+  "reviewed": "2026-10-15",
+  "cadence": "one article per calendar day",
+  "release_state": "future-dated source; production build filters future posts",
+  "articles": [
+    {
+      "slug": "astria-vs-photoroom-fashion-ai",
+      "file": "blog/astria-vs-photoroom-fashion-ai.md",
+      "title": "Astria vs Photoroom: Fashion Production and Catalog Workflows (2026)",
+      "date": "2026-10-24",
+      "competitor": "Photoroom",
+      "primary_query": "astria vs photoroom",
+      "sources": [
+        {
+          "title": "Photoroom platform",
+          "url": "https://www.photoroom.com/"
+        },
+        {
+          "title": "AI Fashion Models",
+          "url": "https://www.photoroom.com/tools/virtual-model"
+        },
+        {
+          "title": "Photoroom pricing",
+          "url": "https://www.photoroom.com/pricing"
+        },
+        {
+          "title": "Photoroom API pricing",
+          "url": "https://www.photoroom.com/api/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "astria-vs-claid-fashion-ai",
+      "file": "blog/astria-vs-claid-fashion-ai.md",
+      "title": "Astria vs Claid: AI Fashion Studio and API Workflows (2026)",
+      "date": "2026-10-25",
+      "competitor": "Claid",
+      "primary_query": "astria vs claid",
+      "sources": [
+        {
+          "title": "Claid fashion studio",
+          "url": "https://claid.ai/fashion"
+        },
+        {
+          "title": "Claid Fashion Models API",
+          "url": "https://claid.ai/api-products/ai-fashion-models"
+        },
+        {
+          "title": "Fashion API input and output",
+          "url": "https://docs.claid.ai/ai-fashion-models-api/ai-fashion-models-i-o"
+        },
+        {
+          "title": "Claid pricing",
+          "url": "https://claid.ai/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "astria-vs-uwear-fashion-ai",
+      "file": "blog/astria-vs-uwear-fashion-ai.md",
+      "title": "Astria vs Uwear: Saved Art Direction for Fashion Production (2026)",
+      "date": "2026-10-26",
+      "competitor": "Uwear",
+      "primary_query": "astria vs uwear",
+      "sources": [
+        {
+          "title": "Uwear platform",
+          "url": "https://uwear.ai/"
+        },
+        {
+          "title": "Uwear Art Direction",
+          "url": "https://uwear.ai/art-direction"
+        },
+        {
+          "title": "Uwear Review and QA",
+          "url": "https://uwear.ai/qa-retries"
+        },
+        {
+          "title": "Uwear pricing",
+          "url": "https://uwear.ai/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "astria-vs-modelia-fashion-ai",
+      "file": "blog/astria-vs-modelia-fashion-ai.md",
+      "title": "Astria vs Modelia: Styled Outfits, Pose Variations and Lookbooks (2026)",
+      "date": "2026-10-26",
+      "competitor": "Modelia",
+      "primary_query": "astria vs modelia",
+      "sources": [
+        {
+          "title": "Modelia platform",
+          "url": "https://modelia.ai/"
+        },
+        {
+          "title": "Modelia Outfit Generator",
+          "url": "https://modelia.ai/outfit-generator"
+        },
+        {
+          "title": "Modelia Pose Changer",
+          "url": "https://modelia.ai/pose-changer"
+        },
+        {
+          "title": "Modelia pricing",
+          "url": "https://modelia.ai/pricing"
+        },
+        {
+          "title": "Modelia Shopify integration",
+          "url": "https://modelia.ai/integration-shopify"
+        }
+      ],
+      "reviewed": "2026-10-26",
+      "release_state": "published and live-verified 2026-10-26",
+      "release": "modelia-20261026-d0d919b9",
+      "url": "https://www.astria.ai/articles/astria-vs-modelia-fashion-ai/"
+    },
+    {
+      "slug": "astria-vs-picjam-fashion-ai",
+      "file": "blog/astria-vs-picjam-fashion-ai.md",
+      "title": "Astria vs Picjam: Listing Image Gaps and Fashion Production (2026)",
+      "date": "2026-10-28",
+      "competitor": "Picjam",
+      "primary_query": "astria vs picjam",
+      "sources": [
+        {
+          "title": "Picjam platform",
+          "url": "https://www.picjam.ai/"
+        },
+        {
+          "title": "Picjam Listing Image Score",
+          "url": "https://www.picjam.ai/tools/listing-image-score"
+        },
+        {
+          "title": "Picjam pricing",
+          "url": "https://beta.picjam.ai/pricing-plans"
+        }
+      ]
+    },
+    {
+      "slug": "astria-vs-weshop-fashion-ai",
+      "file": "blog/astria-vs-weshop-fashion-ai.md",
+      "title": "Astria vs WeShop AI: Fashion Tools and Repeatable Collections (2026)",
+      "date": "2026-10-29",
+      "competitor": "WeShop AI",
+      "primary_query": "astria vs weshop ai",
+      "sources": [
+        {
+          "title": "WeShop AI platform",
+          "url": "https://www.weshop.ai/"
+        },
+        {
+          "title": "WeShop Virtual Try-On",
+          "url": "https://www.weshop.ai/apps/virtualtryon"
+        },
+        {
+          "title": "WeShop AI Fashion Model",
+          "url": "https://www.weshop.ai/apps/aimodel"
+        },
+        {
+          "title": "WeShop API authorization",
+          "url": "https://open.weshop.ai/authorization/apikey"
+        },
+        {
+          "title": "WeShop pricing",
+          "url": "https://www.weshop.ai/member"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "file": "static/img/competitor-comparisons-2026-10/jacket-reference.webp",
+      "sha256": "45d5f6b085ea7349998b36019eaaa86f2cfb5fde60356530a8ee517f957273cc"
+    },
+    {
+      "file": "static/img/competitor-comparisons-2026-10/cast-reference.webp",
+      "sha256": "f5add5fff741b787a87d4a13e407c1314dfffb7bb9d89697907a1ba4a810de4f"
+    },
+    {
+      "file": "static/img/competitor-comparisons-2026-10/fashion-hero.webp",
+      "sha256": "dd4aff8bd4e58e778db4c7b0703ad582462dfc30f969f9ce9272027308fa18a8"
+    },
+    {
+      "file": "static/img/competitor-comparisons-2026-10/fashion-opener.webp",
+      "sha256": "8361a7b1a203f9fd773dc59532aafaacbe81d5d3d7a65b854d321cb7e799a2e9"
+    }
+  ]
+}

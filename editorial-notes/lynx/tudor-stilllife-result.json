@@ -1,0 +1,98 @@
+{
+  "id": 47505243,
+  "creation_source": "mcp",
+  "callback": null,
+  "trained_at": "2026-10-30T13:59:52.154Z",
+  "started_training_at": "2026-10-30T13:57:47.831Z",
+  "failed_at": null,
+  "created_at": "2026-10-30T13:56:26.320Z",
+  "updated_at": "2026-10-30T13:59:52.154Z",
+  "tune_id": 4180298,
+  "prompt_likes_count": 0,
+  "base_pack_id": null,
+  "order_id": null,
+  "user_id": 2,
+  "workspace_id": 896,
+  "is_video": false,
+  "user_error": null,
+  "cost_mc": 66000,
+  "num_images": 1,
+  "input_image": null,
+  "input_video": null,
+  "mask_image": null,
+  "video_first_frame": null,
+  "video_last_frame": null,
+  "audio_reference": null,
+  "image_references": [],
+  "video_prompt": null,
+  "video_model": null,
+  "video_duration": null,
+  "skill_name": null,
+  "text": "A premium dark editorial still-life campaign photograph of <faceid:6000014:1> watch. One Tudor Black Bay 58 watch stands on a low sculptural slab of jagged dark graphite slate, its five-link stainless steel bracelet naturally looped behind the case. The watch dial is upright, photographed almost straight-on, its 12 o'clock marker toward the top with only five degrees of natural tilt. Tight product composition: the round bezel occupies approximately 65 percent of the image HEIGHT, the watch dominates the image, the bracelet remains visible above and below. Low camera at dial height, smoky charcoal backdrop with subtle dark teal atmospheric gradient, fine-grained tactile stone foreground, no props or person. Large soft directional light from upper left creates narrow controlled silver edge reflections; rich dark shadows retain brushed steel texture; matte black dial stays uniformly black and all fine lettering is sharp, crystal has no reflected rectangular shapes, no glare over text. Keep the exact physical watch from the reference: black bezel with gold numerals and minute hash marks, red triangle at twelve, black dial, gold printed minute track, pale cream luminous circles and batons, snowflake hour hand, lollipop seconds hand, silver five-link bracelet. Preserve the reference hands and positions and shield. One TUDOR / GENEVE mark only, in its original place under the twelve marker; do not repeat the maker mark below the hands. The lower dial has ONLY two tiny lines: 200m:660ft and MASTER CHRONOMETER, exactly matching the source. Very small SWISS MADE follows the inner bottom edge beneath the six marker. Keep all lettering at the reference's original small scale relative to the dial. No date. No graphic text outside the watch, no floating logo, no brand lockup from the reference background, no watermark. Photorealistic high-end horological product photography, physically precise details, no collage. --lynx",
+  "negative_prompt": "",
+  "cfg_scale": null,
+  "steps": null,
+  "super_resolution": false,
+  "resolution": "4K",
+  "ar": "1:1",
+  "seed": null,
+  "controlnet": null,
+  "controlnet_conditioning_scale": null,
+  "controlnet_txt2img": false,
+  "denoising_strength": null,
+  "style": null,
+  "color_grading": null,
+  "film_grain": false,
+  "hires_fix": false,
+  "inpaint_faces": false,
+  "face_correct": false,
+  "face_swap": false,
+  "backend_version": null,
+  "scheduler": "euler_a",
+  "use_lpw": false,
+  "w": null,
+  "h": null,
+  "aspect_ratio": "4:3",
+  "url": "https://api.astria.ai/tunes/4180298/prompts/47505243.json?ws=896",
+  "images": [
+    "https://mp.astria.ai/xxiaq5hqxtr7ovfy7whkfuibljc9"
+  ],
+  "filenames": [
+    "47505243-0.jpg"
+  ],
+  "content_types": [
+    "image/jpeg"
+  ],
+  "blob_ids": [
+    230248221
+  ],
+  "debug_images": [
+    "https://mp.astria.ai/xw5n2c1okjhgpo1z144z4wk1tkds"
+  ],
+  "debug_filenames": [
+    "47505243-0-0.jpeg"
+  ],
+  "debug_content_types": [
+    "image/jpeg"
+  ],
+  "liked": false,
+  "tune": {
+    "id": 4180298,
+    "title": "Nano Banana 2.1",
+    "model_type": null,
+    "name": ""
+  },
+  "tunes": [
+    {
+      "id": 6000014,
+      "title": "Tudor Black Bay 58 M7939A1A0NU-0001 — Lynx article",
+      "model_type": "faceid",
+      "name": "watch",
+      "branch": "gemini-2"
+    }
+  ],
+  "creation_client": {
+    "type": "external",
+    "name": "Codex"
+  }
+}

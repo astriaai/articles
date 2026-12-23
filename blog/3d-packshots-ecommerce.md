@@ -101,7 +101,7 @@ export const faqSchema = {
 
 <ArticleEvidence profile="packshot" />
 
-**Last fact check:** August 31, 2026. **Search-intent review:** September 7, 2026. Platform specifications change; verify the linked Shopify and Amazon requirements before delivery.
+**Last fact check:** December 3, 2026. **Search-intent review:** September 7, 2026. Platform specifications change; verify the linked Shopify and Amazon requirements before delivery.
 
 ## First, name the asset correctly
 
@@ -163,7 +163,7 @@ The bottom, back, interior, closure, and undercuts are exactly why someone opens
 
 ### Performance
 
-A beautiful model that delays the page is a poor commerce asset. Shopify accepts `GLB` and `USDZ` files up to 500 MB and automatically optimizes models over 15 MB, but an upload ceiling is not a performance target. Shopify's own 2026 guide calls roughly 4 MB an ideal GLB size; test the real page on a mid-range phone and a throttled connection. See Shopify's [product media type requirements](https://help.shopify.com/en/manual/products/product-media/product-media-types).
+A beautiful model that delays the page is a poor commerce asset. Shopify accepts `GLB` and `USDZ` files up to 500 MB and automatically optimizes models over 15 MB, but an upload ceiling is not a performance target. Shopify's [3D-modeling partner guidance](https://help.shopify.com/en/manual/products/product-media/expert-3d-model) asks for a GLB of approximately 4 MB and no more than 15 MB; test the real page on a mid-range phone and a throttled connection. See Shopify's [product media type requirements](https://help.shopify.com/en/manual/products/product-media/product-media-types).
 
 ## Shopify and Amazon are different jobs
 
@@ -175,7 +175,7 @@ For 3D, Shopify accepts GLB and USDZ and converts files so both formats are avai
 
 ### Amazon listing
 
-Treat the main Amazon image as a separate marketplace-safe asset. Amazon's public advertising guidance recommends a plain white background, at least 80% product fill, and images at least 1,000 pixels on a side to enable zoom. Seller Central's full rules and category guides govern acceptance and can be stricter. An interactive 3D experience is not a substitute for that image.
+Treat the main Amazon image as a separate marketplace-safe asset. Amazon's public [seller photo guidance](https://sell.amazon.com/blog/product-photos) recommends a pure white background, a product that fills 85% or more of the frame, and images larger than 1,000 pixels on each side to enable zoom. Seller Central's full rules and category guides govern acceptance and can be stricter. An interactive 3D experience is not a substitute for that image.
 
 A spin video or rendered detail may still be useful elsewhere in the Amazon asset system, subject to the account, category, placement, and current policy. Build outward from the approved main image; do not force a Shopify media stack into Amazon unchanged. See [Amazon product images for apparel](./amazon-product-images-apparel.md).
 

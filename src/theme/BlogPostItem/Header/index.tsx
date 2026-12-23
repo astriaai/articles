@@ -4,28 +4,34 @@ import BlogPostItemHeaderTitle from '@theme/BlogPostItem/Header/Title';
 import BlogPostItemHeaderInfo from '@theme/BlogPostItem/Header/Info';
 import BlogPostItemHeaderAuthors from '@theme/BlogPostItem/Header/Authors';
 import Tag from '@theme/Tag';
+import CourseVideo from '@site/src/components/CourseVideo';
+import {getCourseNavigation} from '@site/src/components/WorkshopSeries/course';
 import styles from './styles.module.css';
 
-// Repeats the post's tags under the byline so readers see the topic before
-// scrolling; the footer keeps its own tag list.
+// Article pages lead with topics; listing pages retain their author display.
 export default function BlogPostItemHeader(): ReactNode {
   const {metadata, isBlogPostPage} = useBlogPost();
   const {tags} = metadata;
+  const course = isBlogPostPage ? getCourseNavigation(metadata.permalink) : undefined;
 
   return (
     <header>
       <BlogPostItemHeaderTitle />
       <BlogPostItemHeaderInfo />
-      <BlogPostItemHeaderAuthors />
+      {!isBlogPostPage && <BlogPostItemHeaderAuthors />}
       {isBlogPostPage && tags.length > 0 && (
-        <ul className={styles.tags} aria-label="Tags">
-          {tags.map((tag) => (
-            <li key={tag.permalink}>
-              <Tag {...tag} />
-            </li>
-          ))}
-        </ul>
+        <nav className={styles.topics} aria-label="Article topics">
+          <span className={styles.topicLabel}>Topics</span>
+          <ul className={styles.tags}>
+            {tags.map((tag) => (
+              <li key={tag.permalink}>
+                <Tag {...tag} />
+              </li>
+            ))}
+          </ul>
+        </nav>
       )}
+      {course?.current.videoAvailable && <CourseVideo lesson={course.current} />}
     </header>
   );
 }

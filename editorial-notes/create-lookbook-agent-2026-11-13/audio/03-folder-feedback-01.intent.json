@@ -1,0 +1,6 @@
+{
+  "text": "For a collection, put each look in its own folder. One folder can hold a shirt. Another can hold a shirt and trousers. Keep all their photos together.",
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Kore",
+  "hash": "e93eed6089ccdda186007f41b161b44b8295492db967ff8f8b3004b565efafd8"
+}

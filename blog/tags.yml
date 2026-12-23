@@ -16,10 +16,25 @@ models:
   permalink: /models
   description: Model selection, benchmarks, strengths, and production tradeoffs for Astria image models.
 
+course:
+  label: Course
+  permalink: /course
+  description: Follow the Astria course, from your first AI lookbook to reusable templates for a collection.
+
+faq:
+  label: FAQ
+  permalink: /faq
+  description: Practical answers to common questions about fashion and product photography.
+
 guides:
   label: Guides
   permalink: /guides
   description: How to plan, direct, and run AI fashion photoshoots that stay on brand.
+
+features:
+  label: Features
+  permalink: /features
+  description: Explore Astria features and learn how to use them in your creative workflow.
 
 packshots:
   label: Packshots
@@ -39,4 +54,4 @@ engineering:
 photoshop:
   label: Photoshop
   permalink: /photoshop
-  description: The Astria Nano Banana plugin for Photoshop, compared with Adobe's own Generative Fill and every other panel that puts current image models inside the document.
+  description: Reference-based AI editing workflows with the Astria Nano Banana Photoshop plugin, compared with Adobe's Generative Fill and other image-model panels.
