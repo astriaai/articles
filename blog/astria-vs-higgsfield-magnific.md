@@ -17,7 +17,11 @@ keywords:
 
 import Difference from '@site/src/components/DifferenceShowcase';
 
-Higgsfield and Magnific are broad creative suites. Astria does one job: product, lookbook and campaign content for fashion and ecommerce teams. Here are the six differences, each shown in Astria.
+**TL;DR**
+
+- **Astria** is an agent for fashion and ecommerce teams. It works with your brand, products and avatars, from store import to finished images, videos and Instagram posts.
+- **Higgsfield and Magnific** are broad creative suites. You usually pick an app, write the prompt and start over each time.
+- **“Unlimited” plans** are made for individuals. API work costs credits on both.
 
 <!-- truncate -->
 
