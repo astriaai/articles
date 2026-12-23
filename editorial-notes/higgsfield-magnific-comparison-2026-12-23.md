@@ -91,3 +91,11 @@ Alon also set these cells:
 - Built for: "Businesses" for Astria and "Consumers (B2C)" for both others. Research found Higgsfield sells per-seat team workspaces and an Enterprise plan.
 - Stores and Instagram, Magnific: "No". Research found neither in Magnific's public docs, which doesn't prove they don't exist.
 - Section 1, the line on Higgsfield and Magnific: Alon asked for "use an app, write prompts by hand, start over each time". The page says "usually", because research found Higgsfield has an agent, Magnific has an assistant, and both connect to Claude and ChatGPT.
+
+## Hebrew version (December 23, 2026)
+
+- Page: `src/pages/he/astria-vs-higgsfield-magnific.tsx`, with the copy in `src/content/he/astria-vs-higgsfield-magnific.mdx`. Captions for the visuals are in `src/components/DifferenceShowcase/he.ts`, keyed by the English text, so changing an English caption fails the type check until the Hebrew one is updated.
+- The quotes from Higgsfield's and Magnific's terms are our own translation, and the page says so.
+- The clips have no sound. Text inside them stays in English because it is the app's own screen.
+- TL;DR, point 1: Alon replaced "works with Claude and ChatGPT" with "Claude/ChatGPT-centric experience".
+- Sending visitors in Israel to the Hebrew page by default needs `yarn worker:deploy`, because the Worker bundles `article-locales.json`. Not done.

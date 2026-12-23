@@ -15,7 +15,7 @@
 }
 
 .copy > :last-child { margin-bottom: 0; }
-.copy ul { padding-left: 1.1rem; }
+.copy ul { padding-inline-start: 1.1rem; }
 
 .stacked { grid-template-columns: minmax(0, 1fr); }
 .stacked .grid { gap: 1.75rem 1.5rem; }
@@ -73,8 +73,8 @@
 
 .pair > div { position: relative; }
 .pair img { object-fit: cover; }
-.pair > div:first-child img { border-radius: 12px 0 0 12px; }
-.pair > div:last-child img { border-radius: 0 12px 12px 0; }
+.pair > div:first-child img { border-start-end-radius: 0; border-end-end-radius: 0; }
+.pair > div:last-child img { border-start-start-radius: 0; border-end-start-radius: 0; }
 
 .pair span {
   background: rgba(17, 17, 24, 0.66);
@@ -82,7 +82,7 @@
   bottom: 8px;
   color: #fff;
   font-size: 0.72rem;
-  left: 8px;
+  inset-inline-start: 8px;
   line-height: 1;
   padding: 0.3rem 0.55rem;
   position: absolute;

@@ -15,14 +15,19 @@ keywords:
   - AI fashion photography platform
 ---
 
+import ArticleLanguages from '@site/src/components/ArticleLanguages';
 import Difference from '@site/src/components/DifferenceShowcase';
 import Tldr from '@site/src/components/Tldr';
+
+<!-- truncate -->
+
+<ArticleLanguages slug="astria-vs-higgsfield-magnific" />
 
 <Tldr>
 
 The main differences:
 
-1. **Agent:** works with Claude and ChatGPT.
+1. **Agent:** Claude/ChatGPT-centric experience.
 2. **Skills:** use public Skills, save your own and build on them over time.
 3. **Collaborative workspace:** multiplayer, so your team works together live.
 4. **Connectors:** ecommerce stores and Instagram.
@@ -30,8 +35,6 @@ The main differences:
 6. **Bulk:** run big jobs in one go.
 
 </Tldr>
-
-<!-- truncate -->
 
 | | Astria | Higgsfield | Magnific |
 | --- | --- | --- | --- |

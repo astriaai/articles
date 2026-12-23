@@ -371,7 +371,7 @@ h4 {
 .markdown table th {
   color: var(--ifm-color-primary-darker);
   font-weight: 600;
-  text-align: left;
+  text-align: start;
   border-bottom: 2px solid rgba(82, 81, 246, 0.28);
 }
 .markdown table th,
@@ -398,8 +398,8 @@ h4 {
 .markdown table tbody tr:hover {
   background: rgba(82, 81, 246, 0.05);
 }
-.markdown table thead tr th:first-child { border-top-left-radius: 9px; }
-.markdown table thead tr th:last-child { border-top-right-radius: 9px; }
+.markdown table thead tr th:first-child { border-start-start-radius: 9px; }
+.markdown table thead tr th:last-child { border-start-end-radius: 9px; }
 
 [data-theme='dark'] .markdown table {
   --table-border: rgba(184, 205, 255, 0.16);
@@ -416,4 +416,12 @@ h4 {
 }
 [data-theme='dark'] .markdown table tbody tr:hover {
   background: rgba(184, 205, 255, 0.06);
+}
+
+/* Hebrew pages: keep the search button clear of the menu button on phones. */
+@media (max-width: 996px) {
+  [dir='rtl'] .navbar [class*='navbarSearchContainer'] {
+    left: var(--ifm-navbar-padding-horizontal);
+    right: auto;
+  }
 }
