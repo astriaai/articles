@@ -46,4 +46,4 @@ Local prompts ran on the development site, with the same models and the download
 
 ## Opening video
 
-`how-to-start.mp4`, 28 seconds, 1920 x 1080. Recorded on the development site in a demo workspace holding eight of the stickers above. Generate is never pressed and no model runs. Captions only, no narration; the music is the ACE-Step track `48124078`. The composer starts on a free model so no credit figures appear.
+`how-to-start.mp4`, 45 seconds, 1920 x 1080. Recorded on the development site in the demo workspace "Resort campaign" (116), holding Bonsai images `47732487` (palazzo), `47732488` (beach), `47732489` (lake), `47732491` (yacht) and `47732492` (pool), all made on a MacBook Pro through MCP. The prompt typed on screen is the one that made the palazzo image. `47732490` (ballroom) has an extra hand and is not used. Generate is never pressed during the recording, and Qwen Image is hidden because it is not live. Captions only, no voice. Music: ACE-Step.

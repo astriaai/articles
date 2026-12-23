@@ -1,6 +1,6 @@
 ---
 title: "Run TTS, Image Editing and Text-to-Image for FREE in Your Browser"
-description: "Stickers, cutouts, photo fixes, podcasts and campaign soundtracks: six free AI models that run on your own computer, with a real result from each."
+description: "Campaign images, cutouts, photo fixes, podcasts and campaign soundtracks: six free AI models that run on your own computer, with a real result from each."
 slug: free-ai-models-in-your-browser
 date: 2026-12-23
 hide_table_of_contents: false
@@ -24,12 +24,12 @@ import {AudioPair, AudioPlayer} from '@site/src/components/AudioPlayer';
 
 <figure className="benchmark-card--source" style={{margin: '0 0 2rem'}}>
   <video controls playsInline preload="metadata" poster="/articles/img/free-ai-models-in-your-browser/how-to-start-poster.webp" src="/articles/video/free-ai-models-in-your-browser/how-to-start.mp4" aria-label="How to pick a free model in Astria: open the model list, choose one under On your device, write a prompt and press Generate" style={{display: 'block', width: '100%', borderRadius: '12px'}} />
-  <figcaption>How to pick a free model, in 28 seconds. The stickers on screen were made earlier with Bonsai.</figcaption>
+  <figcaption>A tour of every free model, in 45 seconds. The campaign photos were made earlier with Bonsai.</figcaption>
 </figure>
 
 **Astria can now run AI models on your own computer, inside the browser, for free.** There is nothing to install. The first time you use a model takes longer, because your browser has to download it. After that, it is ready to go.
 
-To show what each one is good for, we prepared the launch of one gold evening bag. Every section below is one job from that launch.
+To show what each one is good for, we gave each a real fashion job: a resort campaign, then the launch of a gold evening bag.
 
 | I want to… | Use |
 | --- | --- |
@@ -49,20 +49,21 @@ Keep the tab open while it works. A newer, more powerful computer is faster. Old
 
 ## Generate an image {#image}
 
-**Good for:** packaging seals, story stickers, thank-you cards and freebies in the box.
+**Good for:** campaign ideas, lookbook moods and social posts.
 
-Describe the picture you want and Bonsai draws it. We asked for a batch of stickers, one prompt for each.
+Describe the picture you want and Bonsai makes it. We asked for two women in a resort dress campaign, once in a palazzo and once on a beach. Both are first tries.
 
 <figure className="benchmark-card--source">
-  <img src="/articles/img/free-ai-models-in-your-browser/bonsai-stickers.webp" alt="Twelve gold and butter yellow stickers: evening bag, martini, lipstick, sunglasses, disco ball, sandal, perfume, sale badge, hand mirror, gold disc, moon and gift box" width="1920" height="1440" loading="lazy" style={{width: '100%', height: 'auto'}} />
-  <figcaption>Twelve stickers for the bag launch, all made with Bonsai on our computer.</figcaption>
+  <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem'}}>
+    <img src="/articles/img/free-ai-models-in-your-browser/bonsai-palazzo.webp" alt="Two women in emerald and champagne satin gowns on the marble staircase of a frescoed palazzo" width="896" height="1152" loading="lazy" style={{width: '100%', height: 'auto'}} />
+    <img src="/articles/img/free-ai-models-in-your-browser/bonsai-beach.webp" alt="Two women in ivory and coral dresses walking along a white sand beach below limestone cliffs" width="896" height="1152" loading="lazy" style={{width: '100%', height: 'auto'}} />
+  </div>
+  <figcaption>Made with Bonsai on a MacBook Pro, in under a minute each. The people and dresses are AI-generated.</figcaption>
 </figure>
 
-> Die-cut vinyl sticker of a small gold chainmail evening handbag made of round hammered gold discs, each with a tiny black stone, slim gold chain strap. Bold clean illustration, crisp ink outlines, metallic gold and butter yellow palette, thick white sticker border, centered on a plain pale grey background, soft shadow. No text.
+> Luxury fashion campaign photograph for a resort dress collection. Two elegant women stand together on the grand marble staircase of an Italian palazzo, one in a flowing emerald green silk halter gown, the other in a champagne satin slip gown. Confident relaxed poses, looking at the camera. Tall arches, frescoed walls, warm late afternoon sunlight, long soft shadows. Editorial magazine photography, full length, sharp focus, natural skin.
 
-**To keep a set matching,** change only the first sentence and repeat the rest.
-
-**Watch out for words.** “SALE” came out right. “NEW IN” and “THANK YOU” did not. Make the picture here and add the words in your design tool.
+**Name the place, each dress and the light.** Then check the hands. In one of our six images, a model had an extra one.
 
 ## Remove a background {#background}
 
@@ -78,7 +79,7 @@ ORMBG needs no prompt. Give it a photo and it returns the product on a transpare
   <figcaption>Left: the product photo. Right: the cutout, placed on butter yellow.</figcaption>
 </figure>
 
-**Use it on photos.** On our drawn stickers it erased parts of the white borders. On the bag it kept a faint floor shadow, so check the edges on a dark color.
+**Use it on photos.** On drawn stickers it erased parts of the white borders. On the bag it kept a faint floor shadow, so check the edges on a dark color.
 
 ## Local image editing {#editing}
 
@@ -172,7 +173,16 @@ Connect Astria to a chat assistant such as ChatGPT or Claude. Ask for “12 stic
 
 <ChatRunsTheBatch />
 
-**A real example:** we asked ChatGPT to turn a social feed into a two-host news podcast. It read the posts, wrote the script, and sent each line to our computer as a separate voice clip. The stickers and the bag podcast on this page were made the same way, from a chat.
+**A real example:** we asked ChatGPT to turn a social feed into a two-host news podcast. It read the posts, wrote the script, and sent each line to our computer as a separate voice clip. The bag podcast on this page was made the same way, and so was this batch of stickers:
+
+<figure className="benchmark-card--source">
+  <img src="/articles/img/free-ai-models-in-your-browser/bonsai-stickers.webp" alt="Twelve gold and butter yellow stickers: evening bag, martini, lipstick, sunglasses, disco ball, sandal, perfume, sale badge, hand mirror, gold disc, moon and gift box" width="1920" height="1440" loading="lazy" style={{width: '100%', height: 'auto'}} />
+  <figcaption>Twelve stickers for the bag launch, all made with Bonsai on our computer.</figcaption>
+</figure>
+
+> Die-cut vinyl sticker of a small gold chainmail evening handbag made of round hammered gold discs, each with a tiny black stone, slim gold chain strap. Bold clean illustration, crisp ink outlines, metallic gold and butter yellow palette, thick white sticker border, centered on a plain pale grey background, soft shadow. No text.
+
+**To keep a set matching,** the chat changes only the first sentence and repeats the rest. **Watch out for words:** “SALE” came out right, “NEW IN” and “THANK YOU” did not. Add words in your design tool.
 
 ## Questions
 
