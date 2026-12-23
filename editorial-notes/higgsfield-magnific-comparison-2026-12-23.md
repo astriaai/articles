@@ -64,3 +64,6 @@ Alon chose these cells after publication. They differ from what the research fou
 - Where you start, Higgsfield: "Confusing separate apps, disparate experience". This is opinion. Research found separate studios and apps, plus an agent.
 - Instagram, Higgsfield: "?". Research found posting and scheduling through its agent.
 - Fixing details, Higgsfield and Magnific: "No", next to Astria's "Proprietary models and workflows". Research found that Higgsfield has its own models and its catalog guide says to check logos and prints by hand. Magnific can retouch a masked area.
+- Section 5 heading: "Proprietary models". The section also covers tools and studios that aren't models.
+
+The import line says SKUs and product IDs are preserved. Checked in the app code: the Shopify, WooCommerce and Magento imports each save the store's product ID and every selected variant's SKU with the reference.

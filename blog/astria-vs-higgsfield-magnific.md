@@ -70,7 +70,7 @@ Invite the CMO, creative director, photographer, freelancers and social media ma
 
 ## 4. Connectors
 
-Import products from [Shopify](./shopify-integration.md), WooCommerce or [Magento](./magento-integration.md). Upload finished images to the same products, with no shared folders to sort.
+Import products from [Shopify](./shopify-integration.md), WooCommerce or [Magento](./magento-integration.md) while preserving SKUs and product IDs. Upload finished images to the same products, with no shared folders to sort.
 
 - [Scan a barcode](./barcode-scanner-lookbook.md) with your phone to add a sample under its SKU.
 - WooCommerce and Magento match images by SKU. Shopify uses the product link saved at import.
@@ -80,7 +80,7 @@ Import products from [Shopify](./shopify-integration.md), WooCommerce or [Magent
 
 <Difference proof="tools" stacked>
 
-## 5. Our own tools for fashion details
+## 5. Proprietary models
 
 AI images often get the last details wrong: a garbled logo, a face that drifts, uneven margins. We built tools to fix them, plus two studios for posing models and drawing garments. Check each result against the original before you publish.
 
@@ -100,7 +100,7 @@ See [current pricing](https://www.astria.ai/pricing).
 
 </Difference>
 
-## What “unlimited” leaves out
+## What subscription leaves out
 
 A subscription charges you for the month, however much you generate. “Unlimited” offers also have limits that matter for bulk work:
 
