@@ -1,6 +1,6 @@
 ---
 title: "How Is Astria Different from Higgsfield and Magnific?"
-description: "Astria vs Higgsfield vs Magnific for fashion and ecommerce: one agent, fashion Skills, live teamwork, store sync, its own tools and pay as you go."
+description: "Astria vs Higgsfield vs Magnific: they make images and videos, Astria makes your catalog. Compare agents, Skills, teamwork, store sync and bulk runs."
 slug: astria-vs-higgsfield-magnific
 date: 2026-12-23
 hide_table_of_contents: true
@@ -23,9 +23,13 @@ import Tldr from '@site/src/components/Tldr';
 
 <ArticleLanguages slug="astria-vs-higgsfield-magnific" />
 
+All three make images and videos, with many of the same AI models. What differs is what you end up with.
+
 <Tldr>
 
-The main differences:
+**Higgsfield and Magnific make images and videos. Astria makes your catalog.**
+
+Save your products, avatars and shots once, then use them for the whole collection. The main differences:
 
 1. **Agent:** Claude/ChatGPT-centric experience.
 2. **Skills:** use public Skills, save your own and build on them over time.
@@ -69,7 +73,7 @@ A Skill teaches the agent what you want and the context behind it, so your work 
 - **Products:** the ones you want to focus on.
 - **Formats:** UGC, teasers, banners or high-end fashion campaigns.
 
-Start with a public Skill or [save your own](./create-reusable-astria-skill.md).
+Start with a public Skill or [save your own](./create-reusable-astria-skill.md). To repeat a shoot, save it as a template and [run it on the rest of the collection](./product-photos-whole-collection.md).
 
 </Difference>
 
@@ -116,7 +120,7 @@ Ask for one image or a whole season of content:
 - Create seven virtual try-on UGC videos for each popular item in your next collection.
 - Create UGC for the entire collection.
 
-For big jobs, the agent can put the work in a table. Run one row, approve it, then click **Run all**.
+For big jobs, the agent can put the work in a table. Run one row, approve it, then click **Run all**. You can also start jobs from Claude, ChatGPT or the API.
 
 Pay for what you generate, no subscription needed. See [current pricing](https://www.astria.ai/pricing).
 
@@ -140,7 +144,7 @@ With Astria’s pay as you go, one balance covers the app, MCP and API.
 
 ## What should I choose?
 
-For fashion and ecommerce, use Astria. It takes a product from your store to finished images, video and Instagram posts in one workspace.
+For fashion and ecommerce, use Astria. Higgsfield and Magnific make images and videos. Astria makes your catalog: it takes the collection in your store to finished images, videos and Instagram posts in one workspace, using the same products, avatars and shots.
 
 <aside className="astria-article-cta" aria-label="Try Astria with one product">
   <p className="astria-article-cta__eyebrow">Fashion and ecommerce</p>
